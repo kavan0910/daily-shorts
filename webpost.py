@@ -147,8 +147,13 @@ def youtube(page, video, meta, due, channel):
     button.click()
     try:
         page.get_by_text(re.compile(r"^Video (published|scheduled|processing)|will be set to|will be (public|published)|Scheduled for", re.I)).first.wait_for(timeout=45000)
-    except Exception:
-        raise Unclear("YouTube gave no clear confirmation")
+    except Exception:  # the message is easily missed, so the channel's own list decides
+        try:
+            there = any(r["title"] == meta["title"] and r["state"] in (("Scheduled",) if due else ("Public",)) for r in _yt_list(page, channel))
+        except Exception:
+            there = False
+        if not there:
+            raise Unclear("YouTube gave no clear confirmation")
     return link
 
 
