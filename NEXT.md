@@ -1,12 +1,12 @@
 # What comes next
 
-Written by the program, 2026-12-28 16:28. `./shorts make` does the next one.
+Written by the program, 2026-12-28 18:55. `./shorts make` does the next one.
 
-**Build next:** 2026-12-30, a new script
+**Build next:** nothing, the coming days are covered
 
 - **2026-12-28**: How Does a Lock Know It's Your Key?: posted or scheduled
 - **2026-12-29**: How Does a Toilet Flush With No Motor?: posted or scheduled
-- **2026-12-30**: (no title): nothing yet, needs a new script
+- **2026-12-30**: Why Is a Grandfather Clock as Tall as a Person?: finished, waiting for a yes
 
 ## What our viewers taught us
 The stop sign Short held people better than the lighthouse: 85.0% against 69.2% were still there at 0:30, the average viewer saw 77% against 69%, and 65.6% against 61.3% did not swipe away. The likeliest reason is that it opens with a surprising fact about something everyone knows ("yellow, on purpose") and keeps the reason open, while the lighthouse opens with a less familiar object and a setup, then seems to solve its problem in the second beat. This is an early sign from two videos, and the gap in swipes is small; the Times Square video has only 27 views, so it proves nothing.

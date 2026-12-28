@@ -1,9 +1,11 @@
 {
  "6b2f465801be4a856c013545": {
   "service": "instagram",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b32c90426472f34b8823a27",
-  "at": "2026-12-28T18:00:00-05:00"
+  "at": "2026-12-28T23:03:07.170+00:00",
+  "link": "https://www.instagram.com/reel/DhgokD3tTlt/",
+  "error": null
  },
  "6b2f461c01be4a856c0133be": {
   "service": "tiktok",
@@ -14,7 +16,7 @@
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
-  "status": "scheduled",
+  "status": "sent",
   "via": "browser",
   "at": "2026-12-28T18:00:00-05:00",
   "link": "https://youtube.com/shorts/6j9GfVNfV74"

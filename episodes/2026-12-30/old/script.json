@@ -1,0 +1,122 @@
+{
+ "title": "Why Is a Grandfather Clock as Tall as a Person?",
+ "topic": "Grandfather clock: how a pendulum and a rocking catch turn a falling weight into equal one-second ticks, and how that helps make the case so tall",
+ "trend": "Follows our own build-it-from-nothing format: an everyday object everyone knows, invented one part at a time. No outside hit is used.",
+ "hook_text": "Why so tall?",
+ "hook_type": "question",
+ "shape": "build",
+ "visual_style": "One large weight-driven grandfather clock, cut open, standing on a low, sturdy wooden workbench in a calm, softly lit workshop. A tall, narrow, open oak frame keeps its full height from the first scene to the last, so the empty space below the works is always noticeable. The outer case is a separate dark walnut shell with one side cut away, seen only in the opening and the ending. Colours stay fixed throughout: drum in warm pale wood, string cream, driving weight dark iron, toothed wheel and gears polished brass, rocking catch blue steel, pendulum rod pale steel with a round copper bob, brake pad red felt, hands black, dial cream and cut away on one side so the gears show. All shafts sit in visible brass bearings in the frame. The pendulum hangs behind the iron weight, so the two never touch. Same front three-quarter camera angle throughout, with slow push-ins for close-ups. Shallow depth of field, realistic metal and wood, no people, no hands, no brand names, no text except plain hour marks on the dial.",
+ "accent": "#FFFFFF",
+ "scenes": [
+  {
+   "narration": "Why is a grandfather clock as tall as a person? Not just for show. It needs room for a falling weight, and for one very long second. But how does a weight know how long a second is?",
+   "visual": "The finished clock runs on the workbench: tall walnut case with one side cut away, cream dial, black hands, long copper pendulum swinging, dark iron weight hanging on its string. The camera starts on the dial and drops down the full height of the case, past the iron weight to the copper bob. On the last sentence the case, dial, hands, gears, catch and pendulum glide out of view, leaving a tall, almost empty oak frame with only the iron weight and its string."
+  },
+  {
+   "narration": "Empty it. Wind the weight's string round a drum, add a hand, and let go. Faster, faster, thud.",
+   "visual": "A pale wooden drum on a steel shaft settles into brass bearings near the top of the bare frame. The cream string winds round it, lifting the iron weight to the top. One small black clock hand slides onto the front end of the same shaft. The weight drops, slowly at first and then quickly. Drum and clock hand spin together faster and faster until the weight thumps onto a thick felt pad at the base of the frame."
+  },
+  {
+   "narration": "A brake should fix that. Slower, yes. But it drags, slips, drags again. No two turns match.",
+   "visual": "The string is wound up again and the weight is back at the top. A red felt pad on a small sprung arm, fixed to the frame, presses against the rim of the drum. The weight sinks more slowly but unevenly: the drum creeps, jerks forward, nearly stops, then slips again. The black clock hand on the front lurches in the same uneven way."
+  },
+  {
+   "narration": "So what does match? Hang two weights on equal rods, and swing one wider. Same time, almost exactly. Put one in the clock, and the hand races on. Nothing connects them.",
+   "visual": "Beside the frame, a simple oak stand holds two identical short pendulums side by side, each a pale steel rod about a quarter of a metre long with a round copper bob, clearly level with each other. One is drawn about ten degrees from vertical, the other about five. Both are released at the same moment, reach the far ends of their arcs together and return together, with faint trails showing the wider arc and the narrower one. One pendulum glides across and hangs from a pivot at the top of the clock frame, just behind the drum, with a lot of empty space below it. The stand and the other pendulum leave. The red brake lifts off the rim, and drum and clock hand speed up beside the calmly swinging pendulum. The camera shows the empty gap between pendulum and drum shaft."
+  },
+  {
+   "narration": "So swap the brake for a toothed wheel, and let the pendulum rock a catch above it. One tooth slips by, then the wheel is caught. Tick. Swing back. Tock. That's an escapement.",
+   "visual": "The red brake leaves the frame and the weight is wound back up. A brass wheel with thirty pointed teeth slides onto the drum shaft behind the clock hand and locks to it. A blue steel catch shaped like a ship's anchor, with one arm on each side and blunt tips, settles on a pivot above the wheel and is linked to the pendulum rod. Close-up: the pendulum swings, one arm lifts clear of a tooth, the wheel turns half a tooth space, and the other arm stops it. The pendulum swings back, and the first arm catches the next tooth. On the last words the camera eases back to show wheel and catch working together, the clock hand moving in small separate steps and the iron weight dropping in tiny steps with it."
+  },
+  {
+   "narration": "Then, silence. Each swing was smaller than the last, until the catch couldn't let go. So slope its tips. Now every tooth nudges the pendulum as it slips out. Tick. Tock.",
+   "visual": "The pendulum's arc shrinks until the blue catch rocks too little to clear the tooth. The bob hangs still, one tooth rests against the catch, and the clock hand is stopped. Extreme close-up on the two blunt tips of the catch as they reshape into smooth sloping faces. The pendulum is set swinging again. In slow motion a brass tooth slides along the slope as it leaves, pushing that arm outward, and a small glowing pulse travels from the catch down the rod to the copper bob. At normal speed the pendulum now keeps a constant swing, and the clock hand steps on."
+  },
+  {
+   "narration": "But this hand should go round once a minute. It goes twice. Try a heavier pendulum. Still twice. So stretch the rod. Too far, and it dawdles. Just under a metre, and there. One swing, one second.",
+   "visual": "Wide shot of the short pendulum hurrying back and forth, catch and wheel stepping rapidly, the clock hand sweeping round in quick steps. The copper bob is replaced by a denser, heavier one of the same shape and colour, with its centre at the same height, and the clock hand keeps exactly the same hurried pace. The rod then stretches down into the empty lower part of the frame, to about one and a half metres, and the swing becomes slow and lazy. The bob slides up and stops just under a metre below the pivot, and the spare rod below it shortens away. The swing settles into an even beat, the catch rocking once and the clock hand moving one step for each one-way swing."
+  },
+  {
+   "narration": "But the drum turns just as fast, so the string runs out in minutes. Put gears between drum and wheel, and the same drop lasts for days.",
+   "visual": "Drum, toothed wheel and clock hand step round together on their one shared shaft while, in time-lapse, the iron weight sinks to the base of the frame and the last of the string leaves the drum. The drum slides off that shaft and moves to its own bearings lower in the frame, string rewound and the weight back at the top. The toothed wheel stays at the top under the blue catch, still carrying its clock hand. Brass gears settle one by one onto shafts between drum and wheel, each large gear meshing with a small one. The toothed wheel keeps its one-second beat while the drum and weight now seem almost still."
+  },
+  {
+   "narration": "Still, it only shows seconds. But one gear now turns once an hour. Give it a hand, then slow that twelve times for a shorter one.",
+   "visual": "The lone small clock hand steps round on the bare front of the frame. The camera drops to the central gear shaft just below it, which turns very slowly. A long black minute hand slides onto its front end. A small set of brass reducing gears sits just behind that minute hand and drives a sleeve around the same shaft, and the sleeve carries a shorter black hour hand. A cream dial with plain hour marks settles behind the clock hands, with a small seconds circle above centre for the first one, and one side stays cut away so the gears show."
+  },
+  {
+   "narration": "Now let it all run. Weight pulls, gears turn, catch rocks, pendulum swings. And the tall case? A metre of rod, and room for the weight to fall. That tick? Just one tooth, being caught.",
+   "visual": "Every part moves at once, and the camera follows the motion in order: iron weight pulling the string, drum and gears turning, blue catch rocking, copper bob swinging. The tall walnut case glides in and closes around the oak frame, one side still cut away, fitting neatly around the long pendulum and the full drop of the iron weight. The familiar grandfather clock is suddenly there. The camera rises up the rod to the blue catch as it stops one brass tooth exactly on the tick, then pulls back to the same view of the running clock that opened the video, ready to loop."
+  }
+ ],
+ "claims": [
+  "This is a traditional weight-driven grandfather clock with a pendulum of about one metre and an anchor-type escapement; other kinds of clock work differently.",
+  "A traditional grandfather clock is driven by a falling weight.",
+  "A full-size grandfather clock is about as tall as a person, and often taller.",
+  "The tall case houses the long pendulum and gives the driving weight room to descend; it is also a piece of furniture, so its height is not only mechanical.",
+  "A falling weight turning a drum with little resistance speeds up as it falls.",
+  "A simple friction brake does not give a steady enough speed for good timekeeping, because friction varies.",
+  "Two pendulums of equal length take almost the same time per swing even when one swings a little wider than the other, as long as both swings are modest.",
+  "An anchor escapement lets the toothed wheel advance in steps, with one arm of the catch releasing a tooth and the other arm stopping the wheel.",
+  "The ticking sound of a pendulum clock comes mainly from the wheel's teeth landing on the catch.",
+  "Without a regular push, a pendulum's swing dies away because of air resistance and friction, and when the swing is too small the catch no longer releases the teeth.",
+  "Sloping faces on the catch let the escaping teeth push the pendulum and keep it swinging.",
+  "A pendulum about a quarter of a metre long takes about half a second for each one-way swing, so with a thirty-tooth wheel the hand goes round about twice a minute.",
+  "Making the bob heavier while keeping its centre at the same height hardly changes the time of a swing.",
+  "A longer pendulum swings more slowly, and a pendulum of about 99 centimetres takes about one second for each one-way swing.",
+  "With a thirty-tooth wheel and a one-second swing, the wheel turns once a minute and can carry the seconds hand.",
+  "If the drum shared a shaft with a wheel turning once a minute, the string on a clock of this size would run out within minutes.",
+  "Gears between the drum and the toothed wheel let the drum turn very slowly, so the weight can take days to descend; many grandfather clocks run for about eight days on one winding.",
+  "One shaft in the gear train turns once an hour and carries the minute hand, and a further twelve to one reduction drives the hour hand.",
+  "Most modern clocks keep time by counting the vibrations of a quartz crystal instead (stated in the caption)."
+ ],
+ "description": "Grandfather clocks aren't tall just for show. A big part of the reason is hiding in a single second. We build a weight-driven pendulum clock one part at a time, until the height and the tick both explain themselves. Most modern clocks count the vibrations of a quartz crystal instead. 3D animation.",
+ "hashtags": [
+  "clock",
+  "howitworks",
+  "engineering",
+  "mechanism",
+  "3danimation"
+ ],
+ "format": "bench",
+ "sources": [
+  {
+   "claim": "A grandfather (longcase) clock is a freestanding, weight-driven pendulum clock with the pendulum inside the tall case; eight-day movements are a traditional type.",
+   "url": "https://www.wikipedia.com/wiki/Floor_clock"
+  },
+  {
+   "claim": "Full-size height example: an early eight-day longcase clock is 1825 mm tall overall.",
+   "url": "https://rmg.co.uk/collections/objects/rmgc-object-79365"
+  },
+  {
+   "claim": "A pendulum of just over 39 inches (about 0.994 m) beats one second, and it was used in longcase clocks.",
+   "url": "https://www.metmuseum.org/essays/european-clocks-in-the-seventeenth-and-eighteenth-century"
+  },
+  {
+   "claim": "The seconds pendulum is about 0.994 m; the time of a swing depends on length, not on the mass of the bob.",
+   "url": "https://en.wikipedia.org/wiki/Seconds_pendulum"
+  },
+  {
+   "claim": "The anchor escapement catches and releases the toothed wheel alternately with two pallets, the teeth push the pendulum, and it allows small, more nearly equal-time swings.",
+   "url": "https://en.Wikipedia.com/wiki/Anchor_escapement"
+  },
+  {
+   "claim": "The escapement releases one tooth at a time and gives the pendulum energy to keep it swinging.",
+   "url": "https://Www.Wikipedia.org/wiki/Escapement"
+  },
+  {
+   "claim": "The tick comes from escape wheel teeth striking the pallets of the escapement.",
+   "url": "https://www.fratellowatches.com/you-asked-us-why-do-watches-tick/"
+  },
+  {
+   "claim": "Quartz clocks keep time from a vibrating quartz crystal and are the most widely used kind of timekeeper.",
+   "url": "https://en.Wikipedia.com/wiki/Quartz_watch"
+  }
+ ],
+ "script_score": 7,
+ "platform": "youtube",
+ "plan": {
+  "mode": "explore",
+  "follows": null
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "ok": false,
+ "score": 6.4,
+ "improvements": [
+  {
+   "shots": "Scene 6 (all three frames), scene 5 close-up",
+   "lost": "The key fix, blunt tips becoming sloped faces, reads only as a thin yellow edge on a flat white tip, and the 'Tick.' payoff is so far away that the catch and wheel are tiny.",
+   "change": "On 'slope its tips', show each blunt tip as a white dashed ghost outline and morph the steel into a wedge whose sloped face is at least 3x wider than the current yellow line, filled solid glowing yellow. Frame it side-on so the profile is seen flat against a plain dark backing. On 'Tick.', keep the camera close enough that the catch spans 80% of frame width, and flash the pushed arm and a glow running down the rod.",
+   "points": 0.7
+  },
+  {
+   "shots": "Scenes 8 and 9",
+   "lost": "The gear train is a stack of big copper discs that hides the drum and each other, so you cannot follow weight to drum to gears to hand, and at 'a shorter one' loose hands and small gears pile up into clutter.",
+   "change": "Scale the large gears to 75% and offset their shafts alternately left and right by one gear radius so every small-to-large mesh and the whole drum stay visible. Flash each mesh yellow in order from drum to toothed wheel as it is fitted. Delete the 'DAYS' tag on the weight and show a bracket along the full drop labelled 'DAYS'. Move the 'CENTRE GEAR' dot onto the hub of that gear with the gears in front faded to 25% opacity. During 'a shorter one', fade the gears behind to 40% brightness so the two hands and the reducing gears stand out.",
+   "points": 0.61
+  },
+  {
+   "shots": "Scene 10, last frame ('being caught')",
+   "lost": "The final payoff is a muddle: the gold dial rim slices across the blue catch, a ghosted dial veils the wheel, the clock hand is a cropped black stub, and no tooth is visibly stopped.",
+   "change": "Fade the dial, rim and clock hands to 0% before the camera reaches the catch. Frame both arm tips and the top half of the toothed wheel, centred in the upper 60% of the frame. On 'caught', stop the wheel with one tooth touching the tip, flash that tooth and tip white-yellow for 0.3 s with a 2% camera jolt, then pull back and fade the dial in.",
+   "points": 0.53
+  },
+  {
+   "shots": "Scenes 4, 7 and 8 (wide views)",
+   "lost": "For long stretches the working parts are a small cluster at the top of a tall empty frame, with consecutive frames looking nearly identical, so the hurried stepping and the bob swap are hard to see.",
+   "change": "In scene 7, from the start until 'So stretch the rod', move the camera in so wheel, catch and short bob fill 75% of frame width. Cut in closer for the heavier bob, with a ghost of the old bob beside it and a 'HEAVIER, SAME PACE' tag. Pull out to the full frame only as the rod stretches. In scene 4, frame the two pendulums so they fill the upper two thirds, not the middle third with bare stand below.",
+   "points": 0.53
+  },
+  {
+   "shots": "Scene 4 (50% and 90%), scene 7 (90%)",
+   "lost": "The diagrams mislead or hide things: 'SAME TIME' points at the wooden beam, the two arcs are tiny, 'NO LINK' is a double arrow drawn across the drum that reads as a connection, and the yellow arrow and arrowhead cover the long pendulum's bob.",
+   "change": "Draw the arcs as thick trails, yellow 10 degrees and cyan 5 degrees, three times heavier, with both bobs flashing together at each end and 'SAME TIME' tied to the two flashes. Put the 'NO LINK' mark in the empty space between the pendulum rod and drum shaft as a dashed red gap with a cross, viewed from a side angle that shows the depth separation. In scene 7, move the 0.99 m dimension line left of the frame post, ending level with the bob's centre, and raise the framing so the bob sits at 65% of frame height.",
+   "points": 0.44
+  },
+  {
+   "shots": "Scenes 1 and 2 (first ten seconds)",
+   "lost": "The opening clock is small and dim, with the dark weight and bob lost against dark walnut and the finial touching the title, and it is followed by a thin, almost empty frame.",
+   "change": "Open with the camera 20% closer on the dial and pendulum, finial kept below the title, and add a warm rim light on the weight and bob plus a lighter inner back panel behind them. Make the height arrow reach full length within 0.5 s. Start scene 2 at medium distance on the drum flying into its bearings, then pull out to the full frame as the weight rises.",
+   "points": 0.44
+  },
+  {
+   "shots": "Scene 3",
+   "lost": "The uneven creeping and jerking cannot be understood with the sound off, because the frames just show a drum, a brake and a weight, with the hand overlapping the brake.",
+   "change": "From 'But it drags', leave a yellow tick on a ring around the drum once every second so the gaps are visibly uneven, and flash the red pad with short friction streaks at each snag. Move the brake to the left side of the drum so the black hand no longer crosses it, and hold the camera close enough that the drum is 45% of frame width.",
+   "points": 0.35
+  }
+ ],
+ "problems": [
+  {
+   "scene": 10,
+   "fix": "The dial rim and ghosted dial cross the catch and wheel in the last close-up. Hide the dial completely until the pull-back, and show the tooth touching the tip."
+  },
+  {
+   "scene": 4,
+   "fix": "'SAME TIME' is pinned to the beam and 'NO LINK' is drawn as an arrow across the drum. Pin the first to the two bobs and replace the second with a dashed, crossed-out gap between rod and drum shaft."
+  },
+  {
+   "scene": 7,
+   "fix": "The dimension arrowhead and line cover the copper bob. Move the dimension left of the post and reframe so the bob is fully clear."
+  },
+  {
+   "scene": 8,
+   "fix": "Large gears hide the drum, shaft and each other, so the drive path cannot be read. Shrink and stagger them, and keep the drum and its string visible."
+  },
+  {
+   "scene": 9,
+   "fix": "The 'CENTRE GEAR' dot lands on the edge of a mostly hidden gear. Fade the front gears and pin the dot to the central hub."
+  },
+  {
+   "scene": 6,
+   "fix": "The sloped face is barely distinguishable from the blunt tip. Enlarge and colour the whole slope, show the old outline, and stay close on 'Tick.'"
+  },
+  {
+   "scene": 1,
+   "fix": "The finial touches the title and the weight and bob are lost against the dark case. Lower or rescale the clock and add a rim light."
+  }
+ ]
+}
