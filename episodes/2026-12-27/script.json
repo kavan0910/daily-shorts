@@ -1,0 +1,108 @@
+{
+ "title": "Build a Lighthouse on a Rock the Sea Keeps Swallowing",
+ "topic": "How the Eddystone lighthouse was built three times on a wave-swept reef, ending with interlocking stone",
+ "trend": "goal story: you try, the sea wins, you try again",
+ "hook_text": "The sea swallows your rock",
+ "hook_type": "impossible goal",
+ "visual_style": "Realistic Blender 3D, stormy sea",
+ "accent": "#FFFFFF",
+ "scenes": [
+  {
+   "narration": "There's a rock at sea that keeps sinking ships. So you build a lighthouse on it. One problem. At high tide, the sea swallows almost all of your rock.",
+   "visual": ""
+  },
+  {
+   "narration": "So you row out and work between the tides. You set iron bars into the rock, and slowly, a wooden tower goes up.",
+   "visual": ""
+  },
+  {
+   "narration": "Ships see your light. You're a genius. Then a monster storm hits. By morning, your tower is gone. Only some iron bars are left.",
+   "visual": ""
+  },
+  {
+   "narration": "So you try again. This time you make it smooth, like a ship's hull, so the waves have nothing to grab.",
+   "visual": ""
+  },
+  {
+   "narration": "And it works, for 46 years. But your tower is wood, and your light is candles. One night, the top catches fire. In the middle of the sea.",
+   "visual": ""
+  },
+  {
+   "narration": "Fine. Stone. You copy an oak tree, wide at the bottom, so storms can't tip it over.",
+   "visual": ""
+  },
+  {
+   "narration": "But the sea can still pull stones out. So you cut them like jigsaw pieces. Now each block locks into the ones around it.",
+   "visual": ""
+  },
+  {
+   "narration": "And your mortar washes away before it hardens. So you mix one that sets underwater.",
+   "visual": ""
+  },
+  {
+   "narration": "Your tower stands for more than a century. Then it starts to shake. You check every stone. The tower is fine. The sea is eating the rock underneath.",
+   "visual": ""
+  },
+  {
+   "narration": "So they move the top of your tower to dry land. Congratulations. You built a lighthouse tougher than the rock it stood on.",
+   "visual": ""
+  }
+ ],
+ "claims": [
+  "The Eddystone reef was a notorious shipwreck site and is almost entirely submerged at high tide",
+  "Winstanley's first tower (1698) was mostly wood, fixed with iron bars, and was destroyed in the Great Storm of 1703; only iron bars remained",
+  "Rudyerd's tower (lit 1708-09) was a smooth timber cone built with shipbuilding methods and burned in December 1755 after the lantern caught fire",
+  "Smeaton's tower (1759) took its shape from an oak tree, used dovetailed interlocking granite blocks and hydraulic lime that sets under water",
+  "Smeaton's tower served 1759 to 1882; by the 1870s the rock beneath was eroding and it shook in heavy seas; the tower itself was sound; its upper part was moved to Plymouth Hoe"
+ ],
+ "description": "A lighthouse on a rock in the open sea, lost twice before someone cut the stones like a jigsaw. Based on the Eddystone lighthouses off Plymouth, England.",
+ "hashtags": [
+  "lighthouse",
+  "engineering",
+  "howitsmade",
+  "history",
+  "3danimation"
+ ],
+ "sources": [
+  {
+   "claim": "The Eddystone reef was a long-standing hazard to shipping, with its rocks largely under water at high tide.",
+   "url": "https://www.wikipedia.org/wiki/Eddystone_Rocks"
+  },
+  {
+   "claim": "In 1696 Winstanley's workers were rowed out to the rock to begin building.",
+   "url": "https://www.historytoday.com/archive/history-matters/new-light-eddystone"
+  },
+  {
+   "claim": "Twelve holes were bored in the rock and iron stanchions fixed in them to anchor Winstanley's tower, first lit in 1698.",
+   "url": "https://england.pharology.eu/cornwall/eddystone_1698.html"
+  },
+  {
+   "claim": "Work on the rock was limited by the tides and could be done only at low water.",
+   "url": "https://www.damninteresting.com/night-takes-rook/"
+  },
+  {
+   "claim": "The Great Storm of 1703 destroyed Winstanley's tower, leaving the iron stanchions in the rock.",
+   "url": "https://cornishstory.com/2025/09/07/the-eddystone-lighthouses/"
+  },
+  {
+   "claim": "Rudyerd's smooth, conical timber tower was built using shipbuilding techniques.",
+   "url": "https://en.wikipedia.org/wiki/Eddystone_Lighthouse"
+  },
+  {
+   "claim": "Rudyerd's tower, lit by candles, burned in December 1755 after the lantern roof caught fire.",
+   "url": "https://trinityhouse.co.uk/lighthouses-and-lightvessels/eddystone-lighthouse"
+  },
+  {
+   "claim": "Smeaton based his tower's shape on an oak tree and used dovetailed granite blocks and hydraulic lime that sets in wet conditions.",
+   "url": "https://en.wikipedia.org/wiki/Smeaton%27s_Tower"
+  },
+  {
+   "claim": "By 1877 the rock was undermined and the tower shook in heavy seas, while the structure itself remained sound.",
+   "url": "https://lifeboatmagazinearchive.rnli.org/volume/11/125/the-new-eddystone-lighthouse"
+  },
+  {
+   "claim": "The upper part of Smeaton's tower was dismantled and re-erected on Plymouth Hoe, and the stump remains on the rock.",
+   "url": "https://trinityhouse.co.uk/lighthouses-and-lightvessels/eddystone-lighthouse"
+  }
+ ]
+}

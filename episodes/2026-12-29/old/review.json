@@ -1,0 +1,76 @@
+{
+ "ok": false,
+ "score": 6.6,
+ "improvements": [
+  {
+   "shots": "Scenes 5, 6, 7, 8 (tank shots) and the scene 9 close-up",
+   "lost": "The bowl is sliced by the right frame edge while the tank works, so the viewer cannot see what each flap or valve change does to the flush.",
+   "change": "For every medium tank shot in scenes 5-8, aim the camera midway between tank and bowl and dolly back until the full tank, handle tip, bowl and bend sit inside the frame with a 5% side margin. Keep tight close-ups only for the air pocket (scene 6, first beat) and the valve plug (scene 8, 'shuts itself'). When the flap seats in scene 6, pull back to this two-part framing within 0.6 s so the bowl emptying is fully visible.",
+   "points": 0.7
+  },
+  {
+   "shots": "Scene 10, the solid-ceramic reveal",
+   "lost": "The finished toilet looks wrong: the seat and lid hover above the rim, the bowl hangs off the side of a tapered column, the tank is a picture frame and the steel supply pole still stands beside it.",
+   "change": "Seat the ring flush on the bowl rim with no gap, and add a two-knuckle hinge at its back edge. Widen the pedestal so its front profile runs under the whole bowl and meets the underside just below the rim in one smooth curve. Make the tank one solid white box resting on the pedestal's rear shelf, with a single small rounded window (about 40% of the tank face) over the float and valve. Fade out the steel pole, black frame and collecting box as the faces turn white.",
+   "points": 0.7
+  },
+  {
+   "shots": "Scene 1, scene 5 first and last beats, scene 7 end, scene 9 wide shots, scene 10",
+   "lost": "The machine sits small, with a large band of empty blue wall above and dead cabinet and bench below, so flap, valve and paper are tiny on a phone.",
+   "change": "In these wide shots move the camera about 18% closer and tilt so the machine spans about 92% of frame width and its vertical centre sits at 45% of frame height, leaving the cabinet drawers out of frame. Where the cup and bucket stand widens the shot in scene 1, swing the stand 25% closer to the bowl so it does not force the pull-back.",
+   "points": 0.5
+  },
+  {
+   "shots": "Scene 9 end and scene 10 refill",
+   "lost": "The top-up route is broken to the eye: a pink hose feeds an upright pipe, then a separate blue stub and ribbon appear at the bowl wall, and the hose is pink instead of yellow.",
+   "change": "Make the hose saturated yellow (#FFC928) in scenes 1, 9 and 10. Run one continuous clear tube of constant diameter from the foot of the upright pipe through the tank floor to a visible socket with a white collar on the bowl rim, and remove the free-ending blue stub. Animate bright blue pulses travelling from the valve through hose, pipe and tube into the bowl for at least 1.5 s on 'tops up the bowl', with the camera 25% closer.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scenes 5-10, the flap",
+   "lost": "The key part, the red flap, is a thin orange-red sliver almost the same colour as the cut faces of the tank, so it merges with the tank floor.",
+   "change": "Change the flap to a saturated crimson (#D0103A) and the cut faces of tank and bowl to a dark slate or muted terracotta. Make the flap disc twice as thick and 20% wider, with a visible hinge pin, and give it a 0.3 s white rim pulse each time it lifts or seats.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 9 middle, 'bend too low'",
+   "lost": "The air gap reads as two stray yellow lines with green balls overlapping them and the water, so why the smell gets through is unclear with the sound off.",
+   "change": "Delete the two yellow lines. Fill the air gap between the water surface and the pipe's inner crown with a pulsing translucent yellow volume, make the gap 1.6 times taller, and send the green dots in a single file through the middle of that volume, never touching the water. Keep the 'GAP' label pointing into the yellow volume.",
+   "points": 0.3
+  },
+  {
+   "shots": "Scenes 1, 3, 4, the paper",
+   "lost": "The paper is a tiny white ball with a dark wire-like outline that reads as a bubble or cage, not crumpled paper.",
+   "change": "Make the paper 1.6 times larger, with an irregular faceted low-poly shape and flat shading so creases show, off-white (#FFF4DC), and remove the dark outline shell. Let it bob and rotate slowly while it rests on the water.",
+   "points": 0.2
+  },
+  {
+   "shots": "Scene 2 middle, the straight-pipe pour",
+   "lost": "The poured stream stops just short of the water in the bowl, so it seems to hang in the air.",
+   "change": "End the cup's stream 5% below the current water surface height on every frame, and add a small white splash ring at the contact point that follows the surface as the level changes.",
+   "points": 0.2
+  }
+ ],
+ "problems": [
+  {
+   "scene": 10,
+   "fix": "Seat the toilet seat and lid on the rim with a visible hinge, support the whole bowl with the pedestal, and remove the leftover steel pole beside the solid toilet."
+  },
+  {
+   "scene": 5,
+   "fix": "Reframe the tank shots so the bowl is not cut off by the right frame edge."
+  },
+  {
+   "scene": 6,
+   "fix": "Pull back so the whole bowl is visible while it empties after the flap seats."
+  },
+  {
+   "scene": 9,
+   "fix": "Join the upright pipe to the bowl with one continuous tube, remove the free-ending blue stub, make the hose yellow, and replace the yellow gap lines with a filled air-gap volume."
+  },
+  {
+   "scene": 2,
+   "fix": "Extend the poured stream down into the bowl water so it does not end in mid-air."
+  }
+ ]
+}

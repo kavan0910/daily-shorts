@@ -1,0 +1,74 @@
+import datetime as dt, json, sys, tempfile, unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import shorts, tally
+
+T = dt.datetime(2026, 12, 27, 12, tzinfo=dt.timezone.utc)
+
+
+class Tally(unittest.TestCase):
+    def test_pages(self):
+        self.assertEqual(tally.parse_youtube('"viewCount":"92" "likeCount":"8"'), {"views": 92, "likes": 8})
+        self.assertEqual(tally.parse_youtube("nothing"), {"views": None, "likes": None})
+        self.assertEqual(tally.parse_tiktok('"authorStats":{"followerCount":4,"x":1} "stats":{"diggCount":1,"shareCount":2,"commentCount":3,"playCount":0}'), ({"views": 0, "likes": 1, "comments": 3, "shares": 2}, 4))
+        self.assertEqual(tally.parse_instagram("1.2K likes, 1 comment - x"), {"likes": 1200, "comments": 1})
+        self.assertEqual((tally.parse_followers("83 Followers, 0 Following"), tally.parse_followers("6 subscribers"), tally.parse_followers("1.5M subscribers"), tally.parse_followers("")), (83, 6, 1500000, None))
+
+    def test_instagram_views_from_the_signed_in_page(self):
+        import webpost
+        self.assertEqual(webpost.parse_ig([["/x/reel/Ab-1/", "159"], ["/x/reel/Cd_2/", "1,186"], ["/x/reel/E/", "280K"], ["/x/p/F/", "9"], ["/x/reel/G/", "Pinned"]]), {"Ab-1": 159, "Cd_2": 1186, "E": 280000})
+
+    def test_growth_in_a_day_needs_a_day_of_readings(self):
+        at = lambda h: (T + dt.timedelta(hours=h)).isoformat()
+        self.assertEqual(tally.gained([[at(0), 100], [at(5), 150]], 1), None)
+        self.assertEqual(tally.gained([[at(0), 100], [at(2), None], [at(24), 180]], 1), 80)
+        self.assertEqual(tally.gained([], 1), None)
+
+    def test_unread_numbers_keep_the_last_value_and_unknown_is_not_zero(self):
+        h = {"posts": {}}
+        tally.save(h, "youtube", "2026-12-26", {"views": 90, "likes": 8}, T)
+        tally.save(h, "youtube", "2026-12-26", {"views": None, "likes": 9}, T + dt.timedelta(hours=1))
+        self.assertEqual(tally.latest(h, "youtube", "2026-12-26"), {"views": 90, "likes": 9, "comments": None, "shares": None})
+        tally.save(h, "youtube", "2026-12-26", {}, T + dt.timedelta(hours=2))
+        self.assertEqual(len(h["posts"]["youtube:2026-12-26"]["snaps"]), 2)
+        tally.save(h, "instagram", "2026-12-26", {}, T)
+        self.assertEqual(tally.latest(h, "instagram", "2026-12-26"), {})
+        self.assertEqual((tally.total([None, None]), tally.total([None, 3])), (None, 3))
+
+    def test_view_with_real_shaped_files_and_with_nothing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "state").mkdir(), (root / "episodes").mkdir()
+            with mock.patch.object(shorts, "STATE", root / "state"), mock.patch.object(shorts, "EPISODES", root / "episodes"), mock.patch.object(tally, "FILE", root / "state/history.json"):
+                v = tally.view()
+                self.assertEqual((v["videos"], v["platforms"]["youtube"]["views"]), ([], None))
+                d = root / "episodes/2026-12-26"
+                d.mkdir()
+                shorts.write(d / "script.json", {"title": "A", "scenes": []})
+                shorts.write(d / "published.json", {"1": {"service": "youtube", "status": "sent", "link": "https://youtube.com/shorts/x", "at": "2026-12-26T23:00:00+00:00"}, "2": {"service": "instagram", "status": "sent"}})
+                h = {"posts": {}, "followers": {}, "totals": {}}
+                tally.save(h, "youtube", "2026-12-26", {"views": 90, "likes": 8}, T), tally.save(h, "instagram", "2026-12-26", {"likes": 7}, T)
+                shorts.write(root / "state/history.json", h)
+                v = tally.view()
+                self.assertEqual((v["platforms"]["youtube"]["views"], v["platforms"]["instagram"]["views"], v["platforms"]["instagram"]["likes"]), (90, None, 7))
+                self.assertEqual(v["earning"][1]["have"], 90)
+                json.dumps(v)
+
+    def test_a_scheduled_post_counts_once_its_page_shows_views(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)):
+            d = Path(tmp) / "2026-12-27"
+            d.mkdir()
+            rec = lambda at: {"service": "youtube", "status": "scheduled", "via": "browser", "at": at}
+            shorts.write(d / "published.json", {"1": rec("2020-01-01T18:00:00-05:00"), "2": {**rec("2999-01-01T18:00:00-05:00"), "service": "tiktok"}})
+            state = lambda: [r["status"] for r in shorts.read(d / "published.json").values()]
+            self.assertEqual((len(tally.posts("youtube")), len(tally.posts("tiktok"))), (1, 0))
+            tally.save({"posts": {}}, "youtube", d.name, {"views": None}, T)
+            self.assertEqual(state(), ["scheduled", "scheduled"])
+            tally.save({"posts": {}}, "youtube", d.name, {"views": 0}, T), tally.save({"posts": {}}, "tiktok", d.name, {"views": 0}, T)
+            self.assertEqual(state(), ["sent", "scheduled"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,303 @@
+"""Real numbers for our own posts on all three platforms, read every hour from public pages, logged out, with no Claude tokens.
+
+YouTube shows views and likes, TikTok shows everything. Instagram shows views only when signed in, so those come once a day from shorts.browser_check.
+A number we could not read stays unknown (None). It is never written as 0."""
+import datetime as dt, fcntl, json, re, subprocess, time
+
+import growth
+import shorts as base
+
+FILE = base.STATE / "history.json"
+SITES = {"youtube": ("YouTube", "@onestrangereason", "https://www.youtube.com/@onestrangereason"), "tiktok": ("TikTok", "@onestrangereason1", "https://www.tiktok.com/@onestrangereason1"),
+         "instagram": ("Instagram", "@cine.clipslover", "https://www.instagram.com/cine.clipslover/")}
+HOURLY = 12  # the newest posts are read every hour, older ones once a day
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def number(s):
+    from scout import count
+    return count(s.replace(" ", "")) if s else None
+
+
+def flat(s):
+    return re.sub(r"\W", "", s or "").lower()
+
+
+def due(r):
+    """Scheduled in the browser, and its time has passed. Its public page tells whether it really went out."""
+    return r.get("via") == "browser" and r.get("status") == "scheduled" and bool(r.get("at")) and dt.datetime.fromisoformat(r["at"]) < now()
+
+
+def went_out(ep, platform):
+    """A public page with a view count is proof the scheduled post is up."""
+    for account, r in base.read(base.EPISODES / ep / "published.json", {}).items():
+        if r.get("service") == platform and due(r):
+            base.confirm(base.EPISODES / ep, account, status="sent")
+
+
+def posts(platform):
+    """Every published post on a platform, newest first: (episode folder, its record)."""
+    out = []
+    for d in reversed(base.episodes()):
+        for r in base.read(d / "published.json", {}).values():
+            if r.get("service") == platform and (r.get("status") == "sent" or due(r)):
+                out.append((d, r))
+    return out
+
+
+# ---------- Reading pages ----------
+def parse_youtube(html):
+    v, l = re.search(r'"viewCount":"(\d+)"', html), re.search(r'"likeCount":"?(\d+)', html)
+    return {"views": int(v[1]) if v else None, "likes": int(l[1]) if l else None}
+
+
+def parse_tiktok(html):
+    m, f = re.search(r'"stats":(\{[^}]*\})', html), re.search(r'"authorStats":\{"followerCount":(\d+)', html)
+    s = json.loads(m[1]) if m else {}
+    return {"views": s.get("playCount"), "likes": s.get("diggCount"), "comments": s.get("commentCount"), "shares": s.get("shareCount")}, int(f[1]) if f else None
+
+
+def parse_instagram(text):
+    m = re.search(r"([\d.,]+[KM]?) likes?, ([\d.,]+[KM]?) comments?", text or "")
+    return {"likes": number(m[1]), "comments": number(m[2])} if m else {}
+
+
+def parse_followers(text):
+    m = re.search(r"([\d.,]+\s?(?:[KM]|thousand|million)?) (?:followers?|subscribers?)", text or "", re.I)
+    return number(m[1]) if m else None
+
+
+# ---------- Collecting ----------
+def save(h, platform, ep, got, t):
+    """Add a reading, filling anything unread from the last one. Unchanged numbers are stored at most every 6 hours."""
+    if got.get("views") is not None:
+        went_out(ep, platform)
+    p = h["posts"].setdefault(f"{platform}:{ep}", {"snaps": []})
+    last = p["snaps"][-1] if p["snaps"] else [None] * 5
+    new = [got.get(k) if got.get(k) is not None else last[i + 1] for i, k in enumerate(("views", "likes", "comments", "shares"))]
+    p["read"] = t.isoformat()
+    if all(x is None for x in new):
+        return
+    if not p["snaps"] or new != last[1:] or (t - dt.datetime.fromisoformat(last[0])).total_seconds() > 6 * 3600:
+        p["snaps"] = (p["snaps"] + [[t.isoformat(), *new]])[-2000:]
+
+
+def followers(h, platform, n, t):
+    f = h["followers"].setdefault(platform, [])
+    if n is not None and (not f or f[-1][1] != n or f[-1][0][:10] != t.isoformat()[:10]):
+        f.append([t.isoformat(), n])
+
+
+def wanted(h, platform, t):
+    for i, (d, r) in enumerate(posts(platform)):
+        read = h["posts"].get(f"{platform}:{d.name}", {}).get("read")
+        if i < HOURLY or not read or (t - dt.datetime.fromisoformat(read)).total_seconds() > 22 * 3600:
+            yield d.name, r
+
+
+def read_youtube(h, t):
+    import watcher
+    page = watcher.get(f"https://www.youtube.com/channel/{base.CFG['youtube_channel']}/shorts?hl=en&gl=US")
+    m = re.search(r'"([\d.,]+ ?\w* subscribers?)\b', page)
+    followers(h, "youtube", parse_followers(m[1]) if m else None, t)
+    by_title = {flat(v["title"]): v for v in watcher.parse_channel(page)}
+    for ep, r in wanted(h, "youtube", t):
+        m = re.search(r"(?:v=|shorts/|youtu\.be/)([\w-]{11})", r.get("link") or "")
+        listed = by_title.get(flat(base.read(base.EPISODES / ep / "script.json", {}).get("title")), {})
+        vid = m[1] if m else listed.get("id")
+        if vid:
+            got = parse_youtube(watcher.get(f"https://www.youtube.com/watch?v={vid}&hl=en&gl=US"))
+            save(h, "youtube", ep, {**got, "comments": (r.get("numbers") or {}).get("comments")}, t)
+            time.sleep(1)
+
+
+def read_pages(h, t, problems):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        try:
+            page = b.new_page(locale="en-US")
+
+            def open_(url):
+                page.goto(url, wait_until="domcontentloaded", timeout=20000)
+                page.wait_for_timeout(1800)
+
+            try:
+                for ep, r in wanted(h, "tiktok", t):
+                    if re.search(r"tiktok\.com/@[\w.\-]+/video/\d+", r.get("link") or ""):
+                        open_(r["link"])
+                        got, fans = parse_tiktok(page.content())
+                        save(h, "tiktok", ep, got, t)
+                        followers(h, "tiktok", fans, t)
+            except Exception as e:
+                problems.append(f"TikTok: {str(e)[:100]}")
+            try:
+                og = "() => document.querySelector('meta[property=\"og:description\"]')?.content || ''"
+                open_(SITES["instagram"][2])
+                followers(h, "instagram", parse_followers(page.evaluate(og)), t)
+                late = {r["date"]: r["snapshots"][-1] for r in base.read(base.STATE / "metrics.json", {}).values() if r["service"] == "instagram" and r["snapshots"]}
+                for ep, r in wanted(h, "instagram", t):
+                    if (r.get("link") or "").startswith("https://www.instagram.com/"):
+                        open_(r["link"])
+                        b_ = late.get(ep[:10], {})
+                        save(h, "instagram", ep, {**parse_instagram(page.evaluate(og)), "views": (r.get("numbers") or {}).get("views", b_.get("views")), "shares": b_.get("shares")}, t)
+            except Exception as e:
+                problems.append(f"Instagram: {str(e)[:100]}")
+        finally:
+            b.close()
+
+
+def latest(h, platform, ep):
+    s = h["posts"].get(f"{platform}:{ep}", {}).get("snaps")
+    return dict(zip(("views", "likes", "comments", "shares"), s[-1][1:])) if s else {}
+
+
+def total(values):
+    known = [v for v in values if v is not None]
+    return sum(known) if known else None
+
+
+def collect():
+    lock = open(base.STATE / "tally.lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        return
+    h, t, problems = base.read(FILE, {}) or {}, now(), []
+    for k in ("posts", "followers", "totals"):
+        h.setdefault(k, {})
+    try:
+        base.ask_buffer()
+    except (Exception, SystemExit) as e:
+        problems.append(f"Instagram: {str(e)[:100]}")
+    try:
+        read_youtube(h, t)
+    except Exception as e:
+        problems.append(f"YouTube: {str(e)[:100]}")
+    read_pages(h, t, problems)
+    for p in SITES:
+        now_ = [latest(h, p, d.name) for d, _ in posts(p)]
+        row, rows = [total(x.get("views") for x in now_), total(x.get("likes") for x in now_)], h["totals"].setdefault(p, [])
+        if row != [None, None]:
+            rows.append([t.isoformat(), *row])
+            h["totals"][p] = rows[-3000:]
+    h.update(updated=t.isoformat(), problems=problems)
+    base.write(FILE, h)
+    base.log("Tally: " + ("; ".join(problems) if problems else "all three platforms read"))
+
+
+# ---------- For the dashboard ----------
+def thumb(ep):
+    """A small picture from the finished video, made once. None until the video exists."""
+    video, out = base.EPISODES / ep / "video.mp4", base.STATE / "thumbs" / f"{ep}.jpg"
+    if not video.exists():
+        return None
+    if not out.exists() or out.stat().st_mtime < video.stat().st_mtime:
+        out.parent.mkdir(exist_ok=True)
+        tmp = out.with_suffix(f".{time.time_ns()}.tmp.jpg")
+        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(video), "-frames:v", "1", "-vf", "scale=360:-2", "-q:v", "4", str(tmp)], timeout=20)
+        if r.returncode or not tmp.exists():
+            return None
+        tmp.replace(out)
+    return out
+
+
+def gained(rows, i, hours=24):
+    """How much a running total grew in the last day. None until readings cover most of a day."""
+    rows = [r for r in rows if r[i] is not None]
+    if not rows:
+        return None
+    cut = dt.datetime.fromisoformat(rows[-1][0]) - dt.timedelta(hours=hours)
+    before = [r for r in rows if dt.datetime.fromisoformat(r[0]) <= cut + dt.timedelta(hours=4)]
+    return rows[-1][i] - before[-1][i] if before else None
+
+
+def upcoming():
+    out, today = [], dt.date.today()
+    for n in range(base.CFG["days_ahead"] + 1):
+        day = str(today + dt.timedelta(days=n))
+        for name in [day] + ([f"{day}-tiktok"] if base.CFG.get("separate_tiktok") and n else []):
+            d = base.EPISODES / name
+            recs = [r for r in base.read(d / "published.json", {}).values()]
+            if (n == 0 and any(r["status"] == "sent" for r in recs)) or (name.endswith("-tiktok") and base.tiktok_taken(d)):
+                continue
+            st, s = base.read(d / "status.json", {}), base.read(d / "script.json", {})
+            busy = d.exists() and time.time() - max([f.stat().st_mtime for f in d.iterdir()] + [d.stat().st_mtime]) < 1800 and bool(s)
+            state = "ready" if st.get("finished") else "making" if busy else "failed today" if st.get("tries", 0) >= 3 and st.get("tried_on") == str(today) else "planned"
+            where = [r["service"] for r in recs if r["status"] in ("scheduled", "sent")] or (["tiktok"] if name.endswith("-tiktok") else ["youtube", "instagram"] + ([] if base.CFG.get("separate_tiktok") else ["tiktok"]))
+            out.append({"id": name, "date": day, "track": base.track(d)[0], "title": s.get("title"), "state": state, "platforms": where, "thumb": f"/thumb/{name}.jpg" if (d / "video.mp4").exists() else None, "at": base.CFG["post_time"]})
+    return out
+
+
+def why(s):
+    p = s.get("plan") or {}
+    if p.get("mode") == "follow":
+        return f"Similar to our hit: {base.read(base.EPISODES / str(p.get('follows')) / 'script.json', {}).get('title', p.get('follows'))}"
+    return "A test of something new" if p.get("mode") == "explore" else None
+
+
+def alerts(h, vids):
+    out = []
+    # posts sent before posting times were kept count from the end of their own day
+    old = lambda s: (now() - (dt.datetime.fromisoformat(s["at"].replace("Z", "+00:00")) if s.get("at") else dt.datetime.fromisoformat(s["date"] + "T23:59").astimezone())).total_seconds() > 18 * 3600
+    if h.get("updated") and (now() - dt.datetime.fromisoformat(h["updated"])).total_seconds() > 3 * 3600:
+        out.append({"level": "warning", "text": "These numbers are more than 3 hours old. Your Mac was probably asleep. Press Refresh now."})
+    tt = [{**v["stats"]["tiktok"], "date": v["date"]} for v in vids if v["stats"].get("tiktok", {}).get("status") == "sent" and v["stats"]["tiktok"].get("views") is not None]
+    if any(old(s) for s in tt) and not any(s["views"] for s in tt):
+        out.append({"level": "warning", "text": f"TikTok shows 0 views on all {len(tt)} videos. In the TikTok app, open Settings, Support, Account check to see if anything is limited."})
+    for v in vids[:14]:
+        for p, s in v["stats"].items():
+            if s["status"] in ("refused", "error", "attempting"):
+                out.append({"level": "warning", "text": f"{SITES[p][0]}: \"{v['title']}\" was not confirmed as posted."})
+    for p in SITES:
+        for x in growth.hits(base.STATE, p)[:1]:
+            out.append({"level": "good", "text": f"Taking off on {SITES[p][0]}: \"{x['title']}\" has {x['views']:,} views, {x['times']} times your usual. Similar videos are next."})
+    for p in ("youtube", "tiktok"):
+        n = len(growth.table(base.STATE, p))
+        if n >= growth.PATIENCE and not growth.hits(base.STATE, p):
+            out.append({"level": "warning", "text": f"{SITES[p][0]}: {n} videos and no clear hit yet. Time to change the kind of video, not the posting time."})
+    for x in h.get("problems", []):
+        out.append({"level": "info", "text": f"Could not read everything last time ({x.split(':')[0]}). It tries again every hour."})
+    return out
+
+
+def view():
+    h = base.read(FILE, {}) or {}
+    for k in ("posts", "followers", "totals"):
+        h.setdefault(k, {})
+    vids, hit = [], {p: {x["id"]: x["times"] for x in growth.hits(base.STATE, p)} for p in SITES}
+    for d in reversed(base.episodes()):
+        recs, s = base.read(d / "published.json", {}), base.read(d / "script.json", {})
+        if not recs or not any(r["status"] not in ("scheduled",) for r in recs.values()):
+            continue
+        track, date = base.track(d)
+        stats = {}
+        for r in recs.values():
+            p, sent = r["service"], r["status"] == "sent"
+            x = latest(h, p, d.name) if sent else {}
+            stats[p] = {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), **{k: x.get(k) for k in ("views", "likes", "comments", "shares")}, "history": [[s_[0], s_[1]] for s_ in h["posts"].get(f"{p}:{d.name}", {}).get("snaps", []) if s_[1] is not None][-200:] if sent else [], "times": hit[p].get(d.name)}
+        vids.append({"id": d.name, "date": date, "track": track, "title": s.get("title") or d.name, "shape": s.get("shape"), "trend": s.get("trend"), "why": why(s), "stats": stats, "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
+    plats = {}
+    for p, (name, handle, url) in SITES.items():
+        mine = [v["stats"][p] for v in vids if v["stats"].get(p, {}).get("status") == "sent"]
+        fans = h["followers"].get(p, [])
+        plats[p] = {"name": name, "handle": handle, "url": url, "followers": fans[-1][1] if fans else None, "followers_history": fans, "day": {"views": gained(h["totals"].get(p, []), 1), "likes": gained(h["totals"].get(p, []), 2), "followers": gained(fans, 1)}, **{k: total(x.get(k) for x in mine) for k in ("views", "likes", "comments", "shares")},
+                    "posted": len(mine), "note": "Instagram keeps view counts private. They are read once a day while the posting browser is signed in." if p == "instagram" and total(x.get("views") for x in mine) is None else None}
+    since = str(dt.date.today() - dt.timedelta(days=90))
+    recent = total(v["stats"]["youtube"]["views"] for v in vids if v["stats"].get("youtube") and v["date"] >= since)
+    late = dt.date.today() >= dt.date(2027, 2, 1)
+    subs = plats["youtube"]["followers"]
+    earning = [{"label": "YouTube subscribers for fan support", "have": subs, "need": 500, "note": "First step: members and tips, no ads yet"},
+               {"label": "YouTube Shorts views for fan support", "have": recent, "need": 3_000_000, "note": "In the last 90 days"},
+               {"label": "YouTube subscribers for ad money", "have": subs, "need": 1000, "note": "Needed together with the views below"},
+               {"label": "YouTube Shorts views for ad money", "have": recent, "need": 20_000_000 if late else 10_000_000, "note": "In the last 90 days" + ("" if late else ". Rises to 20 million on February 1, 2027")}]
+    grow = {}
+    for p in ("youtube", "tiktok"):
+        d = growth.decide(base.STATE, p)
+        grow[p] = {"mode": d["mode"], "text": f"Next: a video like \"{d['hit']['title']}\", which reached {d['hit']['views']:,} views." if d["mode"] == "follow" else "Trying different kinds of video until one clearly takes off."}
+    learn = lambda f: [x["lesson"] for x in (base.read(base.STATE / f, {}) or {}).get("learned", {}).get("lessons", [])]
+    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "earning": earning, "growth": grow,
+            "lessons": {"youtube": learn("channels_watch.json") + [f"From strategy videos: {x['strategy']}" for x in (base.read(base.STATE / "coach.json", {}) or {}).get("strategies", [])[:6]], "tiktok": learn("tiktok_watch.json")}, "alerts": alerts(h, vids)}

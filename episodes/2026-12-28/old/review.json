@@ -1,0 +1,50 @@
+{
+ "ok": false,
+ "score": 6,
+ "problems": [
+  {
+   "scene": 3,
+   "fix": "In the first frame the retracted bar sticks out past the hinge side and beyond the blue frame, unlike scenes 2 and 4. Use the same bar length and retracted stop in scenes 2–4 so it stays within the cabinet. In the later frames, also pull back so the pull arrow and strike block are not cut off at the edges."
+  },
+  {
+   "scene": 8,
+   "fix": "The key's bow is cut off at the left edge as it slides in and in the notch close-up, and the close-up also crops the bolt post on the right. Widen the framing or recentre the camera so the whole key and post stay in frame."
+  },
+  {
+   "scene": 8,
+   "fix": "When the bolt leaves the post, a flat mint-green patch appears in the socket and reads as an unexplained new part. The bolt also travels downward, which is hard to read as 'pulled back'. Show a plain dark empty socket and add an arrow along the bolt's travel."
+  },
+  {
+   "scene": 1,
+   "fix": "The brass key sits against a brass cylinder, so in the first frame the notches and pin contact, which are the hook, blend together on a phone. The same applies in scenes 8 and 10. Darken the keyway behind the key, or add a light outline along the key's cut edge."
+  },
+  {
+   "scene": 10,
+   "fix": "The bow is cropped at the left edge while the key is still in the lock, and in the last frame the key tip almost touches the right edge. Keep a clear margin on both sides."
+  },
+  {
+   "scene": 10,
+   "fix": "The five measuring lines are hair-thin and nearly equal in length at phone size. Make them thicker, in a contrasting colour, and run each from one common baseline down to its notch so the different depths are obvious."
+  },
+  {
+   "scene": 4,
+   "fix": "A small dark bracket on the bar guide, left of the pin block, is unrecognisable, and the slot the sentence refers to cannot be made out. Remove the bracket or make it a clear stick rest. Cut a visibly outlined slot in the block's side and highlight it before the stick enters."
+  },
+  {
+   "scene": 6,
+   "fix": "In the first frame a blue strip with a white handle hangs in mid-air, left over from scene 5, with no support and no part in this step. Remove it, or slide it fully out before the scene starts."
+  },
+  {
+   "scene": 7,
+   "fix": "The blank already has a key bow and shoulder while it is being notched, which gives away the 'it is a key' reveal. Start with a truly plain brass strip and reveal or attach the bow as it turns on the stand."
+  },
+  {
+   "scene": 9,
+   "fix": "The key point, the fourth pin's cut standing above the line, is only a small offset under a thin white outline. Push in tighter on that pin, keeping its neighbours for comparison, and mark the gap between cut and line in a strong warning colour."
+  },
+  {
+   "scene": 5,
+   "fix": "The lock changes from a face-on view with dark steel sides to a long side view in scene 6 with no visual link. Add a short camera orbit between the two, or give both the same dark steel casing, so it reads as one lock."
+  }
+ ]
+}

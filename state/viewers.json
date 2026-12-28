@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "id": "c-E7kuA0NYw",
+   "title": "Build a Lighthouse on a Rock the Sea Keeps Swallowing",
+   "views": 285,
+   "stayed": 61.3,
+   "watched": 69.0,
+   "at_30s": 69.2
+  },
+  {
+   "id": "KqdlLtd-EeE",
+   "title": "Why American Stop Signs Were Yellow for Decades",
+   "views": 1214,
+   "stayed": 65.6,
+   "watched": 77.0,
+   "at_30s": 85.0
+  },
+  {
+   "id": "U34XgCyxes0",
+   "title": "Why the Times Square Ball Drop Is Technically Backwards",
+   "views": 27,
+   "stayed": 66.7,
+   "watched": 39.0,
+   "at_30s": null
+  }
+ ],
+ "why": "The stop sign Short held people better than the lighthouse: 85.0% against 69.2% were still there at 0:30, the average viewer saw 77% against 69%, and 65.6% against 61.3% did not swipe away. The likeliest reason is that it opens with a surprising fact about something everyone knows (\"yellow, on purpose\") and keeps the reason open, while the lighthouse opens with a less familiar object and a setup, then seems to solve its problem in the second beat. This is an early sign from two videos, and the gap in swipes is small; the Times Square video has only 27 views, so it proves nothing.",
+ "rules": [
+  "Open with the machine's name and one true, surprising fact about it in the first sentence, as 'the standard American stop sign was yellow' did. Do not open with a setup like 'you want to build a...'. The first picture shows the finished, familiar machine with its odd part clearly visible, then strips it to an empty frame so the build can begin.",
+  "Right after the surprise, shut out the easy explanation in a few words, like 'Not faded. Not a prank.' Then raise one 'why is it built like that?' question. Keep the odd part's place in the machine visibly empty, so viewers wait to see it filled.",
+  "Do not let the machine seem finished or working in the first 30 seconds; the lighthouse was already lit in its second beat. Each early part should fix one problem and visibly expose the next, with the opening question still unanswered.",
+  "Give each new part a reason viewers can check against what they know: say what they would expect, then show why it fails, as with 'red already meant stop' and then the fading paint. In the build, fit the obvious part first, let it fail on screen, then swap in the real one.",
+  "When the first question is answered, open a second one at once, as the stop sign did with 'So how did a driver tell stop from, say, curve ahead?'. Save one last part for it, and end when that part clicks in and explains the machine's familiar look."
+ ],
+ "compared": [
+  "KqdlLtd-EeE",
+  "c-E7kuA0NYw"
+ ],
+ "date": "2026-12-28"
+}

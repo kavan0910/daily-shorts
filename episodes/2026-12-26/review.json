@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "score": 8,
+ "problems": [
+  {
+   "scene": 3,
+   "fix": "In the night frames, the pole top stops just short of the red octagon, so the sign seems to float. Extend the pole about 20px up behind the plate. Remove the outline gap."
+  },
+  {
+   "scene": 3,
+   "fix": "At 90%, stars show through the dimmed sign, so it reads as transparent rather than hard to see. Put an opaque dark maroon plate (about #2A1830) behind the faded face, or mask the stars inside the octagon. Keep the faint outline."
+  },
+  {
+   "scene": 2,
+   "fix": "The locomotive is cropped by the left edge in all three sampled frames and is small beside the traffic light. Scale it to about 85% and stop it further right so the cab is visible, or widen the left panel by about 40px."
+  },
+  {
+   "scene": 4,
+   "fix": "The headlight beams end in hard-edged polygon points above the signs and look like stray shapes against the sky. Fade each cone to 0% opacity with a gradient before its far edge, and end it around the top of the sign."
+  },
+  {
+   "scene": 5,
+   "fix": "The open manual floats over the road at 90% with no grounding, and its text is tiny. Scale it up about 25%, add a soft drop shadow, and keep its lower edge clear of the caption band."
+  },
+  {
+   "scene": 7,
+   "fix": "The dashed '8' and infinity placeholders at 50% are abstract, and the octagon floats above its step. Rest the octagon outline on the step and add small 'sides' labels under both numbers, or light the eight edges in turn as planned."
+  }
+ ]
+}

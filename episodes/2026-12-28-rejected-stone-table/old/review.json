@@ -1,0 +1,54 @@
+{
+ "ok": false,
+ "score": 4,
+ "problems": [
+  {
+   "scene": 0,
+   "fix": "The reference look is only partly there. The brick, ivy, paving and lack of people work, but the light is a flat, cool midday blue, and the stone, rope and foliage read as CG placeholders. Drop the sun to about 15–20° with an amber key and long shadows raking across the paving toward camera, and warm the sky and grade. Give the stone chipped edges, stains, moss and roughness variation instead of one uniform bump. Make the ropes thinner, fibrous, darker and frayed. Replace the flat diamond leaf cards with denser, varied foliage. Add soil, fallen leaves and worn tools around the base."
+  },
+  {
+   "scene": 1,
+   "fix": "The first frame does not clearly show trapped ropes. The headline covers the tripod apex, no winch is readable, and the ropes look like a neat sling around the slab. Open close and low on the rope visibly crushed flat between slab and base, bulging on both sides. Then pull back to show apex, pulley and winch below the headline. The sampled frames do not show the lemonade tub moving into shade with its four ice blocks. Give that its own shot, with a clear shadow edge."
+  },
+  {
+   "scene": 2,
+   "fix": "The first frame crops the slab and is mostly rope, and the mid frame cuts the table off at the left, so the jerk and the offset are weak. Frame the whole slab and base. Hold a true top-down shot where the base circle shows as an uneven crescent, then a level side view with the overhang clearly on one side. Show the flattened rope going taut at the moment of the jerk."
+  },
+  {
+   "scene": 3,
+   "fix": "At mid-scene a huge foreground rope and the slab fill the frame and hide the wood block. Pull back and lower the camera to slab-gap height so at least three blocks, the ropes sliding out and the whole slab are visible. For the tap, show the long stick striking one block, then the dip."
+  },
+  {
+   "scene": 4,
+   "fix": "'Smaller than before' cannot be read: the four cubes still look large and there is nothing to compare them with. Use the same camera angle as an earlier tub shot, shrink the cubes to about 60% with rounded edges, and cross-dissolve from the old size or leave a visible larger frost or water ring. The lemon slices look like grey discs with yellow rims; give them pulp segments, pith and rind."
+  },
+  {
+   "scene": 5,
+   "fix": "The sampled frames never show the stick pushing wood out and ice in, so the ice seems to appear by itself, and the camera is so close that the slab is a beige band. Use a three-quarter view with the whole hanging slab, base and stick. Show one wood block being knocked off as an ice block slides into its place. Tint and rim-light the ice so it separates from the background."
+  },
+  {
+   "scene": 6,
+   "fix": "No stick is visible in the sampled frames, so the slab seems to move on its own, and the ice does not look wet or slippery. Keep the stick tip touching the slab edge during the nudge. Add a glossy meltwater film and a wet trail on the base top, and view from high enough to see the overhang close up until centred."
+  },
+  {
+   "scene": 7,
+   "fix": "The overhead soup close-up shows neither the gate nor the arrival, the pot's support is unclear, and the soup reads as a flat disc with identical ovals and coins. Show the gate swinging open with the full steaming pot set just inside it, without any person. Then show a hard sun edge falling across the table, with the sunlit wall-side ice visibly smaller and dripping and the other side still tall, as the slab leans."
+  },
+  {
+   "scene": 8,
+   "fix": "No umbrella or umbrella shadow appears in any sampled frame, so the fix cannot be understood. Frame the open umbrella, its shadow clearly covering only the low side, and both ice stacks in one wide side shot. Hold as the gap evens out and the slab comes level, then show the umbrella lifting away. The extreme close-ups of slab and base should go. The soup on the wall also looks pasted on: add a contact shadow and steam."
+  },
+  {
+   "scene": 9,
+   "fix": "The hats on stools are a good stand-in, but they do not look toward the table, and the two other samples are near-empty slab close-ups that repeat scene 8. The gap at the start also looks larger than at the end of scene 8, so check ice continuity. Shoot from behind the hats at the gate with the whole table in the middle distance, then push in slowly on a thinning ice gap with the whole slab in frame."
+  },
+  {
+   "scene": 10,
+   "fix": "'Just a puddle' shows no readable puddle, only the dark ring at the base that is there from the start. Add a wide, irregular, reflective pool spilling over the paving with wet darkening and a few ice slivers. Show the whole laid table in one shot. Make the soup colour match scene 7, since it looks pale from the side. End with the glass set down in front of the hats or facing the camera, so the question reads; the current empty tub does not convey it."
+  },
+  {
+   "scene": 6,
+   "fix": "In scenes 6–10 the drips look like white pills stuck on the stone or floating in front of it. Replace them with small, clear, refractive beads and streaks that run down the surface and leave dark wet trails."
+  }
+ ]
+}

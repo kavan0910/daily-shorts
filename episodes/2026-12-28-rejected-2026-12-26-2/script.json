@@ -1,0 +1,107 @@
+{
+ "title": "Flood a Park for an Ice Rink, Finish With Hot Water",
+ "topic": "How an outdoor ice rink is built in a city park with mild winters, from soggy grass to smooth white ice often resurfaced with hot water",
+ "trend": "Outdoor ice rink season, within weather, seasons and natural physics; how it is built",
+ "hook_text": "This rink won't hold water",
+ "hook_type": "contradiction",
+ "visual_style": "One location throughout: a soft, bumpy city park lawn in winter, ringed by bare trees and a few simple low buildings. The ground is green-brown grass with visible dips, then bare graded soil, then a sheet, then ice, with the front edge always cut away to show the layers. Clear cool daylight, with one blue night in scene three. Steady three-quarter camera from above the front corner, so each new part lands on the last. Simple solid 3D models, with people small and distant. Strong object colours: rink boards red #D8342B, machines yellow #FFB81C, chill pipes black #20242B, water blue #2C8FD6. Finished ice is bright white against the red boards.",
+ "accent": "#3DE0FF",
+ "scenes": [
+  {
+   "narration": "Flood a bumpy park for an ice rink, and most water escapes. Some soaks into the soft grass. The rest slides to the lowest corner.",
+   "visual": "Opens already moving: a broad sheet of blue water pours from a tanker truck's hose across a large, soft, uneven park lawn, filling the frame. Three-quarter camera from above the front corner, with the front edge of the ground cut away. Blue streaks sink into the loose brown soil, and the rest runs around the bumps and down into a puddle in the far low corner. State at end: wet, lumpy, mostly empty grass and one sad puddle."
+  },
+  {
+   "narration": "So machines scrape the ground flat, and crews unroll a waterproof sheet and stand boards around it. Now the water stays.",
+   "visual": "Same park, same camera. A yellow grader crosses the lawn, scraping off the grass and bumps until the soil is a flat brown rectangle. Small distant workers unroll a wide pale sheet from one end to the other. Tall red boards drop into place around all four sides, and the sheet laps up inside them. Blue water rises evenly and holds level, clearly deep at the cutaway front edge. State at end: a flat, sealed, red-edged basin full of deep water."
+  },
+  {
+   "narration": "But this water is deep, and one night may only freeze the top. That lid slows the cold reaching below. One dropped shovel, and crack. You've built a pond.",
+   "visual": "The light shifts to calm blue night over the same basin. The camera lowers slowly to the cutaway front edge. A thin pale lid of ice spreads across the surface while the deep water beneath stays liquid blue. A shovel leaning on the red boards tips over and lands on the ice. Cracks race outward and water wells up through them. Nobody is on the ice. State at end: broken thin ice floating on deep water."
+  },
+  {
+   "narration": "Winters here are mild, so you drain it and chill it from below. Crews lay rows of pipes, carrying a cold liquid that stays runny when water freezes.",
+   "visual": "Daylight returns and the camera rises to the three-quarter view. The water level falls and the broken ice disappears, leaving the empty sheet inside the red boards. Long black pipes slide in side by side until they cover the whole floor in neat rows, joined to a yellow chiller unit parked outside the boards. Pale blue pulses travel through the pipes, and white frost creeps along them. State at end: a frosty floor of parallel black pipes."
+  },
+  {
+   "narration": "And no more deep flooding. You spray one thin coat, let it freeze, then spray another. The ice builds up layer by layer, solid right through.",
+   "visual": "Same camera, moving close to the cutaway edge. A wide spray bar passes over the frosted pipes, leaving a thin blue film that turns to clear ice. It passes again and again, and each coat stacks visibly on the last until the pipes are buried under solid clear ice. A heavy block set down on the ice makes no crack. State at end: a clear, solid slab with a dark base showing through it."
+  },
+  {
+   "narration": "But sun can pass through clear ice, warm a dark base below, and soften it. So you do what many rinks do: paint it white, then freeze more on top.",
+   "visual": "The sun clears the trees and bright rays pass through the clear slab to the dark base underneath. A soft warm tint spreads over the dark floor between the pipes, while the pipes themselves stay cold blue. A few patches of ice above turn dull and wet. A spray boom then sweeps from left to right, turning the whole rink bright white and hiding the dark base. The sun's rays now bounce off, and the soft patches firm up. A clear coat seals the paint. The cutaway edge shows pipes, clear ice, a thin white band and clear ice on top."
+  },
+  {
+   "narration": "Now skaters carve it full of grooves. So you fix the ice, often with hot water. A machine shaves the top, then spreads the water thin. It fills the scratches, melts their edges, and freezes smooth.",
+   "visual": "Small distant skaters loop across the white rink and leave it covered in grooves and icy shavings, then file off through a gate. A yellow resurfacing machine drives on. Low side camera at the cutaway edge: its blade shaves off the rough top, then a thin film of steaming water trails behind it. Close up, the water runs into the grooves, rounds off their edges and sets into flat, shiny ice. Behind the machine is a mirror-smooth stripe, with scratched ice still ahead."
+  },
+  {
+   "narration": "The skaters glide back out. Same park, more water, and this time it stays put.",
+   "visual": "The camera pulls up and back to the opening three-quarter view. The machine finishes its last stripe and leaves through the gate. Small distant skaters glide onto gleaming white ice inside the red boards, with bare trees around them. The cutaway edge shows the full stack: flat soil, sheet, black pipes and solid ice. The far low corner where the first puddle gathered is now level, dry and frozen."
+  }
+ ],
+ "claims": [
+  "Water poured on soft, unfrozen, uneven ground partly soaks in, and the rest runs to the lowest point.",
+  "Outdoor rinks need a level base and often use a waterproof liner and an edge to hold water in.",
+  "Still water exposed to cold air freezes from the top down, so deep water may freeze only at the surface in one night.",
+  "A layer of ice slows further freezing of the water beneath it because it insulates that water from the cold air.",
+  "In places with cold enough winters, natural rinks can be made by flooding ground in freezing weather, without chilling pipes; chilling is used where winters are too mild.",
+  "Many artificially chilled rinks use rows of pipes under the ice carrying a chilled liquid, such as brine or a glycol mix, that stays liquid below water's freezing point.",
+  "Rink ice is usually built up in thin layers, each frozen before the next is added.",
+  "Sunlight can pass through clear ice and warm a dark surface beneath it, which can soften the ice.",
+  "The ice at many rinks is painted white, then sealed under more ice; a white surface reflects more sunlight.",
+  "Skates leave grooves and shavings in the ice.",
+  "Ice resurfacing machines shave the surface and lay down a thin film of water, which is often hot but not always.",
+  "Hot water slightly melts the old surface, fills the grooves and bonds as it freezes into a smooth layer."
+ ],
+ "description": "In mild weather, flooding a park and waiting won't give you a good rink: crews level the ground, seal it, often chill it from below, and build the ice in thin coats. At many outdoor ice rinks the white is paint, and the smooth finish often comes from hot water. Simplified 3D animation.",
+ "hashtags": [
+  "icerink",
+  "howitsmade",
+  "engineering",
+  "winter",
+  "iceskating"
+ ],
+ "sources": [
+  {
+   "claim": "Outdoor rinks need level ground, and boards or a snow edge hold the water in.",
+   "url": "https://innisfil.ca/en/recreation-parks-and-culture/resources/Documents/How-to-build-a-natural-outdoor-rink.pdf"
+  },
+  {
+   "claim": "Natural rinks are made by flooding in freezing weather, and dark colours absorb more sun and make the rink melt faster.",
+   "url": "https://www.toronto.ca/wp-content/uploads/2024/10/904c-natural-ice-rink-operating-requirements-guide.pdf"
+  },
+  {
+   "claim": "Sun-warmed dark surfaces such as asphalt melt outdoor rink ice; white sheeting is used to prevent it.",
+   "url": "https://edmonton.ca/sites/default/files/public-files/Ice-Making-Manual.pdf"
+  },
+  {
+   "claim": "Lakes and ponds freeze from the top, and the ice layer insulates the water below.",
+   "url": "https://iwrri.uidaho.edu/?p=3236"
+  },
+  {
+   "claim": "Refrigerated rinks circulate cold brine or glycol through pipes under the ice and build the ice in thin layers.",
+   "url": "https://entertainment.howstuffworks.com/ice-rink1.htm"
+  },
+  {
+   "claim": "An outdoor city rink (Bushnell Park, Hartford) paints the ice white, adds more ice over the paint, and uses it to limit melting on sunny days.",
+   "url": "http://www.hartfordinfo.org/issues/documents/economicdevelopment/hbj_013111.html"
+  },
+  {
+   "claim": "An outdoor refrigerated ice ribbon (Sioux Falls) has white paint under the ice for reflectivity.",
+   "url": "https://www.yahoo.com/news/articles/2-going-jacobson-plaza-ice-141807578.html"
+  },
+  {
+   "claim": "An outdoor rink in Bend is built with white paint sealed into the ice over a slab with cooling pipes.",
+   "url": "https://ktvz.com/news/top-stories/2024/10/25/preparing-the-pavilion-for-skating-season/"
+  },
+  {
+   "claim": "Ice resurfacers shave the surface and spread water, often hot, which slightly melts the old ice and bonds into a smooth layer.",
+   "url": "https://en.wikipedia.org/wiki/Ice_resurfacer"
+  },
+  {
+   "claim": "How a resurfacing machine shaves the ice and lays down fresh water.",
+   "url": "https://science.howstuffworks.com/zamboni2.htm"
+  }
+ ]
+}

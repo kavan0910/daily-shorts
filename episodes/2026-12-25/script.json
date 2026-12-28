@@ -1,0 +1,105 @@
+{
+ "title": "Why the Times Square Ball Drop Is Technically Backwards",
+ "topic": "The New Year's Eve ball drop and the maritime time balls that ships used to set their clocks",
+ "hook_text": "The ball drop is backwards",
+ "visual_style": "Layered paper-cut night harbour: outline-free silhouettes stacked in four or five flat depth layers, each with a small, soft offset shadow, scalloped paper waves and slightly irregular scissor-cut edges. Palette: deep plum #2B1230, mulberry #6B2D5C, brass #C98B3C, coral #FF7A66, pale mint #BFF0DC. Mint is reserved for light, signals and correct positions; coral for errors and wrong positions. People are faceless cut-out silhouettes. Movement is tidal and gravitational: layers sway in slow parallax, balls climb slowly and fall with real acceleration, and scenes change by paper layers sliding like waves.",
+ "accent": "#5CF2C0",
+ "scenes": [
+  {
+   "narration": "The Times Square New Year's ball is doing its job backwards. To see why, you need a ship.",
+   "visual": "A faceted brass ball slides down a pole above layered plum paper skyscrapers and a row of bobbing crowd silhouettes. It stops halfway, trembles and runs back up the pole. The buildings then slide apart like stage flats, revealing a paper-cut sailing ship rocking on scalloped waves behind them."
+  },
+  {
+   "narration": "Most people assume it's a party gimmick. But dropping a ball down a pole was once serious navigation equipment.",
+   "visual": "Close-up of the ball on its pole with coral confetti drifting past. The confetti is swept away by a paper wave and the rooftop below changes into a stone harbour tower. The faceted ball flips over to become a plain, dark sphere on a mast, while ships rise into place in the foreground."
+  },
+  {
+   "narration": "In the eighteen hundreds, sailors found how far east or west they were by comparing local time, from the sky, with a clock set to Greenwich.",
+   "visual": "Split composition on a ship's deck. On the left, a faceless sailor silhouette raises a sextant, and a mint sight line links it to a brass sun moving along an arc. On the right, a boxed marine chronometer ticks in its gimbals. Two clock hands lift out of each side and overlap in the centre, and the angle between them opens into a wedge that becomes a slice of globe between two meridians."
+  },
+  {
+   "narration": "But Earth keeps turning. If that clock is wrong by four seconds, your position at the equator slides about one nautical mile. Rocks do not accept apologies.",
+   "visual": "A paper globe rotates, then the view pushes in to a sea chart at the equator. A mint ship marker sits in a safe channel. A small clock hand ticks forward four times, and with each tick a coral ghost ship slides a quarter of the way sideways from the mint one, until the coral ship's bow bumps a jagged plum rock and tips gently."
+  },
+  {
+   "narration": "Before sailing, crews needed the exact time. Sound was too slow, taking about three seconds to cross one kilometre. Light is practically instant.",
+   "visual": "Side view of a harbour with a tower on the left and an anchored ship on the right. The tower fires a small signal gun, and coral sound rings crawl over the water while a clock hand ticks three times before they reach the ship. The scene resets, and a mint beam snaps from tower to ship in a single frame, before the clock hand can move."
+  },
+  {
+   "narration": "So harbours and observatories put balls on masts. In eighteen thirty-three, Greenwich got one that dropped daily at one in the afternoon. At noon, the astronomers were busy with the sun.",
+   "visual": "A domed hilltop observatory above a river of ships. A cutaway of its turret shows a winch cranking a large coral ball up the mast. The ball falls, and chronometers on several ships below snap to one o'clock together. The scene rewinds to noon: the ball waits at the bottom while a faceless astronomer aims a telescope at a brass sun crossing a vertical line."
+  },
+  {
+   "narration": "Radio eventually took over the job. But Times Square had already lowered its own ball, on the last night of nineteen oh seven.",
+   "visual": "Mint radio arcs spread from a lattice mast over the harbour, and one by one the time balls along the coast settle and go dark. The layers slide back in time to a plum early-century New York skyline, where a round ball dotted with small glowing bulbs is lowered down a flagpole on a tall, narrow tower above a crowd in hats."
+  },
+  {
+   "narration": "For a navigator, the signal was the instant the ball began to fall. The landing meant nothing. Times Square counts down to the landing.",
+   "visual": "Two masts side by side, a harbour tower on the left and a city tower on the right. The left ball twitches loose at the top and a mint flash bursts at that exact point, then the ball lands with no reaction. The right ball descends slowly with no flash, until it reaches the bottom and a mint burst goes off there. Both flash points stay lit, one at the top and one at the bottom, joined by a dotted diagonal."
+  },
+  {
+   "narration": "So an old sea captain in that crowd would set his clock a full minute fast. At the equator, that puts him fifteen nautical miles out. Happy New Year.",
+   "visual": "A lone captain silhouette in a peaked hat stands in the crowd holding a chronometer. As the ball begins to move, he snaps the hands to twelve and pockets it while everyone else keeps looking up. The street becomes a sea chart, and his coral ship slides fifteen evenly spaced notches away from its mint true position. The ball finally lands, confetti falls over the lost ship, and the ball climbs back up to match the opening frame."
+  }
+ ],
+ "claims": [
+  "Time balls dropped from masts at harbours and observatories were used by ships to set or check their navigational clocks.",
+  "In the 1800s, sailors could find longitude by comparing local time, worked out from the sky, with a clock keeping Greenwich time.",
+  "Earth turns one degree every four minutes, so a four-second clock error equals about one nautical mile of longitude at the equator.",
+  "Sound takes about three seconds to travel one kilometre in air, while light covers that distance practically instantly.",
+  "The Royal Observatory at Greenwich got its time ball in 1833, and it dropped daily at one in the afternoon.",
+  "One o'clock was used rather than noon because the astronomers were busy observing the sun at noon.",
+  "Radio time signals eventually replaced time balls for navigation.",
+  "The first Times Square ball drop took place on the night of December 31, 1907, ringing in 1908.",
+  "On a traditional time ball, the time signal is the instant the ball begins to fall, not when it lands.",
+  "In Times Square, the countdown ends and the new year begins when the ball reaches the bottom.",
+  "The modern Times Square ball begins its descent one minute before midnight, so treating the start as midnight would set a clock one minute fast.",
+  "A one-minute clock error equals about fifteen nautical miles of longitude at the equator."
+ ],
+ "description": "Long before it was a New Year's Eve party piece, a ball dropping down a pole was how ships in harbour checked their clocks, and an error of just four seconds could put their reckoned position about a nautical mile out at the equator. Here is how time balls worked, and the one detail Times Square does the other way round.",
+ "hashtags": [
+  "NewYearsEve",
+  "TimesSquare",
+  "History",
+  "Navigation",
+  "Timekeeping"
+ ],
+ "sources": [
+  {
+   "claim": "The Greenwich time ball dates from 1833, drops at 1pm, and let ships set their chronometers; one o'clock was used because astronomers were busy at noon.",
+   "url": "https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all"
+  },
+  {
+   "claim": "Transcription of the 28 October 1833 Admiralty notice: ships could regulate chronometers by watching the ball's first instant of descent, and one o'clock was chosen because astronomers might be busy at noon (secondary transcription).",
+   "url": "https://coord.info/WMFQ7K"
+  },
+  {
+   "claim": "On time balls, the time was recorded when the ball began descending, not when it reached the bottom.",
+   "url": "https://en.wikipedia.org/wiki/Time_ball"
+  },
+  {
+   "claim": "The first Times Square ball drop took place on December 31, 1907.",
+   "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/"
+  },
+  {
+   "claim": "The Times Square ball begins its descent at 11:59 p.m.",
+   "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball?os=.."
+  },
+  {
+   "claim": "The Times Square ball's descent lasts 60 seconds from 11:59 p.m., so it ends at midnight.",
+   "url": "https://abc7ny.com/post/new-years-eve-nycs-times-square-everything-know-ball-drop-how-watch-more/18330767/"
+  },
+  {
+   "claim": "At the equator, four seconds of time is equivalent to one nautical mile, so one minute is about fifteen nautical miles.",
+   "url": "https://www.reednavigation.com/aboutfer/20_AAS_11-669_Reed.pdf"
+  },
+  {
+   "claim": "Longitude can be found by comparing local time with an absolute reference time; 15 degrees of longitude corresponds to one hour.",
+   "url": "https://en.wikipedia.com/wiki/Longitude"
+  },
+  {
+   "claim": "Sound travels one kilometre in roughly three seconds.",
+   "url": "https://science.howstuffworks.com/nature/climate-weather/storms/question182.htm"
+  }
+ ]
+}

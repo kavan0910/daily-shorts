@@ -1,0 +1,105 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Deterministic stage. Every frame is a pure function of time, so chunks can render in parallel.
+const cv = document.getElementById('c');
+const ctx = cv.getContext('2d', { willReadFrequently: true });
+const TAU = Math.PI * 2;
+const FONT = '"Avenir Next", "Helvetica Neue", sans-serif';
+Math.random = () => { throw new Error('Math.random is banned: use k.rand(i)'); };
+Date.now = () => { throw new Error('Date.now is banned: use t'); };
+
+const k = {
+  W: 1080, H: 1920, TAU,
+  clamp: (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)),
+  lerp: (a, b, p) => a + (b - a) * p,
+  // progress 0..1 of time t between start a and end b, eased
+  prog: (t, a, b, ease = k.inOut) => ease(k.clamp((t - a) / Math.max(1e-6, b - a))),
+  linear: x => x,
+  in: x => x * x * x,
+  out: x => 1 - Math.pow(1 - x, 3),
+  inOut: x => (x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+  back: x => 1 + 2.2 * Math.pow(x - 1, 3) + 1.2 * Math.pow(x - 1, 2),
+  spring: x => (x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.exp(-6 * x) * Math.cos(10 * x)),
+  // repeatable pseudo-random 0..1 for an index
+  rand: i => { const s = Math.sin(i * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); },
+  // smooth 1-D noise, about -1..1
+  noise: (x, seed = 0) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return k.lerp(k.rand(i + seed * 57), k.rand(i + 1 + seed * 57), u) * 2 - 1; },
+  alpha: (c, a, fn) => { c.save(); c.globalAlpha *= k.clamp(a); fn(); c.restore(); },
+  // draw fn with origin at x,y, scaled and rotated
+  at: (c, x, y, s, r, fn) => { c.save(); c.translate(x, y); c.rotate(r || 0); c.scale(s ?? 1, s ?? 1); fn(); c.restore(); },
+  bg: (c, top, bottom) => { const g = c.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, top); g.addColorStop(1, bottom || top); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); },
+  circle: (c, x, y, r, fill, stroke, lw = 6) => { c.beginPath(); c.arc(x, y, Math.max(0, r), 0, TAU); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } },
+  ellipse: (c, x, y, rx, ry, rot, fill, stroke, lw = 6) => { c.beginPath(); c.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot || 0, 0, TAU); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } },
+  rect: (c, x, y, w, h, r, fill, stroke, lw = 6) => { c.beginPath(); c.roundRect(x, y, w, h, r || 0); if (fill) { c.fillStyle = fill; c.fill(); } if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); } },
+  // polyline through [[x,y],...] drawn up to progress p; smooth=true curves it
+  path: (c, pts, p, color, lw = 8, smooth = false) => {
+    let q = pts;
+    if (smooth && pts.length > 2) { q = []; for (let i = 0; i < pts.length - 1; i++) { const a = pts[Math.max(0, i - 1)], b = pts[i], d = pts[i + 1], e = pts[Math.min(pts.length - 1, i + 2)]; for (let j = 0; j < 14; j++) { const u = j / 14, u2 = u * u, u3 = u2 * u; q.push([0, 1].map(m => .5 * (2 * b[m] + (d[m] - a[m]) * u + (2 * a[m] - 5 * b[m] + 4 * d[m] - e[m]) * u2 + (3 * b[m] - a[m] - 3 * d[m] + e[m]) * u3))); } } q.push(pts[pts.length - 1]); }
+    let total = 0; const seg = []; for (let i = 1; i < q.length; i++) { const l = Math.hypot(q[i][0] - q[i - 1][0], q[i][1] - q[i - 1][1]); seg.push(l); total += l; }
+    let left = total * k.clamp(p); if (left <= 0) return q[0];
+    c.save(); c.strokeStyle = color; c.lineWidth = lw; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(q[0][0], q[0][1]); let tip = q[0];
+    for (let i = 0; i < seg.length && left > 0; i++) { const f = Math.min(1, left / (seg[i] || 1)); tip = [k.lerp(q[i][0], q[i + 1][0], f), k.lerp(q[i][1], q[i + 1][1], f)]; c.lineTo(tip[0], tip[1]); left -= seg[i]; }
+    c.stroke(); c.restore(); return tip;
+  },
+  arrow: (c, x1, y1, x2, y2, p, color, lw = 10) => { const [x, y] = k.path(c, [[x1, y1], [x2, y2]], p, color, lw); if (p > .05) { const a = Math.atan2(y2 - y1, x2 - x1), s = lw * 3; c.fillStyle = color; c.beginPath(); c.moveTo(x + Math.cos(a) * s, y + Math.sin(a) * s); c.lineTo(x + Math.cos(a + 2.3) * s, y + Math.sin(a + 2.3) * s); c.lineTo(x + Math.cos(a - 2.3) * s, y + Math.sin(a - 2.3) * s); c.fill(); } },
+  glow: (c, x, y, r, color, a = .6) => { c.save(); c.globalAlpha *= a; const g = c.createRadialGradient(x, y, 0, x, y, Math.max(1, r)); g.addColorStop(0, color); g.addColorStop(1, 'transparent'); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); c.restore(); },
+  // centred label; shrinks to maxW and never leaves the frame
+  text: (c, str, x, y, size, color, o = {}) => { c.save(); c.textAlign = o.align || 'center'; c.textBaseline = 'middle'; const w = o.weight || 800, max = o.maxW || 900; let s = size; c.font = `${w} ${s}px ${FONT}`; const m = c.measureText(str).width; if (m > max) { s = s * max / m; c.font = `${w} ${s}px ${FONT}`; } if (o.stroke) { c.lineJoin = 'round'; c.strokeStyle = o.stroke; c.lineWidth = o.lw || s * .18; c.strokeText(str, x, y); } c.fillStyle = color; c.fillText(str, x, y); c.restore(); },
+};
+
+let EP = null;
+window.k = k;  // kit3d.js reads it
+const BLUR = window.BLUR = .006;  // shutter step for 3D motion blur, final frames only
+window.loadEpisode = ep => { EP = ep; };
+// 3D episodes: the opening words, held for the first moments and then lifted away
+function hook(T) {
+  const end = Math.min(3.2, EP.scenes[0].dur - .3), p = k.prog(T, end - .3, end, k.in); if (T >= end) return;
+  const words = window.HOOK.split(' '), lines = ['']; ctx.save(); ctx.font = `900 104px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  for (const w of words) { const s = (lines[lines.length - 1] + ' ' + w).trim(); if (ctx.measureText(s).width > 880 && lines[lines.length - 1]) lines.push(w); else lines[lines.length - 1] = s; }
+  ctx.globalAlpha = 1 - p; lines.forEach((s, i) => { const y = 270 + i * 116 - p * 80; ctx.strokeStyle = 'rgba(0,0,0,.85)'; ctx.lineWidth = 22; ctx.strokeText(s, 540, y); ctx.fillStyle = '#fff'; ctx.fillText(s, 540, y); }); ctx.restore();
+}
+function captions(T) {
+  const g = EP.captions.find(g => T >= g.start && T < g.end); if (!g) return;
+  ctx.save(); ctx.font = `800 74px ${FONT}`; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const sp = 20, ws = g.words.map(w => ctx.measureText(w.word).width);
+  const total = ws.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), s = Math.min(1, 860 / total);
+  const pop = k.lerp(.92, 1, k.prog(T, g.start, g.start + .12, k.out));
+  ctx.translate(540, 1405); ctx.scale(s * pop, s * pop);
+  let x = -total / 2;
+  g.words.forEach((w, i) => { ctx.strokeStyle = 'rgba(0,0,0,.88)'; ctx.lineWidth = 18; ctx.strokeText(w.word, x, 0); ctx.fillStyle = T >= w.start ? (T < w.end + .05 ? EP.accent : '#fff') : '#fff'; ctx.fillText(w.word, x, 0); x += ws[i] + sp; });
+  ctx.restore();
+}
+const reset = () => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none'; ctx.shadowBlur = 0; ctx.shadowColor = 'transparent'; ctx.setLineDash([]); };
+function drawScene(i, t, blur) {
+  const s = EP.scenes[i];
+  reset(); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1080, 1920); ctx.save();
+  try {
+    const sc = window.SCENES[i];
+    if (typeof sc !== 'function' && sc?.build && sc?.draw) window.render3d(ctx, i, t, s.dur, blur);  // 3D
+    else window.SCENES[i](ctx, t, s.dur, k);
+  } catch (e) { throw new Error(`scene ${i + 1} at t=${t.toFixed(2)}: ${e.message}`); }
+  for (let n = 0; n < 40; n++) ctx.restore();  // unwind any save() the scene left open
+  reset();
+}
+const old = document.createElement('canvas'); old.width = 1080; old.height = 1920; const octx = old.getContext('2d');
+const CUT = .24;
+window.drawAt = (T, withCaptions = true, blur = 0) => {
+  let i = EP.scenes.findIndex(s => T < s.start + s.dur); if (i < 0) i = EP.scenes.length - 1;
+  const t = T - EP.scenes[i].start;
+  if (window.free3d) for (let j = 0; j < i - 1; j++) { try { free3d(j); } catch (e) {} }  // keep GPU memory low; rebuilt if we seek back
+  if (i > 0 && t < CUT) {  // the last picture slides off, in a different direction each time
+    drawScene(i - 1, EP.scenes[i - 1].dur - .001, blur); octx.drawImage(cv, 0, 0);
+    drawScene(i, t, blur);
+    const p = k.inOut(t / CUT), [dx, dy] = [[-1, 0], [0, -1], [1, 0], [0, 1]][i % 4];
+    ctx.drawImage(cv, 0, 0, 1080, 1920, -dx * 1080 * (1 - p), -dy * 1920 * (1 - p), 1080, 1920);
+    ctx.drawImage(old, dx * 1080 * p, dy * 1920 * p);
+  } else drawScene(i, t, blur);
+  if (window.HOOK) hook(T);
+  if (withCaptions) captions(T);
+};
+window.frames = (from, n, fps) => { const out = []; for (let i = 0; i < n; i++) { drawAt((from + i) / fps, true, BLUR); out.push(cv.toDataURL('image/jpeg', .93).slice(23)); } return out; };
+window.still = (T, w) => { drawAt(T); const o = document.createElement('canvas'); o.width = w; o.height = Math.round(w * 16 / 9); o.getContext('2d').drawImage(cv, 0, 0, o.width, o.height); return o.toDataURL('image/jpeg', .9).slice(23); };
+</script>

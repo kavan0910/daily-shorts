@@ -1,0 +1,106 @@
+{
+ "summary": "It is too early to say what works: there are only three videos per platform, at different ages, and most older ones are in the old 2D style. The one 3D video, the lighthouse, was watched for about 46% of its length on Reels after 15 hours, which is encouraging but not a fair comparison. TikTok shows 0 views on all three videos, so please check Account status, each post's privacy setting and For You eligibility in the app before judging the content there. The opening-line test is still at 0 of 5, and future topics should avoid buildings such as lighthouses, which the new format rules out.",
+ "findings": [
+  {
+   "finding": "The first 3D video held Reels viewers for a larger share of its length than the two older videos.",
+   "evidence": "Average watch time divided by length on Reels: Lighthouse 35.8/78.2 s = 46% at 15h; Stop Signs 21.9/77.0 s = 28% at 39h; Ball Drop 21.7/77.8 s = 28% at 57h. The ages, topics and styles all differ.",
+   "confidence": "early sign"
+  },
+  {
+   "finding": "TikTok is not giving readable results. This may be a delivery or reporting problem, and the data cannot tell which.",
+   "evidence": "All three TikTok posts show 0 views, including one at 57h. Two of them still show 1 like.",
+   "confidence": "early sign"
+  },
+  {
+   "finding": "YouTube view counts swing widely, and we cannot yet say why.",
+   "evidence": "Lighthouse 280 views at 15h, Stop Signs 1,210 at 37h, Ball Drop 15 at 57h. No watch time or 'Stayed to watch' figures were supplied.",
+   "confidence": "guess"
+  },
+  {
+   "finding": "Reels shares have come from only one video, so there is no pattern yet.",
+   "evidence": "Ball Drop had 5 shares at 57h. Stop Signs had 0 at 39h and Lighthouse 0 at 15h. No saves or comments on any of them.",
+   "confidence": "guess"
+  }
+ ],
+ "playbook": [
+  "Open with one spoken question of 12 words or fewer that names the object and its puzzle, with no follow-up fragments. Show that object large and already moving in the first frame, with no title card or greeting.",
+  "Within about 10 seconds, cut to the simplest version on the workbench and make it visibly fail: it slips, grinds, stalls or leaks. Show no people or hands.",
+  "Run one chain: flaw, one new part, next flaw. Keep the same model and a steady viewpoint so each part visibly lands on the last, and cut it open only when the reason is hidden.",
+  "Build each script around one checked fact a viewer would want to tell someone, give it the clearest shot, and use it as the payoff. Say plainly when sources disagree.",
+  "Burn in captions inside the safe area for all three apps, and use plain search words in the title and post caption, such as 'how car gears work'.",
+  "Keep length at 65 to 80 seconds and end on the finished object doing its job, with no outro. Make all visuals and wording ourselves, with no watermarks."
+ ],
+ "experiment": "Keep testing the opening line only, for 5 videos (count: 0 of 5; the lighthouse does not count because its hook runs over several sentences). Open with one spoken question of 12 words or fewer naming the object and its puzzle, for example 'How can one finger turn a heavy car's wheels?', with no extra fragments. This merges the old 'contradiction' wording with the format's opening question. Keep length and style the same and post at 6 pm ET each day. At 48 hours, compare average watch time divided by length on Reels, and on TikTok once it shows views. On YouTube, record 'Stayed to watch' and engaged views.",
+ "topics": [
+  {
+   "idea": "Why Does a Car Need Gears at All? Start with the engine joined straight to the wheels, so it stalls on a slope. Add a small and large cog, more pairs, a sliding collar, a clutch, then rings that match speeds to stop the crunch.",
+   "why_now": "Scout topic 'gearboxes, clutches and drivetrains': 3 videos, median 203,000 views. Other channels' manual transmission videos reached 961,000 and 728,000. This is the strongest pick.",
+   "best_date": "2026-12-29"
+  },
+  {
+   "idea": "How Do You Push Water Uphill With No Electricity? A bucket is slow, so build a hand pump: piston, two one-way flaps, then an air chamber for a steadier flow. Payoff: suction alone cannot lift water much beyond about 10 metres, even with a perfect pump.",
+   "why_now": "A channel lesson: a water-pumping video without electricity reached 19,000,000 views (327.6x that channel's usual). That is one outlier, so do not expect the same. No scout topic.",
+   "best_date": "2026-12-30"
+  },
+  {
+   "idea": "How Does a Clock Know When One Second Is Over? A falling weight spins the hands far too fast. Add a swinging pendulum and a rocking catch that lets one tooth through per swing and nudges the pendulum to keep it going.",
+   "why_now": "New Year's Eve, when everyone watches seconds count down. Scout topic 'clocks and watches': 3 videos, median 29,000 views.",
+   "best_date": "2026-12-31"
+  },
+  {
+   "idea": "How Can One Finger Turn a Heavy Car's Wheels? A bare steering rod is too stiff to turn. Add a long lever, a rack and pinion, then fluid pressure that helps only while you are turning.",
+   "why_now": "Scout topic 'car steering': 745,000 views, but from only 1 video. Another channel's power steering video reached 747,000 (207.5x).",
+   "best_date": "2027-01-02"
+  },
+  {
+   "idea": "How Does a Lift Stop Exactly Level With Your Floor? A motor and rope overshoot. Add a counterweight, floor markers, gentle slowing, a brake and a final tiny levelling move.",
+   "why_now": "Scout topic 'lifts': 1 video, 19,000 views in a day. A top-floor elevator predicament on another channel reached 12,000,000. Keep it calm, with no falling or trapped scenes.",
+   "best_date": "2027-01-04"
+  },
+  {
+   "idea": "How Does Your Voice Travel Down a Wire? Two cans and a string fade fast. Add a thin skin that shakes, a magnet and coil to turn shaking into current, a matching pair to turn it back, then a stronger signal for distance.",
+   "why_now": "January 7, 2027 is 100 years since the first official New York to London telephone service. That call went by radio, not wire, so say so if the caption mentions it. Keep the video itself about how the phone works.",
+   "best_date": "2027-01-07"
+  }
+ ],
+ "trends": [
+  {
+   "platform": "YouTube Shorts",
+   "trend": "Since August 24, 2026, views count from the first frame, and the older measure is now called 'engaged views'.",
+   "use_for_us": "Judge our videos by engaged views, not the headline view count.",
+   "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/"
+  },
+  {
+   "platform": "YouTube Shorts",
+   "trend": "YouTube's help pages describe 'Stayed to watch': the share of viewers who stayed past the first seconds of a Short.",
+   "use_for_us": "Record it for every video. It is the most direct test of our opening line.",
+   "url": "https://support.google.com/youtube/answer/12220281?hl=en"
+  },
+  {
+   "platform": "TikTok",
+   "trend": "A third-party guide (Hootsuite, November 2026) puts watch time and completion among the strongest signals, and notes a growing role for search and the STEM feed. TikTok's exact weightings are not confirmed by this.",
+   "use_for_us": "Say and caption the plain search phrase, and cut any part that does not move the build forward.",
+   "url": "https://blog.hootsuite.com/tiktok-algorithm/"
+  },
+  {
+   "platform": "TikTok",
+   "trend": "Third-party guides say a video or account can be ineligible for the For You feed, and that the app's analytics or Account status will show it.",
+   "use_for_us": "Check this today for the three posts with 0 views. It is a check, not a diagnosis.",
+   "url": "https://www.shopify.com/blog/tiktok-shadow-ban"
+  },
+  {
+   "platform": "Instagram Reels",
+   "trend": "Secondary coverage of Mosseri's January 2025 guidance names watch time, likes and sends as the main signals. This is not a new change.",
+   "use_for_us": "Make the payoff fact something people would send to a friend, and track sends per reach if available.",
+   "url": "https://buffer.com/resources//instagram-algorithms/"
+  },
+  {
+   "platform": "Instagram Reels",
+   "trend": "Instagram has said it favours original creators over reposters (reported in 2022).",
+   "use_for_us": "Upload a clean, unwatermarked file of our own animation to each app.",
+   "url": "https://techcrunch.com/2022/04/20/instagram-ranking-system-recommend-original-content/?tpcc=tcplustwitter"
+  }
+ ],
+ "date": "2026-12-28",
+ "checked": "2026-12-28"
+}

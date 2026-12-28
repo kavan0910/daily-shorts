@@ -1,0 +1,171 @@
+{
+ "visits": 52,
+ "health": {
+  "youtube": "104 videos",
+  "tiktok": "109 videos"
+ },
+ "visited": "2026-12-28T20:30:54.750939+00:00",
+ "date": "2026-12-28",
+ "sample": 90,
+ "groups": [
+  {
+   "topic": "How bridges are built",
+   "fits_us": true,
+   "why": "Underwater bridge building drew 2.8M views in 21 days.",
+   "videos": 3,
+   "views": 2850000,
+   "median_views": 28000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How Engineers Build Bridges UNDERWATER #3danimation",
+   "url": "https://www.youtube.com/shorts/eex2Ug6xqqs"
+  },
+  {
+   "topic": "How domes and column joints hold buildings up",
+   "fits_us": true,
+   "why": "Dome hit 619K in two days; column test 176K in three.",
+   "videos": 3,
+   "views": 890000,
+   "median_views": 176000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "They Built This Giant Dome With Nothing Holding It Up",
+   "url": "https://www.youtube.com/shorts/tew8CkDDPVk"
+  },
+  {
+   "topic": "How car steering works",
+   "fits_us": true,
+   "why": "One video reached 745K views in 14 days.",
+   "videos": 1,
+   "views": 745000,
+   "median_views": 745000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D Animation | Car",
+   "url": "https://www.youtube.com/shorts/ccWnhuw3SXk"
+  },
+  {
+   "topic": "How car and motorbike engines and carburettors work",
+   "fits_us": true,
+   "why": "477K in 11 days; 236K in 14 days.",
+   "videos": 2,
+   "views": 713000,
+   "median_views": 356500,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
+   "url": "https://www.youtube.com/shorts/dWOdmpBeGV4"
+  },
+  {
+   "topic": "How car gearboxes, clutches and drivetrains work",
+   "fits_us": true,
+   "why": "203K and 359K views within four days.",
+   "videos": 3,
+   "views": 584000,
+   "median_views": 203000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How a car with no gearbox works explained in a simple way",
+   "url": "https://www.youtube.com/shorts/BGn4QKAZBFE"
+  },
+  {
+   "topic": "How the solar system and universe work",
+   "fits_us": false,
+   "why": "285K in two days; 283K in 21 days.",
+   "videos": 2,
+   "views": 568000,
+   "median_views": 284000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How the Solar System Really Moves 🪐",
+   "url": "https://www.youtube.com/shorts/KrTFaWdya3I"
+  },
+  {
+   "topic": "What if you dug through the Earth",
+   "fits_us": false,
+   "why": "Three videos on one question, 29K to 51K views.",
+   "videos": 3,
+   "views": 126000,
+   "median_views": 46000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Dig a Hole to China? You'd Have to Start HERE 🌍",
+   "url": "https://www.youtube.com/shorts/mKLJfZiTsOk"
+  },
+  {
+   "topic": "How gears and kinetic mechanisms move",
+   "fits_us": false,
+   "why": "42K in a day and 63K in two days.",
+   "videos": 3,
+   "views": 115000,
+   "median_views": 42000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Flywheel With 4 Magnet Arms 🧲 How the Star Crank Mechanism Works",
+   "url": "https://www.youtube.com/shorts/zwD_0IIBqZU"
+  },
+  {
+   "topic": "How clocks and watches keep time",
+   "fits_us": true,
+   "why": "Three recent videos; the tick-tock one hit 66K in a day.",
+   "videos": 3,
+   "views": 100500,
+   "median_views": 29000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Why a clock goes tick tock · How a Watch Escapement Works",
+   "url": "https://www.youtube.com/shorts/MO2ux9wBT6c"
+  },
+  {
+   "topic": "How lifts work",
+   "fits_us": true,
+   "why": "A plain title got 19K views in one day.",
+   "videos": 1,
+   "views": 19000,
+   "median_views": 19000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How elevators work",
+   "url": "https://www.youtube.com/shorts/IW7GOotltnk"
+  }
+ ],
+ "ideas": [
+  "Why does a bicycle let you stop pedalling while the wheels keep spinning? Build the freewheel's tiny clicking catches.",
+  "Why can a small push on the steering wheel turn heavy wheels, even while parking? Build steering assistance piece by piece.",
+  "Why does a wind-up kitchen timer ring at the right moment? Build its spring, gears and bell from nothing.",
+  "Why doesn't a lift fall when it stops between floors? Build the cables, counterweight and safety brake.",
+  "Why do bridges have little gaps in the road? Build a deck that grows and shrinks with the weather.",
+  "Why does a car's outer wheel need to spin faster on bends? Invent the differential on a workbench."
+ ],
+ "usage": {
+  "models": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 1386,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 5643,
+    "webSearchRequests": 0,
+    "costUSD": 0.036435999999999996,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 387,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 5643,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "api_price_usd": 0.036435999999999996
+ }
+}

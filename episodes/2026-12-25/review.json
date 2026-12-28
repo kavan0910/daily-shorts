@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "score": 8,
+ "problems": [
+  {
+   "scene": 4,
+   "fix": "The globe's Europe/Asia landmass is a crude angular band that is hard to recognise beside the good Africa shape. Redraw it with an Iberian peninsula, a Mediterranean gap and an Arabian peninsula, using about twice as many outline points."
+  },
+  {
+   "scene": 5,
+   "fix": "The '0.000003 s' label is noticeably smaller than the '1 s' label it should be compared with, and it is thin against the plum sky. Enlarge it by about 30% and move it below the clock face, clear of the beam and the sun, or shift the clock left to make room."
+  },
+  {
+   "scene": 7,
+   "fix": "The tossed hats at 90% read as stray sticks and dark diamonds floating over the crowd. Draw them as clear bowler and boater side profiles with a brim, crown and cream band, about 1.5 times larger, and limit their rotation to about 35 degrees."
+  },
+  {
+   "scene": 7,
+   "fix": "The 1907 ball's bulbs and halo are mint, the colour used elsewhere for the correct time signal. Change the bulbs and glow to warm cream and amber so they read as incandescent lamps."
+  },
+  {
+   "scene": 7,
+   "fix": "The building under the flagpole looks squat, not like a tall, narrow tower. Narrow the shaft by about 25%, add two or three window rows, and lower the crowd or raise the roof slightly so the tower stands above the skyline."
+  },
+  {
+   "scene": 9,
+   "fix": "The captain's chronometer reads roughly 11:53 at 12% of the scene, although the ball starts to drop at 11:59. Start the minute hand one minute before twelve, with the hour hand almost on twelve, then snap both to twelve as the ball moves."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "seen": {
+  "mq-lTGn-ykM": {
+   "title": "Why Your Shorts Get Stuck at 1K Views (I Tested 3,098 Shorts)",
+   "by": "Tested for Creators",
+   "views": 850032,
+   "at": "2026-12-27T02:01:45.761945+00:00",
+   "words": 1583,
+   "result": "useful",
+   "summary": "One creator's comparison of 3,098 Shorts from 47 channels found that the channel's format and ideas mattered far more than posting time, length or frequency. Our own videos are too new (0 to 21 views) to confirm any of it, and the creator's data and method were not shown.",
+   "changed": "The list was empty, so I added the video's supported lessons on format, opening frame, follow-ups, patience, review and originality, and left out its monetization claims as unverified and not a content strategy."
+  },
+  "1r0eyM7suUg": {
+   "title": "I BLEW UP a YouTube Channel in 7 Days with AI",
+   "by": "Jack Craig",
+   "views": 2604630,
+   "at": "2026-12-27T02:02:04.382836+00:00",
+   "words": 6267,
+   "result": "useful",
+   "summary": "This video adds a few small ideas from one creator's new channel: start with movement, add a believable setback before the payoff, and give a video about two weeks before judging it. Most of the rest relies on copying game content or on unproven upload-timing rules, so I left it out.",
+   "changed": "I added movement to the opening advice, a delay before judging videos, and two new story tips on setbacks and pacing, while rejecting the 48-hour upload gap because measured results in our list found no gain from posting time."
+  },
+  "seAD0XxksQQ": {
+   "title": "I Tried YouTube Shorts for 7 Days (Realistic Results)",
+   "by": "Jack Craig",
+   "views": 207220,
+   "at": "2026-12-27T10:32:11.951615+00:00",
+   "words": 3711,
+   "result": "useful",
+   "summary": "One creator's first two animated shorts did poorly, and the third did far better (500,000 views after about two weeks) after he added expressive characters, less on-screen text and tighter pacing. Several things changed at once and there was no controlled test, so treat expressive characters as a promising idea, not a proven cause.",
+   "changed": "Added an expressive-character strategy, merged the believable-drama point into the setback strategy to make room, and added this video as support for the opening, pacing, patience and originality points, with a note on uncluttered screens."
+  },
+  "jUoywEFYz74": {
+   "title": "How to FORCE YouTube to Push Your Videos (Change These Settings NOW)",
+   "by": "radeo",
+   "views": 579321,
+   "at": "2026-12-28T10:32:32.992446+00:00",
+   "words": 2663,
+   "result": "useful",
+   "summary": "The only useful new point is a free, one-time check of the YouTube settings: channel keywords, an accurate \"not made for kids\" label, account verification and automatic dubbing. The \"trust score\" and \"warming up\" claims are unproven, and the creator's own channel growth doesn't show that settings caused it.",
+   "changed": "Added the settings check as a low-ranked opinion, merged the short-shots advice into the opening entry to stay at 12, added this video as a source for the posting entry, and reworded the character entry to fit our no-people format."
+  }
+ },
+ "strategies": [
+  {
+   "area": "idea",
+   "strategy": "Keep one format that is understood in a second, such as the hidden story behind an everyday thing, and put the effort into a strong new idea each time.",
+   "how_we_use_it": "Writer: pick only everyday objects a viewer recognises at once, with a surprising problem behind them, and skip famous stories most people have already heard.",
+   "evidence": "Creator reports that which channel posted explained 77% of the difference in views across 3,098 shorts from 47 channels; reading this as format and idea is the creator's interpretation.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM"
+   ]
+  },
+  {
+   "area": "series",
+   "strategy": "When a video does far better than our normal, follow it with several of the same kind of idea, each with a genuinely new subject and story.",
+   "how_we_use_it": "Schedule: after a video reaches 3 times our median or more, make the next 5 topics close relatives of it, in the same shape A, B or C.",
+   "evidence": "After a short did 5 times its channel's normal, the next 5 were twice as likely to hit; after a flop, about half as likely. This is a correlation.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM"
+   ]
+  },
+  {
+   "area": "idea",
+   "strategy": "Give an idea direction 20 to 30 videos before dropping it, and do not judge it by the first upload. If there is no real hit by then, change the idea, not the posting time.",
+   "how_we_use_it": "Schedule: do not judge the direction on the first 10 videos; review it at 20 to 30 per platform.",
+   "evidence": "Among channels that passed 100,000 views, half did so within their first 7 shorts and only three needed more than 30; a channel's first 10 did a little worse than its normal. One creator's first short stalled near 30,000 views while the second reached 150,000; another's first two got 262 and 1,600 views by day 7 and the third 54,000.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM",
+    "1r0eyM7suUg",
+    "seAD0XxksQQ"
+   ]
+  },
+  {
+   "area": "story",
+   "strategy": "Make each video as long as the story needs, with no padding.",
+   "how_we_use_it": "Writer: cut any line that does not add a new problem, fix or reveal, and do not stretch to a target length.",
+   "evidence": "35 to 60 seconds did slightly worse than channel normal; under 20 seconds or over a minute and a half made almost no difference.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM"
+   ]
+  },
+  {
+   "area": "posting",
+   "strategy": "Do not spend effort on posting time or day, and do not expect extra uploads alone to raise views.",
+   "how_we_use_it": "Schedule: keep the fixed one video a day per platform at whatever time is reliable.",
+   "evidence": "Every time slot landed within a few percent of channel normal, day of week the same; 3 a day did as well per short as 1. Another creator advises posting at most once a day and not spamming.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM",
+    "jUoywEFYz74"
+   ]
+  },
+  {
+   "area": "title",
+   "strategy": "Add a few relevant hashtags to titles as a small extra, not a main lever.",
+   "how_we_use_it": "Schedule: append one or two accurate topic hashtags to each YouTube title.",
+   "evidence": "Shorts with hashtags in the title did about 5% better than their channel's normal.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM"
+   ]
+  },
+  {
+   "area": "series",
+   "strategy": "Judge results against our own median, give each video time because views can arrive late, and study what the outliers share.",
+   "how_we_use_it": "Schedule: per platform, compare videos at least 14 days old, using the median views of the last 20, mark those at 3 times or more, and pass their shared topic type and first frame to the writer.",
+   "evidence": "One creator's second short stalled after about 11,000 views, then reached just under 50,000 by day 16 and later 150,000. Another's second short had about 18 views at 13 hours, then 500 by the next check. The median method is a suggestion, not a test.",
+   "proof": "their own result",
+   "sources": [
+    "mq-lTGn-ykM",
+    "1r0eyM7suUg",
+    "seAD0XxksQQ"
+   ]
+  },
+  {
+   "area": "story",
+   "strategy": "Do not run in a straight line from problem to answer: add a believable setback the viewer did not expect, then recover before the payoff.",
+   "how_we_use_it": "Writer: in every script, let at least one promising fix visibly fail for a true, fact-backed reason before the final solution, without exaggerating the stakes.",
+   "evidence": "One creator used a hook, conflict, comeback and payoff structure and reports 38 seconds average view duration on a 43-second short, with no comparison. The same creator guessed that exaggerated conflict caused complaints on another video.",
+   "proof": "their own result",
+   "sources": [
+    "1r0eyM7suUg"
+   ]
+  },
+  {
+   "area": "story",
+   "strategy": "Give the viewer something to feel for, so each success or failure visibly lands.",
+   "how_we_use_it": "Animator: with no people, show the stakes through the object and its props (a jam, a spill, a wobble, a clean success), readable with the sound off.",
+   "evidence": "One creator replaced blank crash dummies with expressive characters and went from 1,600 views on the second short to 500,000 on the third after about two weeks; interface, pacing, music, length and story also differed. Applying this to objects is our untested adaptation.",
+   "proof": "their own result",
+   "sources": [
+    "seAD0XxksQQ"
+   ]
+  },
+  {
+   "area": "opening",
+   "strategy": "Make the first frame show, with the sound off, what is happening and why it is strange, with something already moving, then keep shots short, uncluttered and matched with sound effects.",
+   "how_we_use_it": "Animator: open on the failure in progress with fast visible motion, then change shot or action every 1 to 3 seconds where easy to follow, add a sound effect to each action, and never put a wall of text over the animation.",
+   "evidence": "One creator's second short, opened with sudden movement, had a swipe-through rate above 80% against 61% for the first, with other things also changed. Advice on 1 to 3 second clips, sound effects and removing large text was not tested separately.",
+   "proof": "opinion",
+   "sources": [
+    "mq-lTGn-ykM",
+    "1r0eyM7suUg",
+    "seAD0XxksQQ"
+   ]
+  },
+  {
+   "area": "money",
+   "strategy": "Keep every video original in idea, script and visuals so it does not look mass-produced from a template.",
+   "how_we_use_it": "Writer and animator: give each video its own story, scene and twist, never reskin an earlier script or someone else's, and check generated visuals for errors.",
+   "evidence": "Two creators state that mass-produced or templated content is not paid by YouTube.",
+   "proof": "opinion",
+   "sources": [
+    "mq-lTGn-ykM",
+    "seAD0XxksQQ"
+   ]
+  },
+  {
+   "area": "posting",
+   "strategy": "Set up the YouTube channel once: accurate topic keywords and country, a truthful audience setting, account verification and automatic dubbing.",
+   "how_we_use_it": "Schedule: ask the owner once to add keywords about how everyday machines work, set \"not made for kids\" since this is general family viewing, complete the free feature verification if willing, and turn on automatic dubbing if offered.",
+   "evidence": "One creator says these settings help YouTube know the channel's topic and that a real person runs it; no comparison was made, and the creator says trust score is not an official YouTube measure.",
+   "proof": "opinion",
+   "sources": [
+    "jUoywEFYz74"
+   ]
+  }
+ ],
+ "day": "2026-12-28",
+ "usage": {
+  "models": {
+   "claude-sonnet-5-6": {
+    "inputTokens": 2,
+    "outputTokens": 3654,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 9453,
+    "webSearchRequests": 0,
+    "costUSD": 0.074356,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 899,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 9453,
+    "canonicalModel": "claude-sonnet-5-6",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "api_price_usd": 0.074356
+ },
+ "turn": 2
+}

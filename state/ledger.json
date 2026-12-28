@@ -1,0 +1,66 @@
+[
+ {
+  "date": "2026-12-26",
+  "topic": "Why US stop signs used to be yellow, and how their eight-sided shape carried the message",
+  "title": "Why American Stop Signs Were Yellow for Decades",
+  "visual_style": "Mid-century highway-manual illustration: flat geometric vector shapes, thick rounded outlines, crisp cutaways and simple roads in one-point perspective, with no gradients. Palette: asphalt navy #14213D, sign yellow #FFC01E, signal red #D7263D, cream #FFF4DC, dusty teal #3A7D7C. Movement is mechanical: signs pivot, bolt on and flip like roadside hardware."
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "The New Year's Eve ball drop and the maritime time balls that ships used to set their clocks",
+  "title": "Why the Times Square Ball Drop Is Technically Backwards",
+  "visual_style": "Layered paper-cut night harbour: outline-free silhouettes stacked in four or five flat depth layers, each with a small, soft offset shadow, scalloped paper waves and slightly irregular scissor-cut edges. Palette: deep plum #2B1230, mulberry #6B2D5C, brass #C98B3C, coral #FF7A66, pale mint #BFF0DC. Mint is reserved for light, signals and correct positions; coral for errors and wrong positions. People are faceless cut-out silhouettes. Movement is tidal and gravitational: layers sway in slow parallax, balls climb slowly and fall with real acceleration, and scenes change by paper layers sliding like waves."
+ },
+ {
+  "date": "2026-12-27",
+  "topic": "Why champagne corks wear a wire cage: bottle pressure, the string that came before, the 1844 patent and the muzzle hidden in the word muselet",
+  "title": "Why champagne has a wire cage (its French name gives it away)",
+  "visual_style": "One-line wire drawing: a single continuous steel wire bends, twists and springs into the outline of each object, laid over large flat fills with no gradients or shadows. Palette: bottle green #0F3B2E, deep cellar green #08211A, chalk #F1EDE1, cork tan #C99A65, steel wire #B9C4C2, fizz lime #C6F24E. Lime is reserved for gas, pressure and force arrows; tan is reserved for cork and string. Wire keeps an even stroke with round ends and small loops. Movement is springy and torsional: wire twists tight, overshoots, quivers and settles, and scenes change when the wire unwinds from one object and coils into the next. No human faces and no brand labels."
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Why fresh snow hushes a street: air gaps between flakes absorb sound, the effect fades as snow turns icy, and snowflakes landing on water can make noise",
+  "title": "Why is it so quiet after fresh snow?",
+  "visual_style": "Isometric cutaway blocks: each scene is a chunky slice of the world floating on a plain dusk background, like a cake cut open to show its layers. Flat fills, three tones per block for top, left and right faces, crisp edges, no outlines, no gradients. Palette: dusk indigo #1E2350, slate violet #4A4E8C, ice blue #A9D6F5, snow white #F6F9FF, deep water #0E5A7A, sound orange #FF9A3D. Orange is reserved for sound, always drawn as rings or pulses, and for nothing else. Movement is soft and cumulative: flakes settle and stack, blocks lift apart to reveal their insides, rings shrink when absorbed and rebound cleanly when reflected. Scenes change by the block rotating a quarter turn to show a new face. No faces and no text inside the drawings."
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Why car tires are black: natural rubber starts as milky latex, and the black is carbon black, a very fine manufactured powder that makes the tread last. One early supplier was also the company behind Crayola crayons.",
+  "title": "Why Car Tires Are Black When Rubber Starts Out White",
+  "visual_style": "Sunlit screen-print poster style: large overlapping flat colour shapes, no outlines, no gradients, a light paper-grain speckle and slightly offset ink edges where two colours meet. Every scene is a full-screen place seen from inside it, filled to all four edges, with one very large subject close to the viewer. Palette: latex cream #FBF3E0, leaf green #7DB46C, pale sky aqua #A8DADC, warm stone #D9C7A8, soft brick #C9785D, carbon black #1F1D1C, and one warm colour, marigold #FFB000. Carbon black is reserved for carbon black powder and the rubber that contains it, so the viewer can follow it through the story. Marigold is reserved for sunlight and for the detail that matters in each scene. Movement is rolling and rubbery: wheels turn, rubber stretches and springs back, powder pours and folds in. Scenes change when a tire or round shape rolls across the full frame and wipes in the next place. All scenes are in daylight or bright interiors. No faces, logos, mascots or brand packaging."
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "How an outdoor ice rink is built in a city park with mild winters, from soggy grass to smooth white ice often resurfaced with hot water",
+  "title": "Flood a Park for an Ice Rink, Finish With Hot Water",
+  "visual_style": "One location throughout: a soft, bumpy city park lawn in winter, ringed by bare trees and a few simple low buildings. The ground is green-brown grass with visible dips, then bare graded soil, then a sheet, then ice, with the front edge always cut away to show the layers. Clear cool daylight, with one blue night in scene three. Steady three-quarter camera from above the front corner, so each new part lands on the last. Simple solid 3D models, with people small and distant. Strong object colours: rink boards red #D8342B, machines yellow #FFB81C, chill pipes black #20242B, water blue #2C8FD6. Finished ice is bright white against the red boards."
+ },
+ {
+  "date": "2026-12-27",
+  "track": "main",
+  "topic": "How the Eddystone lighthouse was built three times on a wave-swept reef, ending with interlocking stone",
+  "title": "Build a Lighthouse on a Rock the Sea Keeps Swallowing",
+  "visual_style": "Realistic Blender 3D, stormy sea"
+ },
+ {
+  "date": "2026-12-28",
+  "track": "main",
+  "topic": "Setting a heavy stone tabletop on blocks of ice, so the lifting ropes come out, the stone slides to centre, and it lowers itself as the ice melts",
+  "title": "The Rope Is Stuck Under the Stone. Now What?",
+  "visual_style": "Realistic 3D film in one sunny back garden in high summer. Short, slightly dry green lawn with a round patch of pale flagstones in the middle. On the flagstones stands a drum-shaped limestone base, about 70 cm across and 70 cm high. The tabletop is one round slab of honey-grey stone, 1.1 m across and 6 cm thick, overhanging the base all round. Over it stands a tall tripod of three rough wooden poles with a small hand-cranked hoist and two thick tan rope slings. A cream canvas umbrella on a heavy movable foot shades a small wooden side table with a wide, clear glass tub of lemonade. Old brick wall, lavender and a wooden garden gate behind. Clear blue sky, almost no wind. Light moves from low, warm morning sun to high, bright midday sun, with shadows shortening to match. Warm stone, soft greens, cream canvas and pale yellow lemonade. One adult in a blue work shirt, straw hat, gloves and boots, seen from a few metres away. No text on anything."
+ },
+ {
+  "date": "2026-12-28",
+  "track": "main",
+  "topic": "How a pin tumbler lock works, invented step by step from a sliding bolt",
+  "title": "How Does a Lock Know It's Your Key?",
+  "visual_style": "One big pin tumbler lock cut open on a workbench in a calm blue workshop: dark steel block with bright orange sawn faces, brass cylinder and lower pins, steel upper pins and springs, brass key"
+ },
+ {
+  "date": "2026-12-29",
+  "track": "main",
+  "topic": "Toilet: how a siphonic, gravity-fed tank toilet empties its bowl, refills and reseals itself using only water, a flap, a valve and a float",
+  "title": "How Does a Toilet Flush With No Motor?",
+  "visual_style": "One large cutaway toilet model on a sturdy oak workbench in a calm, softly lit workshop. The bowl and tank are thick white ceramic, sliced down the middle and closed with clear glass so the inside always shows. The drain pipe is clear glass with a pale grey rim. Water is bright clear blue, drain smell is drifting soft green dots, the paper is one small white crumpled piece. The flap is red rubber, the handle and its chain are brass, the water pipe and valve are steel, the float is orange, the thin hose is yellow. Same side-on camera angle and proportions throughout; the machine only grows. A metal frame holds the bowl above the bench, and the drain runs into a clear collecting box below. No people, hands, faces or animals."
+ }
+]

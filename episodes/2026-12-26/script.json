@@ -1,0 +1,94 @@
+{
+ "title": "Why American Stop Signs Were Yellow for Decades",
+ "topic": "Why US stop signs used to be yellow, and how their eight-sided shape carried the message",
+ "hook_text": "Stop signs used to be yellow",
+ "visual_style": "Mid-century highway-manual illustration: flat geometric vector shapes, thick rounded outlines, crisp cutaways and simple roads in one-point perspective, with no gradients. Palette: asphalt navy #14213D, sign yellow #FFC01E, signal red #D7263D, cream #FFF4DC, dusty teal #3A7D7C. Movement is mechanical: signs pivot, bolt on and flip like roadside hardware.",
+ "accent": "#FFC01E",
+ "scenes": [
+  {
+   "narration": "For decades, the standard American stop sign was yellow. Not faded. Not a prank. Yellow, on purpose.",
+   "visual": "A familiar red octagonal stop sign stands at a quiet crossroads. It spins once on its pole and lands as a yellow octagon with black STOP lettering. A boxy vintage car rolls in and brakes, its body dipping forward."
+  },
+  {
+   "narration": "That feels wrong, because red already meant stop. Railroads used it. Traffic lights used it.",
+   "visual": "Split layout: on the left, a railroad semaphore arm swings to horizontal beside a glowing red lamp and a steam locomotive halts. On the right, a traffic light changes to red. Between them, the yellow stop sign tilts slightly, looking out of place."
+  },
+  {
+   "narration": "The problem was the paint. Red finishes of the day faded outdoors, and after dark, red signs were hard to see. An invisible stop sign is just a pole with opinions.",
+   "visual": "A red octagon sits under a sun that arcs quickly overhead, and its colour bleaches to pale pink in steps. The sky then drops to night and a fresh red octagon dims to a faint, low-contrast outline against the navy background as a car's headlights approach and the car leans forward as if squinting."
+  },
+  {
+   "narration": "Yellow was easier to see. So in the nineteen twenties, highway officials backed the color that worked, over the color that made sense.",
+   "visual": "Night road seen from behind a vintage car. Two dim headlight cones sweep across two octagons side by side: the red one stays dim and hard to pick out while the yellow one stands out clearly. A mechanical arm lifts the red one away and bolts the yellow one to the post."
+  },
+  {
+   "narration": "Eventually, materials caught up. New fade-resistant finishes gave signs a red that lasted. In nineteen fifty-four, the national manual finally switched to red.",
+   "visual": "Exploded side view of a sign: a blank octagon plate, a flat red finish layer and white STOP lettering slide together and lock into place. The sun arcs overhead several times and the red stays the same, while an older red sign beside it bleaches to pink. A row of yellow octagons along a road then flips to red one by one."
+  },
+  {
+   "narration": "But look back at those yellow years. Warning signs were yellow too. So how did a driver tell stop from, say, curve ahead?",
+   "visual": "The road rewinds and the red signs flip back to yellow. A yellow diamond with a black curved arrow rises beside a yellow octagon. The lettering and arrow slide off both signs, leaving two blank yellow shapes as the car approaches and its wheels hesitate."
+  },
+  {
+   "narration": "By shape. In the early twenties, highway planners had ranked shapes by danger. Roughly, more sides meant more trouble. A diamond meant be careful. Eight sides meant stop. And the circle, which you could say has endless sides, was saved for railroad crossings.",
+   "visual": "A rising staircase of danger. A yellow diamond lands on the low step beside a small winding road. An octagon lands on the next step beside a crossroads, its eight edges lighting up in turn. Its corners then multiply until a copy becomes a smooth circle, which rolls to the top step as a locomotive crosses behind it."
+  },
+  {
+   "narration": "So the octagon was never decoration. It was the message. Cover a stop sign in snow, or catch it from behind, and you still know what it says. The red just showed up late.",
+   "visual": "Snow falls and coats a red stop sign until it is a blank white octagon, and a car still brakes. The view rotates to the plain grey back of the sign, still clearly eight-sided. The sign swings to the front as a yellow octagon, and red floods in from the edges to match the opening shot."
+  }
+ ],
+ "claims": [
+  "The standard American stop sign was yellow for decades before the 1954 change to red.",
+  "Red was already used to mean stop by railroads and on traffic lights while stop signs were yellow.",
+  "Red sign finishes available at the time tended to fade outdoors.",
+  "Red signs were judged to have inadequate visibility at night.",
+  "Yellow was easier to see than red at night.",
+  "Highway officials backed yellow for stop signs in the 1920s.",
+  "New fade-resistant red finishes later made long-lasting red signs practical.",
+  "The US national manual on traffic control devices switched stop signs to red in its 1954 revision.",
+  "Warning signs were also yellow during the years of the yellow stop sign.",
+  "In the early 1920s, US highway planners devised a system linking sign shapes to levels of danger, in which roughly more sides meant greater danger.",
+  "In that system, the diamond was used for warnings, the octagon for stop and the circle for railroad crossings.",
+  "The circle can loosely be described as having endless sides.",
+  "A stop sign's octagonal shape can be recognised from behind or when its face is covered in snow."
+ ],
+ "description": "The standard American stop sign spent decades being yellow, even though red already meant stop. The reason comes down to paint and darkness. And because a 1920s system ranked sign shapes by danger, the octagon was already carrying the message long before the color changed in 1954.",
+ "hashtags": [
+  "stopsign",
+  "designhistory",
+  "roadsigns",
+  "everydaythings",
+  "history"
+ ],
+ "sources": [
+  {
+   "claim": "Highway officials (AASHO) in the 1920s backed yellow for danger and caution signs, including STOP, because of its superior visibility; red was rejected for inadequate night visibility. A plan classified sign shapes by level of danger.",
+   "url": "https://mutcd.fhwa.dot.gov/kno-history.htm"
+  },
+  {
+   "claim": "The 1954 MUTCD changed the stop sign to white letters on a red octagon, replacing the version with a yellow background.",
+   "url": "https://mutcd.fhwa.dot.gov/mutcd_80_bday.htm"
+  },
+  {
+   "claim": "Stop signs had a yellow field from 1924 to 1954 because fade-resistant red materials were not available; the octagon can be identified from the back.",
+   "url": "https://en.wikipedia.org/wiki/Stop_sign"
+  },
+  {
+   "claim": "The 1954 MUTCD attributed the original yellow choice largely to the lack of dependable red finishes.",
+   "url": "https://jalopnik.com/heres-why-stop-signs-are-red-1819456333"
+  },
+  {
+   "claim": "The 1935 national manual specified a yellow octagon for stop, while slow-type warning signs were black on a yellow diamond.",
+   "url": "https://ghawkins.engr.tamu.edu/wp-content/uploads/sites/242/2021/08/MUTCDhistory2.pdf"
+  },
+  {
+   "claim": "The 1923 scheme used round signs for railroad warnings, octagons for stop and diamonds for slow or caution warnings.",
+   "url": "https://gizmodo.com.au/?p=1070607"
+  },
+  {
+   "claim": "Early American electric traffic signals, such as Cleveland's in 1914, already used red and green lights.",
+   "url": "https://www.history.com/this-day-in-history/august-5/first-electric-traffic-signal-installed"
+  }
+ ]
+}

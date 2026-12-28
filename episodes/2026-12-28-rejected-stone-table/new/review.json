@@ -1,0 +1,282 @@
+{
+ "score": 6.0,
+ "ok": false,
+ "scores": [
+  5.8,
+  6.2
+ ],
+ "problems": [
+  {
+   "shot": "c08",
+   "problem": "The slab sits level on its blocks, tips down as a block flies out, then is level on its blocks again at the end of the same shot. Nothing marks this as imagined, so it looks like a glitch or a repeated clip.",
+   "fix": "End the shot on the slab tipped and crashed down. If it is a what-if, play a fast visible rewind with the block flying back in, then cut to him shaking his head.",
+   "serious": true
+  },
+  {
+   "shot": "j04",
+   "problem": "The punchline is delivered by a blank, stiff face. The uncle lowers the glass and looks away with no visible asking expression, and nobody reacts, so the joke falls flat.",
+   "fix": "Push in to chest-up. Have him look into the glass, lift his eyebrows, tilt the glass towards the hero and mouth the question, then hold the last second on the hero's frozen look.",
+   "serious": true
+  },
+  {
+   "shot": "c07",
+   "problem": "The words say 'Pull one', but he only stands behind the table scratching his head, and the captions cover his legs.",
+   "fix": "Show the stick or his glove hooking one wooden block and tugging it a centimetre, with the slab giving a small warning wobble.",
+   "serious": false
+  },
+  {
+   "shot": "b02",
+   "problem": "The words say the ropes are squashed flat, but the visible rope is round and plump where it leaves the stone.",
+   "fix": "Flatten the rope under the slab to about a third of its thickness, bulge it wider at the edge, and frame that pinch point in the centre.",
+   "serious": false
+  },
+  {
+   "shot": "g04",
+   "problem": "The fists sit against the pot beside and below the handles instead of clearly wrapping them, and the 'very full' soup stays flat while he walks.",
+   "fix": "Close the fingers fully around both handle loops with thumbs on top. Animate the soup tilting with each step, with one drop running over the rim.",
+   "serious": false
+  },
+  {
+   "shot": "g02",
+   "problem": "The gate swings wide open while both of the uncle's hands are on the pot, so it seems to open by itself.",
+   "fix": "Have him turn sideways and push the gate with his hip or shoulder, and start the swing at that contact.",
+   "serious": false
+  },
+  {
+   "shot": "g07, h02, h04, h05, h06",
+   "problem": "The gate is shut again after the uncle has walked in through it, although nobody is seen closing it, and it is open once more in i02.",
+   "fix": "Keep the gate open in every shot from g03 to the end.",
+   "serious": false
+  },
+  {
+   "shot": "g07",
+   "problem": "The uncle was heading straight for the table with the soup, but he is nowhere in the shot where the table leans, so the danger disappears.",
+   "fix": "Place him in the background or at the frame edge, pot in hand, stopping short as he sees the tilt.",
+   "serious": false
+  },
+  {
+   "shot": "d03",
+   "problem": "The shot opens with his face smeared by motion blur, which looks like a broken face on a paused or fast-viewed phone.",
+   "fix": "Slow the head move, cut motion blur to about a quarter, and start with the glass at his lips and the face sharp.",
+   "serious": false
+  },
+  {
+   "shot": "d04",
+   "problem": "This is the moment of the idea, yet his head is cropped by the frame edge and the lifted ice is a small white shape largely hidden by his hands.",
+   "fix": "Move the camera back and to the left to hold his whole face, and lift the ice towards the camera between open palms, clear and dripping, with sun through it.",
+   "serious": false
+  },
+  {
+   "shot": "e06, f02",
+   "problem": "The thin stick is lost against the winch, the tripod leg and the brick wall, and in e06 he is cut off by the right edge of the frame.",
+   "fix": "Move the camera about 40 degrees round so the leg and winch are out of the line, and make the stick thicker and paler against the dark grass.",
+   "serious": false
+  },
+  {
+   "shot": "b04, b05",
+   "problem": "The slab being off-centre is hard to see. The top view hides the base, and the front view shows almost equal overhangs, so 'crooked' is not proved.",
+   "fix": "Increase the offset to 12 to 15 cm and shoot b05 square-on from the side where one overhang is clearly much larger than the other.",
+   "serious": false
+  },
+  {
+   "shot": "i03",
+   "problem": "The big stone gate pillar fills the foreground, the table is small, and the hero is cut off at the right edge.",
+   "fix": "Raise the camera and move it past the pillar. Frame the backs of the family in a neat row with the table centred and larger between them.",
+   "serious": false
+  },
+  {
+   "shot": "g05, j01",
+   "problem": "The water looks wrong. In g05 the wet patch reads as a misplaced shadow, and in j01 the puddle is a flat blue shape with a hard edge.",
+   "fix": "Darken the wet stone softly at its edges, add a thin clear water layer with a sharp reflection of the base and sky, and let a few drips make ripples.",
+   "serious": false
+  },
+  {
+   "shot": "d01",
+   "problem": "The words say he pours a lemonade, but he only reaches to the tub and then has a glass in his hand. No pouring or scooping is readable.",
+   "fix": "Show the glass dipping into the tub or a ladle filling it, seen from the tub side, before he raises it.",
+   "serious": false
+  },
+  {
+   "shot": "b04, c06, f01, h05, i01, i02",
+   "problem": "These shots hardly change from start to end apart from a slight camera drift, so the pace sags.",
+   "fix": "Give each one a visible event: grit falling in b04, a glove testing a stuck block in c06, a drip running in i01, a hand checking the level in h05, someone checking a watch in i02.",
+   "serious": false
+  },
+  {
+   "shot": "c08",
+   "problem": "The slab tips steeply and a block flies out in the middle frame, but in the last frame the slab is level on its blocks again. Nothing marks it as imagined, so the table seems to un-fall by itself.",
+   "fix": "End the shot on the collapsed slab, or give the what-if a distinct look such as a desaturated grade, then play a fast visible rewind to the intact table.",
+   "serious": true
+  },
+  {
+   "shot": "c07",
+   "problem": "The words say 'Pull one', but he stands behind the table with a hand on his hat and the three frames barely differ. Nobody touches a block.",
+   "fix": "Show the stick or a gloved hand tugging one block a few centimetres, the slab dipping, and him stopping dead.",
+   "serious": false
+  },
+  {
+   "shot": "g02",
+   "problem": "The gate swings wide open while the uncle stands back from it with both hands on the pot, so it seems to open by itself.",
+   "fix": "Have him push it with his hip or shoulder as he steps through, or have a relative's hand open it.",
+   "serious": false
+  },
+  {
+   "shot": "g07, h02, h04, h05, h06",
+   "problem": "The gate is open in g03, closed in these shots, then open again in i02, although people have just come through it.",
+   "fix": "Keep the gate at the same open angle in every shot after g02.",
+   "serious": false
+  },
+  {
+   "shot": "b04, b05, f01",
+   "problem": "'Crooked' is hard to see. The slab is only slightly off centre and the dark pole shadow across it draws the eye instead.",
+   "fix": "Double the offset to about 10 to 12 cm, frame the base ring evenly around the slab, and rotate the sun or tripod so the shadow misses the top.",
+   "serious": false
+  },
+  {
+   "shot": "b06",
+   "problem": "The words promise that something finally moves, but the slab's shift is so small that the three frames look almost the same.",
+   "fix": "Go close on the slab edge against the base rim and slide it 5 cm in one sharp jerk, with grit falling and the rope twanging.",
+   "serious": false
+  },
+  {
+   "shot": "b02",
+   "problem": "The words say the ropes are squashed flat, but the most visible part of the rope is thick and round and the pinched part is a thin dark line.",
+   "fix": "Move the camera to the joint and flatten the rope to about a third of its height under the stone, bulging sideways and swelling back to round where it leaves.",
+   "serious": false
+  },
+  {
+   "shot": "c04, e03",
+   "problem": "The wooden blocks and the ice are already in position when each shot opens, so the clever step is missed.",
+   "fix": "Start with one space empty and show the last block being set in place, by glove in c04 and pushed by the stick in e03.",
+   "serious": false
+  },
+  {
+   "shot": "e06, f02",
+   "problem": "The stick is a thin line that crosses behind the winch leg and is hard to see on a phone. In e06 the man also drifts to the right edge and is partly cut off.",
+   "fix": "Use a thicker, paler pole, move the camera round so the tripod leg does not cross it, and keep the man and the slab fully in frame.",
+   "serious": false
+  },
+  {
+   "shot": "d01",
+   "problem": "The words say he pours a lemonade, but he only reaches to the tub and lifts a glass. The glass is small and hard to see.",
+   "fix": "Show a ladle filling the glass, or a clear close-up of the glass being dipped and lifted out dripping.",
+   "serious": false
+  },
+  {
+   "shot": "d03",
+   "problem": "The first frame smears his face into a blur, which looks like a glitch at the moment his expression matters most.",
+   "fix": "Slow the head move, reduce motion blur, and hold a sharp face as his eyes drop to the ice.",
+   "serious": false
+  },
+  {
+   "shot": "g05, g07, h03, j02",
+   "problem": "The brown wet patch in front of the base has no shine and looks like a second shadow falling the wrong way.",
+   "fix": "Make it a glossy, thin-edged puddle with sky reflection and a darker damp rim, growing steadily from g05 onwards.",
+   "serious": false
+  },
+  {
+   "shot": "j01",
+   "problem": "The puddle appears as a flat, opaque blue-grey sheet, more like paint than water, and is far larger than the patch seen earlier.",
+   "fix": "Lower its opacity so the paving shows through, add ripples from a last drip and a reflection of the base, and match its size to j02.",
+   "serious": false
+  },
+  {
+   "shot": "g04",
+   "problem": "The uncle's head is cropped off, and his fingers rest loosely by the handles rather than carrying a heavy full pot. The soup hardly moves.",
+   "fix": "Close his fingers right round both handles, tense the forearms, slosh the soup close to the rim, and tilt up to include his face.",
+   "serious": false
+  },
+  {
+   "shot": "i02",
+   "problem": "The family stands in stiff, blank poses like shop mannequins, with almost no change across the shot, so the joke of them watching falls flat.",
+   "fix": "Offset their timing: one checks a watch, one leans in, one glances at the uncle, and all of them slowly tilt their heads together.",
+   "serious": false
+  },
+  {
+   "shot": "i03",
+   "problem": "The large gate pillar fills the lower right and the table is small in the distance, so the thing they are watching is weak in the frame.",
+   "fix": "Move the camera forward past the pillar and frame the table large and central between two shoulders.",
+   "serious": false
+  },
+  {
+   "shot": "h05",
+   "problem": "All three frames are the same, so 'Level again' has no visible moment of arrival.",
+   "fix": "Let the last few millimetres of tilt settle during the shot, with a slow push in and a drip falling from the edge.",
+   "serious": false
+  },
+  {
+   "shot": "j03",
+   "problem": "The story promised all the food on this table, but it holds only the pot, a few bowls and a small plate.",
+   "fix": "Fill the slab with bread, salad, fruit, plates and glasses, and have relatives reaching for food.",
+   "serious": false
+  },
+  {
+   "shot": "j04",
+   "problem": "The punchline has no visible question. He lowers the glass, looks blank and turns away, and nobody reacts.",
+   "fix": "Have him look into the glass, then speak to the hero with raised eyebrows and the glass held out, and finish on the hero's reaction.",
+   "serious": false
+  }
+ ],
+ "improvements": [
+  {
+   "change": "Give the people real acting. Add brows, blinks, eye direction, mouth shapes, weight shifts and one clear reaction per shot. In d03 his eyes drop to the ice and widen. In i02 the family lean, glance at each other and fidget. In j04 the uncle peers into the glass, raises his brows and speaks, then cut to the hero's deadpan look at the wet table as the final beat.",
+   "shots": "d03, g02, g03, i02, i03, j03, j04",
+   "points": 0.7
+  },
+  {
+   "change": "Give the people real acting and land the final joke. Add weight shifts, blinks, brow and mouth movement, and glances between relatives. In the last shot the uncle tilts his iceless glass, looks into it, raises his eyebrows and holds it out to the hero. Then cut to the hero's slow deadpan look, with the empty tub beside him.",
+   "shots": "d03, g02, g03, i02, i03, j03, j04",
+   "points": 0.6
+  },
+  {
+   "change": "Show the hero's gloved hands doing the key actions in close or medium shots: sliding a wooden block into place, lifting a dripping ice block with his face in frame, and pushing the ice in with the stick. At present blocks and ice are mostly already in place, so the clever idea happens off screen.",
+   "shots": "c04, d04, e02, e03",
+   "points": 0.5
+  },
+  {
+   "change": "Build a real light progression. Use low, golden side light with long shadows for a and b, whiter and higher light through c to f, and hard, bright overhead sun with short shadows from g05 on. Add warm bounce from the brick wall and sparkle in the ice and drips. The whole film now has nearly the same flat daylight, so time and heat are not felt.",
+   "shots": "a01-a06, b01-b05, c01-c08, e01-e05, g05-j04",
+   "points": 0.5
+  },
+  {
+   "change": "Replace half of the repeated setups with new angles. Try a low view past the winch crank, an over-the-shoulder view along the rope or stick, a view from under the slab, and a tight shot of hands. The same side-on winch view and the same front-on table view return again and again, with the hero at the frame edge and the slab cut off.",
+   "shots": "c01, c05, e01, e05, e06, f02, f04, g07, h04, h05",
+   "points": 0.5
+  },
+  {
+   "change": "Rebuild the 'pull one block' beat as one clear cause and effect. In c07 the stick hooks a block and the slab dips as he freezes. In c08 the block pops out and the slab crashes down and stays down, with dust and a camera shake. If it is only imagined, use a clear visual treatment and an obvious rewind back to his worried face.",
+   "shots": "c07, c08",
+   "points": 0.5
+  },
+  {
+   "change": "Make 'crooked' and 'dead centre' readable in half a second. Roughly double the slab's offset, use identical overhead framing for before and after, move the tripod pole's shadow off the slab, and let the ring in the paving show uneven, then even, margins. Give the first slip a sudden jerk with grit falling, in close-up.",
+   "shots": "b06, b04, b05, f01, f04, f05",
+   "points": 0.5
+  },
+  {
+   "change": "Make the collapse one clear beat. He tugs a block with the stick, the slab tips and slams onto the base with dust and a camera jolt, and the shot ends there. If it is only imagined, start and end on his worried face with an obvious rewind, so the reset is understood.",
+   "shots": "c07, c08",
+   "points": 0.4
+  },
+  {
+   "change": "Show hands and tools doing the key work. Gloved hands set the last wooden block, the stick pushes an ice block across the stone into place, and the slab settles on the ice with a small drip and creak. At present the blocks are already in place when these shots open.",
+   "shots": "c04, e06, e02, e03, e04",
+   "points": 0.4
+  },
+  {
+   "change": "Vary the staging and add movement inside the static shots. Replace the repeated side views of the winch and the rope pull with a close-up of the crank, a view along the rope as it whips out from under the slab, and a low angle past the stone. Add running drips and moving leaf shadows to the holds.",
+   "shots": "c01, e01, c05, e05, f03, h05, i01",
+   "points": 0.4
+  },
+  {
+   "change": "Exaggerate the off-centre slab and the slide. Offset it by about 12 to 15 cm so one side overhangs far more, frame it so both overhangs can be compared, and let the f04 slide cover that whole distance quickly with a wet glide and a soft stop.",
+   "shots": "b04, b05, f01, f04, f05",
+   "points": 0.3
+  },
+  {
+   "change": "Push the passage of time with light. Start with low golden sun, long shadows and warm haze, then move to high white midday sun with short, hard shadows. Add glints in the ice, bright translucency in the lemonade and less uniform, less saturated grass.",
+   "shots": "a01 to a06, d02, g01, g05, h07, j01 to j04",
+   "points": 0.3
+  }
+ ]
+}
