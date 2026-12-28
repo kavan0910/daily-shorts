@@ -2,79 +2,81 @@
  "channels": {
   "@MildlyElsewhere": {
    "status": "watch",
-   "tried": "2026-12-28T19:31:36.551749+00:00",
+   "tried": "2026-12-28T22:31:20.491514+00:00",
    "videos": [
     {
      "id": "znvzZT4b-q0",
      "title": "The Only Thing Holding Him Is the Guard Dog",
-     "views": 9500,
-     "per_hour": 2447
+     "views": 14000,
+     "per_hour": 1502
     },
     {
      "id": "4IhoomUvLJ8",
      "title": "Runaway Trucks Kept Hitting His House, So He Built a Ramp",
-     "views": 47000,
-     "per_hour": 12487
+     "views": 77000,
+     "per_hour": 10015
     },
     {
      "id": "_cSFf_CC0Eo",
      "title": "Two Couples Are in a Hot Tub, and It's Sliding Down a Ski Slope",
-     "views": 69000,
-     "per_hour": 10489
+     "views": 109000,
+     "per_hour": 13353
     },
     {
      "id": "IQYcnfz4ky8",
      "title": "He Was Burning Weeds Off a Cliff, and He Just Lit His Own Rope",
-     "views": 682000,
-     "per_hour": 71924
+     "views": 817000,
+     "per_hour": 45067
     },
     {
      "id": "KmgmI8TUhJw",
      "title": "He's Water-Skiing, and There's Nobody Driving the Boat",
-     "views": 295000,
-     "per_hour": 27970
+     "views": 346000,
+     "per_hour": 17025
     },
     {
      "id": "H6u375Xpmpk",
      "title": "He Fell Off a Ship in the Middle of the Pacific, and Nobody Saw Him Go",
-     "views": 1500000,
-     "per_hour": 249736
+     "views": 2100000,
+     "per_hour": 200298,
+     "seconds": 76,
+     "date": "2026-12-27"
     },
     {
      "id": "4CuPx3WTJEQ",
      "title": "He Licked a Frozen Train on a Dare, and It's Leaving",
-     "views": 9800,
-     "per_hour": 499
+     "views": 11000,
+     "per_hour": 401
     },
     {
      "id": "vLBJS-XEKG4",
      "title": "If You Lose This Tug of War, Your Tractor Goes in the Ravine",
-     "views": 872000,
-     "per_hour": 41956
+     "views": 969000,
+     "per_hour": 32381
     },
     {
      "id": "BI7C3pcUKmo",
      "title": "He Caught a Giant Tuna, and It Dragged Him Fifty Feet Down",
-     "views": 888000,
-     "per_hour": 52944
+     "views": 971000,
+     "per_hour": 27708
     },
     {
      "id": "tWnquKVS3Os",
      "title": "He Flooded His Own Basement the Day Before the River Could",
-     "views": 439000,
-     "per_hour": 8990
+     "views": 454000,
+     "per_hour": 5007
     },
     {
      "id": "PUZus0yb1HQ",
      "title": "Grandma Bet the House on a Chicken, and Grandpa's Still Inside",
-     "views": 61000,
-     "per_hour": 0
+     "views": 62000,
+     "per_hour": 334
     },
     {
      "id": "FIcmLW2K4EA",
      "title": "Your Dog's Under the Ice, and the Sea Is Coming Back",
-     "views": 519000,
-     "per_hour": 11488
+     "views": 544000,
+     "per_hour": 8346
     },
     {
      "id": "PZN3E-LqOn8",
@@ -87,22 +89,22 @@
     {
      "id": "4BAqEMmdiKM",
      "title": "He's Stuck in the Limo's Sunroof, and There's a Low Bridge Coming",
-     "views": 9700000,
+     "views": 9800000,
      "seconds": 74,
      "date": "2026-12-26",
-     "per_hour": 99894
+     "per_hour": 33383
     },
     {
      "id": "nY26OFxEtqA",
      "title": "You Can Swing All the Way Over the Top. You Just Need a Hole and a Pigeon",
-     "views": 203000,
-     "per_hour": 4995
+     "views": 216000,
+     "per_hour": 4340
     },
     {
      "id": "yjYwW5eJY-U",
      "title": "Nobody Lets You Onto the Highway, So You Launch Your Car",
-     "views": 188000,
-     "per_hour": 4995
+     "views": 204000,
+     "per_hour": 5341
     },
     {
      "id": "1s53UkONIzc",
@@ -119,22 +121,22 @@
     {
      "id": "-f2by6H1jUc",
      "title": "He Fell Through the Ice and Can't Find the Hole",
-     "views": 491000,
-     "per_hour": 3996
+     "views": 493000,
+     "per_hour": 668
     },
     {
      "id": "AucUceNDVso",
      "title": "He Ran Off a Mountain on a Hang Glider, and Nobody Clipped Him On",
-     "views": 546000,
-     "per_hour": 2997
+     "views": 554000,
+     "per_hour": 2671
     },
     {
      "id": "WyHxdKOqH_k",
      "title": "You Can Swim in Sand, Until Someone Makes Toast",
-     "views": 1700000,
+     "views": 1800000,
      "seconds": 81,
      "date": "2026-12-24",
-     "per_hour": 0
+     "per_hour": 33383
     },
     {
      "id": "PJLke9J2rGA",
@@ -145,26 +147,26 @@
     {
      "id": "q52l-dW1U8w",
      "title": "He Put His Whole House on an Elevator to Hide It From a Tornado",
-     "views": 611000,
-     "per_hour": 4495
+     "views": 621000,
+     "per_hour": 3338
     },
     {
      "id": "N6FUqbCpE0c",
      "title": "He Drained a Whole Lake to Catch One Fish",
-     "views": 353000,
-     "per_hour": 999
+     "views": 356000,
+     "per_hour": 1001
     },
     {
      "id": "7kn6E3lfPfg",
      "title": "He Set His Coat on Fire and Ran at a Train",
-     "views": 122000,
+     "views": 121000,
      "per_hour": 0
     },
     {
      "id": "Up_PBSZZBTc",
      "title": "He Pulled the Plug Out of His Own Sinking Boat",
-     "views": 139000,
-     "per_hour": 999
+     "views": 140000,
+     "per_hour": 334
     },
     {
      "id": "Ck65_scHRGY",
@@ -181,66 +183,66 @@
     {
      "id": "TNg3ZsJPTAA",
      "title": "He Buried His Brand-New Truck to Save It From a Wildfire",
-     "views": 2000000,
+     "views": 2100000,
      "seconds": 73,
      "date": "2026-12-23",
-     "per_hour": 0
+     "per_hour": 33383
     },
     {
      "id": "p2XyaKv43LM",
      "title": "Why He Broke Open a River of Lava",
-     "views": 200000,
-     "per_hour": 999
+     "views": 202000,
+     "per_hour": 668
     },
     {
      "id": "_x5paGaWwGU",
      "title": "The Captain Who Stayed on His Sinking Ship",
-     "views": 278000,
-     "per_hour": 999
+     "views": 280000,
+     "per_hour": 668
     },
     {
      "id": "tUldp_qkusM",
      "title": "He Fell 70 Feet Into a Glacier Getting Water for Coffee",
-     "views": 6500000,
+     "views": 6600000,
      "seconds": 74,
      "date": "2026-12-22",
-     "per_hour": 49947
+     "per_hour": 33383
     },
     {
      "id": "3fk5SQKfxFA",
      "title": "Why Two Billion Mice Fled a Lake",
-     "views": 201000,
-     "per_hour": 0
+     "views": 202000,
+     "per_hour": 334
     },
     {
      "id": "wt_nLMhF-vY",
      "title": "A Water Slide for Trees",
-     "views": 596000,
-     "per_hour": 1498
+     "views": 601000,
+     "per_hour": 1669
     },
     {
      "id": "FJwfxZWYCcY",
      "title": "He Blew Up a Dam From His Desk",
-     "views": 263000,
-     "per_hour": 499
+     "views": 264000,
+     "per_hour": 334
     },
     {
      "id": "wC61VTc8dbM",
      "title": "Why They Dug Under the Sea to Blow Up a Mountain",
-     "views": 520000,
-     "per_hour": 499
+     "views": 522000,
+     "per_hour": 668
     },
     {
      "id": "_de9pMb_Hgc",
      "title": "He Drove a Tractor Straight Into Molten Iron",
-     "views": 419000,
-     "per_hour": 499
+     "views": 420000,
+     "per_hour": 334
     },
     {
      "id": "BaTkKKdkv9M",
      "title": "Seattle Washed Away the Hill Around His House",
-     "views": 536000,
-     "per_hour": 1498
+     "views": 540000,
+     "per_hour": 1335
     },
     {
      "id": "sDJ_EYiRIP8",
@@ -248,7 +250,7 @@
      "views": 8800000,
      "seconds": 61,
      "date": "2026-12-21",
-     "per_hour": 49947
+     "per_hour": 0
     },
     {
      "id": "7NrV1yKEMxY",
@@ -290,7 +292,7 @@
      "id": "nJYokDQhNHQ",
      "title": "He Jumped Off a Train Bridge With a Boy in His Arms",
      "views": 179000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "3vyGs5so48Q",
@@ -301,43 +303,43 @@
     {
      "id": "duPBB-Ppa-o",
      "title": "His Plane Took Off Without Him",
-     "views": 196000,
-     "per_hour": 0
+     "views": 197000,
+     "per_hour": 334
     }
    ],
-   "median": 233000,
-   "read": "2026-12-28T19:31:36.551749+00:00",
+   "median": 240000,
+   "read": "2026-12-28T22:31:20.491514+00:00",
    "fails": 0
   },
   "@TheUniverseDisagrees": {
    "status": "watch",
-   "tried": "2026-12-28T19:31:39.203997+00:00",
+   "tried": "2026-12-28T22:31:22.986732+00:00",
    "videos": [
     {
      "id": "_ZTt6SujdGE",
      "title": "How Do You Get Hot Water Without Electricity or Gas?",
-     "views": 194000,
-     "per_hour": 7991
+     "views": 210000,
+     "per_hour": 5341
     },
     {
      "id": "2bsEk2f1TyU",
      "title": "How Do You Grow Winter Potatoes in Straw Bale?",
-     "views": 32000,
-     "per_hour": 1498
+     "views": 36000,
+     "per_hour": 1335
     },
     {
      "id": "m-hEWBXvQX4",
      "title": "How Would Elon Musk’s Hyperloop Actually Work?",
-     "views": 798000,
+     "views": 849000,
      "seconds": 180,
      "date": "2026-12-25",
-     "per_hour": 18480
+     "per_hour": 17026
     },
     {
      "id": "2Cf4PMQXYXQ",
      "title": "NASA's Mars Rover May Have Died Thinking It Was Still Afternoon",
-     "views": 105000,
-     "per_hour": 499
+     "views": 107000,
+     "per_hour": 668
     },
     {
      "id": "RETLDEI6YOM",
@@ -356,16 +358,16 @@
     {
      "id": "0XqKoL9-tu0",
      "title": "Why NASA Might Tear Apart a Wheel on Mars",
-     "views": 4300000,
+     "views": 4400000,
      "seconds": 165,
      "date": "2026-12-20",
-     "per_hour": 0
+     "per_hour": 33383
     },
     {
      "id": "JTI4RD0IB_g",
      "title": "How Do You Land on Venus and Miss the Ground?",
-     "views": 243000,
-     "per_hour": 499
+     "views": 245000,
+     "per_hour": 668
     },
     {
      "id": "UrDYg1Mald8",
@@ -383,7 +385,7 @@
      "id": "n9ta5VHHBJ8",
      "title": "How Was the Wheel Invented?",
      "views": 199000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "LQV89LpcOwc",
@@ -395,13 +397,13 @@
      "id": "9dbgXV45i_I",
      "title": "Why Put a Hole in a Dam?",
      "views": 91000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "yRyPS3Ba5So",
      "title": "Why You Shouldn’t Run From a Fallen Power Line",
-     "views": 44000,
-     "per_hour": 0
+     "views": 45000,
+     "per_hour": 334
     },
     {
      "id": "tWOh4QDXrRA",
@@ -412,14 +414,14 @@
     {
      "id": "oBmEKcxXwgY",
      "title": "How to Stop Molehills on Your Lawn",
-     "views": 48000,
-     "per_hour": 0
+     "views": 49000,
+     "per_hour": 334
     },
     {
      "id": "0rxjzLA4GIA",
      "title": "How Do Stone Circles in the Ocean Catch Fish?",
      "views": 379000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "C8kgF8pZY88",
@@ -450,8 +452,8 @@
     {
      "id": "hI-CC-yG0s0",
      "title": "Why You Shouldn't Drive Beside a Truck at a Roundabout",
-     "views": 34000,
-     "per_hour": 0
+     "views": 35000,
+     "per_hour": 334
     },
     {
      "id": "BhDPf1yVa2o",
@@ -462,14 +464,14 @@
     {
      "id": "Kx-3CzOfetA",
      "title": "The Invisible Line That Destroys Moons #space #science #mars",
-     "views": 8600,
-     "per_hour": 0
+     "views": 8700,
+     "per_hour": 33
     },
     {
      "id": "BiUvNYRs7MQ",
      "title": "What If Earth Ripped the Moon Apart?",
-     "views": 8700,
-     "per_hour": 0
+     "views": 8800,
+     "per_hour": 33
     },
     {
      "id": "nAeWlcBXmTs",
@@ -480,8 +482,8 @@
     {
      "id": "-I46a3lc7eU",
      "title": "Why Spacecrafts Slow Down to Go Faster in Orbit",
-     "views": 8400,
-     "per_hour": 0
+     "views": 8500,
+     "per_hour": 33
     },
     {
      "id": "t_qWkrenJd0",
@@ -531,7 +533,7 @@
      "views": 738000,
      "seconds": 66,
      "date": "2026-11-21",
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "FzbQGBs7GX0",
@@ -573,24 +575,24 @@
     }
    ],
    "median": 58000,
-   "read": "2026-12-28T19:31:39.203997+00:00",
+   "read": "2026-12-28T22:31:22.986732+00:00",
    "fails": 0
   },
   "@DenisShmalts": {
    "status": "watch",
-   "tried": "2026-12-28T20:31:38.041635+00:00",
+   "tried": "2026-12-28T22:31:39.038553+00:00",
    "videos": [
     {
      "id": "wKNcyVADkXQ",
      "title": "The Evolution of the Burger 🍔",
-     "views": 104000,
-     "per_hour": 15921
+     "views": 131000,
+     "per_hour": 13498
     },
     {
      "id": "TAJyyqzfIEI",
      "title": "The Evolution of the Cruise Ship 🚢🎢",
      "views": 2000000,
-     "per_hour": 49753
+     "per_hour": 0
     },
     {
      "id": "CDr8qFVuA3s",
@@ -603,16 +605,16 @@
     {
      "id": "LfTU1mWzHRk",
      "title": "The Evolution of the Passenger Plane 🛫",
-     "views": 7900000,
+     "views": 8000000,
      "seconds": 86,
      "date": "2026-12-25",
-     "per_hour": 49753
+     "per_hour": 49993
     },
     {
      "id": "sOJ9X0YPbbw",
      "title": "The Evolution of the Fighter Jet ✈️",
      "views": 7500000,
-     "per_hour": 99506
+     "per_hour": 0
     },
     {
      "id": "vX-qyAJj4WU",
@@ -632,7 +634,7 @@
      "views": 9600000,
      "seconds": 85,
      "date": "2026-12-21",
-     "per_hour": 49753
+     "per_hour": 0
     },
     {
      "id": "AcLFqMT2Clw",
@@ -643,8 +645,8 @@
     {
      "id": "JQ_HCSFz9Nc",
      "title": "How Do You Put Out a Burning Torpedo? 🔥⚓",
-     "views": 266000,
-     "per_hour": 498
+     "views": 267000,
+     "per_hour": 500
     },
     {
      "id": "CbRu1hd38qQ",
@@ -655,20 +657,20 @@
     {
      "id": "IKvuGg9oeu0",
      "title": "How to Survive on a Deserted Island 🏝️ (Real Story)",
-     "views": 508000,
-     "per_hour": 3483
+     "views": 513000,
+     "per_hour": 2500
     },
     {
      "id": "FLWslUwiSG0",
      "title": "POV: The US President Is on Your Operating Table 🩺🏥",
      "views": 35000,
-     "per_hour": 498
+     "per_hour": 0
     },
     {
      "id": "Qj9k16t7Yxs",
      "title": "How She Survived A 16,000 Foot Fall From The Sky #shorts #aviation #survival",
-     "views": 553000,
-     "per_hour": 498
+     "views": 554000,
+     "per_hour": 500
     },
     {
      "id": "t_KDCWixHcs",
@@ -685,20 +687,20 @@
     {
      "id": "MJgii3hPI5k",
      "title": "How Was the Great Pyramid Built? A New Counterweight Theory",
-     "views": 382000,
-     "per_hour": 498
+     "views": 383000,
+     "per_hour": 500
     },
     {
      "id": "M9G3Ljgr8gk",
      "title": "What If Earth Suddenly Turned Into a Cube? 🌍🧊",
      "views": 2300000,
-     "per_hour": 49753
+     "per_hour": 0
     },
     {
      "id": "_rqvAMUI7Xc",
      "title": "Pablo Escobar Built His Own Prison",
-     "views": 596000,
-     "per_hour": 1990
+     "views": 599000,
+     "per_hour": 1500
     },
     {
      "id": "Mt13VHYqzEw",
@@ -709,8 +711,8 @@
     {
      "id": "2zd5cRXrby8",
      "title": "Why Have These Ants Been at War for Decades? 🐜⚔️",
-     "views": 672000,
-     "per_hour": 3483
+     "views": 678000,
+     "per_hour": 3000
     },
     {
      "id": "cUBoCz2tNTY",
@@ -771,8 +773,8 @@
     {
      "id": "Htz-adQsv8w",
      "title": "What's Inside the Great Pyramid?",
-     "views": 588000,
-     "per_hour": 995
+     "views": 590000,
+     "per_hour": 1000
     },
     {
      "id": "x41f8rAh8uI",
@@ -783,20 +785,20 @@
     {
      "id": "qxeuxCD7veE",
      "title": "Inside the Doomsday Plane: Where the President Survives a Nuclear War",
-     "views": 889000,
-     "per_hour": 1493
+     "views": 892000,
+     "per_hour": 1500
     },
     {
      "id": "otMIyctonXs",
      "title": "The president's nuclear briefcase has no button inside 👀",
-     "views": 903000,
-     "per_hour": 498
+     "views": 904000,
+     "per_hour": 500
     },
     {
      "id": "lMmnBX86_FM",
      "title": "How Was the Empire State Building Built? Inside the Tower",
      "views": 492000,
-     "per_hour": 498
+     "per_hour": 0
     },
     {
      "id": "5bG25ja8HKI",
@@ -834,7 +836,7 @@
      "id": "27saclH5XQE",
      "title": "The \"Winter White House\" Tour 🏛️🏝️",
      "views": 247000,
-     "per_hour": 498
+     "per_hour": 0
     },
     {
      "id": "xJgO_QeChp4",
@@ -886,7 +888,7 @@
     }
    ],
    "median": 1050000,
-   "read": "2026-12-28T20:31:38.041635+00:00",
+   "read": "2026-12-28T22:31:39.038553+00:00",
    "fails": 0
   },
   "@BuiltDifAnimation": {
@@ -2080,7 +2082,7 @@
   "@TheSingularityMind": {
    "status": "watch",
    "found_by": "How Many Things Exist in the Universe? 🌌 #Space",
-   "tried": "2026-12-28T19:31:41.836219+00:00",
+   "tried": "2026-12-28T22:31:25.570390+00:00",
    "videos": [
     {
      "id": "YIhB2PGU-og",
@@ -2093,8 +2095,8 @@
     {
      "id": "dUirt0YUx0U",
      "title": "Mars: I Once Had Rivers 🌊🔴 #Space",
-     "views": 104000,
-     "per_hour": 499
+     "views": 105000,
+     "per_hour": 334
     },
     {
      "id": "WfLnYLThROc",
@@ -2125,8 +2127,8 @@
     {
      "id": "fkOtpscRrjo",
      "title": "How Many Things Exist in the Universe? 🌌 #Space",
-     "views": 283000,
-     "per_hour": 0
+     "views": 284000,
+     "per_hour": 334
     },
     {
      "id": "S6m6Uga50RI",
@@ -2208,7 +2210,7 @@
      "id": "OVqDTV-bXoI",
      "title": "Leonid Meteor Shower 2026 🌠 #Space",
      "views": 191000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "njS3g71h6To",
@@ -2348,87 +2350,87 @@
     }
    ],
    "median": 71500,
-   "read": "2026-12-28T19:31:41.836219+00:00",
+   "read": "2026-12-28T22:31:25.570390+00:00",
    "fails": 0
   },
   "@Engineering-group15": {
    "status": "watch",
    "found_by": "🚗 VEHICLE DRIVETRAIN SYSTEM EXPLAINED | Complete Automotive Engineering",
-   "tried": "2026-12-28T20:31:27.537511+00:00",
+   "tried": "2026-12-28T22:31:28.089034+00:00",
    "videos": [
     {
      "id": "Hn-BDDLBxO8",
      "title": "🚗 EGR (EXTERNAL) COMPONENTS | Exhaust Gas Recirculation System | Automotive Engineering",
-     "views": 1000,
-     "per_hour": 125
+     "views": 1800,
+     "per_hour": 160
     },
     {
      "id": "yC06N8xJpjs",
      "title": "🚗 Exhaust Smoke Colors and Their Causes | Car Engine Problems Explained",
-     "views": 1300,
-     "per_hour": 158
+     "views": 2300,
+     "per_hour": 200
     },
     {
      "id": "SZT0p4DPKRg",
      "title": "⚡ Automatic Transfer Switch (ATS) Wiring Diagram | Electrical Engineering #engineering",
-     "views": 299,
-     "per_hour": 0
+     "views": 415,
+     "per_hour": 23
     },
     {
      "id": "2Y9U9CNd_ag",
      "title": "🚜 Excavator Hydraulic Hammer System | Rock Breaker Working Mechanism | Engineering Explained",
-     "views": 190000,
-     "per_hour": 12978,
+     "views": 232000,
      "seconds": 10,
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "per_hour": 8404
     },
     {
      "id": "aT-db4hhm0I",
      "title": "🚲 BIKE CHAIN SPROCKET SIZE | 110cc, 125cc, 140cc & 190cc #engineeringgroup #mechanicalengineering",
-     "views": 3700,
-     "per_hour": 299
+     "views": 5300,
+     "per_hour": 320
     },
     {
      "id": "zVQqCVY26M8",
      "title": "🔧 Hydraulic Bearing Puller | Parts, Working Principle & Applications #engineeringgroup #engineering",
-     "views": 2100,
-     "per_hour": 200
+     "views": 2800,
+     "per_hour": 140
     },
     {
      "id": "a1hqDQ3k7E8",
      "title": "⚡ HYBRID SOLAR & GENERATOR POWER SYSTEM | Complete Wiring & Connection Diagram",
-     "views": 11000,
-     "per_hour": 0
+     "views": 12000,
+     "per_hour": 200
     },
     {
      "id": "tyg7eRW8ejk",
      "title": "🚗 How ABS Works | Wiring & Hydraulic Diagram | Anti-Lock Braking System Explained #engineering",
-     "views": 32000,
-     "per_hour": 499
+     "views": 33000,
+     "per_hour": 200
     },
     {
      "id": "9QxdRBmRm7w",
      "title": "🚗 Instrument Cluster Wiring Overview | Automotive Electrical System #engineeringgroup",
-     "views": 122000,
-     "per_hour": 499
+     "views": 128000,
+     "per_hour": 1201
     },
     {
      "id": "oKW8MRuYQoo",
      "title": "⚡ How to Reduce Electricity Bill Using Capacitors | Power Factor Correction #engineering",
-     "views": 819,
-     "per_hour": 1
+     "views": 909,
+     "per_hour": 18
     },
     {
      "id": "oo99AEonH2A",
      "title": "☀️ Solar Power System Wiring Diagram | Solar Panel Connection Explained #engineeringgroup",
-     "views": 27000,
-     "per_hour": 499
+     "views": 29000,
+     "per_hour": 400
     },
     {
      "id": "kwU81MpYecY",
      "title": "🏍️ Honda Wave 100 Complete Wiring Diagram | Electrical System Explained #engineeringgroup",
      "views": 25000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "6qatQv0pc7Y",
@@ -2440,53 +2442,53 @@
      "id": "6xmB3sbrExU",
      "title": "✈️ Aircraft Flight Control Hydraulic System Explained | Aviation Engineering @engineering-group15",
      "views": 13000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "2FR6b4YmIyI",
      "title": "🚗 CAR ALTERNATOR WORKING PRINCIPLE | PARTS & FUNCTIONS | AUTOMOBILE ENGINEERING @Engineering-group15",
-     "views": 186000,
+     "views": 198000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 1997
+     "per_hour": 2401
     },
     {
      "id": "ot2eDEnUExg",
      "title": "🏍️ MOTORCYCLE WIRING HARNESS EXPLAINED | Complete Electrical System #engineeringgroup",
-     "views": 193000,
+     "views": 214000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 8486
+     "per_hour": 4202
     },
     {
      "id": "MKehqveZbKM",
      "title": "☀️ SOLAR POWER PLANT – ELECTRICITY GENERATION | Complete Working Explained | Engineering Group",
-     "views": 6200,
-     "per_hour": 100
+     "views": 6500,
+     "per_hour": 60
     },
     {
      "id": "7Wwge_rwoN4",
      "title": "🔧 Hydraulic Cylinder | Parts & Working Principle | Engineering Explained #engineeringgroup",
-     "views": 36000,
-     "per_hour": 499
+     "views": 39000,
+     "per_hour": 600
     },
     {
      "id": "vW67Y3nEdB0",
      "title": "🚗 INSTRUMENT CLUSTER WIRING OVERVIEW | AUTOMOTIVE ELECTRICAL GUIDE | ENGINEERING GROUP",
-     "views": 39000,
-     "per_hour": 0
+     "views": 41000,
+     "per_hour": 400
     },
     {
      "id": "YgH-kC1H0F0",
      "title": "🔧 MINI DRILL PRESS – PARTS & DRILLING MACHINE SETUP | Working Principle Explained",
-     "views": 5000,
-     "per_hour": 50
+     "views": 5900,
+     "per_hour": 180
     },
     {
      "id": "5zpyG2Fg8s0",
      "title": "🚗⚡ Alternator Charging Electrical System Explained | Automotive Electrical System",
-     "views": 23000,
-     "per_hour": 499
+     "views": 25000,
+     "per_hour": 400
     },
     {
      "id": "6HwK2mAcp9I",
@@ -2497,8 +2499,8 @@
     {
      "id": "1Me0kQmMeVQ",
      "title": "🚀 HOW AN ADVANCED JET TURBINE ENGINE WORKS | COMPLETE WORKING EXPLAINED #jet",
-     "views": 56000,
-     "per_hour": 499
+     "views": 57000,
+     "per_hour": 200
     },
     {
      "id": "psvZTwOa9po",
@@ -2509,86 +2511,86 @@
     {
      "id": "lIGtJ97ACtQ",
      "title": "🚁 HELICOPTER COMPLETE MAIN ROTOR & TRANSMISSION SYSTEM | HOW IT WORKS",
-     "views": 435000,
+     "views": 439000,
      "seconds": 10,
      "date": "2026-12-23",
-     "per_hour": 2496
+     "per_hour": 800
     },
     {
      "id": "qxN88LsAtOg",
      "title": "🔧 RECIPROCATING AIR COMPRESSOR – Parts Name & Working Principle | Mechanical Engineering",
-     "views": 4100,
-     "per_hour": 0
+     "views": 4200,
+     "per_hour": 20
     },
     {
      "id": "LjdOTYNc5Ak",
      "title": "⚙️ ENGINE TIMING DRIVE SYSTEMS – Which One Is Better? | Gear Drive vs Chain Drive vs Belt Drive",
-     "views": 4400,
-     "per_hour": 0
+     "views": 4500,
+     "per_hour": 20
     },
     {
      "id": "_dluPqAY1sU",
      "title": "🚗 VEHICLE DRIVETRAIN SYSTEM EXPLAINED | Complete Automotive Engineering",
-     "views": 429000,
+     "views": 461000,
      "seconds": 10,
      "date": "2026-12-23",
-     "per_hour": 5990
+     "per_hour": 6403
     },
     {
      "id": "QGS1NPTyGlc",
      "title": "🚗 ENGINE COOLING SYSTEM | Working Principle, Components & Functions | Automobile Engineering",
      "views": 2000,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "Gib_sFJVFmE",
      "title": "How a Manual Transmission & Clutch System Works #engineering #automechanics @Engineering-group15",
-     "views": 733000,
+     "views": 737000,
      "seconds": 10,
      "date": "2026-12-22",
-     "per_hour": 1497
+     "per_hour": 800
     },
     {
      "id": "eHQGgzB8A5A",
      "title": "How an Internal Combustion Engine Works | Engineering Group #automechanics @Engineering-group15",
-     "views": 2700,
-     "per_hour": 0
+     "views": 2800,
+     "per_hour": 20
     },
     {
      "id": "SzFxqHmgXhw",
      "title": "Car Engine Starting System Explained | Engineering group #engineering #engineblock",
-     "views": 444000,
+     "views": 461000,
      "seconds": 10,
      "date": "2026-12-22",
-     "per_hour": 5990
+     "per_hour": 3402
     }
    ],
-   "median": 21000,
-   "read": "2026-12-28T17:31:36.270310+00:00",
-   "fails": 1
+   "median": 22000,
+   "read": "2026-12-28T22:31:28.089034+00:00",
+   "fails": 0
   },
   "@AutoMechanicWorld-w2s": {
    "status": "watch",
    "found_by": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D",
-   "tried": "2026-12-28T20:31:30.091262+00:00",
+   "tried": "2026-12-28T22:31:30.733259+00:00",
    "videos": [
     {
      "id": "xc82q1cHlhI",
      "title": "Inside a Transparent Car! 🤯 How Every Part Works Together ⚙️🚗 | 3D Animation #Shorts",
      "views": 645,
-     "per_hour": 47
+     "per_hour": 0
     },
     {
      "id": "4x0v6ugMOIk",
      "title": "How Does a Brake Booster Work? 🚗 The Secret Behind Easy Braking! 🔥 #Shorts",
-     "views": 12000,
-     "per_hour": 2102
+     "views": 18000,
+     "per_hour": 3000
     },
     {
      "id": "CK_Awgv99a8",
      "title": "How Does a Car Alternator Charge the Battery? ⚡ Inside the Alternator",
-     "views": 2000,
-     "per_hour": 67
+     "views": 2200,
+     "per_hour": 100
     },
     {
      "id": "fNg7SNl3T1o",
@@ -2600,7 +2602,7 @@
      "id": "HXJw5eA7Css",
      "title": "How Does Your Car Window Move Up and Down? ⚙️ | Inside the Power Window",
      "views": 3500,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "yCOfHKad3ts",
@@ -2767,10 +2769,10 @@
     {
      "id": "ccWnhuw3SXk",
      "title": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D Animation | Car",
-     "views": 748000,
+     "views": 749000,
      "seconds": 10,
      "date": "2026-12-10",
-     "per_hour": 0
+     "per_hour": 500
     },
     {
      "id": "HBHiIHdiJXc",
@@ -2864,51 +2866,51 @@
     }
    ],
    "median": 4000,
-   "read": "2026-12-28T20:31:30.091262+00:00",
+   "read": "2026-12-28T22:31:30.733259+00:00",
    "fails": 0
   },
   "@Engineering_adda_11": {
    "status": "watch",
    "found_by": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
-   "tried": "2026-12-28T20:31:32.563384+00:00",
+   "tried": "2026-12-28T22:31:33.282690+00:00",
    "videos": [
     {
      "id": "zXbx2y9rX-M",
      "title": "How Does a Four-Stroke Engine Work? ⚙️ | Intake, Compression, Power & Exhaust",
-     "views": 8400,
-     "per_hour": 1434
+     "views": 11000,
+     "per_hour": 1300
     },
     {
      "id": "PsdJEsrH6AE",
      "title": "How a Car Front Suspension System Works 🚗 | All Parts Explained",
-     "views": 29000,
-     "per_hour": 3336
+     "views": 34000,
+     "per_hour": 2500
     },
     {
      "id": "wNJw5H5jkm4",
      "title": "How a Scooter Engine Works 🛵 | Parts & Working Explained",
-     "views": 47000,
-     "per_hour": 1334
+     "views": 48000,
+     "per_hour": 500
     },
     {
      "id": "oln67_guZyU",
      "title": "How Does a Wheel Loader Transmission System Work? 🚜⚙️ #Shorts",
      "views": 14000,
-     "per_hour": 667
+     "per_hour": 0
     },
     {
      "id": "CXieWPWmHDI",
      "title": "How Does a Manual Transmission & Clutch System Work? ⚙️🚗 #Shorts",
-     "views": 491000,
+     "views": 493000,
      "seconds": 8,
      "date": "2026-12-27",
-     "per_hour": 2002
+     "per_hour": 1000
     },
     {
      "id": "YYmuPutWW9I",
      "title": "How Does a Differential Gear Work? 🚗 | Wheel Speed Explained #Shorts",
-     "views": 75000,
-     "per_hour": 667
+     "views": 76000,
+     "per_hour": 500
     },
     {
      "id": "PRNvSZpZIpo",
@@ -2919,8 +2921,8 @@
     {
      "id": "G4RzzFWWGFY",
      "title": "How Does a Wheel Loader Work? 🚜 | Working Principle & Key Components",
-     "views": 9600,
-     "per_hour": 0
+     "views": 9700,
+     "per_hour": 50
     },
     {
      "id": "yiuXrnd_vsY",
@@ -2931,10 +2933,10 @@
     {
      "id": "6SHwxOVLLoM",
      "title": "How Does an Air Suspension System Work? 🚗 | Explained",
-     "views": 473000,
+     "views": 475000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 1334
+     "per_hour": 1000
     },
     {
      "id": "2hJqG3aQieM",
@@ -2945,10 +2947,10 @@
     {
      "id": "unWPah2kYrc",
      "title": "How Does a Manual Transmission Work? ⚙️ | Car Gearbox Explained",
-     "views": 984000,
+     "views": 987000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 3002
+     "per_hour": 1500
     },
     {
      "id": "voQV_0H5tSA",
@@ -2959,26 +2961,26 @@
     {
      "id": "ThwB3hxjemM",
      "title": "How Does a Car Fuel Pump & Injector System Work? ⛽ | Explained",
-     "views": 45000,
-     "per_hour": 0
+     "views": 46000,
+     "per_hour": 500
     },
     {
      "id": "z6juyXT4LNg",
      "title": "How Does a Car Power Window Work? 🚗 | Window Regulator Explained",
-     "views": 80000,
-     "per_hour": 0
+     "views": 81000,
+     "per_hour": 500
     },
     {
      "id": "fFjlbn7bJuM",
      "title": "Your Car's Alternator Does More Than You Think! ⚡🚗",
-     "views": 258000,
-     "per_hour": 667
+     "views": 259000,
+     "per_hour": 500
     },
     {
      "id": "gG89GG9YhFc",
      "title": "Air Suspension vs Coil Suspension 🚗 Which One Gives a Better Ride?",
      "views": 99000,
-     "per_hour": 334
+     "per_hour": 0
     },
     {
      "id": "VrC8QX36sFs",
@@ -3079,8 +3081,8 @@
     {
      "id": "xfEnk6b99G4",
      "title": "Steam Turbine Working Explained ⚡ | HP, IP & LP Stages",
-     "views": 4400,
-     "per_hour": 0
+     "views": 4500,
+     "per_hour": 50
     },
     {
      "id": "3ew3hOhD4xQ",
@@ -3144,7 +3146,7 @@
      "views": 283000,
      "seconds": 8,
      "date": "2026-12-15",
-     "per_hour": 334
+     "per_hour": 0
     },
     {
      "id": "bIdoVSOTrN0",
@@ -3174,25 +3176,25 @@
     }
    ],
    "median": 49500,
-   "read": "2026-12-28T20:31:32.563384+00:00",
+   "read": "2026-12-28T22:31:33.282690+00:00",
    "fails": 0
   },
   "@RamanScinX": {
    "status": "watch",
    "found_by": "Bike Carburetor Working Explained 🔥 | How Air & Fuel Mix in a Carburetor | 3D An",
-   "tried": "2026-12-28T20:31:35.093380+00:00",
+   "tried": "2026-12-28T22:31:36.421437+00:00",
    "videos": [
     {
      "id": "GsHjJCUl7Lg",
      "title": "8 Types of Car Fluids Explained! 🚗 | Engine Oil, Coolant, Brake Fluid & More | Car Science#shorts",
-     "views": 298,
-     "per_hour": 73
+     "views": 468,
+     "per_hour": 85
     },
     {
      "id": "Jj2c9hBXyFc",
      "title": "Types of Car Smoke Explained! 🚗💨 What Your Exhaust Smoke Reveals About Your Engine#shorts",
-     "views": 3900,
-     "per_hour": 0
+     "views": 4000,
+     "per_hour": 50
     },
     {
      "id": "OX68205jUDo",
@@ -3203,14 +3205,14 @@
     {
      "id": "Te9cHWLb3WE",
      "title": "4 Types of Engine Timing Chains You Must Know!#shorts 🔥😱",
-     "views": 481,
-     "per_hour": 0
+     "views": 486,
+     "per_hour": 2
     },
     {
      "id": "XthwZVLIYUQ",
      "title": "12 Important Car Sensors You Must Know!#shorts 🔥😱",
-     "views": 26000,
-     "per_hour": 0
+     "views": 27000,
+     "per_hour": 500
     },
     {
      "id": "uJez5CXkoQQ",
@@ -3308,7 +3310,7 @@
      "views": 241000,
      "seconds": 10,
      "date": "2026-12-08",
-     "per_hour": 498
+     "per_hour": 0
     },
     {
      "id": "XgWwFtuHQrY",
@@ -3446,7 +3448,7 @@
     },
     {
      "id": "4Mo1sGddx5w",
-     "title": "Why does a pencil look broken in water? 😱 | Light Refraction Explained",
+     "title": "पानी में पेंसिल टूटी हुई क्यों दिखाई देती है? 😱 | Light Refraction Explained in Hindi",
      "views": 1300,
      "per_hour": 0
     },
@@ -3476,7 +3478,7 @@
     }
    ],
    "median": 2000,
-   "read": "2026-12-28T20:31:35.093380+00:00",
+   "read": "2026-12-28T22:31:36.421437+00:00",
    "fails": 0
   },
   "@Engineeringforall26": {
