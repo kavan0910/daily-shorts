@@ -1,11 +1,11 @@
 # What comes next
 
-Written by the program, 2026-12-28 16:02. `./shorts make` does the next one.
+Written by the program, 2026-12-28 16:28. `./shorts make` does the next one.
 
 **Build next:** 2026-12-30, a new script
 
 - **2026-12-28**: How Does a Lock Know It's Your Key?: posted or scheduled
-- **2026-12-29**: How Does a Toilet Flush With No Motor?: finished, waiting for a yes
+- **2026-12-29**: How Does a Toilet Flush With No Motor?: posted or scheduled
 - **2026-12-30**: (no title): nothing yet, needs a new script
 
 ## What our viewers taught us
