@@ -6,6 +6,7 @@ Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 J
 | https://www.instagram.com/theblisstoon | sent by Kavan, 2026-12-29 | not yet |
 | https://www.instagram.com/ray.creativee | made two of Kavan's style references: Draupadi's Prayer (DhQgdkiS6KC), Hanuman vs Garuda (DhDljQRI5rr) | not yet |
 | https://www.instagram.com/fabulo.studios | made the closest style reference: Karna, vertical (DhSCYRrBs56) | not yet |
+| https://www.instagram.com/glitchtoreality | reel sent by Kavan, 2026-12-29 (Df4ggc7sFYc) | first look at one reel, below |
 
 ## How to analyse (say to Claude: "analyse the profiles in KATHA_PROFILES.md")
 1. Open each profile in the logged-in browser. Look only: never like, follow or comment.
@@ -17,4 +18,8 @@ Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 J
 7. Kavan picks from the list. Make no video before that.
 
 ## Findings
-None yet.
+The full analysis is still to do. First looks at single reels (frames only, sound not heard; numbers as shown on 2026-12-29):
+- **glitchtoreality, Df4ggc7sFYc** (18 Nov 2026, 15 seconds, wide; 1.3M likes, 125K shares or reposts): Krishna telling Arjuna to rise and fight, as in Bhagavad Gita 2.3 (check the wording). Black screen, a slit opens on two huge eyes, a small full figure of Krishna rises in front and stays centred. The spoken words appear one by one in red, then orange. The last 3 seconds are a burst of 7 different Krishna pictures behind the same figure. Pattern: one line of scripture, one unforgettable picture, a held calm, then a burst.
+- **ray.creativee, DhQgdkiS6KC** (22 Dec 2026, 45 seconds; 5.5M likes): grey court against golden memory, the red cloth ties every shot together, faces and hands close up.
+- **ray.creativee, DhDljQRI5rr** (17 Dec 2026, 45 seconds; 1.3M likes): giant against small, eyes before every clash, gold and sky blue.
+- **fabulo.studios, DhSCYRrBs56** (22 Dec 2026, 67 seconds, vertical; 2.5M likes): one sunset palette, a question held to the end (why does Krishna praise the enemy?), small movements in strong paintings.
