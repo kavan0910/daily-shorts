@@ -836,10 +836,9 @@ def check_video(path, want):
 # ---------- Post ----------
 def metadata(ep, s):
     tags = " ".join("#" + re.sub(r"\W", "", h) for h in s["hashtags"])
-    urls = list(dict.fromkeys(x["url"] for x in s["sources"] if x["url"].startswith("https://")))[:4]
     promo = f"\n\n{CFG['promo']}" if CFG.get("promo") else ""
     m = {"title": s["title"][:100],
-         "youtube_description": f"{s['description']}\n\nSources:\n" + "\n".join(urls) + promo + ("\n\nPaintings, all free to use: " + "; ".join(dict.fromkeys(f"{c['title']} ({c['museum']})" for c in s["credits"]))[:1200] if s.get("credits") else "") + f"\n\nNarration and animation made with AI tools.\n\n#shorts {tags}",
+         "youtube_description": f"{s['description']}{promo}\n\n#shorts {tags}",  # Kavan: never source links or credits, only the description and hashtags
          "tiktok_caption": f"{s['title']}{promo} {tags}"[:2000],
          "instagram_caption": f"{s['title']}\n\n{s['description']}{promo}\n\n{tags}"[:2000]}
     write(ep / "post.json", m)

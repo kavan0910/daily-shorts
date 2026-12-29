@@ -79,5 +79,13 @@ class Publish(unittest.TestCase):
         self.assertEqual(y["metadata"]["youtube"]["privacy"], "public"); self.assertTrue(t["metadata"]["tiktok"]["isAiGenerated"])
 
 
+class Description(unittest.TestCase):
+    def test_only_description_and_hashtags(self):
+        with tempfile.TemporaryDirectory() as t:
+            m = shorts.metadata(Path(t), {"title": "T", "description": "D.", "hashtags": ["a b", "#c"], "sources": [{"url": "https://x.org"}], "credits": [{"title": "P", "museum": "M"}]})
+        self.assertEqual(m["youtube_description"], "D.\n\n#shorts #ab #c")
+        self.assertNotIn("http", str(m))
+
+
 if __name__ == "__main__":
     unittest.main()
