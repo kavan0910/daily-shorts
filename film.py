@@ -36,10 +36,10 @@ def port():
     return m[1]
 
 
-def act(picture, action, seconds=2.7, seed=7, wait=2400):
-    """LTX-2.5 moves a painted picture, with its own sound. Returns the clip, 576x1024 at 24 a second."""
+def act(picture, action, seconds=2.7, seed=7, wait=2400, size=(640, 1152)):
+    """LTX-2.5 moves a painted picture, with its own sound. Returns the clip, at 24 pictures a second."""
     base = f"http://127.0.0.1:{port()}"
-    form = {"mode": "i2v", "image": str(Path(picture).resolve()), "prompt": MOVE + action, "width": 576, "height": 1024, "frames": frames(seconds), "frame_rate": 24, "quality": "balanced", "seed": seed, "enhance": "false", "hdr": "false", "upscale": "off", "accel": "off", "temporal_mode": "native", "loras": "[]", "preset_label": f"Katha {Path(picture).stem}"}
+    form = {"mode": "i2v", "image": str(Path(picture).resolve()), "prompt": MOVE + action, "width": size[0], "height": size[1], "frames": frames(seconds), "frame_rate": 24, "quality": "balanced", "seed": seed, "enhance": "false", "hdr": "false", "upscale": "off", "accel": "off", "temporal_mode": "native", "loras": "[]", "preset_label": f"Katha {Path(picture).stem}"}
     try:
         job = json.load(urllib.request.urlopen(base + "/queue/add", urllib.parse.urlencode(form).encode(), timeout=60))["id"]
     except urllib.error.HTTPError as e:

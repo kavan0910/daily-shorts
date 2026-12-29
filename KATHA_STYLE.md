@@ -7,7 +7,7 @@ What Kavan asked for on 2026-12-29: painted, expressive characters whose feeling
 1. **One idea in one line** that a child understands: "He promised never to fight." "Her weapons light up one by one." If it needs two lines, choose another.
 2. **A god people love, a moment they do not expect.** Checked in its scripture. Kinds that worked: power-up, vow broken, search, last stand, arrival, eyes opening.
 3. **The song first**, or our own track. Mark its quiet part and its biggest hit before painting.
-4. **First 2 seconds:** the strongest picture, clear with the sound off.
+4. **First 2 seconds:** the strongest picture, clear with the sound off. For an arrival, start in the dark with one small light: never show the lit ending first (Kavan, 2026-12-29).
 5. **One world:** one place, one sky, two colours, one face from one master portrait.
 6. **Something is lost or waited for** before the power comes. Then the drop: dark, still, nearly silent.
 7. **The great moment on the biggest hit**, most often eyes opening or light arriving. The god stays calm.
@@ -106,3 +106,12 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - In a close view of a hand, LTX lets the camera drift and invents whoever is outside the picture: once a bearded man in place of Ganesha. Crop so tight that no ear, shoulder or face touches the edge, and write "locked camera, nobody else enters". Always look at the whole clip, never only its start.
 - Never name a face, tusks or a crown in the words for a shot of only a hand: LTX then paints one in. After two failures, stop and use the painting itself with a slow push and moving light: it cannot invent anybody.
 - LTX forgets what it cannot see: when the camera drifted, Ganesha's whole tusk came into view broken. Keep both tusks in the first frame, or cut before the second one shows.
+
+## What Kavan sent back on the first Ganpati ji video (2026-12-29)
+"The first frame is in light, the close-ups of hands are really blurry, the music is really bad: use Ganesha chants, a shloka or Ganpati music, and make it a bit longer."
+- **Close-ups are painted at full size, never enlarged from the portrait.** Give `film.repaint` the enlarged crop and ask for "a crisp, highly detailed close-up, sharp clean ink outlines" (45 s each). Then look at the background: it likes to add human faces. Ask for a plain dark background, or crop them out.
+- **Never use music built in code for Katha.** Real chants and bhajans: pixabay.com/music (free for commercial use, no credit needed; look for "Content ID" on the page and avoid those). Many are marked "AI generated". Transcribe the words with whisper (`mlx-whisper`), measure the drop, and let the words decide the pictures.
+- The words of the song tell the story: "even if there is darkness" is a mouse with one lamp, "come riding on Mushak" is Mushak grown mighty.
+- 25 to 32 seconds, with a small story, even for an arrival: someone small wants something, loses it, is answered.
+- For weapons and objects a sharp painting with light moving over it beats an animated hand.
+- When a song fails for memory Phosphene pauses its whole queue: POST `/queue/resume`.
