@@ -63,7 +63,9 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - Make at least two versions and let Kavan choose by ear. Claude cannot hear them: say so, and never call a track good.
 - Shape: something catches the ear in the first second, a quiet build, one big peak at the reveal, one bell to end, which leads back to the start.
 - Sacred words may be sung only after Kavan has checked every word by ear. A wrong syllable in a prayer is a reason to refuse the track.
-- Most of the big references ride on songs people already love. Those songs are never baked into our file. If Kavan wants one, it is added by hand in the app from its own music library.
+- **Claude chooses the song (Kavan, 2026-12-29):** by what is trending and by what suits and lifts the video. Choose it before the pictures, and write down why. Look at which songs the strongest reels of the same god use, then check it is in YouTube's Shorts library on that day.
+- A famous song is never baked into our file: it is added by hand in the YouTube app from its Shorts library. Keep such a Short under one minute: YouTube blocks a longer one that has an active music claim (support.google.com/youtube/answer/13486873). Music from the YouTube Audio Library gets no claim.
+- First choices, by the reels Kavan sent (likes on 2026-12-29): Hanuman, "Tere Kan Bhar Raha hu" from Kalki (896K, and 4M on a Shiva one); Shiva, "Shiv Strotram, Bahubali Version", Kailash Kher (918K, but also a 105K); Ganesha, "Ghalin Lotangan", Ajay-Atul (847K). Not yet checked: whether YouTube's Shorts library has them.
 
 ## A frame is refused if
 - Beside the other frames it looks like a different film.
