@@ -51,3 +51,11 @@ A god's full power wakes, in a war or alone, with the main weapon or weapons. Dh
 | "Is your God in this pillar?" | Narasimha steps out | Bhagavata Purana, book 7 (keep it free of gore) |
 | Rama is tired before Ravana; a sage teaches him a hymn to the Sun | the arrow of Brahma | Ramayana, Yuddha Kanda |
 | Krishna shows Arjuna his universal form, and Arjuna begs him to stop | no weapon at all | Bhagavad Gita, chapter 11 |
+
+**Reference for a god intro: DhUSgdPImfr** (instagram.com/reel/DhUSgdPImfr, 23 Dec 2026, 37 seconds, vertical; 807K likes; labelled AI content). Sent by Kavan as a power-up or god intro; the reel only. Shiva strikes the rock with his trishul and calls one name. Across the lake a mountain wakes: it is Nandi. Seen as frames only.
+- Size is the whole idea: the god is a tiny figure on a cliff, and what answers him is as big as the mountains. Nearly every wide shot keeps both in the picture.
+- The reveal goes in steps: snow cracks, one amber eye opens, horns, head, shoulders in the clouds.
+- We wait: about 8 of the 37 seconds pass before we know what it is.
+- The turn is gentleness: after the roar the giant closes his eyes and bows, and Shiva smiles. Power, then love.
+- Weather acts too: grey calm, black storm at the roar, sun rays at the bow.
+- For us: the same order (call, crack, eye, rise, roar, bow) works for Hanuman growing, Garuda answering Vishnu, or Shesha rising from the sea. Our painted look, our own shots. The giant size is the reel's invention, so where we use a story, keep to what its scripture tells.
