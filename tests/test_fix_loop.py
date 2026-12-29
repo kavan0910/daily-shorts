@@ -59,8 +59,8 @@ class Tidy(unittest.TestCase):
         for text, want in (("Scene 7, 90%", {7}), ("Scenes 5-9", {5, 6, 7, 8, 9}), ("Scenes 2, 3, 4", {2, 3, 4}), ("Scenes 8 and 9", {8, 9}), ("Scene 6 (all three frames), scene 5 close-up", {5, 6}), ("Scene 4 (50% and 90%), scene 7 (90%)", {4, 7}), ("the ending", set())):
             self.assertEqual(shorts.scenes_in(text), want, text)
 
-    def test_a_note_also_gets_the_lost_points_and_the_best_version_stays(self):
-        scores, asked = iter((6.8, 6.3)), []
+    def test_a_note_also_gets_the_lost_points(self):
+        scores, asked = iter((6.8,)), []
         def claude(prompt, schema=None, **kw):
             if schema:
                 return {"ok": False, "score": next(scores), "problems": [], "improvements": [{"shots": "Scene 1", "points": 1, "lost": "x", "change": "y"}]}
@@ -74,6 +74,20 @@ class Tidy(unittest.TestCase):
             self.assertEqual(shorts.read(ep / "review.json")["score"], 6.8)
             self.assertIn("'v3'", (ep / "scenes.js").read_text())
         self.assertTrue(all("tiny wheel" in p and "better" in p and "the shots" in p for p in asked[1:3]))
+
+    def test_the_cost_of_a_video_is_noted(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "STATE", Path(tmp)), mock.patch.object(shorts, "log"), mock.patch.object(shorts, "week", side_effect=(84, 87)):
+            with shorts.counted("day"):
+                shorts.claude.used += [1000, 500]
+            row = shorts.read(Path(tmp) / "usage.json")[0]
+            self.assertEqual((row["calls"], row["tokens"], row["week_before"], row["week_after"]), (2, 1500, 84, 87))
+
+    def test_near_the_weekly_limit_the_first_version_is_kept(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "week", return_value=95), mock.patch.object(shorts, "log"), mock.patch.object(shorts, "fix_scenes") as fix, \
+             mock.patch.object(shorts, "animate_prompt", lambda *a: ""), mock.patch.object(shorts, "inspect", lambda *a: ([], ["sheet1.jpg"])), \
+             mock.patch.object(shorts, "claude", lambda p, schema=None, **k: {"ok": False, "score": 6, "problems": [], "improvements": []} if schema else "x"), mock.patch.object(shorts, "REFERENCE", Path(tmp) / "none"):
+            shorts.make_animation(Path(tmp), {"format": "bench", "scenes": [{"visual": "v", "narration": "n"}]}, {"scenes": [{"dur": 3}]}, must_pass=False)
+            self.assertEqual((shorts.read(Path(tmp) / "review.json")["score"], fix.called), (6, False))
 
     def test_the_reference_is_the_measure_for_bench_videos_only(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "claude", side_effect=lambda p, *a, **k: p):

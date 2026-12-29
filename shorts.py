@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One original animated short per day: write -> fact-check -> voice -> animate -> check -> post."""
-import base64, datetime as dt, fcntl, getpass, json, os, re, shutil, subprocess, sys, time, traceback
+import base64, contextlib, datetime as dt, fcntl, getpass, json, os, re, shutil, subprocess, sys, time, traceback
 from pathlib import Path
 
 import analyst
@@ -106,6 +106,7 @@ def claude(prompt, schema=None, tools="", cwd=None, timeout=900, model=None, lig
             r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout, cwd=cwd or STATE, env=env)
             out = json.loads(r.stdout)
             if not out.get("is_error"):
+                claude.used.append(sum(m.get(x, 0) for m in (out.get("modelUsage") or {}).values() for x in ("inputTokens", "outputTokens", "cacheReadInputTokens", "cacheCreationInputTokens")))
                 claude.usage = {"models": out.get("modelUsage"), "api_price_usd": out.get("total_cost_usd")}
                 if not schema:
                     return out["result"]
@@ -126,6 +127,32 @@ def claude(prompt, schema=None, tools="", cwd=None, timeout=900, model=None, lig
         log(f"Claude attempt {attempt + 1} failed: {err}")
         time.sleep(20 * (attempt + 1))
     raise RuntimeError(f"Claude failed: {err}")
+
+
+claude.used = []  # tokens per finished call
+
+
+def week():
+    """How much of the weekly Claude limit is used, in percent. Asking costs no tokens. None when it cannot be read."""
+    try:
+        out = subprocess.run([CLAUDE, "-p", "/usage"], capture_output=True, text=True, timeout=60, cwd=STATE, stdin=subprocess.DEVNULL, env={k: v for k, v in os.environ.items() if not k.startswith(("CLAUDE", "ANTHROPIC"))}).stdout
+        return int(re.search(r"Current week \(all models\): (\d+)%", out)[1])
+    except (TypeError, OSError, subprocess.TimeoutExpired):
+        return None
+
+
+@contextlib.contextmanager
+def counted(name):
+    """Note what a video costs: tokens (rereading included) and the weekly limit before and after, which other Claude use also moves."""
+    n, before = len(claude.used), week()
+    try:
+        yield
+    finally:
+        calls = claude.used[n:]
+        if calls:
+            row = {"what": name, "at": dt.datetime.now().isoformat(timespec="minutes"), "calls": len(calls), "tokens": sum(calls), "week_before": before, "week_after": week()}
+            write(STATE / "usage.json", [*read(STATE / "usage.json", []), row][-100:])
+            log(f"Used {row['tokens'] / 1e6:.1f}M tokens in {len(calls)} calls, weekly limit {before}% -> {row['week_after']}%")
 
 
 def obj(**props):
@@ -610,6 +637,9 @@ def make_animation(ep, script, tl, must_pass=True, note=""):
             faults, review, sheets = [], best[1], sheets or [True]
         elif not faults:
             best = (js.read_text(), review)
+        if bench and not faults and (note and not missing or (week() or 0) >= CFG["save_from_week_percent"]):
+            log("Keeping this version" + ("" if note else ": the weekly Claude limit is nearly used up"))
+            break
         fixes = "\n".join(["- " + f for f in faults] + [f"- scenes {g['shots']}, worth +{g['points']} points: {g['lost']} CHANGE: {g['change']}" for g in review.get("improvements", []) if not note] + [f"- scene {p['scene']}: {p['fix']}" for p in review["problems"] if not note or p["scene"] == 0]) or "- Raise the overall quality: richer illustration, clearer subject, stronger contrast."
         try:
             if bench and not faults:
@@ -670,7 +700,8 @@ def rework():
             if not approve.approved(ep):
                 log(f"--- {ep.name}: changing the {approve.LABELS[which]} as asked ---")
                 work.mkdir()
-                make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
+                with counted(f"{ep.name} changed"):
+                    make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
             if approve.approved(ep):  # Kavan said yes meanwhile
                 f.unlink()
                 shutil.rmtree(work, ignore_errors=True)
@@ -1060,7 +1091,8 @@ def fill(post):
     if CFG.get("pause_making"):  # the old three.js look is retired; remove this once the Blender look is wired in
         return log("Making new videos is paused while the new look is built")
     # one video per time slot, so a catch-up never drains the Claude plan
-    ok = make_day(todo[0], post)
+    with counted(todo[0].name):
+        ok = make_day(todo[0], post)
     if post:  # the main video may only just have been made, and this can be the last slot
         tiktok_fallback()
     if not ok:
