@@ -47,6 +47,13 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - Cut dead pauses. No goodbye at the end: the last picture leads back to the first, so it loops.
 - After posting, read three numbers in YouTube Studio: stayed or swiped away, the watching curve, and where it drops. A drop at the start means the opening is weak; in the middle, too much explaining; at the end, too long a finish. Fix that part in the next video.
 
+## Music leads (Kavan, 2026-12-29: "one of the main reasons for the views")
+- Choose the music before the final cut, then cut to it: the reveal lands on the biggest drum hit, quiet pictures sit on quiet music.
+- Make at least two versions and let Kavan choose by ear. Claude cannot hear them: say so, and never call a track good.
+- Shape: something catches the ear in the first second, a quiet build, one big peak at the reveal, one bell to end, which leads back to the start.
+- Sacred words may be sung only after Kavan has checked every word by ear. A wrong syllable in a prayer is a reason to refuse the track.
+- Most of the big references ride on songs people already love. Those songs are never baked into our file. If Kavan wants one, it is added by hand in the app from its own music library.
+
 ## A frame is refused if
 - Beside the other frames it looks like a different film.
 - The face, crown, tilak, beads or clothes differ from the master portrait.
