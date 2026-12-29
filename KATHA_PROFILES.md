@@ -66,6 +66,14 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - Almost everything is black; only the ash lines on the forehead and the eyes glow orange.
   - One movement: the head rises, about five seconds pass, the eyes open. That is the whole film.
   - For us: the cheapest kind of video to make, one or two shots each. A series of "the god opens his eyes" could fill the days between longer stories.
+- **Four god intros by one 3D artist** (prateek.art; modelled and rendered by hand, the artist says "Not AI" on one). Seen as frames only. All are turned on their side for a phone held sideways, all ride on a devotional or film song.
+  - DanQL88yXac, Shiva in meditation, 22 seconds, 4M likes (the biggest here). DbN5KfZSq_D, Ganesha, 32 seconds, 847K. DaVOztWoohA, Shiva with trishul, 18 seconds, 735K. DhJ9fIhxoB5, Shiva with Nandi, 32 seconds, 105K.
+  - The god does not move at all. He is a giant statue in a wild place; only the camera, mist, light and leaves move.
+  - It opens through a narrow gap: black bars part, or rocks slide past, and he is uncovered bit by bit. The full view comes late.
+  - The companion comes first (Nandi), then the god behind him.
+  - The camera shows parts (hand, trunk, shoulder, back), goes round, and ends far away, so he feels as big as a mountain.
+  - One stone colour, one sky colour. In the Ganesha one, only the tilak glows.
+  - For us: stillness is safe and strong. A still god with a moving camera, light and petals also hides the painter's weak spots.
 
 ## Story type Kavan wants: the power-up (2026-12-29)
 A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.
