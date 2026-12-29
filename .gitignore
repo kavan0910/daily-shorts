@@ -27,6 +27,7 @@ mailed.json
 # Rebuilt from script.json and scenes.js without any Claude tokens
 episodes/**/*.mp4
 episodes/**/*.wav
+episodes/**/*.mp3
 episodes/**/*.jpg
 episodes/**/*.png
 episodes/**/*.ass
