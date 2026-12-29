@@ -1,5 +1,6 @@
 """Katha Unheard: stories of Hindu gods and scriptures, told over free classical Indian paintings."""
 import base64, hashlib, html, io, json, math, random, re, shutil, time, urllib.error, urllib.parse, urllib.request
+import stories
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -35,7 +36,10 @@ def script_prompt(ep, past, lines):
     return f"""Write one 45-75 second vertical Short for the channel "Katha Unheard": stories of Hindu gods and scriptures, told over old Indian paintings.
 THE PAINTINGS COME FIRST. Below is the library of paintings that exist (id | title | note). Choose {kind}, ONLY a story that at least 5 DIFFERENT pictures in this library truly show: the same story, the right characters at the right age. Good places to look: Ramayana sets, Krishna's childhood, Nala and Damayanti, Ganga's descent, Jatayu, Durga and Mahisha, the churning of the ocean, Harishchandra. Then write every scene around a picture that really exists. A line with no fitting picture is not written, or is folded into another. Never show an adult for a child, or one god for another. Never repeat these stories: {json.dumps(past, ensure_ascii=False)}
 Keys: title (under 60 characters: a paradox, question or stakes; no clickbait lies). hook_text (at most 5 words). topic (one line). voice "hm_omega". accent "#FFC24B". visual_style. format "katha". description (2 sentences, then the scripture it comes from). hashtags (3-5 without #). claims (the checkable facts). source (scripture and chapter/section, as exactly as you honestly know it). say (name + IPA in misaki style, like kɹˈɪʃnə, ONLY for names an English reader would get wrong). scenes (7-10): narration, visual (what the chosen picture shows), art (1 or 2 ids from the library; at least 5 different ids over the whole script).
-Writing: 125-150 words in total. The first sentence is a surprising true statement or question under 14 words. Short spoken sentences. Every scene raises or answers something; build tension. The ending gives the meaning in one line and links back to the first line. Do not ask for likes or subscribes. Simple English for Indian viewers and newcomers.
+Writing: 125-150 words in total. The first sentence is a surprising true statement or question under 14 words. Short spoken sentences. Every scene raises or answers something; build tension.
+{stories.LOOP}
+Here the one to root for is a character in the story, and stakes, turns and urgency come only from what the scripture itself tells: never add or bend an event to make a loop.
+The ending gives the meaning in one line and links back to the first line. Do not ask for likes or subscribes. Simple English for Indian viewers and newcomers.
 RESPECT IS ESSENTIAL: devotional and accurate, never mocking, sensational, sexual or gory; no politics; no comparing or judging religions, castes or communities; say "in the Mahabharata" or "one tradition says" where versions differ; never state legend as laboratory fact; never invent scripture.
 LIBRARY:
 {lines}"""

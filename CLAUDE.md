@@ -9,6 +9,7 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - Hits by others may lend an idea, question, title or caption pattern. Never their words, shots or whole scripts.
 - Two Shorts a day on One Strange Reason: noon (a short surprise about an everyday object, like the stop sign video) and 6 PM. Each asks for a like and subscribe once, partway through.
 - Post descriptions hold only a description of the video and hashtags that fit it. Never source links, credits or an AI line; the platforms' own AI switch stays on. Sources stay in `script.json`.
+- Every script on both channels runs the story loop Kavan chose (`LOOP` in `stories.py`): stakes, big question, true head fake, re-hook, at least three times.
 - Nothing on screen may break physics. No swoosh or thud sounds.
 - Score scale (Kavan agreed on 2026-12-28): 8.0 = as good as the reference video, whose frames are in `state/reference/` on the main Mac only. Without them the reviewer uses the older scale.
 - The reviewer lists where every point was lost and the exact change that wins it back; fix the biggest losses first.

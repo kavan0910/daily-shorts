@@ -19,6 +19,13 @@ def _obj(**p):
 PREMISES = _obj(premises={"type": "array", "minItems": 8, "maxItems": 12, "items": _obj(based_on=S, object=S, who_knows_it=S, title=S, question=S, first_line=S, simplest_start=S, steps={"type": "array", "items": S}, whole_machine_run=S, last_line=S, true_because=S)})
 VERDICT = _obj(scripts={"type": "array", "items": _obj(id=S, swipe_line=S, reason=S, best_line=S, score=N, fixes={"type": "array", "items": S})}, ranking={"type": "array", "items": S})
 
+# from Kavan, 2026-12-29: the four-step story loop (instagram.com/reel/Dgh0T2_KxNa), in our own words; shared with katha.py and the judge
+LOOP = """THE STORY LOOP. Run it at least three times, one loop after another:
+a. STAKES: within the first two sentences there is something to root for and something it stands to lose, soon.
+b. BIG QUESTION: give just enough for one exact question to form in the viewer's own head. Hold the answer back.
+c. HEAD FAKE: let them feel sure of the obvious answer, then show it is wrong. At least once in every script, and only with what is true: the wrong guess is one people really make, and we never state it as a fact.
+d. RE-HOOK: the line that answers one question already opens the next. No sentence before the last may leave the viewer with nothing to wait for. Never fill the gap with "but wait" or "you won't believe": the event itself does it."""
+
 CRAFT = """WHAT MAKES THESE VIDEOS WORK: the viewer invents a famous machine, one part at a time, and is surprised to end up with the real thing.
 1. THE OBJECT IS KNOWN BY EVERYONE ON EARTH, by name and by hand: a ten-year-old and a grandmother in any country have used it or seen it this year (a lock, a toilet, a car engine, a lift, a fridge, a zip, a clock, a bicycle, a light switch, a pen). Few of them know what happens inside. If the name needs explaining, or people would ask "a what?", it is out.
 2. Open with the one question everybody has half wondered about it, about something it does that seems impossible or clever. "How does a lock know it's your key?" Then: let's build one.
@@ -29,7 +36,9 @@ CRAFT = """WHAT MAKES THESE VIDEOS WORK: the viewer invents a famous machine, on
 7. A wrong try is as good as a right one: too little, too far, then exactly right.
 8. When all the parts are there, run the whole machine once and let every part do its job in one go.
 9. End by turning the first question around: what seemed clever is only these simple parts. The last line sends people to look at the real one near them, and leads back to the first line.
-10. Words a person would say out loud, warm and a little dry. Mostly short sentences. "You" is the unseen builder. Every sentence changes what we see. No lists of facts, no dates, no inventors, no exclamation marks except when something finally works."""
+10. Words a person would say out loud, warm and a little dry. Mostly short sentences. "You" is the unseen builder. Every sentence changes what we see. No lists of facts, no dates, no inventors, no exclamation marks except when something finally works.
+""" + LOOP + """
+Here the one to root for is the half-built machine itself, with a job to do and a failure about to happen: it sinks, jams, floods, falls or stops. Each loop is one flaw and its fix."""
 
 VIEWERS = ""  # filled from growth.viewers before a script is written
 
@@ -119,7 +128,7 @@ For each script, read as a bored stranger with a thumb on the screen. `swipe_lin
 7-8: good, with one soft patch.
 5-6: competent and forgettable. A list of parts, correct but nothing forces the next one.
 1-4: a summary, a lecture, or no reason to stay after line one.
-Be stingy: most scripts by professionals are a 5. Judge the chain and the pull, not length or polish. Punish: an object many people would not know, names before the thing is seen, parts that arrive without being needed, steps that could swap places, jokes stuck on, endings that sum up. The fixed points below are other kinds of stories; use them for how hard they pull, not for their form.
+Be stingy: most scripts by professionals are a 5. Judge the chain and the pull, not length or polish. Check the story loop: name in `reason` any stretch where nothing is at stake or no question is open. No true head fake anywhere, or fewer than three loops: 7 at most. Punish: an object many people would not know, names before the thing is seen, parts that arrive without being needed, steps that could swap places, jokes stuck on, endings that sum up. The fixed points below are other kinds of stories; use them for how hard they pull, not for their form.
 `ranking`: all ids, best first, no ties.
 {VIEWERS}{pinned}
 {body}"""
