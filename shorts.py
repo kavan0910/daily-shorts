@@ -1158,12 +1158,12 @@ def fill_extras():
             make_day(ep, False)
 
 
-def next_katha():
-    """`./shorts katha`: the next free Katha Unheard slot, on whichever Mac this is run. Works while katha.on is false."""
+def next_katha(slot=""):
+    """`./shorts katha`: the next free Katha Unheard slot, or the one named, like 2026-12-31-katha2, on whichever Mac this is run. Works while katha.on is false."""
     days = [EPISODES / f"{dt.date.today() + dt.timedelta(days=n)}-katha{i}" for n in range(7) for i in (1, 2)]
-    ep = next((e for e in days if due_time(e) and not read(e / "status.json", {}).get("finished")), None)
+    ep = next((e for e in days if slot in ("", e.name) and due_time(e) and not read(e / "status.json", {}).get("finished")), None)
     if not ep:
-        return log("Every Katha slot of the coming week is filled")
+        return log(f"No free Katha slot{' called ' + slot if slot else ' in the coming week'}")
     with counted(ep.name):
         if not make_day(ep, False):
             sys.exit(1)
@@ -1372,7 +1372,7 @@ if __name__ == "__main__":
         import dashboard
         dashboard.serve()
     elif cmd == "katha":
-        run(post=False, job=next_katha)
+        run(post=False, job=lambda: next_katha(*sys.argv[2:3]))
     elif cmd in ("run", "make", "connect", "post", "status", "on", "off", "report", "login"):
         {"run": run, "make": lambda: run(post=False), "connect": connect, "post": post_waiting, "status": status, "on": schedule_on, "off": schedule_off, "report": report, "login": login}[cmd]()
     else:

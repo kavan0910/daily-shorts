@@ -1374,13 +1374,13 @@
   "@androkidstv": {
    "status": "new",
    "found_by": "How Engineers Build Bridges UNDERWATER #3danimation",
-   "tried": "2026-12-29T15:31:45.537491+00:00",
+   "tried": "2026-12-29T18:31:47.348058+00:00",
    "videos": [
     {
      "id": "6JNn6P9vobs",
      "title": "Baby Elephant Teases the Dog! 🐘🐶 Wait for the Bark! #3danimation",
      "views": 869,
-     "per_hour": 3
+     "per_hour": 0
     },
     {
      "id": "eex2Ug6xqqs",
@@ -1396,7 +1396,7 @@
     }
    ],
    "median": 3800,
-   "read": "2026-12-29T15:31:45.537491+00:00",
+   "read": "2026-12-29T18:31:47.348058+00:00",
    "fails": 0
   },
   "@How.BuildingsWork": {
@@ -1782,108 +1782,110 @@
   "@homie.engineer": {
    "status": "watch",
    "found_by": "How a car with no gearbox works explained in a simple way",
-   "tried": "2026-12-29T15:31:48.288371+00:00",
+   "tried": "2026-12-29T18:31:49.814465+00:00",
    "videos": [
     {
      "id": "_OKSD__bvvM",
      "title": "Dekochari explained in a simple way",
-     "views": 4300,
-     "per_hour": null
+     "views": 18000,
+     "per_hour": 4566
     },
     {
      "id": "0W9Sfm8qP1w",
      "title": "How much BMW makes on every M5 explained in a simple way",
-     "views": 915,
-     "per_hour": null
+     "views": 3400,
+     "per_hour": 828
     },
     {
      "id": "213Yy5eDdBE",
      "title": "The 1973 oil crisis explained in a simple way",
-     "views": 1100,
-     "per_hour": null
+     "views": 6800,
+     "per_hour": 1900
     },
     {
      "id": "SovnooznCwc",
      "title": "How a Sheet of Plywood Turns Your Kei Truck Into a Bosozoku",
-     "views": 277000,
-     "per_hour": 46317
+     "views": 433000,
+     "per_hour": 51993,
+     "seconds": 66,
+     "date": "2026-12-28"
     },
     {
      "id": "2TBA8E_WmNI",
      "title": "Your dream car if you were born in 2012",
-     "views": 51000,
-     "per_hour": 4665
+     "views": 62000,
+     "per_hour": 3666
     },
     {
      "id": "N935oA4bsDk",
      "title": "Bosozoku van explained in a simple way",
-     "views": 61000,
-     "per_hour": 4665
+     "views": 77000,
+     "per_hour": 5333
     },
     {
      "id": "6lsKa1QeaFk",
      "title": "What if every car was a bouncing Maybach?",
-     "views": 15000,
-     "per_hour": 2333
+     "views": 26000,
+     "per_hour": 3666
     },
     {
      "id": "zRdnjGX_CGM",
      "title": "Airplane car explained in a simple way",
-     "views": 58000,
-     "per_hour": 4998
+     "views": 70000,
+     "per_hour": 3999
     },
     {
      "id": "ScqJPAHBcUM",
      "title": "See-through truck explained in a simple way",
-     "views": 28000,
+     "views": 29000,
      "per_hour": 333
     },
     {
      "id": "vLsWHRIg8Xg",
      "title": "The best cars from 2011 explained in a simple way",
-     "views": 12000,
-     "per_hour": 666
+     "views": 13000,
+     "per_hour": 333
     },
     {
      "id": "btJ1ZRcMNdI",
      "title": "Spaghetti Junction explained in a simple way",
-     "views": 7200,
+     "views": 7900,
      "per_hour": 233
     },
     {
      "id": "AWs8wTP31fw",
      "title": "How a Pile of Gravel Stops a 40-Ton Truck",
-     "views": 20000,
-     "per_hour": 0
+     "views": 21000,
+     "per_hour": 333
     },
     {
      "id": "Sb-ZLzMcQYc",
      "title": "Your dream car if you were born in 2011 explained in a simple way",
-     "views": 25000,
+     "views": 26000,
      "per_hour": 333
     },
     {
      "id": "KUGAIwy9OU0",
      "title": "Ladies bosozoku explained in a simple way",
-     "views": 67000,
-     "per_hour": 333
+     "views": 69000,
+     "per_hour": 667
     },
     {
      "id": "teKicyUYUEM",
      "title": "The Magic Roundabout explained in a simple way",
-     "views": 21000,
-     "per_hour": 0
+     "views": 22000,
+     "per_hour": 333
     },
     {
      "id": "23xdftCIdwI",
      "title": "The best cars from 2010 explained in a simple way",
-     "views": 6500,
-     "per_hour": 133
+     "views": 6800,
+     "per_hour": 100
     },
     {
      "id": "0_eLp6qJW0E",
      "title": "How a NASCAR car is built explained in a simple way",
-     "views": 21000,
+     "views": 22000,
      "per_hour": 333
     },
     {
@@ -1897,40 +1899,40 @@
     {
      "id": "153HGLboTjk",
      "title": "Self-healing car paint explained in a simple way",
-     "views": 94000,
-     "per_hour": 666
+     "views": 96000,
+     "per_hour": 667
     },
     {
      "id": "FGbcCdhpQ8o",
      "title": "Glow in the dark car paint explained in a simple way",
-     "views": 7000,
-     "per_hour": 100
+     "views": 7400,
+     "per_hour": 133
     },
     {
      "id": "tZPMJ4UKb6I",
      "title": "What If Every Bike on Earth Became a Sur Ron?",
-     "views": 45000,
-     "per_hour": 333
+     "views": 47000,
+     "per_hour": 667
     },
     {
      "id": "l30t41VwXTA",
      "title": "Your dream car if you were born in 2010 explained in a simple way",
-     "views": 25000,
-     "per_hour": 0
+     "views": 26000,
+     "per_hour": 333
     },
     {
      "id": "nPvhuX1pz-8",
      "title": "Self-healing road explained in a simple way",
-     "views": 1400000,
+     "views": 1500000,
      "seconds": 74,
      "date": "2026-12-26",
-     "per_hour": 0
+     "per_hour": 33329
     },
     {
      "id": "jbpy34JFbY0",
      "title": "Punishing traffic signal explained in a simple way",
-     "views": 84000,
-     "per_hour": 666
+     "views": 86000,
+     "per_hour": 667
     },
     {
      "id": "9EksDgmGL08",
@@ -1941,25 +1943,25 @@
     {
      "id": "fgIrP4h-FkU",
      "title": "The best cars from 2009 explained in a simple way",
-     "views": 9200,
-     "per_hour": 100
+     "views": 9600,
+     "per_hour": 133
     },
     {
      "id": "fRJeXWhP3lw",
      "title": "Jet car explained in a simple way",
      "views": 13000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "BpV89lop6_Y",
      "title": "Your dream car if you were born in 2008 explained in a simple way",
-     "views": 8300,
-     "per_hour": 33
+     "views": 8500,
+     "per_hour": 67
     },
     {
      "id": "Evpvo5APgVQ",
      "title": "How a dyno measures horsepower explained in a simple way",
-     "views": 62000,
+     "views": 63000,
      "per_hour": 333
     },
     {
@@ -1971,26 +1973,26 @@
     {
      "id": "IbcFTl_fWxc",
      "title": "How a Tesla becomes a muscle car explained in a simple way",
-     "views": 57000,
-     "per_hour": 666
+     "views": 59000,
+     "per_hour": 667
     },
     {
      "id": "TERfyKDmfXI",
      "title": "Electric highway explained in a simple way",
      "views": 17000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "BGn4QKAZBFE",
      "title": "How a car with no gearbox works explained in a simple way",
-     "views": 323000,
-     "per_hour": 2999
+     "views": 334000,
+     "per_hour": 3666
     },
     {
      "id": "iz9LCZ2yiNg",
      "title": "How a road at the bottom of the sea works explained in a simple way",
-     "views": 23000,
-     "per_hour": 0
+     "views": 24000,
+     "per_hour": 333
     },
     {
      "id": "spP6pTGS-XI",
@@ -2008,29 +2010,29 @@
      "id": "AUxC-nRjDIk",
      "title": "What happens if you paint a car with the blackest paint on Earth explained in a simple way",
      "views": 31000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "yrV2q4IeFBw",
      "title": "Hill climber bike explained in a simple way",
-     "views": 4000000,
+     "views": 4099999,
      "seconds": 76,
      "date": "2026-12-24",
-     "per_hour": 33321
+     "per_hour": 33328
     },
     {
      "id": "s8aduN9AFBY",
      "title": "Bosozoku bike explained in a simple way",
-     "views": 848000,
+     "views": 868000,
      "seconds": 77,
      "date": "2026-12-24",
-     "per_hour": 16994
+     "per_hour": 6666
     },
     {
      "id": "a7LpklUh7Dk",
      "title": "Thirsty concrete explained in a simple way",
      "views": 10000,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "rYcxIa5_IL8",
@@ -2047,22 +2049,22 @@
     {
      "id": "ZGFpkwft2I8",
      "title": "Luxury drift car explained in a simple way",
-     "views": 172000,
-     "per_hour": 1000
+     "views": 176000,
+     "per_hour": 1333
     },
     {
      "id": "D_wCN7vOEzw",
      "title": "Average speed cameras explained in a simple way",
-     "views": 47000,
-     "per_hour": 0
+     "views": 48000,
+     "per_hour": 333
     },
     {
      "id": "2CymiL6KQAQ",
      "title": "What if every car on Earth was a BMW?",
-     "views": 923000,
+     "views": 946000,
      "seconds": 75,
      "date": "2026-12-24",
-     "per_hour": 9996
+     "per_hour": 7666
     },
     {
      "id": "fvR2hWEvhls",
@@ -2074,19 +2076,19 @@
      "id": "zWAjNz3VJqc",
      "title": "Your dream car if you were born in 2026 explained in a simple way",
      "views": 25000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "D577RiAOYdY",
      "title": "How a \"stock\" Sur-Ron hits 70 mph explained in a simple way",
-     "views": 394000,
+     "views": 400000,
      "seconds": 76,
      "date": "2026-12-23",
-     "per_hour": 1333
+     "per_hour": 2000
     }
    ],
    "median": 31000,
-   "read": "2026-12-29T15:31:48.288371+00:00",
+   "read": "2026-12-29T18:31:49.814465+00:00",
    "fails": 0
   },
   "@TheSingularityMind": {
@@ -3518,54 +3520,54 @@
   "@Engineeringforall26": {
    "status": "watch",
    "found_by": "How a Car Engine Works Inside | Complete Engine System Explained in 3D | Engine ",
-   "tried": "2026-12-29T15:31:42.521999+00:00",
+   "tried": "2026-12-29T18:31:44.756386+00:00",
    "videos": [
     {
      "id": "QqNOHB___hM",
      "title": "Engine Oil Color Meaning Explained 🔥 | How to Check Engine Oil Condition #shorts horts",
-     "views": 572,
-     "per_hour": 106
+     "views": 988,
+     "per_hour": 139
     },
     {
      "id": "IGMYi8xmkWg",
      "title": "Earth Air Tunnel Working Principle | Natural Cooling & Heating System Explained | HVAC Engineering",
-     "views": 230,
-     "per_hour": 22
+     "views": 303,
+     "per_hour": 24
     },
     {
      "id": "JdRwYGdOG-g",
      "title": "Why Do Stronger Beams Deflect Less? | Beam Deflection Explained | Civil & Mechanical Engineering",
-     "views": 13000,
+     "views": 14000,
      "per_hour": 333
     },
     {
      "id": "hjDqCtm9Qd8",
      "title": "How a Disc Brake System Works! 🚗⚙️",
-     "views": 10000,
-     "per_hour": 400
+     "views": 14000,
+     "per_hour": 1333
     },
     {
      "id": "HPa7ORoefNI",
      "title": "Direct & High-CTR): Wrong Chimney vs. Correct Chimney! 🧱💨",
-     "views": 285,
-     "per_hour": 2
+     "views": 289,
+     "per_hour": 1
     },
     {
      "id": "aftG6ovvxRo",
      "title": "Types of Headlights Explained 🔥 | Halogen vs Xenon vs LED vs Laser Headlights |",
      "views": 2100,
-     "per_hour": 100
+     "per_hour": 0
     },
     {
      "id": "0Y2zkKepNzY",
      "title": "How Can One Hand Lift a Heavy Car? 😱 Hydraulic Jack Working Explained #Shorts",
-     "views": 715,
-     "per_hour": 29
+     "views": 844,
+     "per_hour": 43
     },
     {
      "id": "bcixmD60gyA",
      "title": "NA vs Turbo vs Supercharger 🔥 | How Car Engines Work #Shorts",
-     "views": 5500,
+     "views": 5600,
      "per_hour": 33
     },
     {
@@ -3577,14 +3579,14 @@
     {
      "id": "LVdMV3pR158",
      "title": "Roof Slope Explained 🏠 | Best Roof Pitch for Tiles, Zinc & Flat Slabs #Shorts",
-     "views": 1200,
-     "per_hour": 0
+     "views": 1300,
+     "per_hour": 33
     },
     {
      "id": "QjkF0ZVnIYo",
      "title": "Car Fog Light Wiring Diagram Explained in 10 Seconds | 4 Pin Relay & Fuse #Shorts",
      "views": 987,
-     "per_hour": 6
+     "per_hour": 0
     },
     {
      "id": "lCGWCIlDKjw",
@@ -3601,40 +3603,40 @@
     {
      "id": "xQ1lHFS4gxk",
      "title": "How Car Starter Motor Wiring Works ⚡ | Starter Relay & Ignition Circuit Explained #Shorts",
-     "views": 61000,
-     "per_hour": 666
+     "views": 63000,
+     "per_hour": 667
     },
     {
      "id": "Xf9JjTCYu_g",
      "title": "Staircase Geometry & Engineering Standards Explained 🏗️ | Staircase Measurements",
      "views": 38000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "IDkgEGp7WAc",
      "title": "Exhaust Smoke Colors and Their Causes 🚗💨 | Black, Blue, White & Grey Smoke Explained",
-     "views": 8300,
-     "per_hour": 0
+     "views": 8400,
+     "per_hour": 33
     },
     {
      "id": "B9COGgu9vgM",
      "title": "Earthquake Resistant Buildings 🏢 Shallow vs Deep Foundation Explained! #shorts",
-     "views": 594,
-     "per_hour": 2
+     "views": 598,
+     "per_hour": 1
     },
     {
      "id": "BaM_U49KKrs",
      "title": "Staircase Design with Dimensions Explained | RCC Staircase Construction 🏗️ #Shorts",
-     "views": 229000,
+     "views": 232000,
      "seconds": 7,
      "date": "2026-12-23",
-     "per_hour": 666
+     "per_hour": 1000
     },
     {
      "id": "V8w2H2WwQSg",
      "title": "3-4-5 Rule Explained 🔺 | How to Make a Perfect 90° Right Angle on Site #Shorts",
      "views": 45000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "M1Qic3qIr-o",
@@ -3657,10 +3659,10 @@
     {
      "id": "Udk7dil3KgA",
      "title": "Staircase Dimensions Explained | Standard Stair Height & Width | Civil Engineering #engineering",
-     "views": 354000,
+     "views": 355000,
      "seconds": 7,
      "date": "2026-12-22",
-     "per_hour": 0
+     "per_hour": 333
     },
     {
      "id": "h_TTN0ncCYI",
@@ -3692,7 +3694,7 @@
      "id": "u32EtP4eg14",
      "title": "Electric Hoist Remote Control Wiring & Working Principle Explained ⚙️",
      "views": 4700,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "b9ELbRoPqIk",
@@ -3709,14 +3711,14 @@
     {
      "id": "VBk2c5F-e0k",
      "title": "How a Car Handbrake Works 🔧 | 3D Brake Mechanism Animation #shorts",
-     "views": 715,
-     "per_hour": 0
+     "views": 723,
+     "per_hour": 3
     },
     {
      "id": "Gdv94ZAUAV8",
      "title": "When Should You Replace Your Car Tyres? Tread Depth Guide (8 mm to 1 mm)",
-     "views": 774,
-     "per_hour": 0
+     "views": 780,
+     "per_hour": 2
     },
     {
      "id": "Xal-mdOHG-s",
@@ -3801,10 +3803,10 @@
     {
      "id": "5xwOfviPZys",
      "title": "Shallow Foundation vs Deep Foundation – What's the Difference? Explained Simply",
-     "views": 548000,
+     "views": 554000,
      "seconds": 8,
      "date": "2026-12-12",
-     "per_hour": 1333
+     "per_hour": 2000
     },
     {
      "id": "NYqhEF9Q7C0",
@@ -3819,90 +3821,92 @@
      "per_hour": 0
     }
    ],
-   "median": 8400,
-   "read": "2026-12-29T15:31:42.521999+00:00",
+   "median": 8450,
+   "read": "2026-12-29T18:31:44.756386+00:00",
    "fails": 0
   },
   "@wonky3d": {
    "status": "watch",
    "found_by": "What Happens When You Shift Gears? ⚙️",
-   "tried": "2026-12-29T14:31:44.061654+00:00",
+   "tried": "2026-12-29T18:31:32.278393+00:00",
    "videos": [
     {
      "id": "aZCZmAsodYg",
      "title": "Jet vs Piston: Hear the Difference ✈️",
-     "views": 48000,
-     "per_hour": 15264
+     "views": 98000,
+     "per_hour": 12510
     },
     {
      "id": "OFjNfBcB6ho",
      "title": "V-Twin vs Inline-4: Hear the Difference 🏍️",
-     "views": 39000,
-     "per_hour": 1333
+     "views": 42000,
+     "per_hour": 751
     },
     {
      "id": "D6sZu5a3wDM",
      "title": "Which Engine Drops the Coin? 🪙",
-     "views": 20000,
-     "per_hour": 333
+     "views": 21000,
+     "per_hour": 250
     },
     {
      "id": "8avw_PpBquE",
      "title": "Where Is the Motor in an E-Scooter? ⚡",
-     "views": 57000,
-     "per_hour": 0
+     "views": 58000,
+     "per_hour": 250
     },
     {
      "id": "wyxbfa_RI-c",
      "title": "Electric vs Piston: Hear the Difference ⚡",
-     "views": 664000,
-     "per_hour": 1333
+     "views": 668000,
+     "per_hour": 1001
     },
     {
      "id": "fOSGMJUds2I",
      "title": "Diesel vs Petrol: Hear the Difference ⛽",
-     "views": 408000,
-     "per_hour": 2000
+     "views": 416000,
+     "per_hour": 2002
     },
     {
      "id": "Y1jVFXrLNuE",
      "title": "Muscle Car V8 vs Supercar V8: Hear the Difference 🔥",
-     "views": 93000,
-     "per_hour": 333
+     "views": 94000,
+     "per_hour": 250
     },
     {
      "id": "FAuvXbyq63M",
      "title": "Rotary vs Piston: Hear the Difference 🔺",
-     "views": 5600000,
+     "views": 5700000,
      "seconds": 14,
      "date": "2026-12-25",
-     "per_hour": 0
+     "per_hour": 25020
     },
     {
      "id": "HXkRSZBpTqI",
      "title": "Inside a Turbo at 200,000 RPM 🌪️",
-     "views": 51000,
-     "per_hour": 333
+     "views": 52000,
+     "per_hour": 250
     },
     {
      "id": "mgdHsqt0mYQ",
      "title": "2-Stroke vs 4-Stroke: Hear the Difference 🏍️",
-     "views": 4200000,
+     "views": 4300000,
      "seconds": 14,
      "date": "2026-12-24",
-     "per_hour": 33328
+     "per_hour": 25020
     },
     {
      "id": "Gh_3Lbc1L6g",
      "title": "1 to 12 Cylinders: Hear the Difference 🔊",
-     "views": 937000,
-     "per_hour": 6332
+     "views": 957000,
+     "per_hour": 5004,
+     "seconds": 15,
+     "date": "2026-12-23"
     },
     {
      "id": "grUNjAPnAEY",
      "title": "What Happens When You Shift Gears? ⚙️",
-     "views": 237000,
-     "per_hour": 333
+     "views": 239000,
+     "per_hour": 500
     },
     {
      "id": "AQxn8OJSqOc",
@@ -3910,40 +3914,40 @@
      "views": 1300000,
      "seconds": 14,
      "date": "2026-12-22",
-     "per_hour": 33328
+     "per_hour": 0
     }
    ],
-   "median": 237000,
-   "read": "2026-12-29T14:31:44.061654+00:00",
+   "median": 239000,
+   "read": "2026-12-29T18:31:32.278393+00:00",
    "fails": 0
   },
   "@Sometip": {
    "status": "watch",
    "found_by": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
-   "tried": "2026-12-29T15:31:39.898731+00:00",
+   "tried": "2026-12-29T18:31:42.205809+00:00",
    "videos": [
     {
      "id": "r463vs2r9XI",
      "title": "Roof Drainage System 🌧️ | Rainwater Drainage Wrong vs Right | 3D Animation",
-     "views": 2000,
-     "per_hour": 543
+     "views": 6000,
+     "per_hour": 1333
     },
     {
      "id": "mEXKgknIxos",
      "title": "Cement Storage 🏗️ | How to Store Cement Bags Correctly? | Wrong vs Proper | 3D Animation",
-     "views": 4200,
-     "per_hour": 666
+     "views": 6300,
+     "per_hour": 700
     },
     {
      "id": "zNMVPGqsrBA",
      "title": "Chainsaw Working Principle ⚙️ | How Does a Chainsaw Work? | 3D Animation",
-     "views": 32000,
-     "per_hour": 5998
+     "views": 48000,
+     "per_hour": 5332
     },
     {
      "id": "VcZIuWg2E5E",
      "title": "How Does a Ship Move? 🚢 | Ship Propulsion System | 3D Animation",
-     "views": 3600,
+     "views": 3900,
      "per_hour": 100
     },
     {
@@ -3957,20 +3961,20 @@
     {
      "id": "oanRSnp41AU",
      "title": "Car Headlight Types 🚗 | Halogen vs Xenon vs LED vs Laser | Range Comparison",
-     "views": 8600,
+     "views": 9000,
      "per_hour": 133
     },
     {
      "id": "ku1DyDUzFSg",
      "title": "Goodbye 2026, Welcome 2027 ❤️ | Happy New Year 2027 | Emotional 3D Animation",
-     "views": 365000,
-     "per_hour": 1000
+     "views": 369000,
+     "per_hour": 1333
     },
     {
      "id": "UWoKkYijkOY",
      "title": "Tractor Differential Working 🚜 | How Does a Tractor Differential Work? | 3D Animation",
      "views": 51000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "QpG58EpzVsg",
@@ -3984,13 +3988,13 @@
      "id": "TXOHUtVb-gE",
      "title": "How Does a Handbrake Work? 🚗 | 3D Animation",
      "views": 72000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "0THHFSRiJzM",
      "title": "Why Are Cover Blocks Important in RCC Beams? 🏗️ | 3D Animation",
-     "views": 132000,
-     "per_hour": 333
+     "views": 134000,
+     "per_hour": 667
     },
     {
      "id": "Jy3s6GaIUEY",
@@ -4002,7 +4006,7 @@
      "id": "1Pvuwzvc8Hg",
      "title": "How Does a Biogas Plant Work? 🔥 | Biogas Plant Working | 3D Animation",
      "views": 14000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "W-_TDe2DAvI",
@@ -4026,7 +4030,7 @@
      "id": "Ne4ijFfVca8",
      "title": "How Does a PIR Motion Sensor Work? 💡 | Automatic Staircase Light | 3D Animation",
      "views": 6500,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "HSNWcKUANLw",
@@ -4037,8 +4041,8 @@
     {
      "id": "FSk3KLO10a0",
      "title": "Why Are Cover Blocks Used in Footings? 🏗️ | 3D Animation",
-     "views": 555000,
-     "per_hour": 666
+     "views": 556000,
+     "per_hour": 333
     },
     {
      "id": "Aoi6XoTWp3Y",
@@ -4055,10 +4059,10 @@
     {
      "id": "hyk7OYwfVEE",
      "title": "How Does a Motorcycle Engine Work? ⚙️ | 3D Animation",
-     "views": 975000,
+     "views": 978000,
      "seconds": 10,
      "date": "2026-12-18",
-     "per_hour": 666
+     "per_hour": 1000
     },
     {
      "id": "COVV5BwT8W0",
@@ -4128,7 +4132,7 @@
      "id": "GHM1PX_CEFI",
      "title": "Thermal Power Plant Working ⚡ | How Electricity Is Generated | 3D Animation",
      "views": 48000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "xmiF-VcoYQg",
@@ -4139,8 +4143,8 @@
     {
      "id": "hOe1-o5YlXs",
      "title": "Plinth Beam: Why Is It Important? 🤔 | 3D Animation",
-     "views": 372000,
-     "per_hour": 0
+     "views": 373000,
+     "per_hour": 333
     },
     {
      "id": "Rtoqyaeccuc",
@@ -4169,8 +4173,8 @@
     {
      "id": "tQrJqnp7plo",
      "title": "Why Is PCC Used Under Footings? 🏗️ | 3D Animation",
-     "views": 402000,
-     "per_hour": 0
+     "views": 403000,
+     "per_hour": 333
     },
     {
      "id": "k-Hc1ekN7h0",
@@ -4224,7 +4228,7 @@
     }
    ],
    "median": 61500,
-   "read": "2026-12-29T15:31:39.898731+00:00",
+   "read": "2026-12-29T18:31:42.205809+00:00",
    "fails": 0
   },
   "@curiosity.explained.4u": {
@@ -4520,8 +4524,14 @@
   "@getlayerwise": {
    "status": "watch",
    "found_by": "Why this engine design is impossible to build #mechanic #technology #shorts",
-   "tried": "2026-12-29T14:31:46.958419+00:00",
+   "tried": "2026-12-29T18:31:34.617405+00:00",
    "videos": [
+    {
+     "id": "M0TB8Slvbsg",
+     "title": "Wait, how is this not smoke?! 🤯",
+     "views": 7,
+     "per_hour": null
+    },
     {
      "id": "cO7c9WDbFk8",
      "title": "Can You See This Hidden Color? 🧪 #science #tech",
@@ -4531,16 +4541,16 @@
     {
      "id": "YiHQI3SZmvA",
      "title": "Is this the end of home charging? 😱 #cybercab #tesla #future",
-     "views": 33000,
-     "per_hour": 0
+     "views": 34000,
+     "per_hour": 250
     },
     {
      "id": "Gd3SfR2AjTM",
      "title": "Why this engine design is impossible to build #mechanic #technology #shorts",
-     "views": 153000,
+     "views": 174000,
      "seconds": 61,
      "date": "2026-12-27",
-     "per_hour": 2993
+     "per_hour": 5255
     },
     {
      "id": "hIRoVks3Qo4",
@@ -4806,19 +4816,19 @@
     }
    ],
    "median": 1800,
-   "read": "2026-12-29T14:31:46.958419+00:00",
+   "read": "2026-12-29T18:31:34.617405+00:00",
    "fails": 0
   },
   "@MechaPulseFX": {
    "status": "watch",
    "found_by": "How Does This Triangle Engine Run? | Mecha Pulse",
-   "tried": "2026-12-29T15:31:37.461875+00:00",
+   "tried": "2026-12-29T18:31:39.797290+00:00",
    "videos": [
     {
      "id": "S9qZ58XsI1A",
      "title": "Cycloidal Drive: Why Does the Disc Turn Backward So Slowly? | Mecha Pulse",
-     "views": 304,
-     "per_hour": null
+     "views": 421,
+     "per_hour": 39
     },
     {
      "id": "ZV9MUeFXDiM",
@@ -4830,7 +4840,7 @@
      "id": "8MaNHOef-qs",
      "title": "How Can Two Spirals Squeeze Air Without Spinning? | Mecha Pulse",
      "views": 1100,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "UFfVJn9gFQE",
@@ -4847,7 +4857,7 @@
     {
      "id": "BF8tHIj-5pI",
      "title": "How Does This Triangle Engine Run? | Mecha Pulse",
-     "views": 103000,
+     "views": 106000,
      "seconds": 26,
      "date": "2026-12-26",
      "per_hour": 1000
@@ -4904,7 +4914,7 @@
      "id": "0izP1Pn83iI",
      "title": "Vacuum Ejector: How Can Blowing Air Create Suction? | Mecha Pulse",
      "views": 309,
-     "per_hour": 1
+     "per_hour": 0
     },
     {
      "id": "Utq7Ofah1Ws",
@@ -5082,7 +5092,7 @@
     }
    ],
    "median": 597,
-   "read": "2026-12-29T15:31:37.461875+00:00",
+   "read": "2026-12-29T18:31:39.797290+00:00",
    "fails": 0
   },
   "@LOOPZY3D-s4j": {
@@ -5170,299 +5180,299 @@
   "@ThatBritishGuy008": {
    "status": "new",
    "found_by": "How do car engines work?",
-   "tried": "2026-12-29T15:31:34.907062+00:00",
+   "tried": "2026-12-29T18:31:37.173749+00:00",
    "videos": [
     {
      "id": "ap7b9iCnVO0",
      "title": "How did Apple build your iPhone?",
-     "views": 87000,
-     "per_hour": null
+     "views": 95000,
+     "per_hour": 2666
     },
     {
      "id": "JJ90aA_VrfE",
      "title": "How was the tallest building built?",
-     "views": 2600000,
-     "per_hour": null
+     "views": 2700000,
+     "per_hour": 33326
     },
     {
      "id": "tcpT2YZI9Vw",
      "title": "How was the Statue of Liberty Built?",
      "views": 2600000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "XjRJi1rlemk",
      "title": "Where do pilots sleep on long flights?",
-     "views": 24000000,
-     "per_hour": null
+     "views": 25000000,
+     "per_hour": 333263
     },
     {
      "id": "olMS42PQd0c",
      "title": "How does a commercial airliner actually fly?",
-     "views": 240000,
-     "per_hour": null
+     "views": 250000,
+     "per_hour": 3333
     },
     {
      "id": "XSYLAWg56ss",
      "title": "How does a hydroelectric dam work?",
-     "views": 204000,
-     "per_hour": null
+     "views": 208000,
+     "per_hour": 1333
     },
     {
      "id": "IVx4lAEA54Y",
      "title": "How do car engines work?",
      "views": 2300000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "MTABxSjUZ8k",
      "title": "Where does the Middle East get its water from?",
-     "views": 234000,
-     "per_hour": null
+     "views": 244000,
+     "per_hour": 3333
     },
     {
      "id": "q2BCTVIFoyU",
      "title": "Why did Burger King advertise a mouldy burger?",
-     "views": 55000,
-     "per_hour": null
+     "views": 56000,
+     "per_hour": 333
     },
     {
      "id": "KosDlIqm2R8",
      "title": "How has Costco's hot dog stayed $1 50 since 1985?",
      "views": 42000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "2Ls8NyQ1USU",
      "title": "Why are McDonald's ice cream machines always broken?",
      "views": 15000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "8NJh-c8gIbs",
      "title": "You could once buy one plane ticket and get unlimited first class flights for life",
-     "views": 158000,
-     "per_hour": null
+     "views": 159000,
+     "per_hour": 333
     },
     {
      "id": "7YiwxcDiER0",
      "title": "Pepsi Tried To Give A Jet Away",
      "views": 124000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "O6mqdonwWAY",
      "title": "Why Google is spelt wrong",
-     "views": 14000,
-     "per_hour": null
+     "views": 15000,
+     "per_hour": 333
     },
     {
      "id": "5AaOCLgz-m0",
      "title": "Nestle\" Best Customers?",
      "views": 12000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "qjiTOquLDQY",
      "title": "Why plane windows are round?",
      "views": 45000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "Tfscl0HvN4A",
      "title": "Why Alcatraz gave prisoners hot showers",
      "views": 99000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "zcZRn9hYNc8",
      "title": "Why a farmer painted his cows like zebras",
-     "views": 118000,
-     "per_hour": null
+     "views": 119000,
+     "per_hour": 333
     },
     {
      "id": "wWg8WNM_xGw",
      "title": "Why do plane windows have this tiny hole?",
      "views": 43000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "sphrFBO3E8I",
      "title": "Fortune cookies aren't really from China",
      "views": 10000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "qNsw9zPkjxg",
      "title": "Why is everyone's favourite takeaway Chinese?",
      "views": 32000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "sRTcxhX4HqM",
      "title": "Rudolph wasn't one of Santa's original reindeer",
      "views": 14000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "wPte9gqtLUw",
      "title": "Why does everyone wear deodorant",
      "views": 10000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "FqBAjxMWpj0",
      "title": "Why do women shave their armpits?",
-     "views": 24000,
-     "per_hour": null
+     "views": 25000,
+     "per_hour": 333
     },
     {
      "id": "hPvpUxjqn1A",
      "title": "Kiwi fruit isn't really from New Zealand",
      "views": 10000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "3eAmPWpwbOs",
      "title": "Why does Japan eat KFC for Christmas dinner?",
      "views": 32000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "TqpPeVVIkok",
      "title": "This man is about to win a million pounds",
      "views": 8700,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "FbQChJzbl8w",
      "title": "America Put a Ring of Needles Around the Earth",
      "views": 11000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "II_sz_JUaIA",
      "title": "England Used to Make Its People Pay for Daylight",
      "views": 32000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "GMDmBpByhok",
      "title": "The US Nearly Started World War Three",
      "views": 37000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "Fit9DKL8vuc",
      "title": "Japan Never Invented Salmon Sushi",
      "views": 680000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "_StS31zdpYQ",
      "title": "The Student Who Stole the King's Stone",
      "views": 46000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "Wm4BHNTur2k",
      "title": "The General Who Hid a Stone Under a Carpet",
      "views": 5000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "0gzmDdYo8Cc",
      "title": "The British Museum's Stolen Stone",
-     "views": 28000,
-     "per_hour": null
+     "views": 29000,
+     "per_hour": 333
     },
     {
      "id": "3aGFpTs1ZRo",
      "title": "Why is Mount Everest called Everest?",
      "views": 33000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "wCmxzuv4Py4",
      "title": "Was Henry VIII actually fat?",
-     "views": 5100,
-     "per_hour": null
+     "views": 5200,
+     "per_hour": 33
     },
     {
      "id": "hrrMk89kprQ",
      "title": "What did the Argentinians think of the British?",
      "views": 59000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "EG_RB0QCIb4",
      "title": "What did the Zulus think of the British?",
      "views": 38000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "r7VgOZ_cteM",
      "title": "What did the Nepalese think of the British?",
      "views": 41000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "uefRTUrnUUs",
      "title": "What did the Ghanaians think of the British?",
      "views": 25000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "P6mBzP01JM4",
      "title": "When the British arrived in India",
      "views": 40000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "RyHGr0w5GKM",
      "title": "The Ultimate Deception",
      "views": 13000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "CXZHf78n9lo",
      "title": "This man is hunting a ghost through London with a loaded shotgun",
      "views": 23000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "8CbOVhjqVnk",
      "title": "The Gunpowder Plotters are drying their gunpowder in front of a fire",
      "views": 31000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "BG8fZvTvuvQ",
      "title": "William the Conqueror is about to explode at his own funeral",
      "views": 189000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "6N9AqTpzQno",
      "title": "This man has just confessed to starting the Great Fire of London",
      "views": 44000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "LCC_mkzwcc8",
      "title": "Why did the man who created Sherlock Holmes believe in fairies?",
      "views": 6200,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "JGL3kfye1z8",
      "title": "Winston Churchill had a doctor's note saying he had to drink alcohol",
      "views": 76000,
-     "per_hour": null
+     "per_hour": 0
     }
    ],
    "median": 39000,
-   "read": "2026-12-29T15:31:34.907062+00:00",
+   "read": "2026-12-29T18:31:37.173749+00:00",
    "fails": 0
   },
   "@animazacky": {

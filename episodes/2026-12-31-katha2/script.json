@@ -1,0 +1,129 @@
+{
+ "title": "Rama Aimed at the Ocean. Why Did a Desert Appear?",
+ "hook_text": "The arrow that made a desert",
+ "topic": "In the Valmiki Ramayana, the arrow Rama draws against the Ocean cannot be wasted, so it creates a desert, which he then blesses.",
+ "kind": "unheard",
+ "voice": "hm_omega",
+ "accent": "#FFC24B",
+ "visual_style": "Old Indian paintings filling the vertical frame, with slow reverent push-ins and pans across faces, bow and waves; warm gold light, soft paper grain, deep sea-blue shadows and gentle dissolves.",
+ "format": "katha",
+ "description": "Rama drew an arrow to open a path to Sita, but the Ocean god rose before he could release it. Where that arrow fell, and what Rama did for the land it struck, is a rarely told part of the story. From the Valmiki Ramayana, Yuddha Kanda, sargas 21-22.",
+ "hashtags": [
+  "Ramayana",
+  "Rama",
+  "HinduStories",
+  "RamSetu",
+  "KathaUnheard"
+ ],
+ "claims": [
+  "Ravana gives Sita a limit of two months, threatening her life if she does not accept him (Valmiki Ramayana, Sundara Kanda, sarga 22).",
+  "Vibhishana, Ravana's brother, advises Rama to seek the Ocean's help (Yuddha Kanda, sarga 19).",
+  "Rama waits on the seashore for three nights, and the Ocean does not appear (Yuddha Kanda, sarga 21).",
+  "Rama then fits an arrow charged with the power of Brahma's weapon, and the sea and the world are shaken (Yuddha Kanda, sargas 21-22).",
+  "The Ocean god rises and addresses Rama with folded hands (Yuddha Kanda, sarga 22).",
+  "Rama says the drawn arrow is unfailing and asks where it should fall (Yuddha Kanda, sarga 22).",
+  "The Ocean names Drumakulya, a northern region where robbers use his waters; the arrow falls there and it becomes the desert known as Marukantara (Yuddha Kanda, sarga 22).",
+  "Rama blesses that desert with fruit, milk, honey and herbs, among other gifts (Yuddha Kanda, sarga 22).",
+  "The Ocean points to Nala, son of Vishvakarma, as the one who can build the bridge (Yuddha Kanda, sarga 22).",
+  "Nala says he had not spoken of his skill because he was not asked (Yuddha Kanda, sarga 22).",
+  "In commonly printed versions of the text, the bridge is completed in five days (Yuddha Kanda, sarga 22)."
+ ],
+ "source": "Valmiki Ramayana, Yuddha Kanda, sargas 21-22 (main episode); Yuddha Kanda, sarga 19 (Vibhishana's advice); Sundara Kanda, sarga 22 (Ravana's two-month limit). Sarga numbers follow the commonly printed text and can vary by edition.",
+ "say": {
+  "Rama": "ɹˈɑːmə",
+  "Ravana": "ɹˈɑːvənə",
+  "Sita": "sˈiːtɑː",
+  "Brahma": "bɹˈʌmhɑː",
+  "Nala": "nˈʌlə",
+  "Lanka": "lˈʌŋkɑː"
+ },
+ "scenes": [
+  {
+   "narration": "Rama aimed an arrow at the ocean, and it made a desert.",
+   "visual": "Ravi Varma's print of Rama confronting the sea god; slow push-in towards Rama and the waves.",
+   "art": [
+    "w71542893"
+   ]
+  },
+  {
+   "narration": "Across that water, Ravana had given Sita two months to live.",
+   "visual": "Ravana addresses Sita in the garden of Lanka, the golden city ringed by the sea; pan from the water to Sita.",
+   "art": [
+    "c142315"
+   ]
+  },
+  {
+   "narration": "How could Rama reach her? Ravana's own brother advised: ask the Ocean. For three nights, Rama waited on the shore.",
+   "visual": "Vibhishana, Ravana's brother, comes to meet Rama; drift from Vibhishana to Rama, then hold.",
+   "art": [
+    "w17071703"
+   ]
+  },
+  {
+   "narration": "No answer. So Rama fitted an arrow of Brahma's power, and the waters trembled.",
+   "visual": "A closer crop of Rama facing the sea god, with a faint tremble in the frame on the last words.",
+   "art": [
+    "w71542893"
+   ]
+  },
+  {
+   "narration": "The Ocean god rose with folded hands. So the arrow went back? No. Once drawn, it had to strike.",
+   "visual": "The sea god rises from the depths and begs Rama's forgiveness; upward move from the waves, then a cut in to Rama.",
+   "art": [
+    "w57413989"
+   ]
+  },
+  {
+   "narration": "The Ocean named a northern land where robbers troubled his waters. The arrow fell, and a desert was born.",
+   "visual": "The god of the ocean pays homage to Rama; slow pan between them as the colours warm to sand gold.",
+   "art": [
+    "w129772575"
+   ]
+  },
+  {
+   "narration": "But Rama blessed that desert with fruit, milk, honey and herbs. Sita still waited.",
+   "visual": "Begin on Rama receiving the ocean god's homage, then dissolve to Sita captive in the Ashoka Grove, with Hanuman watching.",
+   "art": [
+    "w129772575",
+    "c677522"
+   ]
+  },
+  {
+   "narration": "Would the sea part? No. The Ocean pointed to Nala, a builder already in Rama's army.",
+   "visual": "The sea god speaks before Rama, then dissolve to the monkey army at work on the shore.",
+   "art": [
+    "w57413989",
+    "w17069630"
+   ]
+  },
+  {
+   "narration": "Nala had kept quiet because nobody asked. In five days, his bridge reached Lanka.",
+   "visual": "The monkey army builds the bridge, then Rama and Lakshmana cross it to Lanka; pan along the bridge.",
+   "art": [
+    "w17069630",
+    "w128365930"
+   ]
+  },
+  {
+   "narration": "Rama's arrow made a desert. His blessing made it bloom.",
+   "visual": "Rama and Sita enthroned, honoured by their monkey and bear allies; slow, peaceful pull-back in golden light.",
+   "art": [
+    "c314368"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Sarga 22: the Ocean names a northern place troubled by Abhira robbers, names Nala as builder, and the bridge is begun.",
+   "url": "https://sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga22/yuddha_22_prose.htm"
+  },
+  {
+   "claim": "Sundara Kanda sarga 22: Ravana gives Sita a two-month limit.",
+   "url": "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga22/sundara_22_prose.htm"
+  },
+  {
+   "claim": "The bridge was built in five days (stated in a condensed study by T. N. Jaya).",
+   "url": "https://www.wisdomlib.org/hinduism/book/sundara-ramayana-translation-and-study/d/doc1503022.html"
+  }
+ ]
+}

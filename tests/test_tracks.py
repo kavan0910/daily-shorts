@@ -243,6 +243,8 @@ class Tracks(unittest.TestCase):
             self.made.assert_called_once_with(d, False)
             self.made.reset_mock(); shorts.next_katha()  # the free slot after it, never the same one
             self.assertRegex(self.made.call_args[0][0].name, r"-katha[12]$"); self.assertNotEqual(self.made.call_args[0][0], d)
+            self.made.reset_mock(); shorts.next_katha(d.name); self.made.assert_not_called()  # already made
+            named = f"{TODAY + dt.timedelta(days=2)}-katha2"; shorts.next_katha(named); self.assertEqual(self.made.call_args[0][0].name, named)
 
     def test_each_track_has_its_time_and_place(self):
         with mock.patch.dict(shorts.CFG, noon={"time": "12:00"}, katha={"times": ["08:30", "21:30"]}, post_time="18:00", separate_tiktok=False):
