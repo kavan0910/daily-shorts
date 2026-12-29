@@ -257,6 +257,8 @@ def _yt_list(page, channel):
         rows = _yt_rows(page)
         if rows and all(r["title"] for r in rows):
             return rows
+        if not rows and page.get_by_text("No content available", exact=True).first.is_visible():  # a channel without videos says so
+            return []
     raise NotPosted("YouTube Studio's list of videos did not load")
 
 

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 EPISODES = ROOT / "episodes"
 MAIL_ENV = ROOT.parent / "spendlens/.env.local"
 LABELS = {"old": "Old look", "new": "New look (Blender)"}
-DAY = re.compile(r"\d{4}-\d\d-\d\d")
+DAY = re.compile(r"\d{4}-\d\d-\d\d(-katha[12])?")
 
 
 def _read(p, default=None):
@@ -46,10 +46,10 @@ def timed(folder, text):
     return re.sub(r"\b[a-z]\d\d\b", lambda m: f"{int(at[m[0]] // 60)}:{int(at[m[0]] % 60):02}" if m[0] in at else m[0], str(text))
 
 
-def days(limit=14):
+def days(limit=30):
     """What the Review tab shows, newest first."""
     out = []
-    for ep in sorted(EPISODES.glob("????-??-??"), reverse=True):
+    for ep in sorted((d for d in EPISODES.glob("????-??-??*") if DAY.fullmatch(d.name)), reverse=True):
         versions = [{"id": w, "label": n, "score": r.get("score"), "problems": [(p.get("problem") or p.get("fix", ""))[:200] for p in r.get("problems", [])][:5], "gains": [{"points": g["points"], **{k: timed(ep / w, g.get(k, "")) for k in ("shots", "lost", "change")}} for g in r.get("improvements", [])][:8], "megabytes": round(video(ep.name, w).stat().st_size / 1e6, 1),
                      "rework": reworking(ep, w), "made_from": (_read(ep / w / "notes.json") or [None])[-1]}
                     for w, n in LABELS.items() if video(ep.name, w) for r in [_read(ep / w / "review.json", {})]]
@@ -68,7 +68,7 @@ def looks():
 def making():
     """Each coming day whose versions are not all finished, and how far each one is."""
     out = []
-    for ep in sorted(EPISODES.glob("????-??-??")):
+    for ep in sorted(d for d in EPISODES.glob("????-??-??*") if DAY.fullmatch(d.name)):
         if ep.name < str(dt.date.today()) or not any((ep / w).is_dir() for w in LABELS) or _read(ep / "approval.json", {}).get("choice"):
             continue
         said = []
@@ -139,7 +139,7 @@ def message(c, day, title, versions, link, again=None):
     m = email.message.EmailMessage()
     m["Subject"], m["From"], m["To"] = f"{'Changed as you asked' if again else 'Ready for review'}: {title}", c["ALERT_EMAIL_FROM"] or c["SMTP_USER"], c["SIGNIN_EMAIL_TO"]
     rows = [f"{v['label']}: " + (f"picture score {v['score']}/10" if v["score"] is not None else "not scored") for v in versions]
-    nice = f"{dt.date.fromisoformat(day):%A, %B} {int(day[-2:])}"
+    nice = f"{dt.date.fromisoformat(day[:10]):%A, %B} {int(day[8:10])}" + (f" on Katha Unheard, number {day[-1]} of 2," if "katha" in day else "")
     ready = f"The {LABELS[again]} for {nice} was made again with your note." if again else f"The video for {nice} is ready."
     m.set_content(f"{ready}\n\n{title}\n\n" + "\n".join(rows) + f"\n\nWatch and approve: {link}\n\nNothing is posted until you approve one.\n")
     m.add_alternative(f"<div style='font:16px/1.5 -apple-system,sans-serif;max-width:480px'><p>{ready}</p><h2 style='margin:0 0 8px'>{html.escape(title)}</h2><ul>" + "".join(f"<li>{html.escape(r)}</li>" for r in rows) +

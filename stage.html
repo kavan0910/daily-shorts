@@ -72,6 +72,15 @@ function captions(T) {
   g.words.forEach((w, i) => { ctx.strokeStyle = 'rgba(0,0,0,.88)'; ctx.lineWidth = 18; ctx.strokeText(w.word, x, 0); ctx.fillStyle = T >= w.start ? (T < w.end + .05 ? EP.accent : '#fff') : '#fff'; ctx.fillText(w.word, x, 0); x += ws[i] + sp; });
   ctx.restore();
 }
+// the spoken "like and subscribe": two buttons that are pressed as it is said
+function ask(T) {
+  const c = EP.cta; if (!c || T < c.start || T >= c.end) return;
+  const p = k.prog(T, c.start, c.start + .3, k.out) * (1 - k.prog(T, c.end - .3, c.end, k.in)), len = c.end - c.start;
+  ctx.save(); ctx.globalAlpha = p; ctx.translate(540, 1545 + 60 * (1 - p)); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `800 46px ${FONT}`;
+  const pill = (x, w, s, a, b, at) => { const on = T > c.start + len * at, d = 1 - .1 * Math.sin(Math.PI * k.clamp((T - c.start - len * at) / .3)); ctx.save(); ctx.translate(x, 0); ctx.scale(d, d); ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 24; k.rect(ctx, -w / 2, -48, w, 96, 48, on ? b : a); ctx.shadowBlur = 0; ctx.fillStyle = on || a !== '#ffffff' ? '#ffffff' : '#16181c'; ctx.fillText(s, 0, 3); ctx.restore(); };
+  pill(-185, 250, 'LIKE', '#ffffff', '#1f7ae0', .52); pill(150, 370, 'SUBSCRIBE', '#e02020', '#3a3f47', .78);
+  ctx.restore();
+}
 const reset = () => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none'; ctx.shadowBlur = 0; ctx.shadowColor = 'transparent'; ctx.setLineDash([]); };
 function drawScene(i, t, blur) {
   const s = EP.scenes[i];
@@ -98,7 +107,7 @@ window.drawAt = (T, withCaptions = true, blur = 0) => {
     ctx.drawImage(old, dx * 1080 * p, dy * 1920 * p);
   } else drawScene(i, t, blur);
   if (window.HOOK) hook(T);
-  if (withCaptions) captions(T);
+  if (withCaptions) { captions(T); ask(T); }
 };
 window.frames = (from, n, fps) => { const out = []; for (let i = 0; i < n; i++) { drawAt((from + i) / fps, true, BLUR); out.push(cv.toDataURL('image/jpeg', .93).slice(23)); } return out; };
 window.still = (T, w) => { drawAt(T); const o = document.createElement('canvas'); o.width = w; o.height = Math.round(w * 16 / 9); o.getContext('2d').drawImage(cv, 0, 0, o.width, o.height); return o.toDataURL('image/jpeg', .9).slice(23); };

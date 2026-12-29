@@ -31,5 +31,15 @@
   "min_script": 7,
   "looks": [
     "old"
-  ]
+  ],
+  "cta": "If you're enjoying this, like and subscribe.",
+  "katha": {
+    "on": false,
+    "channel": "UCq6NjKxJrj4s9_c9Z1LkbOw",
+    "times": [
+      "08:30",
+      "21:30"
+    ],
+    "days_ahead": 1
+  }
 }

@@ -1,0 +1,20 @@
+{"premises": [{
+"based_on": "How Do You Pump Water Automatically Without Electricity?",
+"object": "submarine",
+"who_knows_it": "Practically everyone on Earth can picture and name one, though few have been inside",
+"title": "How Can a Submarine Sink on Purpose and Come Back Up?",
+"question": "It weighs thousands of tonnes and still floats. So how does it sink when it wants to, and then rise again?",
+"first_line": "A submarine weighs thousands of tonnes, and it floats. So how does it sink on purpose, and come back?",
+"simplest_start": "A sealed steel box in a big glass tank of water on the workbench. It bobs like a cork and will not go under.",
+"steps": [
+"so you load it with weights and it sinks, now it is stuck on the bottom, because weight you cannot drop never lets you up",
+"so you want weight you can take on and throw away, and it is all around you: water. Wrap tanks round the hull, open at the bottom, with a vent on top. Vents shut, the trapped air holds the water out and it floats. Vents open, the air rushes out, water climbs in, down it goes",
+"now it cannot come back, so carry air squeezed into steel bottles. Shut the vents, let the air into the tanks, it pushes the water out through the bottom, and the boat rises",
+"go deeper and the flat sides buckle inwards, because the water presses harder with depth, so the hull becomes a round tube with domed ends, which shares the squeeze evenly",
+"now the nose dips, because the weight is never spread quite evenly, so add a small tank at each end and pump water between them until it lies level",
+"and it only goes straight up and down, so add a propeller and small wings that tilt: moving forward, it flies through the water to the depth it wants"
+],
+"whole_machine_run": "The finished research submarine, cut open: vents open, bubbles stream out, tanks fill, it glides down on its wings, levels off, then air hisses in, water is driven out, and it breaks the surface.",
+"last_line": "It never gets lighter by dropping anything. It borrows the sea, and gives it back.",
+"true_because": "Main ballast tanks with flood openings below and vents above, high-pressure air to blow them, trim tanks, hydroplanes and a cylindrical pressure hull are the standard, documented design. A peaceful research submarine is shown: no weapons, no people, no accident."
+}]}

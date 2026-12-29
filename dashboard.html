@@ -977,7 +977,8 @@ const drafts = new Map(), cardsByDay = new Map(), reopened = new Set();
 let reviewDays = null, unfinished = new Map(), reviewAsked = 0, waiting = 0, doneKey = "";
 const changeable = d => (d.posts || []).every(p => p.status === "refused");
 const unanswered = d => !d.choice && changeable(d);
-const longDay = s => { const d = toDate(s); return d ? d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}) : s; };
+const kathaTime = s => (/-katha([12])$/.exec(s) || [])[1] && {1:"8:30 AM",2:"9:30 PM"}[s.slice(-1)];
+const longDay = s => { if (kathaTime(s)) return longDay(s.slice(0,10)) + ", Katha Unheard, " + kathaTime(s); const d = toDate(s); return d ? d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}) : s; };
 
 function badge() {
   const day0 = waiting && (reviewDays || []).find(d => unanswered(d) && d.versions.some(v => !v.rework || v.rework.failed)), go = el("a","call"); go.href = "#review";
@@ -1032,7 +1033,7 @@ function confirmApprove(card, v, source) {
   });
   yes.textContent = "Yes, post it";
   show("approve", d.day, [closer(), add(el("div","confirm"), heading("Approve this one?"), el("p","muted", longDay(d.day) + ": " + LOOKS[v]),
-    el("p","","This will post it to YouTube, TikTok and Instagram at 6 PM on " + longDay(d.day) + ", or right away if that time has passed."), err, add(el("div","row"), yes, no))], source, true);
+    el("p","",(kathaTime(d.day) ? "This will post it to the Katha Unheard YouTube channel at " + kathaTime(d.day) + " on " + longDay(d.day.slice(0,10)) : "This will post it to YouTube, TikTok and Instagram at 6 PM on " + longDay(d.day)) + ", or right away if that time has passed."), err, add(el("div","row"), yes, no))], source, true);
 }
 /* a note on one version: it is made again, and nothing is approved */
 function askChange(card, v, source) {

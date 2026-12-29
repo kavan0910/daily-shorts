@@ -19,7 +19,7 @@ CLAUDE = shutil.which("claude", path="/opt/homebrew/bin:/usr/local/bin:" + str(P
 LABEL = "com.kavan.daily-shorts"
 SR = 24000
 MIN_S, MAX_S = 62, 115
-EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-tiktok)?")  # anything else, such as a -rejected- folder, is not an episode
+EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-tiktok|-katha[12])?")  # anything else, such as a -rejected- folder, is not an episode
 
 
 class Rejected(Exception):
@@ -51,14 +51,18 @@ def write(p, obj):
 
 # ---------- Tracks ----------
 def track(ep):
-    """("main" or "tiktok", date) for an episode folder."""
+    """("main", "tiktok" or "katha", date) for an episode folder. Katha is the second channel, with its own two times a day."""
     m = EPISODE.fullmatch(ep.name)
-    return ("tiktok" if m and m[2] else "main"), (m[1] if m else ep.name)
+    return (m[2].strip("-12") if m and m[2] else "main"), (m[1] if m else ep.name)
 
 
-def episodes(last=None, root=None):
-    """Real episode folders of both tracks, sorted, optionally only those of the last `last` dates."""
-    found = sorted(d for d in (root or EPISODES).glob("????-??-??*") if EPISODE.fullmatch(d.name))
+def post_time(ep):
+    return CFG["katha"]["times"][int(ep.name[-1]) - 1] if track(ep)[0] == "katha" else CFG["post_time"]
+
+
+def episodes(last=None, root=None, katha=False):
+    """Real episode folders of the first channel, or of Katha Unheard, sorted, optionally only those of the last `last` dates. Never both: their numbers must not mix."""
+    found = sorted(d for d in (root or EPISODES).glob("????-??-??*") if EPISODE.fullmatch(d.name) and (track(d)[0] == "katha") == katha)
     if not last:
         return found
     dates = sorted({track(d)[1] for d in found})[-last:]
@@ -68,6 +72,8 @@ def episodes(last=None, root=None):
 def meant_for(ep, service):
     if track(ep)[0] == "tiktok":
         return service == "tiktok"
+    if track(ep)[0] == "katha":
+        return service == "youtube"
     return not (CFG.get("separate_tiktok") and service == "tiktok")
 
 
@@ -185,12 +191,12 @@ def make_script(ep, ledger):
         return read(ep / "script.json")
     t, day = track(ep)
     platform = "tiktok" if t == "tiktok" else "youtube"
-    past = "\n".join(f"- {e['topic']}" for e in ledger[-120:]) or "(none yet)"
+    past = "\n".join(f"- {e['topic']}" for e in ledger[-120:] if e.get("track") != "katha") or "(none yet)"
     ref = read(STATE / "reference_scripts.json")
     examples, weak = [ref[k] for k in ref["examples"]], ref["weak"]
     stories.VIEWERS = growth.viewers(STATE)
     log("Thinking of story ideas")
-    ideas = claude(stories.premise_rules(CFG["channel_theme"], CFG["topics_to_avoid"], day, past, analyst.advice(STATE, day, platform)), stories.PREMISES)["premises"]
+    ideas = read(ep / "ideas.json") or claude(stories.premise_rules(CFG["channel_theme"], CFG["topics_to_avoid"], day, past, analyst.advice(STATE, day, platform)), stories.PREMISES)["premises"]
     score, premise, s, verdict = stories.best_of(claude, ideas, day, SCRIPT, examples, weak, CFG["model"], CFG["model"], log)[0]
     for n in range(5):
         log(f"Fact-checking: {s['title']}")
@@ -216,12 +222,17 @@ def make_voice(ep, script):
     import numpy as np, soundfile as sf
     from kokoro import KPipeline
     log("Recording the voice")
-    voice = CFG["voice"]
-    pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M")
-    audio, scenes, words, t = [], [], [], 0.0
+    voice, katha = script.get("voice", CFG["voice"]), script.get("format") == "katha"
+    pipe = KPipeline(lang_code="a" if katha else voice[0], repo_id="hexgrad/Kokoro-82M")
+    if script.get("say"):  # names the voice would get wrong, in its own sound spelling
+        pipe.g2p.lexicon.golds.update(script["say"])
+    audio, scenes, words, t, asks = [], [], [], 0.0, None
+    ask_after = round(len(script["scenes"]) * .6) - 1 if CFG.get("cta") else None
     for i, sc in enumerate(script["scenes"]):
         start, parts = t, []
-        for r in pipe(sc["narration"], voice=voice, speed=CFG["speed"]):
+        for r in [*pipe(sc["narration"], voice=voice, speed=CFG["speed"]), *(pipe(CFG["cta"], voice=voice, speed=CFG["speed"]) if i == ask_after else [])]:
+            if i == ask_after and r.graphemes.strip() == CFG["cta"]:
+                asks = {"start": round(t, 3), "end": round(t + len(r.audio) / SR + .5, 3)}
             a = r.audio.detach().cpu().numpy()
             for tok in r.tokens or []:
                 if tok.start_ts is None or tok.end_ts is None:
@@ -238,8 +249,9 @@ def make_voice(ep, script):
         audio += parts + [gap]
         t += len(gap) / SR
         scenes.append({"start": round(start, 4), "dur": round(t - start, 4)})
-    if not MIN_S <= t <= MAX_S:
-        raise Rejected(f"Voice-over runs {t:.0f}s, outside {MIN_S}-{MAX_S}s")
+    low = 35 if katha else MIN_S
+    if not low <= t <= MAX_S:
+        raise Rejected(f"Voice-over runs {t:.0f}s, outside {low}-{MAX_S}s")
     v = np.concatenate(audio)
     sf.write(ep / "voice.wav", v, SR)
     sf.write(ep / "music.wav", music(np, len(v), scenes, sum(map(ord, script["topic"]))), SR)
@@ -262,7 +274,7 @@ def make_voice(ep, script):
         a["start"] = a["words"][0]["start"]
         end = a["words"][-1]["end"] + .35
         a["end"] = min(end, b["words"][0]["start"]) if b else end
-    tl = {"duration": t, "scenes": scenes, "words": words, "captions": groups, "accent": script["accent"]}
+    tl = {"duration": t, "scenes": scenes, "words": words, "captions": groups, "accent": script["accent"], "cta": asks}
     write(ep / "timeline.json", tl)
     return tl
 
@@ -445,7 +457,9 @@ def animate_prompt(script, tl):
     lines = []
     for i, (sc, s) in enumerate(zip(script["scenes"], tl["scenes"])):
         cues = " ".join(f"{w['word']}@{w['start'] - s['start']:.1f}" for w in tl["words"] if w["scene"] == i)
-        lines.append(f"SCENE {i + 1} (d={s['dur']:.2f}s)\nVISUAL: {sc['visual']}\nWORDS@SECONDS: {cues}")
+        c = tl.get("cta")
+        note = "\nThe sentence asking for a like is not part of the story: the machine simply keeps running, in a wide clear view, until it is over." if c and s["start"] <= c["start"] < s["start"] + s["dur"] else ""
+        lines.append(f"SCENE {i + 1} (d={s['dur']:.2f}s)\nVISUAL: {sc['visual']}\nWORDS@SECONDS: {cues}{note}")
     return builds.animate_rules(script, lines, helper_reference(), (ROOT / "kit3d.js").read_text())
 
 
@@ -690,7 +704,7 @@ def make_new(ep, *mode):
 
 def rework():
     """Make every version again that Kavan sent back with a note. The finished one takes the place of the old one, unless something was approved meanwhile."""
-    for f in sorted(EPISODES.glob("????-??-??/*/rework.json")):
+    for f in sorted(EPISODES.glob("????-??-??*/*/rework.json")):
         r, now_, ep, which = read(f), f.parent, f.parent.parent, f.parent.name
         if which not in approve.LABELS or r.get("failed"):
             continue
@@ -701,7 +715,11 @@ def rework():
                 log(f"--- {ep.name}: changing the {approve.LABELS[which]} as asked ---")
                 work.mkdir()
                 with counted(f"{ep.name} changed"):
-                    make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
+                    if track(ep)[0] == "katha":
+                        import katha
+                        katha.rework(sys.modules[__name__], ep, work, r["note"])
+                    else:
+                        make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
             if approve.approved(ep):  # Kavan said yes meanwhile
                 f.unlink()
                 shutil.rmtree(work, ignore_errors=True)
@@ -820,7 +838,7 @@ def metadata(ep, s):
     urls = list(dict.fromkeys(x["url"] for x in s["sources"] if x["url"].startswith("https://")))[:4]
     promo = f"\n\n{CFG['promo']}" if CFG.get("promo") else ""
     m = {"title": s["title"][:100],
-         "youtube_description": f"{s['description']}\n\nSources:\n" + "\n".join(urls) + promo + f"\n\nNarration and animation made with AI tools.\n\n#shorts {tags}",
+         "youtube_description": f"{s['description']}\n\nSources:\n" + "\n".join(urls) + promo + ("\n\nPaintings, all free to use: " + "; ".join(dict.fromkeys(f"{c['title']} ({c['museum']})" for c in s["credits"]))[:1200] if s.get("credits") else "") + f"\n\nNarration and animation made with AI tools.\n\n#shorts {tags}",
          "tiktok_caption": f"{s['title']}{promo} {tags}"[:2000],
          "instagram_caption": f"{s['title']}\n\n{s['description']}{promo}\n\n{tags}"[:2000]}
     write(ep / "post.json", m)
@@ -830,7 +848,7 @@ def metadata(ep, s):
 def due_time(ep):
     """The episode's own date at post_time, or None when that moment has passed and it should go out now."""
     try:
-        due = dt.datetime.strptime(f"{track(ep)[1]} {CFG['post_time']}", "%Y-%m-%d %H:%M").astimezone()
+        due = dt.datetime.strptime(f"{track(ep)[1]} {post_time(ep)}", "%Y-%m-%d %H:%M").astimezone()
     except ValueError:
         return None
     return due if due > dt.datetime.now().astimezone() + dt.timedelta(minutes=30) else None
@@ -925,13 +943,34 @@ def browser_check():
             rec["numbers"] = {k: row[k] for k in ("views", "reactions", "comments") if row.get(k) is not None}
         if done:
             write(d / "published.json", done)
+    katha_check()
     if not seen["problems"]:
         write(STATE / "studio.json", {"date": str(dt.date.today())})
 
 
+def katha_check():
+    """What is really on the second channel, and its views."""
+    days = [d for d in episodes(20, katha=True) if read(d / "published.json")]
+    if not days:
+        return
+    try:
+        with webpost.window() as page:
+            rows = webpost._yt_list(page, CFG["katha"]["channel"])
+    except Exception as e:
+        return log(f"Could not read Katha Unheard: {str(e)[:150]}")
+    now = dt.datetime.now().astimezone()
+    for d in days:
+        done, title = read(d / "published.json"), read(d / "post.json", {}).get("title")
+        for rec in done.values():
+            if row := next((r for r in rows if r["title"] == title and r["state"] != "Draft"), None):
+                rec["status"] = "sent" if dt.datetime.fromisoformat(rec["at"]) < now and row["state"] == "Public" else "scheduled"
+                rec["numbers"] = {"views": row["views"], "comments": row["comments"]}
+        write(d / "published.json", done)
+
+
 def retry_refused():
     """Browser uploads that stopped before the final button, for example because a login ran out."""
-    for d in waiting():
+    for d in [*waiting(), *waiting(katha=True)]:
         if track(d)[1] >= str(dt.date.today() - dt.timedelta(days=1)) and read(d / "published.json"):
             log(f"Trying {d.name} again")
             publish(d, read(d / "post.json"))
@@ -989,7 +1028,7 @@ def publish(ep, m, only=None):
             write(ep / "published.json", done)
             log(f"{c['service']}: uploading in the browser")
             try:
-                link = webpost.post(c["service"], ep / "video.mp4", m, due, CFG["youtube_channel"])
+                link = webpost.post(c["service"], ep / "video.mp4", m, due, CFG["katha"]["channel"] if track(ep)[0] == "katha" else CFG["youtube_channel"])
                 done[c["id"]].update(status="scheduled" if due else "sent", link=link)
                 log(f"{c['service']}: " + (f"scheduled for {due:%a %d %b %H:%M}" if due else "posted"))
             except webpost.NotPosted as e:
@@ -1074,7 +1113,7 @@ def fill(post):
         analyst_run()
     if CFG.get("approval"):
         tell()
-        if any(not read(f).get("failed") for f in EPISODES.glob("????-??-??/*/rework.json")):
+        if any(not read(f).get("failed") for f in EPISODES.glob("????-??-??*/*/rework.json")):
             approve.spawn("rework")  # one that was cut off; does nothing while another is at work
         for d in EPISODES.glob("????-??-??/new/frames-100-24"):  # kept so a change only redraws some shots
             if d.parent.parent.name < str(today):
@@ -1086,6 +1125,7 @@ def fill(post):
     todo = [e for e in eps if not sync.covered(e) and not (track(e)[0] == "tiktok" and tiktok_taken(e))]
     if post:
         tiktok_fallback()
+    fill_katha()
     if not todo:
         return log("Every day is already covered")
     if CFG.get("pause_making"):  # the old three.js look is retired; remove this once the Blender look is wired in
@@ -1097,6 +1137,18 @@ def fill(post):
         tiktok_fallback()
     if not ok:
         sys.exit(1)
+
+
+def fill_katha():
+    """One Short for the second channel per time slot: two a day, up to a day ahead. A problem here never stops the first channel."""
+    k = CFG.get("katha", {})
+    if not k.get("on"):
+        return
+    days = [EPISODES / f"{dt.date.today() + dt.timedelta(days=n)}-katha{i}" for n in range(k["days_ahead"] + 1) for i in (1, 2)]
+    ep = next((e for e in days if due_time(e) and not sync.covered(e)), None)
+    if ep:
+        with counted(ep.name):
+            make_day(ep, False)
 
 
 def make_day(ep, post):
@@ -1112,13 +1164,21 @@ def make_day(ep, post):
     log(f"--- Video for {ep.name} ---")
     ledger = read(STATE / "ledger.json", [])
     try:
-        s = make_script(ep, ledger)
         t, day = track(ep)
+        if t == "katha":
+            import katha
+            katha.make(sys.modules[__name__], ep, [e["topic"] for e in ledger if e.get("track") == "katha"])
+        s = make_script(ep, ledger)
         if not any(e["date"] == day and e["topic"] == s["topic"] for e in ledger):
             ledger.append({"date": day, "track": t, "topic": s["topic"], "title": s["title"], "visual_style": s["visual_style"]})
             write(STATE / "ledger.json", ledger)
         tl = make_voice(ep, s)
         m = metadata(ep, s)
+        if t == "katha":
+            status["finished"] = True
+            write(ep / "status.json", status)
+            tell()
+            return True
         if CFG.get("approval"):
             return make_both(ep, s, tl, status)
         make_animation(ep, s, tl)
@@ -1152,7 +1212,7 @@ def make_day(ep, post):
 
 def tell():
     """Mail about every coming day that has something to review. A failed mail is tried again at the next time slot."""
-    for d in episodes(5):
+    for d in episodes(5) + episodes(3, katha=True):
         if track(d)[1] >= str(dt.date.today()) and read(d / "status.json", {}).get("finished"):
             try:
                 if approve.mail(d):
@@ -1215,9 +1275,9 @@ def connect():
     print("Saved. Daily posting is on for: " + (", ".join(f"{c['service']} ({c['name']})" for c in chosen) or "nothing"))
 
 
-def waiting():
+def waiting(katha=False):
     """Finished videos that were never sent, or that Buffer clearly refused."""
-    for d in episodes():
+    for d in episodes(katha=katha):
         sent = [x for x in read(d / "published.json", {}).values() if meant_for(d, x["service"])]
         if track(d)[0] == "tiktok" and tiktok_taken(d):
             continue
