@@ -1,0 +1,97 @@
+{
+ "ok": false,
+ "score": 4.4,
+ "improvements": [
+  {
+   "shots": "Scene 5, and the #23 opening of scene 5",
+   "lost": "'She added more rope' plays over a man (Vasudeva) carrying the baby, and the shot before it shows one Krishna cut at the left edge with a second one below, so Yashoda's tying is never seen.",
+   "change": "Replace both #23 and #15 with #1 for the whole scene. Start on a medium crop of Yashoda's face, both arms and the child: her eyes at 20-25% of frame height, the child's face wholly inside the frame and above 62%, at least 8% of frame width in from the left. On 'She added' push in by 25% toward her hands and the painted cord. Hold on 'rope'.",
+   "points": 1.4
+  },
+  {
+   "shots": "Scene 4 (second half) and scene 9 (first two sampled frames)",
+   "lost": "Under a wall of garlands the small figure in #6 is dim, the caption lies on or against his face, and no mother is visible for 'she threw it away' or the ending.",
+   "change": "Drop #6. In scene 4, cut on 'But seeing' to #22, cropped to Yashoda and the child only: zoom about 1.8x the current scene 7 width, both faces between 30% and 55% of frame height, then push in 8% through 'threw it away'. In scene 9, use #3 throughout: start 15% wider than the opening so Yashoda's whole face and Krishna's face are both inside, eyes at 30-45%, and ease into the exact first-frame crop over the final second.",
+   "points": 1.2
+  },
+  {
+   "shots": "Scenes 1, 5, 7 and 9",
+   "lost": "The golden rope that carries the hook, the two-finger gap and the closing is not visible in any sampled frame, so the central idea is only told in text.",
+   "change": "Use the painted cord in #1 as the rope. In scene 5, crop to the cord and both hands (cord spanning 80% of frame width, at 40-50% height) and run a narrow warm gold light (#FFC54A) along it from left to right. Stop it visibly short of her other hand, by about 8% of frame width, on 'more rope', and repeat once with the same gap. In scene 7, return to the same crop and let the light cross the gap on 'tied', with a half-second bloom.",
+   "points": 0.9
+  },
+  {
+   "shots": "Scene 8",
+   "lost": "'The brothers were freed' shows Krishna leading cowherds under a giant serpent tail, so no falling trees or freed brothers can be read.",
+   "change": "Cut #14 from this scene and stay on #4. Start low, with the trunks filling the lower two thirds, then tilt up them through 'between two trees'. On 'fell', shake the frame by 1.5% for 0.4 s and roll it 3 degrees. Then bloom warm white light (#FFF0C0) from the gap between the two trunks through 'brothers were freed', keeping Krishna's face at 30-40% of frame height.",
+   "points": 0.7
+  },
+  {
+   "shots": "Scene 3 and the first half of scene 4",
+   "lost": "The same wide #13 view appears twice with tiny figures, so neither the broken pot nor the chase reads, and #14 cuts off the head of the god on the swan.",
+   "change": "In scene 3, start on #13 at 2x the current zoom on Krishna's hand and the red pot, tilting down 10% on 'broke'. In #14, crop to Krishna and the sharing circle with the top edge below the sky (about 30% down the current frame), so the swan rider is wholly out. In scene 4, frame #13 on Krishna and the seated woman only, at 2x, faces at 40-55%, and track right to left by 15% of frame width on 'chased', ending before the cut to #22.",
+   "points": 0.6
+  },
+  {
+   "shots": "Scenes 1, 6 and 7, and the final frame of scene 9",
+   "lost": "Yashoda's face is sliced by the left edge in the hook, Krishna is jammed against the left edge at 'be tied', and Brahma is clipped in scene 6.",
+   "change": "In scene 1 (and the matching last frame), pan the #3 camera left by 14% of frame width and pull out 8% so both faces are whole. In scene 7's #1 shot, pan left by 18% so the child's whole face sits at least 10% in from the edge. In scene 6's #5 pull-back, pan so Brahma keeps a margin of at least 6% from the left and top edges at every frame.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scenes 6, 7 and 9",
+   "lost": "Every shot has the same dim vignette and gentle drift, so the infinite-form reveal and the surrender moment arrive with no lift.",
+   "change": "In scene 6, speed the #5 pull-back on 'no end' to 20% over 1.5 s while the edges fall to deep blue-black with denser star points. In scene 7, dim everything outside mother and child by 35% on 'let himself', then raise warm light on both faces by 20% on 'be tied' and hold the camera completely still for 1 s.",
+   "points": 0.4
+  }
+ ],
+ "problems": [
+  {
+   "scene": 5,
+   "fix": "WRONG GOD: #15 shows Vasudeva, a man, carrying infant Krishna while the caption says 'She added more rope', so he reads as Yashoda. Replace it with #1, framed on Yashoda's hands and cord."
+  },
+  {
+   "scene": 5,
+   "fix": "The #23 crop cuts a Krishna figure in half at the left edge, shows a second one below, and has nothing to do with tying him. Replace it with #1."
+  },
+  {
+   "scene": 1,
+   "fix": "Yashoda's face is cut by the left edge. Pan left about 14% of frame width and pull out 8%. No golden rope is visible in the sampled frames."
+  },
+  {
+   "scene": 3,
+   "fix": "The broken pot is not readable in the wide #13 view, and #14 cuts off the head of the god on the swan. Push in 2x on Krishna and the pot, and crop #14 below the sky."
+  },
+  {
+   "scene": 4,
+   "fix": "The #6 face is dim and covered or crowded by the caption, there is no mother, and garlands fill the frame on 'she threw it away'. Use a tight #22 crop of mother and child."
+  },
+  {
+   "scene": 6,
+   "fix": "Brahma is clipped at the frame edge in the #5 shot. Pan so he keeps at least a 6% margin."
+  },
+  {
+   "scene": 7,
+   "fix": "Krishna is jammed against the left edge at 'be tied', and no closing gold rope is visible. Pan left 18% and light the painted cord."
+  },
+  {
+   "scene": 8,
+   "fix": "#14, with cowherds and a serpent tail, plays over 'brothers were freed' and shows neither the trees nor the brothers. Stay on #4 and open light between the trunks."
+  },
+  {
+   "scene": 9,
+   "fix": "The caption sits on or against Krishna's face in #6 and the mother is absent. Use #3 for the whole scene, with both faces whole and above 62% of frame height."
+  }
+ ],
+ "repicked": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "note": "The score was given before these scenes got new pictures."
+}

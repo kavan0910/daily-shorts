@@ -1,0 +1,129 @@
+{
+ "title": "How Does a Submarine Float With Holes in the Bottom?",
+ "topic": "Submarine: how open-bottomed ballast tanks, vents, compressed air, trim tanks and tilting wings let it sink on purpose, hold a depth and rise again",
+ "trend": "Follows the hit \"How Do You Pump Water Automatically Without Electricity?\": a water-and-air puzzle solved by building the machine one part at a time",
+ "hook_text": "Holes in the bottom?",
+ "hook_type": "odd fact",
+ "shape": "build",
+ "visual_style": "One large cutaway model of a peaceful research submarine, about as long as the workbench is wide, in a big clear glass tank of water on a wooden workbench in a calm, softly lit workshop. Near side cut open throughout so the inside shows. Hull in brushed steel with a satin yellow outer skin, ballast tanks in clear acrylic with yellow rims, valves and pipes in brass, air bottles in orange steel, end tanks in green-tinted acrylic, wings and propeller in bronze, loose weights in dark grey iron. Water is clear blue with a bright visible surface line, air is pale white moving dots and bubbles. No people, no hands, no animals, no weapons, no lettering. Same camera side, same materials and same colours in every scene; the machine only grows.",
+ "accent": "#FFFFFF",
+ "scenes": [
+  {
+   "narration": "Many submarines have open holes in the bottom. Not damage. Not even a lid. So why would anyone build one like that?",
+   "visual": "The finished yellow research submarine floats in the glass tank, its back and small tower above the surface. The camera dips below the waterline, passes the short bronze wings near the nose, and looks up at a row of open rectangular holes along the underside of the clear side tanks, blue water trembling at their edges. On the question the parts glide apart and out of frame, leaving only the glass tank of still water on the workbench."
+  },
+  {
+   "narration": "Start with a sealed steel box. It bobs like a cork. Add weights until it sinks. Now it's stuck.",
+   "visual": "A plain brushed steel box, twice as long as it is tall, its near side cut away behind clear glass, drops gently into the tank and bobs high on the surface. A small electric motor sits bolted to its dry floor. Dark iron weights glide in through a lid in the top and stack on the floor, and the box settles lower with each one. The lid seals, the box slips slowly under and lands softly on the tank floor. It rests there, completely still."
+  },
+  {
+   "narration": "You need weight you can throw away: water. But let it in, and the motor drowns. So hang tanks of air outside. Now it won't sink.",
+   "visual": "Blue water glows all around the sunken box. A wrong try: a small port opens in its wall, water pours in and covers the motor, which stops. The picture rewinds and the box is dry and sealed again, its weights still inside. Two long clear acrylic tanks with yellow rims, each nearly as long as the box and half its height, clamp onto its sides on steel brackets. They are closed and full of pale air dots. The box lifts off the floor, rises and floats at the surface, bobbing stubbornly."
+  },
+  {
+   "narration": "So cut holes in the tanks. You'd expect them to fill. The water climbs a little, and stops. The trapped air has nowhere to go. So open a valve on top. Air rushes out, the sea climbs in, and down it goes.",
+   "visual": "Close on the near side tank, below the waterline. Rectangular holes open along its flat underside. Blue water pushes up through them, rises about a tenth of the tank height, slows and stops at a flat, trembling line. Above it the pale air dots pack slightly closer under the closed roof, and the box keeps floating. Then a round brass valve the size of a jar lid settles into the roof of each side tank, and both lift open. Pale air streams out in columns of bubbles, blue water rises through the bottom holes and fills the tanks to the roof. The box leaves the surface and sinks evenly, the motor still dry inside. The view follows it downward without a cut."
+  },
+  {
+   "narration": "And down. The deeper sea crushes the box, but not the tanks. Their holes let it push from both sides. The box must stay sealed, so make it a round tube, to share the squeeze.",
+   "visual": "In the same unbroken dive the water turns a darker, deeper blue. Soft white pressure arrows grow longer around the box and its flat steel walls bow inwards. On the side tanks the arrows appear outside and also inside, coming up through the open holes, in matching pairs, and the clear walls stay straight. The picture rewinds a moment, and the box rounds out and stretches into a steel tube with domed ends, about six times as long as it is wide, still cut open on the near side, with the same motor and a few more iron weights inside, and the side tanks lengthened and curved to fit, holes still open below. The arrows return, evenly spaced all round, and the tube holds its shape. Small empty bronze pivots are visible near its nose and tail."
+  },
+  {
+   "narration": "But a long tube tips. So put a water tank at each end, and pump water between them until it's level.",
+   "visual": "Still sinking slowly, one iron weight slides along the floor of the tube towards the front, and the nose dips. Two small green-tinted tanks, each about a third as wide as the hull, slide into cradles inside the nose and the tail, both half full, joined by a thin brass pipe with a small pump at its middle. The pump turns and blue water runs along the pipe from the nose tank to the tail tank. The level in the nose tank falls, the level in the tail tank rises, and in one smooth movement the hull swings level and stays there."
+  },
+  {
+   "narration": "Level, but on the bottom, and the tanks' air is gone. So bring spare air, squeezed into steel bottles. Shut the valve, let it loose, and it shoves the water out through those same holes. Up it comes! That's why they're open. Those are ballast tanks.",
+   "visual": "The level tube touches down on the tank floor, side tanks full of blue water. Two orange steel bottles, packed with tightly crowded white dots, glide into a cradle inside the hull as a few iron weights glide out to make up for them. Brass pipes run from the bottles to the roofs of the side tanks. The brass valves drop shut and a tap turns. White dots rush along the pipes and spread out at the top of each tank, pushing the water line down, and water streams out of the bottom holes, seen close and from below. The boat climbs and breaks the surface, rocking. The bottles are still mostly full of dots."
+  },
+  {
+   "narration": "But try stopping halfway. Tanks full, it sinks. Tanks empty, it pops up. So how does it stay in between?",
+   "visual": "A soft white line glows across the water at half depth. The brass valves open, bubbles stream out, the side tanks fill, and the level boat sinks straight through the line towards the floor. The valves shut, white dots push the water out of the holes, and the boat rises straight through the line again and pops up at the surface. On the question the camera moves in on the empty bronze pivots near the nose and tail, with the glowing line waiting below."
+  },
+  {
+   "narration": "Fill them again, and add a propeller. It moves forward, still sinking. So add little wings, and tilt them. Down, it dives. Up, it climbs. Just right, it holds its depth. It's flying.",
+   "visual": "The valves open, the side tanks flood and the boat slips under, sinking slowly and level. A bronze propeller fits onto a shaft that runs through a seal in the tail to the motor. It turns and the boat moves forward, still drifting lower. Short bronze wings click onto the empty pivots near the nose and tail. The front edges of the nose wings tilt down and the boat glides deeper, then tilt up and it climbs, water streaming past the wings as pale lines. The wings ease to a slight upward tilt and the boat runs steadily along the glowing half-depth line. The yellow outer skin and small tower close over the far side, leaving the near side cut open. Then the whole machine finishes its run: air rushes from the orange bottles, water pours from the holes, and the finished submarine breaks the surface."
+  },
+  {
+   "narration": "Now push an upside-down cup into the sink. Feel it push back? That's the same trapped air that keeps a submarine up, holes and all.",
+   "visual": "Beside the glass tank, a clear cup lowers itself upside down into a small basin of water. A pocket of pale air dots holds the water low inside it, and the cup bobs back up a little. The camera glides across to the floating yellow submarine and dips under the surface to the same open holes seen in the first shot, the water line trembling just inside them and the pale air packed above."
+  }
+ ],
+ "claims": [
+  "Many submarines have main ballast tanks with flood openings at the bottom that stay open to the sea; some designs fit closable flood valves instead.",
+  "With the vents on top closed, air trapped in the ballast tanks keeps most of the water out and helps the submarine float.",
+  "Opening the vents lets the air escape, sea water enters through the bottom openings, and the submarine submerges.",
+  "To surface, the vents are closed and compressed air stored in high-pressure steel bottles pushes the water out through the same bottom openings.",
+  "Submarines also carry fixed solid ballast to help set their weight and balance.",
+  "Water pressure increases with depth.",
+  "Ballast tanks open to the sea have nearly equal pressure inside and outside when flooded, so they do not need to resist the full pressure of depth.",
+  "A round pressure hull with domed ends resists outside pressure far better than a flat-sided box.",
+  "If weight shifts along its length, a submerged submarine tips towards the nose or the tail.",
+  "Trim tanks near the ends of a submarine are used to keep it level by moving water between them.",
+  "With its main ballast tanks full, a submerged submarine is close to neutral buoyancy; the model shown is slightly heavier than the water it displaces, so it slowly sinks when not moving.",
+  "Main ballast tanks are used for diving and surfacing, not for finely holding a depth in between.",
+  "Hydroplanes, small tilting wings, control a submarine's depth and angle as the propeller drives it forward, and can hold a slightly heavy submarine at a steady depth.",
+  "An upside-down cup pushed into water traps air that keeps most of the water out, and the water pushes the cup back up."
+ ],
+ "description": "There are open holes in the bottom of this submarine, and they're the reason it can come back up. We build one from a plain steel box, one part at a time, until it can sink on purpose, hold its depth and rise again. The design shown is a research submarine with open-bottomed ballast tanks. 3D animation.",
+ "hashtags": [
+  "engineering",
+  "howitworks",
+  "submarine",
+  "3danimation",
+  "physics"
+ ],
+ "format": "bench",
+ "sources": [
+  {
+   "claim": "Main ballast tanks are vented at the top to dive; water enters through openings at the bottom, and vents are closed for surfacing.",
+   "url": "https://en.wikipedia.org/wiki/Vent_(submarine)"
+  },
+  {
+   "claim": "Ballast tank design, including open flood openings and valve-fitted variants.",
+   "url": "https://en.wikipedia.org/wiki/Ballast_tank"
+  },
+  {
+   "claim": "Compressed air from storage flasks forces water out of the ballast tanks so the submarine surfaces.",
+   "url": "https://ffden-2.phys.uaf.edu/212_fall2003.web.dir/Edwin_Monin/Surfacing%20and%20Submerging.htm"
+  },
+  {
+   "claim": "Flood and vent openings are the key hardware of submarine main ballast tanks.",
+   "url": "https://www.gup.ugal.ro/ugaljournals/index.php/fanship/article/view/6308"
+  },
+  {
+   "claim": "Spaces between the outer and pressure hulls are flooded with seawater, so pressure across the outer structure is negligible.",
+   "url": "https://www.marineinsight.com/naval-architecture/introduction-to-submarine-design/"
+  },
+  {
+   "claim": "Pressure hulls use cylindrical and spherical shapes to resist sea pressure.",
+   "url": "https://web.mit.edu/12.000/www/m2005/a2/5/Word_Hull.html"
+  },
+  {
+   "claim": "Water pressure increases with depth, about one atmosphere every 10 metres.",
+   "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+  },
+  {
+   "claim": "Submarines carry solid ballast, usually lead, to improve stability and adjust trim.",
+   "url": "https://nuke.fas.org/guide/usa/doctrine/navy/jfmm/vol4/III_CH02.htm"
+  },
+  {
+   "claim": "Water is moved between forward and aft trim tanks to level the boat, and neutral buoyancy is set with variable tanks rather than the main ballast tanks.",
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/submarine1.htm"
+  },
+  {
+   "claim": "Hydroplanes control a moving submarine's pitch and depth.",
+   "url": "https://www.wikipedia.org/wiki/Bow_plane"
+  },
+  {
+   "claim": "Air trapped in an upside-down cup keeps the water out.",
+   "url": "https://scienceinschool.org/wp-content/uploads/2021/03/Issue52_FantasticFeats.pdf"
+  }
+ ],
+ "script_score": 7,
+ "platform": "youtube",
+ "plan": {
+  "mode": "explore",
+  "follows": null
+ }
+}

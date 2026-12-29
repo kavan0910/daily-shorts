@@ -37,3 +37,7 @@ episodes/**/review/
 episodes/**/rework-*/
 episodes/**/before-*/
 episodes/**/new/
+
+# Katha: cached paintings, and scenes.js files that carry whole pictures
+state/art/
+episodes/*-katha*/old/scenes.js
