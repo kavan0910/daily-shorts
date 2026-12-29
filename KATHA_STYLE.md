@@ -42,6 +42,11 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - Each shot hands over to the next: a look, then what is looked at; a hand moves, then what it touches; the same object, wind or light carries across the cut.
 - Lay all first frames side by side before any movement is made. If one looks like another film, paint it again.
 
+## Keep them watching (both channels, Kavan's plan, 2026-12-29)
+- The first 2 seconds hold the strongest picture. A video that begins in the dark shows a flash of its best moment first.
+- Cut dead pauses. No goodbye at the end: the last picture leads back to the first, so it loops.
+- After posting, read three numbers in YouTube Studio: stayed or swiped away, the watching curve, and where it drops. A drop at the start means the opening is weak; in the middle, too much explaining; at the end, too long a finish. Fix that part in the next video.
+
 ## A frame is refused if
 - Beside the other frames it looks like a different film.
 - The face, crown, tilak, beads or clothes differ from the master portrait.

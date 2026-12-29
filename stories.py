@@ -24,7 +24,11 @@ LOOP = """THE STORY LOOP. Run it at least three times, one loop after another:
 a. STAKES: within the first two sentences there is something to root for and something it stands to lose, soon.
 b. BIG QUESTION: give just enough for one exact question to form in the viewer's own head. Hold the answer back.
 c. HEAD FAKE: let them feel sure of the obvious answer, then show it is wrong. At least once in every script, and only with what is true: the wrong guess is one people really make, and we never state it as a fact.
-d. RE-HOOK: the line that answers one question already opens the next. No sentence before the last may leave the viewer with nothing to wait for. Never fill the gap with "but wait" or "you won't believe": the event itself does it."""
+d. RE-HOOK: the line that answers one question already opens the next. No sentence before the last may leave the viewer with nothing to wait for. Never fill the gap with "but wait" or "you won't believe": the event itself does it.
+KEEP THEM WATCHING (Kavan's plan, 2026-12-29):
+- Opening: the strongest picture of the whole video is on screen in the first 2 seconds, with a reason to stay. No greeting, no introduction, no slow start.
+- Middle: cut every explanation the story works without. No dead pause. The picture changes often.
+- Ending: give the answer, then stop. No goodbye, no "that's it", no summary. The last picture and line lead straight back into the first, so it plays again."""
 
 CRAFT = """WHAT MAKES THESE VIDEOS WORK: the viewer invents a famous machine, one part at a time, and is surprised to end up with the real thing.
 1. THE OBJECT IS KNOWN BY EVERYONE ON EARTH, by name and by hand: a ten-year-old and a grandmother in any country have used it or seen it this year (a lock, a toilet, a car engine, a lift, a fridge, a zip, a clock, a bicycle, a light switch, a pen). Few of them know what happens inside. If the name needs explaining, or people would ask "a what?", it is out.
