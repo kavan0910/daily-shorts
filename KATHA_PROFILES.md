@@ -77,3 +77,6 @@ A god's full power wakes, in a war or alone, with the main weapon or weapons. Dh
 ## Ganpati ji intro: first idea, 15 to 20 seconds (not started, for Kavan to judge)
 1. Dark. One small lamp is lit. 2. Its light finds an eye, calm, slowly opening. 3. An ear moves like a great fan, and dust turns to gold. 4. A hand: the axe. Another: the noose. Another: the sweet modak. 5. The broken tusk, very close, light sliding along it. 6. His little mouse looks up in wonder. 7. Wide and low: Ganesha seated, huge, the temple waking around him, petals falling. 8. He raises his palm in blessing. The channel's name.
 Feelings: stillness, wonder, power, warmth. Words: at most one line in Hindi or Sanskrit, for example the known prayer "Vakratunda Mahakaya". Check the objects in his hands and the side of the broken tusk against a trusted source before painting.
+
+**Master portrait:** `cast/ganesha.png` (2026-12-29, waits for Kavan's yes). Four arms: axe and rope noose above, blessing palm and modak below; his right tusk is the broken one.
+**The one line for every prompt of this video:** inside an ancient dark stone temple before dawn, deep indigo shadows and marigold orange, lit only by the golden flames of small oil lamps, thin incense smoke.
