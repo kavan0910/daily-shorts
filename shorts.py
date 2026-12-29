@@ -605,7 +605,7 @@ def make_animation(ep, script, tl, must_pass=True, note=""):
     js = ep / "scenes.js"
     if not js.exists():
         log("Animating the scenes")
-        js.write_text(strip_code(claude(base, timeout=1500)))
+        js.write_text(strip_code(claude(base, timeout=1800, cap=6)))  # the whole film in one answer; a cut-off one is thrown away
     asked = f"The owner watched the video and asked for this change: {note}" + ("\n" + (builds.BENCH_LOOK if script.get("format") == "bench" else builds.LOOK) if "referen" in note.lower() else "") if note else ""
 
     def redraw(fixes, faults, sheets, cap=None):
