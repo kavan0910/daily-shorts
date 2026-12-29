@@ -2,75 +2,81 @@
  "channels": {
   "@MildlyElsewhere": {
    "status": "watch",
-   "tried": "2026-12-29T19:33:14.227137+00:00",
+   "tried": "2026-12-29T23:31:05.597850+00:00",
    "videos": [
+    {
+     "id": "hEZZRJ9aPKg",
+     "title": "You Can Jet-Ski Through Every Back Yard on This Street, Except Gary's",
+     "views": 19000,
+     "per_hour": null
+    },
     {
      "id": "MIe8_uuoac8",
      "title": "He Won't Let You Stand on the Bus, So You Water-Ski Behind It",
-     "views": 1100,
-     "per_hour": null
+     "views": 12000,
+     "per_hour": 2750
     },
     {
      "id": "Ko4xY7NNEeY",
      "title": "He Dug a Ditch Through His Living Room and Sent the Flood Out the Back Door",
-     "views": 47000,
-     "per_hour": 9255
+     "views": 87000,
+     "per_hour": 10090
     },
     {
      "id": "1zK6ZBysNP8",
      "title": "He's Stuck in Wet Cement, and They're Lowering a House on Him",
-     "views": 11000,
-     "per_hour": 595
+     "views": 12000,
+     "per_hour": 252
     },
     {
      "id": "VWtfi86zmdQ",
      "title": "He's Stuck Halfway Down the Zip Line, and the Next Guy Just Let Go",
-     "views": 271000,
-     "per_hour": 13552
+     "views": 307000,
+     "per_hour": 9081
     },
     {
      "id": "znvzZT4b-q0",
      "title": "The Only Thing Holding Him Is the Guard Dog",
-     "views": 39000,
-     "per_hour": 331
+     "views": 40000,
+     "per_hour": 252
     },
     {
      "id": "4IhoomUvLJ8",
      "title": "Runaway Trucks Kept Hitting His House, So He Built a Ramp",
-     "views": 184000,
-     "per_hour": 1322
+     "views": 187000,
+     "per_hour": 757
     },
     {
      "id": "_cSFf_CC0Eo",
      "title": "Two Couples Are in a Hot Tub, and It's Sliding Down a Ski Slope",
-     "views": 359000,
-     "per_hour": 5949
+     "views": 374000,
+     "per_hour": 3784
     },
     {
      "id": "IQYcnfz4ky8",
      "title": "He Was Burning Weeds Off a Cliff, and He Just Lit His Own Rope",
      "views": 1200000,
-     "per_hour": 33053
+     "per_hour": 0
     },
     {
      "id": "KmgmI8TUhJw",
      "title": "He's Water-Skiing, and There's Nobody Driving the Boat",
-     "views": 441000,
-     "per_hour": 992
+     "views": 444000,
+     "per_hour": 757
     },
     {
      "id": "H6u375Xpmpk",
      "title": "He Fell Off a Ship in the Middle of the Pacific, and Nobody Saw Him Go",
-     "views": 3700000,
+     "views": 3900000,
      "seconds": 76,
      "date": "2026-12-27",
-     "per_hour": 33053
+     "per_hour": 50451
     },
     {
      "id": "4CuPx3WTJEQ",
      "title": "He Licked a Frozen Train on a Dare, and It's Leaving",
-     "views": 16000,
-     "per_hour": 0
+     "views": 17000,
+     "per_hour": 252
     },
     {
      "id": "vLBJS-XEKG4",
@@ -81,26 +87,26 @@
     {
      "id": "BI7C3pcUKmo",
      "title": "He Caught a Giant Tuna, and It Dragged Him Fifty Feet Down",
-     "views": 1300000,
-     "per_hour": 0
+     "views": 1400000,
+     "per_hour": 25225
     },
     {
      "id": "tWnquKVS3Os",
      "title": "He Flooded His Own Basement the Day Before the River Could",
-     "views": 566000,
-     "per_hour": 2644
+     "views": 570000,
+     "per_hour": 1009
     },
     {
      "id": "PUZus0yb1HQ",
      "title": "Grandma Bet the House on a Chicken, and Grandpa's Still Inside",
-     "views": 63000,
-     "per_hour": 0
+     "views": 64000,
+     "per_hour": 252
     },
     {
      "id": "FIcmLW2K4EA",
      "title": "Your Dog's Under the Ice, and the Sea Is Coming Back",
-     "views": 682000,
-     "per_hour": 7933
+     "views": 700000,
+     "per_hour": 4541
     },
     {
      "id": "PZN3E-LqOn8",
@@ -121,14 +127,14 @@
     {
      "id": "nY26OFxEtqA",
      "title": "You Can Swing All the Way Over the Top. You Just Need a Hole and a Pigeon",
-     "views": 251000,
-     "per_hour": 992
+     "views": 255000,
+     "per_hour": 1009
     },
     {
      "id": "yjYwW5eJY-U",
      "title": "Nobody Lets You Onto the Highway, So You Launch Your Car",
-     "views": 284000,
-     "per_hour": 3636
+     "views": 297000,
+     "per_hour": 3279
     },
     {
      "id": "1s53UkONIzc",
@@ -140,19 +146,19 @@
      "id": "ceNQ1VQOpf4",
      "title": "He's Holding an Alligator's Mouth Shut, and His Hands Are Slipping",
      "views": 19000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "-f2by6H1jUc",
      "title": "He Fell Through the Ice and Can't Find the Hole",
-     "views": 524000,
-     "per_hour": 1983
+     "views": 530000,
+     "per_hour": 1514
     },
     {
      "id": "AucUceNDVso",
      "title": "He Ran Off a Mountain on a Hang Glider, and Nobody Clipped Him On",
-     "views": 591000,
-     "per_hour": 3305
+     "views": 598000,
+     "per_hour": 1766
     },
     {
      "id": "WyHxdKOqH_k",
@@ -171,32 +177,32 @@
     {
      "id": "q52l-dW1U8w",
      "title": "He Put His Whole House on an Elevator to Hide It From a Tornado",
-     "views": 691000,
-     "per_hour": 1983
+     "views": 694000,
+     "per_hour": 757
     },
     {
      "id": "N6FUqbCpE0c",
      "title": "He Drained a Whole Lake to Catch One Fish",
-     "views": 376000,
-     "per_hour": 1322
+     "views": 381000,
+     "per_hour": 1261
     },
     {
      "id": "7kn6E3lfPfg",
      "title": "He Set His Coat on Fire and Ran at a Train",
-     "views": 122000,
-     "per_hour": 0
+     "views": 123000,
+     "per_hour": 252
     },
     {
      "id": "Up_PBSZZBTc",
      "title": "He Pulled the Plug Out of His Own Sinking Boat",
-     "views": 148000,
-     "per_hour": 331
+     "views": 149000,
+     "per_hour": 252
     },
     {
      "id": "Ck65_scHRGY",
      "title": "The Cargo Ship That Hit a Shopping Mall",
-     "views": 198000,
-     "per_hour": 0
+     "views": 199000,
+     "per_hour": 252
     },
     {
      "id": "XL6W7J-WlEk",
@@ -215,14 +221,14 @@
     {
      "id": "p2XyaKv43LM",
      "title": "Why He Broke Open a River of Lava",
-     "views": 210000,
-     "per_hour": 661
+     "views": 211000,
+     "per_hour": 252
     },
     {
      "id": "_x5paGaWwGU",
      "title": "The Captain Who Stayed on His Sinking Ship",
      "views": 288000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "tUldp_qkusM",
@@ -230,43 +236,43 @@
      "views": 6900000,
      "seconds": 74,
      "date": "2026-12-22",
-     "per_hour": 33053
+     "per_hour": 0
     },
     {
      "id": "3fk5SQKfxFA",
      "title": "Why Two Billion Mice Fled a Lake",
-     "views": 207000,
-     "per_hour": 0
+     "views": 208000,
+     "per_hour": 252
     },
     {
      "id": "wt_nLMhF-vY",
      "title": "A Water Slide for Trees",
-     "views": 626000,
-     "per_hour": 1322
+     "views": 630000,
+     "per_hour": 1009
     },
     {
      "id": "FJwfxZWYCcY",
      "title": "He Blew Up a Dam From His Desk",
      "views": 273000,
-     "per_hour": 661
+     "per_hour": 0
     },
     {
      "id": "wC61VTc8dbM",
      "title": "Why They Dug Under the Sea to Blow Up a Mountain",
-     "views": 528000,
-     "per_hour": 331
+     "views": 529000,
+     "per_hour": 252
     },
     {
      "id": "_de9pMb_Hgc",
      "title": "He Drove a Tractor Straight Into Molten Iron",
      "views": 425000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "BaTkKKdkv9M",
      "title": "Seattle Washed Away the Hill Around His House",
      "views": 553000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "sDJ_EYiRIP8",
@@ -285,8 +291,8 @@
     {
      "id": "KZ6_wvHRTV4",
      "title": "Can You Stop a Sinkhole by Digging a Hole?",
-     "views": 1300000,
-     "per_hour": 33053
+     "views": 1200000,
+     "per_hour": 0
     },
     {
      "id": "PzKCGYjZtdI",
@@ -299,45 +305,39 @@
      "title": "How to Blow Up a House Like a Balloon",
      "views": 43000,
      "per_hour": 0
-    },
-    {
-     "id": "zbRQRXUEC2g",
-     "title": "The Great White They Rescued Twice",
-     "views": 110000,
-     "per_hour": 0
     }
    ],
-   "median": 286000,
-   "read": "2026-12-29T19:33:14.227137+00:00",
+   "median": 302000,
+   "read": "2026-12-29T23:31:05.597850+00:00",
    "fails": 0
   },
   "@TheUniverseDisagrees": {
    "status": "watch",
-   "tried": "2026-12-29T20:31:35.347700+00:00",
+   "tried": "2026-12-29T23:31:08.460832+00:00",
    "videos": [
     {
      "id": "pzm_Cq3KT3U",
      "title": "How a Spiral Pump Moves Water Uphill Without Electricity",
-     "views": 20000,
-     "per_hour": 2552
+     "views": 27000,
+     "per_hour": 2339
     },
     {
      "id": "Q71a5Z2xiAU",
      "title": "Why NASA Held Its Mars Probe Down With a Shovel",
-     "views": 252000,
-     "per_hour": 27769
+     "views": 317000,
+     "per_hour": 21721
     },
     {
      "id": "_ZTt6SujdGE",
      "title": "How Do You Get Hot Water Without Electricity or Gas?",
-     "views": 236000,
-     "per_hour": 751
+     "views": 239000,
+     "per_hour": 1002
     },
     {
      "id": "2bsEk2f1TyU",
      "title": "How Do You Grow Winter Potatoes in Straw Bale?",
      "views": 43000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "m-hEWBXvQX4",
@@ -350,8 +350,8 @@
     {
      "id": "2Cf4PMQXYXQ",
      "title": "NASA's Mars Rover May Have Died Thinking It Was Still Afternoon",
-     "views": 116000,
-     "per_hour": 250
+     "views": 117000,
+     "per_hour": 334
     },
     {
      "id": "RETLDEI6YOM",
@@ -359,21 +359,21 @@
      "views": 21000000,
      "seconds": 179,
      "date": "2026-12-22",
-     "per_hour": 250170
+     "per_hour": 0
     },
     {
      "id": "0XqKoL9-tu0",
      "title": "Why NASA Might Tear Apart a Wheel on Mars",
-     "views": 4500000,
+     "views": 4600000,
      "seconds": 165,
      "date": "2026-12-20",
-     "per_hour": 0
+     "per_hour": 33417
     },
     {
      "id": "JTI4RD0IB_g",
      "title": "How Do You Land on Venus and Miss the Ground?",
-     "views": 254000,
-     "per_hour": 500
+     "views": 255000,
+     "per_hour": 334
     },
     {
      "id": "UrDYg1Mald8",
@@ -385,7 +385,7 @@
      "id": "nmNfHAKPVGM",
      "title": "How a Whip Breaks the Sound Barrier",
      "views": 59000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "n9ta5VHHBJ8",
@@ -396,20 +396,20 @@
     {
      "id": "LQV89LpcOwc",
      "title": "How Car Tires Work",
-     "views": 30000,
-     "per_hour": 0
+     "views": 31000,
+     "per_hour": 334
     },
     {
      "id": "9dbgXV45i_I",
      "title": "Why Put a Hole in a Dam?",
-     "views": 92000,
-     "per_hour": 0
+     "views": 93000,
+     "per_hour": 334
     },
     {
      "id": "yRyPS3Ba5So",
      "title": "Why You Shouldn’t Run From a Fallen Power Line",
      "views": 46000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "tWOh4QDXrRA",
@@ -421,13 +421,13 @@
      "id": "oBmEKcxXwgY",
      "title": "How to Stop Molehills on Your Lawn",
      "views": 50000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "0rxjzLA4GIA",
      "title": "How Do Stone Circles in the Ocean Catch Fish?",
-     "views": 382000,
-     "per_hour": 0
+     "views": 383000,
+     "per_hour": 334
     },
     {
      "id": "C8kgF8pZY88",
@@ -441,7 +441,7 @@
      "id": "eFU33_CVqy4",
      "title": "Does your car BURN a lot of gas?",
      "views": 16000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "NJMigM2yDlo",
@@ -453,7 +453,7 @@
      "id": "5OB8MzBK-DE",
      "title": "Why Driving Faster Uses More Gas",
      "views": 12000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "hI-CC-yG0s0",
@@ -464,20 +464,20 @@
     {
      "id": "BhDPf1yVa2o",
      "title": "How fiber optic cables trap light across oceans",
-     "views": 10000,
-     "per_hour": 0
+     "views": 11000,
+     "per_hour": 334
     },
     {
      "id": "Kx-3CzOfetA",
      "title": "The Invisible Line That Destroys Moons #space #science #mars",
      "views": 9100,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "BiUvNYRs7MQ",
      "title": "What If Earth Ripped the Moon Apart?",
      "views": 9100,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "nAeWlcBXmTs",
@@ -489,7 +489,7 @@
      "id": "-I46a3lc7eU",
      "title": "Why Spacecrafts Slow Down to Go Faster in Orbit",
      "views": 8900,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "t_qWkrenJd0",
@@ -507,13 +507,13 @@
      "id": "zuqMSLafkbs",
      "title": "The Geometry of Light: 3D Animation",
      "views": 4900,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "4BjsxaCIXg0",
      "title": "What if the Sun Got Half as Hot?",
      "views": 22000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "bcaBQxpLzxw",
@@ -536,10 +536,10 @@
     {
      "id": "EsAkvZopwpw",
      "title": "Why NASA Uses Tin Foil Instead of Thick Armor in Space",
-     "views": 738000,
+     "views": 739000,
      "seconds": 66,
      "date": "2026-11-21",
-     "per_hour": 0
+     "per_hour": 334
     },
     {
      "id": "FzbQGBs7GX0",
@@ -581,7 +581,7 @@
     }
    ],
    "median": 64000,
-   "read": "2026-12-29T20:31:35.347700+00:00",
+   "read": "2026-12-29T23:31:08.460832+00:00",
    "fails": 0
   },
   "@DenisShmalts": {
@@ -1476,37 +1476,37 @@
   "@GeoAnd_More": {
    "status": "watch",
    "found_by": "these are the BIGGEST seas on earth! #history #geography",
-   "tried": "2026-12-29T19:33:10.019916+00:00",
+   "tried": "2026-12-29T23:31:02.643807+00:00",
    "videos": [
     {
      "id": "3Fso9zyK4dg",
      "title": "what if the United States gave back all its land to its former owners #geography #history",
-     "views": 18000,
-     "per_hour": 3008
+     "views": 30000,
+     "per_hour": 3027
     },
     {
      "id": "F7LqXKTO114",
      "title": "US states at their greatest extent! #geography #history",
-     "views": 35000,
-     "per_hour": 0
+     "views": 36000,
+     "per_hour": 252
     },
     {
      "id": "V_m1TXSrfj4",
      "title": "imagine if the biggest country on each continent took over its neighbours! #history #geography",
-     "views": 139000,
-     "per_hour": 331
+     "views": 140000,
+     "per_hour": 252
     },
     {
      "id": "x3_DHjrCk_8",
      "title": "what if countries only kept territories outside their capital's continent? #history #geography",
      "views": 189000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "HqTYk7VSX4Q",
      "title": "What if countries' sizes were ranked by ocean instead of land? #history #geography",
-     "views": 256000,
-     "per_hour": 0
+     "views": 257000,
+     "per_hour": 252
     },
     {
      "id": "I3QbAglxqLA",
@@ -1518,7 +1518,7 @@
      "id": "XIkPmai8PJI",
      "title": "What if countries only kept land on the same continent as their capital? #history #geography",
      "views": 692000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "YT68dYDh8IA",
@@ -1662,7 +1662,7 @@
      "id": "aBRLw7OlA1A",
      "title": "If the Roman empire was a modern country #history #whatif",
      "views": 372000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "TXf0Wsy-LeY",
@@ -1734,7 +1734,7 @@
      "id": "r1jampx37tk",
      "title": "Why New Zealand REFUSED to join Australia #history",
      "views": 96000,
-     "per_hour": 331
+     "per_hour": 0
     },
     {
      "id": "jGv9OUMPaOc",
@@ -1776,7 +1776,7 @@
     }
    ],
    "median": 193500,
-   "read": "2026-12-29T19:33:10.019916+00:00",
+   "read": "2026-12-29T23:31:02.643807+00:00",
    "fails": 0
   },
   "@homie.engineer": {
@@ -2094,7 +2094,7 @@
   "@TheSingularityMind": {
    "status": "watch",
    "found_by": "How Many Things Exist in the Universe? 🌌 #Space",
-   "tried": "2026-12-29T20:31:37.939201+00:00",
+   "tried": "2026-12-29T23:31:11.486813+00:00",
    "videos": [
     {
      "id": "YIhB2PGU-og",
@@ -2107,8 +2107,8 @@
     {
      "id": "dUirt0YUx0U",
      "title": "Mars: I Once Had Rivers 🌊🔴 #Space",
-     "views": 114000,
-     "per_hour": 751
+     "views": 116000,
+     "per_hour": 668
     },
     {
      "id": "WfLnYLThROc",
@@ -2146,7 +2146,7 @@
      "id": "S6m6Uga50RI",
      "title": "Major Astronomical Events in December 2026! 🌌 #Space",
      "views": 181000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "etqHi-qIIVQ",
@@ -2362,105 +2362,105 @@
     }
    ],
    "median": 71500,
-   "read": "2026-12-29T20:31:37.939201+00:00",
+   "read": "2026-12-29T23:31:11.486813+00:00",
    "fails": 0
   },
   "@Engineering-group15": {
    "status": "watch",
    "found_by": "🚗 VEHICLE DRIVETRAIN SYSTEM EXPLAINED | Complete Automotive Engineering",
-   "tried": "2026-12-29T20:31:40.525593+00:00",
+   "tried": "2026-12-29T23:31:14.463603+00:00",
    "videos": [
     {
      "id": "ry3YYm7jl0o",
      "title": "🔥 TURBOCHARGED ENGINE SYSTEM | How Turbocharger Works | Complete Components & Working Principle",
-     "views": 1700,
-     "per_hour": 259
+     "views": 2300,
+     "per_hour": 200
     },
     {
      "id": "LnCau-hCkKE",
      "title": "🚗 PUSH BUTTON START SYSTEM WIRING CIRCUIT | Smart Key (PEPS) & Keyless Engine Start System Explained",
-     "views": 14000,
-     "per_hour": 1701
+     "views": 16000,
+     "per_hour": 668
     },
     {
      "id": "S_D_x82PLAM",
      "title": "🚗 TURBOCHARGED ENGINE SYSTEM | How It Works & Key Components | Complete Automotive Engineering",
-     "views": 18000,
-     "per_hour": 1751
+     "views": 22000,
+     "per_hour": 1337
     },
     {
      "id": "sFQVSGRBg-k",
      "title": "🚗 How to Wire Turn Signal & Hazard Lights with Pilot Indicator | 3-Pin Flasher Relay Wiring Diagram",
-     "views": 920,
-     "per_hour": 95
+     "views": 999,
+     "per_hour": 26
     },
     {
      "id": "Hn-BDDLBxO8",
      "title": "🚗 EGR (EXTERNAL) COMPONENTS | Exhaust Gas Recirculation System | Automotive Engineering",
-     "views": 3700,
-     "per_hour": 75
+     "views": 4000,
+     "per_hour": 100
     },
     {
      "id": "yC06N8xJpjs",
      "title": "🚗 Exhaust Smoke Colors and Their Causes | Car Engine Problems Explained",
-     "views": 9800,
-     "per_hour": 575
+     "views": 10000,
+     "per_hour": 67
     },
     {
      "id": "SZT0p4DPKRg",
      "title": "⚡ Automatic Transfer Switch (ATS) Wiring Diagram | Electrical Engineering #engineering",
-     "views": 840,
-     "per_hour": 17
+     "views": 871,
+     "per_hour": 10
     },
     {
      "id": "2Y9U9CNd_ag",
      "title": "🚜 Excavator Hydraulic Hammer System | Rock Breaker Working Mechanism | Engineering Explained",
-     "views": 320000,
+     "views": 322000,
      "seconds": 10,
      "date": "2026-12-27",
-     "per_hour": 2752
+     "per_hour": 668
     },
     {
      "id": "aT-db4hhm0I",
      "title": "🚲 BIKE CHAIN SPROCKET SIZE | 110cc, 125cc, 140cc & 190cc #engineeringgroup #mechanicalengineering",
      "views": 14000,
-     "per_hour": 751
+     "per_hour": 0
     },
     {
      "id": "zVQqCVY26M8",
      "title": "🔧 Hydraulic Bearing Puller | Parts, Working Principle & Applications #engineeringgroup #engineering",
-     "views": 3900,
-     "per_hour": 50
+     "views": 4100,
+     "per_hour": 67
     },
     {
      "id": "a1hqDQ3k7E8",
      "title": "⚡ HYBRID SOLAR & GENERATOR POWER SYSTEM | Complete Wiring & Connection Diagram",
-     "views": 13000,
-     "per_hour": 0
+     "views": 14000,
+     "per_hour": 334
     },
     {
      "id": "tyg7eRW8ejk",
      "title": "🚗 How ABS Works | Wiring & Hydraulic Diagram | Anti-Lock Braking System Explained #engineering",
      "views": 39000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "9QxdRBmRm7w",
      "title": "🚗 Instrument Cluster Wiring Overview | Automotive Electrical System #engineeringgroup",
-     "views": 155000,
-     "per_hour": 2001
+     "views": 157000,
+     "per_hour": 668
     },
     {
      "id": "oKW8MRuYQoo",
      "title": "⚡ How to Reduce Electricity Bill Using Capacitors | Power Factor Correction #engineering",
-     "views": 1100,
-     "per_hour": 0
+     "views": 1200,
+     "per_hour": 33
     },
     {
      "id": "oo99AEonH2A",
      "title": "☀️ Solar Power System Wiring Diagram | Solar Panel Connection Explained #engineeringgroup",
-     "views": 32000,
-     "per_hour": 0
+     "views": 33000,
+     "per_hour": 334
     },
     {
      "id": "kwU81MpYecY",
@@ -2471,8 +2471,8 @@
     {
      "id": "6qatQv0pc7Y",
      "title": "🚗 Inside Your Car’s Electrical System | Complete Automotive Electrical System Explained #engineering",
-     "views": 30000,
-     "per_hour": 0
+     "views": 31000,
+     "per_hour": 334
     },
     {
      "id": "6xmB3sbrExU",
@@ -2483,48 +2483,48 @@
     {
      "id": "2FR6b4YmIyI",
      "title": "🚗 CAR ALTERNATOR WORKING PRINCIPLE | PARTS & FUNCTIONS | AUTOMOBILE ENGINEERING @Engineering-group15",
-     "views": 258000,
+     "views": 266000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 4503
+     "per_hour": 2673
     },
     {
      "id": "ot2eDEnUExg",
      "title": "🏍️ MOTORCYCLE WIRING HARNESS EXPLAINED | Complete Electrical System #engineeringgroup",
-     "views": 337000,
+     "views": 345000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 9006
+     "per_hour": 2673
     },
     {
      "id": "MKehqveZbKM",
      "title": "☀️ SOLAR POWER PLANT – ELECTRICITY GENERATION | Complete Working Explained | Engineering Group",
-     "views": 7300,
-     "per_hour": 25
+     "views": 7400,
+     "per_hour": 33
     },
     {
      "id": "7Wwge_rwoN4",
      "title": "🔧 Hydraulic Cylinder | Parts & Working Principle | Engineering Explained #engineeringgroup",
-     "views": 49000,
-     "per_hour": 751
+     "views": 50000,
+     "per_hour": 334
     },
     {
      "id": "vW67Y3nEdB0",
      "title": "🚗 INSTRUMENT CLUSTER WIRING OVERVIEW | AUTOMOTIVE ELECTRICAL GUIDE | ENGINEERING GROUP",
-     "views": 44000,
-     "per_hour": 250
+     "views": 45000,
+     "per_hour": 334
     },
     {
      "id": "YgH-kC1H0F0",
      "title": "🔧 MINI DRILL PRESS – PARTS & DRILLING MACHINE SETUP | Working Principle Explained",
-     "views": 10000,
-     "per_hour": 375
+     "views": 11000,
+     "per_hour": 334
     },
     {
      "id": "5zpyG2Fg8s0",
      "title": "🚗⚡ Alternator Charging Electrical System Explained | Automotive Electrical System",
-     "views": 29000,
-     "per_hour": 250
+     "views": 30000,
+     "per_hour": 334
     },
     {
      "id": "6HwK2mAcp9I",
@@ -2535,8 +2535,8 @@
     {
      "id": "1Me0kQmMeVQ",
      "title": "🚀 HOW AN ADVANCED JET TURBINE ENGINE WORKS | COMPLETE WORKING EXPLAINED #jet",
-     "views": 59000,
-     "per_hour": 0
+     "views": 60000,
+     "per_hour": 334
     },
     {
      "id": "psvZTwOa9po",
@@ -2547,16 +2547,16 @@
     {
      "id": "lIGtJ97ACtQ",
      "title": "🚁 HELICOPTER COMPLETE MAIN ROTOR & TRANSMISSION SYSTEM | HOW IT WORKS",
-     "views": 449000,
+     "views": 450000,
      "seconds": 10,
      "date": "2026-12-23",
-     "per_hour": 751
+     "per_hour": 334
     },
     {
      "id": "qxN88LsAtOg",
      "title": "🔧 RECIPROCATING AIR COMPRESSOR – Parts Name & Working Principle | Mechanical Engineering",
-     "views": 4500,
-     "per_hour": 25
+     "views": 4600,
+     "per_hour": 33
     },
     {
      "id": "LjdOTYNc5Ak",
@@ -2567,24 +2567,24 @@
     {
      "id": "_dluPqAY1sU",
      "title": "🚗 VEHICLE DRIVETRAIN SYSTEM EXPLAINED | Complete Automotive Engineering",
-     "views": 548000,
+     "views": 552000,
      "seconds": 10,
      "date": "2026-12-23",
-     "per_hour": 4253
+     "per_hour": 1337
     },
     {
      "id": "QGS1NPTyGlc",
      "title": "🚗 ENGINE COOLING SYSTEM | Working Principle, Components & Functions | Automobile Engineering",
      "views": 2100,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "Gib_sFJVFmE",
      "title": "How a Manual Transmission & Clutch System Works #engineering #automechanics @Engineering-group15",
-     "views": 764000,
+     "views": 766000,
      "seconds": 10,
      "date": "2026-12-22",
-     "per_hour": 2001
+     "per_hour": 668
     },
     {
      "id": "eHQGgzB8A5A",
@@ -2595,56 +2595,56 @@
     {
      "id": "SzFxqHmgXhw",
      "title": "Car Engine Starting System Explained | Engineering group #engineering #engineblock",
-     "views": 581000,
+     "views": 586000,
      "seconds": 10,
      "date": "2026-12-22",
-     "per_hour": 5504
+     "per_hour": 1671
     }
    ],
-   "median": 16000,
-   "read": "2026-12-29T20:31:40.525593+00:00",
+   "median": 18000,
+   "read": "2026-12-29T23:31:14.463603+00:00",
    "fails": 0
   },
   "@AutoMechanicWorld-w2s": {
    "status": "watch",
    "found_by": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D",
-   "tried": "2026-12-29T20:31:45.525965+00:00",
+   "tried": "2026-12-29T23:31:20.141010+00:00",
    "videos": [
     {
      "id": "ygpYyr4kKCM",
      "title": "How Does a Car Starter Motor Work? ⚡🚗 | Ignition Key to Engine Start Explained! #Shorts",
-     "views": 1400,
-     "per_hour": 67
+     "views": 1500,
+     "per_hour": 33
     },
     {
      "id": "AxfBt38bbxg",
      "title": "How Electric Power Steering (EPS) Works ⚡🚗 | Inside Steering Gears & All 4 Wheels Moving! #Shorts",
      "views": 1400,
-     "per_hour": 67
+     "per_hour": 0
     },
     {
      "id": "xc82q1cHlhI",
      "title": "Inside a Transparent Car! 🤯 How Every Part Works Together ⚙️🚗 | 3D Animation #Shorts",
-     "views": 992,
+     "views": 1000,
      "per_hour": 3
     },
     {
      "id": "4x0v6ugMOIk",
      "title": "How Does a Brake Booster Work? 🚗 The Secret Behind Easy Braking! 🔥 #Shorts",
-     "views": 37000,
-     "per_hour": 666
+     "views": 38000,
+     "per_hour": 334
     },
     {
      "id": "CK_Awgv99a8",
      "title": "How Does a Car Alternator Charge the Battery? ⚡ Inside the Alternator",
-     "views": 2600,
-     "per_hour": 0
+     "views": 2800,
+     "per_hour": 67
     },
     {
      "id": "fNg7SNl3T1o",
      "title": "How Hydraulic Brakes Work 🚗 | From Pedal to Caliper",
-     "views": 23000,
-     "per_hour": 333
+     "views": 24000,
+     "per_hour": 334
     },
     {
      "id": "HXJw5eA7Css",
@@ -2655,8 +2655,8 @@
     {
      "id": "yCOfHKad3ts",
      "title": "Inside a Spark Plug ⚡ Watch the Spark Jump Across the Gap!",
-     "views": 1400,
-     "per_hour": 0
+     "views": 1500,
+     "per_hour": 33
     },
     {
      "id": "-1cjac0Xxug",
@@ -2667,8 +2667,8 @@
     {
      "id": "FMTcQCZ-k8c",
      "title": "6 Car Fluids Explained 🚗 Where to Find the Filler Caps & Check Levels",
-     "views": 8000,
-     "per_hour": 0
+     "views": 8100,
+     "per_hour": 33
     },
     {
      "id": "XScCnDIUuUE",
@@ -2685,8 +2685,8 @@
     {
      "id": "Xo5CLnI_rAs",
      "title": "Timing Belt vs Timing Chain vs Timing Gear ⚙️ Which Is BEST for an Engine? 😱 #Shorts",
-     "views": 5200,
-     "per_hour": 0
+     "views": 5300,
+     "per_hour": 33
     },
     {
      "id": "6FjvApqq2dg",
@@ -2794,7 +2794,7 @@
      "id": "TkqFxrvXJKw",
      "title": "How Does a Car Wiper System REALLY Work? 😱⚡ | Complete 12V Wiper Circuit Explained in 3D!",
      "views": 4700,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "1YNTFcfu6e4",
@@ -2820,7 +2820,7 @@
      "views": 754000,
      "seconds": 10,
      "date": "2026-12-10",
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "HBHiIHdiJXc",
@@ -2855,8 +2855,8 @@
     {
      "id": "OAYk8Tvj2JY",
      "title": "Everyone Laughed at This Poor Boy… But His Hidden Talent Shocked Everyone! 😱❤️ | Heart Touching Stor",
-     "views": 138,
-     "per_hour": 0
+     "views": 141,
+     "per_hour": 1
     },
     {
      "id": "kcjgZxd_MYQ",
@@ -2879,8 +2879,8 @@
     {
      "id": "t_bhuOkj4sA",
      "title": "🚗 FUSES & RELAYS EXPLAINED! 😱 What Does Each Fuse Protect? | Amazing Car Electrical System ⚡",
-     "views": 4000,
-     "per_hour": 0
+     "views": 4100,
+     "per_hour": 33
     },
     {
      "id": "TIuFlHEQuEE",
@@ -2902,7 +2902,7 @@
     }
    ],
    "median": 4000,
-   "read": "2026-12-29T20:31:45.525965+00:00",
+   "read": "2026-12-29T23:31:20.141010+00:00",
    "fails": 0
   },
   "@Engineering_adda_11": {
@@ -4234,7 +4234,7 @@
   "@curiosity.explained.4u": {
    "status": "watch",
    "found_by": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howi",
-   "tried": "2026-12-29T19:33:05.002421+00:00",
+   "tried": "2026-12-29T23:30:59.747674+00:00",
    "videos": [
     {
      "id": "JooQso_UcuY",
@@ -4252,7 +4252,7 @@
      "id": "NAc1cOeSGqg",
      "title": "How does a switchboard work⁉️⚡️ #didyouknow #howitworks #switchboard",
      "views": 2000,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "8NrpNMrIn1s",
@@ -4406,7 +4406,7 @@
     }
    ],
    "median": 20000,
-   "read": "2026-12-29T19:33:05.002421+00:00",
+   "read": "2026-12-29T23:30:59.747674+00:00",
    "fails": 0
   },
   "@Innerkraft": {
@@ -5095,90 +5095,8 @@
    "read": "2026-12-29T21:31:47.827608+00:00",
    "fails": 0
   },
-  "@LOOPZY3D-s4j": {
-   "status": "new",
-   "found_by": "This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysati",
-   "tried": "2026-12-29T22:31:52.746977+00:00",
-   "videos": [
-    {
-     "id": "EKf33aoQvrM",
-     "title": "Satisfying Bowling Balls Smash… Then REWIND! 🎳 Perfect Loop",
-     "views": 1500,
-     "per_hour": 34
-    },
-    {
-     "id": "ghTzPQOBAVA",
-     "title": "80 Tiny Bricks Create a MIND-BLOWING Infinite Loop! 🤯",
-     "views": 45000,
-     "per_hour": 335
-    },
-    {
-     "id": "LAfmtVl5Ofs",
-     "title": "Satisfying Tables Loop 🪵 Can You Spot Where It Restarts?",
-     "views": 42000,
-     "per_hour": 0
-    },
-    {
-     "id": "bndomdUtlsw",
-     "title": "Spinning Blocks Swallow Every Color… But What's in the Hole? 🌀👀",
-     "views": 25000,
-     "per_hour": 0
-    },
-    {
-     "id": "llqVpFbatTc",
-     "title": "They Smash… Then Magically Fix Themselves 🤯🎄",
-     "views": 35000,
-     "per_hour": 0
-    },
-    {
-     "id": "1nXeLGb12vA",
-     "title": "This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysatisfying #blender3d",
-     "views": 1200000,
-     "per_hour": 67080
-    },
-    {
-     "id": "2hKNj72BwWo",
-     "title": "Can You Spot Where The Loop Restarts? 🎲👀 #3danimation #satisfying",
-     "views": 43000,
-     "per_hour": 0
-    },
-    {
-     "id": "j7yVmZFhtrM",
-     "title": "Wooden Tables Spin Into the Floor 🪵 Perfect Loop #3danimation #blender #blender3d #loop",
-     "views": 40000,
-     "per_hour": 0
-    },
-    {
-     "id": "NQFTImA5vNk",
-     "title": "This LEGO Loop NEVER Ends 🤯🧱",
-     "views": 49000,
-     "per_hour": 0
-    },
-    {
-     "id": "VAVwPP-Fz-w",
-     "title": "A Rainbow Wave of Cubes Takes Over the Floor! 🌈🧊 | Perfect Loop #Shorts",
-     "views": 50000,
-     "per_hour": 0
-    },
-    {
-     "id": "TSDnG_GXS3Y",
-     "title": "Every Block Clicks Into Place 🟣🔴🟡🟢 Satisfying Loop",
-     "views": 19000,
-     "per_hour": 0
-    },
-    {
-     "id": "Mn2W_HY2vxU",
-     "title": "80 Tiny Bricks Create a MIND-BLOWING Tornado! 🌪️🤯",
-     "views": 819000,
-     "per_hour": 1342
-    }
-   ],
-   "median": 42500,
-   "read": "2026-12-29T22:31:52.746977+00:00",
-   "fails": 0
-  },
   "@ThatBritishGuy008": {
-   "status": "new",
+   "status": "watch",
    "found_by": "How do car engines work?",
    "tried": "2026-12-29T21:31:45.168056+00:00",
    "videos": [
@@ -5475,604 +5393,8 @@
    "read": "2026-12-29T21:31:45.168056+00:00",
    "fails": 0
   },
-  "@animazacky": {
-   "status": "new",
-   "found_by": "This 3D Loop Is Oddly Relaxing 🏐🌀",
-   "tried": "2026-12-29T22:31:50.157867+00:00",
-   "videos": [
-    {
-     "id": "gfQJmNpFgwQ",
-     "title": "Infinite Chessboard Layers♟️✨",
-     "views": 460000,
-     "per_hour": 7043
-    },
-    {
-     "id": "_VPi_DCIkrs",
-     "title": "Relaxing Lipstick Loop Animation 💄🌀",
-     "views": 813000,
-     "per_hour": 7043
-    },
-    {
-     "id": "PQz_D1P70M0",
-     "title": "Endless Rubik's Cube 🧩🌀",
-     "views": 162000,
-     "per_hour": 335
-    },
-    {
-     "id": "SRFEk74FwGc",
-     "title": "Relaxing Ball Loop Animation 🌀",
-     "views": 136000,
-     "per_hour": 335
-    },
-    {
-     "id": "D9jcwY7OR10",
-     "title": "This 3D Loop Is Oddly Relaxing 🏐🌀",
-     "views": 145000,
-     "per_hour": 671
-    },
-    {
-     "id": "WCeqS1ua-vE",
-     "title": "Relaxing Lipstick Loop Animation 💄🌀",
-     "views": 2400000,
-     "per_hour": 0
-    },
-    {
-     "id": "kL6YY_sbPO0",
-     "title": "Infinite Hexagon Rings 🕸️🌀",
-     "views": 65000,
-     "per_hour": 0
-    },
-    {
-     "id": "ffgR-ZWoRkM",
-     "title": "Angry, Happy & Nervous Emoji Balls Falling #shorts",
-     "views": 311000,
-     "per_hour": 0
-    },
-    {
-     "id": "GcVTlEq6Imk",
-     "title": "Mind Relaxing Illusion Ball #satisfying #roblox",
-     "views": 246000,
-     "per_hour": 335
-    },
-    {
-     "id": "WxZr3xQHnc4",
-     "title": "Spiderman's super Infinite Illusion Balls #satisfying #roblox",
-     "views": 59000,
-     "per_hour": 0
-    },
-    {
-     "id": "kBnsegHqx_8",
-     "title": "Doomsday Infinite Cube Layers 🧊🌀 #satisfying #roblox",
-     "views": 245000,
-     "per_hour": 335
-    },
-    {
-     "id": "qwq-7PLKXJQ",
-     "title": "Polka dot Moon ball falling 3D loop #satisfying #roblox",
-     "views": 1000000,
-     "per_hour": 0
-    },
-    {
-     "id": "uqy-0O0Ayqs",
-     "title": "Candy face balls falling 3D loop #satisfying​ #roblox",
-     "views": 367000,
-     "per_hour": 0
-    },
-    {
-     "id": "X8orR0VVS4A",
-     "title": "4D Infinite Square Layers #satisfying​​ #roblox​​",
-     "views": 436000,
-     "per_hour": 335
-    },
-    {
-     "id": "kQ5-uc6ywzM",
-     "title": "Polka dot balls falling 3D loop #satisfying #roblox",
-     "views": 1400000,
-     "per_hour": 0
-    },
-    {
-     "id": "h7UNqkyNx40",
-     "title": "Scariest ball satisfying 3D loop 😱🌀 #satisfying #roblox",
-     "views": 417000,
-     "per_hour": 0
-    },
-    {
-     "id": "nAofB3UiNg0",
-     "title": "Doomsday Infinite Rhombus Layers ♦️🌀 #satisfying #roblox",
-     "views": 1900000,
-     "per_hour": 0
-    },
-    {
-     "id": "eIXwhDza3Z4",
-     "title": "Infinite Triangle Layers 🔺🌀 #satisfying #roblox",
-     "views": 453000,
-     "per_hour": 335
-    },
-    {
-     "id": "dcKviGgoasc",
-     "title": "Satisfying Dice Roll and Drop Perfect loop #roblox",
-     "views": 65000,
-     "per_hour": 0
-    },
-    {
-     "id": "YX5PCjJ98ZE",
-     "title": "Marble face ball falling 🌀 #satisfying #roblox",
-     "views": 761000,
-     "per_hour": 1006
-    },
-    {
-     "id": "A6MSVgRUCK4",
-     "title": "This 3D loop is oddly satisfying #satisfying #roblox",
-     "views": 183000,
-     "per_hour": 0
-    },
-    {
-     "id": "4BewaPMdGzk",
-     "title": "Oddly satisfying dice 3D loop 🌀 #satisfying #roblox",
-     "views": 79000,
-     "per_hour": 335
-    },
-    {
-     "id": "Efw7lRsQ_Iw",
-     "title": "Mysterious ball satisfying 3D loop 🌀🏀 #satisfying #roblox",
-     "views": 112000,
-     "per_hour": 0
-    },
-    {
-     "id": "a3BaKZSWfHg",
-     "title": "Infinite strawberry satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 344000,
-     "per_hour": 671
-    },
-    {
-     "id": "vD6QpysfQrU",
-     "title": "Funniest Grapes face relaxing loop 🌀 #satisfying #roblox",
-     "views": 173000,
-     "per_hour": 0
-    },
-    {
-     "id": "-lpuIYS6agI",
-     "title": "Oddly satisfying 3D Loop 🌀 #satisfying #roblox",
-     "views": 82000,
-     "per_hour": 0
-    },
-    {
-     "id": "i4oQyeWr21k",
-     "title": "most expensive ball satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 126000,
-     "per_hour": 0
-    },
-    {
-     "id": "ksIH_X0gsho",
-     "title": "Horror ball satisfying 3D loop 🌀😱 #satisfying #roblox",
-     "views": 1600000,
-     "per_hour": 0
-    },
-    {
-     "id": "a45VYJCPhC8",
-     "title": "Satisfying Rubik's Cube Slide and Drop 3D Loop #satisfying #roblox",
-     "views": 36000,
-     "per_hour": 0
-    },
-    {
-     "id": "KSMbKWBsl3o",
-     "title": "Chinese hybrid tomato 3D loop 🌀 #satisfying #roblox",
-     "views": 61000,
-     "per_hour": 0
-    },
-    {
-     "id": "pDBDhDSnllo",
-     "title": "Oddly satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 93000,
-     "per_hour": 0
-    },
-    {
-     "id": "NcM3Zw60A14",
-     "title": "Funniest duck 3D loop funny 🤣#satisfying #roblox",
-     "views": 58000,
-     "per_hour": 335
-    },
-    {
-     "id": "N4bcpyxVfjg",
-     "title": "Dice roll Satisfying 3D loop #satisfying #roblox",
-     "views": 77000,
-     "per_hour": 0
-    },
-    {
-     "id": "AV1p2M2IGgM",
-     "title": "sweetest gem satisfying 3D loop 🌀💎 #satisfying #roblox",
-     "views": 84000,
-     "per_hour": 335
-    },
-    {
-     "id": "lZC-z8Jd2ts",
-     "title": "Ball satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 108000,
-     "per_hour": 335
-    },
-    {
-     "id": "bz0xiXAd6as",
-     "title": "Football satisfying 3D loop ⚽🌀 #satisfying #roblox",
-     "views": 43000,
-     "per_hour": 0
-    },
-    {
-     "id": "wmVW9eiCVx0",
-     "title": "The Funniest 3D loop 😱 #roblox #satisfying",
-     "views": 160000,
-     "per_hour": 335
-    },
-    {
-     "id": "sG3_p5DsKfU",
-     "title": "Oddly satisfying 3D loop 🌀 #roblox #satisfying #shorts",
-     "views": 52000,
-     "per_hour": 0
-    },
-    {
-     "id": "mVgfA7LG2b4",
-     "title": "Oddly satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 94000,
-     "per_hour": 0
-    },
-    {
-     "id": "RRpkw6waEdU",
-     "title": "Oddly satisfying 3D dice loop 🎲🌀 #satisfying #roblox",
-     "views": 67000,
-     "per_hour": 0
-    },
-    {
-     "id": "eq6dWz6dxSk",
-     "title": "Oddly satisfying 3D Loop 🌀 #satisfying #roblox",
-     "views": 403000,
-     "per_hour": 335
-    },
-    {
-     "id": "b4_egJAciog",
-     "title": "Christmas tree Oddly relaxing 3D Loop🎄🌈 #satisfying #roblox",
-     "views": 45000,
-     "per_hour": 0
-    },
-    {
-     "id": "GjCJTHOnmLY",
-     "title": "Oddly relaxing 3D Loop 🌈 #satisfying #roblox",
-     "views": 242000,
-     "per_hour": 335
-    },
-    {
-     "id": "E65exPIzeXE",
-     "title": "Relaxing Lipstick loop Animation",
-     "views": 24000,
-     "per_hour": 0
-    },
-    {
-     "id": "AGu_47kz60w",
-     "title": "This 3D loop is oddly relaxing #relaxing #shorts",
-     "views": 48000,
-     "per_hour": 0
-    },
-    {
-     "id": "MVOPMEdKrW0",
-     "title": "Relaxing Ball loop Animation",
-     "views": 22000,
-     "per_hour": 0
-    },
-    {
-     "id": "r1FkmAYCWUw",
-     "title": "Why Is This 3D Broccoli Loop So Relaxing?🥦",
-     "views": 16000,
-     "per_hour": 0
-    },
-    {
-     "id": "Er1L8KG22Xg",
-     "title": "Why Is This 3D Lipstick Loop So Satisfying?💄🌀",
-     "views": 81000,
-     "per_hour": 0
-    }
-   ],
-   "median": 131000,
-   "read": "2026-12-29T22:31:50.157867+00:00",
-   "fails": 0
-  },
-  "@AnimationHustle": {
-   "status": "new",
-   "found_by": "This was the hardest thing to animate?!?",
-   "tried": "2026-12-29T20:31:43.052603+00:00",
-   "videos": [
-    {
-     "id": "7LD6Bv2gano",
-     "title": "They literally DONT make movies like this anymore",
-     "views": 8500,
-     "per_hour": null
-    },
-    {
-     "id": "_y5-OCaymOw",
-     "title": "They snuck an animated masterpiece into a Harry Potter movie",
-     "views": 19000,
-     "per_hour": 2998
-    },
-    {
-     "id": "TfxFD36Rshs",
-     "title": "The greatest animated snow!",
-     "views": 38000,
-     "per_hour": 666
-    },
-    {
-     "id": "x-obCoZF_e8",
-     "title": "Without this guy the movie wouldn’t be the same",
-     "views": 29000,
-     "per_hour": 0
-    },
-    {
-     "id": "wxqHilNOYi4",
-     "title": "This was the hardest thing to animate?!?",
-     "views": 297000,
-     "per_hour": 2665
-    },
-    {
-     "id": "GAfhzfu_PW0",
-     "title": "One of the biggest animation struggles EVER",
-     "views": 73000,
-     "per_hour": 333
-    },
-    {
-     "id": "jAOymagwAHY",
-     "title": "This didn’t go as expected",
-     "views": 274000,
-     "per_hour": 1332
-    },
-    {
-     "id": "u74r2b5ua-U",
-     "title": "Nobody realized this would be so hard to animate 😭",
-     "views": 424000,
-     "per_hour": 1332
-    },
-    {
-     "id": "Xql0NWZ9PvY",
-     "title": "This is actually INSANE attention to detail 🤯",
-     "views": 64000,
-     "per_hour": 0
-    },
-    {
-     "id": "a-qRATNCpf4",
-     "title": "These are some of HARDEST characters to animate 😭",
-     "views": 42000,
-     "per_hour": 0
-    },
-    {
-     "id": "qjSEyG_nFh0",
-     "title": "The real reason hand drawn died is… unexpected!",
-     "views": 85000,
-     "per_hour": 0
-    },
-    {
-     "id": "XQcP7kpnNaM",
-     "title": "This Shrek 5 situation got even weirder 😭",
-     "views": 205000,
-     "per_hour": 0
-    },
-    {
-     "id": "TCm4k6UdG5U",
-     "title": "Those sketchy lines… were a PROBLEM",
-     "views": 1500000,
-     "per_hour": 0
-    },
-    {
-     "id": "YB8UoHLxabw",
-     "title": "Disney animation kept getting worse…",
-     "views": 3200000,
-     "per_hour": 0
-    },
-    {
-     "id": "P2Q7nTgvBao",
-     "title": "How to (not) judge an animated movie",
-     "views": 939000,
-     "per_hour": 0
-    },
-    {
-     "id": "uFJj2rEg2kY",
-     "title": "Disney fastest animator was a menace 😂",
-     "views": 56000,
-     "per_hour": 0
-    },
-    {
-     "id": "sXueaWwgpHY",
-     "title": "How they pulled this off",
-     "views": 44000,
-     "per_hour": 0
-    },
-    {
-     "id": "yuBJMgQ2jsI",
-     "title": "Animation at its PEAK",
-     "views": 15000,
-     "per_hour": 0
-    },
-    {
-     "id": "Mg2rgimZWt0",
-     "title": "One of the greatest scams ever 😂",
-     "views": 62000,
-     "per_hour": 0
-    },
-    {
-     "id": "QaNNx7gj56s",
-     "title": "They just don’t make animators like this anymore",
-     "views": 47000,
-     "per_hour": 0
-    },
-    {
-     "id": "87mTIkPAmws",
-     "title": "2D animation deserves better",
-     "views": 221000,
-     "per_hour": 0
-    },
-    {
-     "id": "9xuPDtdtLbc",
-     "title": "Disney is finally doing it!",
-     "views": 477000,
-     "per_hour": 0
-    },
-    {
-     "id": "aEBaHn5-NOg",
-     "title": "One the the biggest movie mistakes EVER 😭",
-     "views": 55000,
-     "per_hour": 0
-    },
-    {
-     "id": "d79Aze60Urk",
-     "title": "the most mesmerizing effects in stop motion",
-     "views": 1100000,
-     "per_hour": 0
-    },
-    {
-     "id": "be6_h5rcHcI",
-     "title": "The hidden details in Avatar Costumes 🤯",
-     "views": 188000,
-     "per_hour": 0
-    },
-    {
-     "id": "pLJ1Fyh8yf0",
-     "title": "Something’s fishy about this animation",
-     "views": 110000,
-     "per_hour": 0
-    },
-    {
-     "id": "zhGjNmp1ZLY",
-     "title": "2D animation is SO BACK",
-     "views": 1200000,
-     "per_hour": 0
-    },
-    {
-     "id": "lYx8W-MPXQ0",
-     "title": "I investigated Mr beast animators and … WOW 😳",
-     "views": 120000,
-     "per_hour": 0
-    },
-    {
-     "id": "jHs9DorsyQQ",
-     "title": "Was THIS really necessary???? 😂",
-     "views": 49000,
-     "per_hour": 0
-    },
-    {
-     "id": "6nq6P7rjW6w",
-     "title": "It’s hard to believe this happened to Disneys BEST animator",
-     "views": 18000,
-     "per_hour": 0
-    },
-    {
-     "id": "cwb3MoF950A",
-     "title": "This was UNEXPECTED",
-     "views": 1100000,
-     "per_hour": 0
-    },
-    {
-     "id": "-XpJqZ4LxHg",
-     "title": "The secret backstory makes this hit even HARDER",
-     "views": 15000,
-     "per_hour": 0
-    },
-    {
-     "id": "i5cYext0S40",
-     "title": "3 Animators were told to CHILL 😭",
-     "views": 239000,
-     "per_hour": 0
-    },
-    {
-     "id": "9Ng1tczvbYk",
-     "title": "Old cartoons were DISTURBING",
-     "views": 29000,
-     "per_hour": 0
-    },
-    {
-     "id": "Lp2NV48PTr8",
-     "title": "Pixar was PANICKING",
-     "views": 42000,
-     "per_hour": 0
-    },
-    {
-     "id": "LAnzCU14Xbs",
-     "title": "Cartoons cancelled for the WORST reasons 😭😭😭",
-     "views": 35000,
-     "per_hour": 0
-    },
-    {
-     "id": "vqMWBNizT-I",
-     "title": "Why you never mess w animators 😭",
-     "views": 6900000,
-     "per_hour": 0
-    },
-    {
-     "id": "RERzG4u3dSs",
-     "title": "This Hidden Detail That Makes Peanuts Animation So Good",
-     "views": 86000,
-     "per_hour": 0
-    },
-    {
-     "id": "UnYPuK1sAeE",
-     "title": "Who remembers YouTubes first viral cartoon?",
-     "views": 516000,
-     "per_hour": 0
-    },
-    {
-     "id": "faEox4NkknI",
-     "title": "POV: your movie is a massive FLOP",
-     "views": 89000,
-     "per_hour": 0
-    },
-    {
-     "id": "vjsllU5rTzE",
-     "title": "Took 20 years to realize this 🤯",
-     "views": 71000,
-     "per_hour": 0
-    },
-    {
-     "id": "7OjJmjAu_TA",
-     "title": "The most BIZZARE commercial ever animated 😭",
-     "views": 44000,
-     "per_hour": 0
-    },
-    {
-     "id": "LSt5RGOqYPo",
-     "title": "It’s a Miracle this actually got made",
-     "views": 60000,
-     "per_hour": 0
-    },
-    {
-     "id": "QMXXRrQDqNQ",
-     "title": "This animator INSTANTLY makes every thing funnier",
-     "views": 1200000,
-     "per_hour": 0
-    },
-    {
-     "id": "TJF95iaJELc",
-     "title": "Real life inspirations for animated characters",
-     "views": 36000,
-     "per_hour": 0
-    },
-    {
-     "id": "prXogzTDVYY",
-     "title": "When two studios make the SAME cartoon 😳",
-     "views": 372000,
-     "per_hour": 0
-    },
-    {
-     "id": "XonQYgm2J00",
-     "title": "Animators SUFFERED drawing these characters 😭",
-     "views": 2000000,
-     "per_hour": 0
-    },
-    {
-     "id": "5SVzU4i-WHU",
-     "title": "This Animator saw his cartoons completely differently",
-     "views": 62000,
-     "per_hour": 0
-    }
-   ],
-   "median": 79000,
-   "read": "2026-12-29T20:31:43.052603+00:00",
-   "fails": 0
-  },
   "@ReelsByMotion": {
-   "status": "new",
+   "status": "watch",
    "found_by": "How A Plane Actually Flies: Step By Step",
    "tried": "2026-12-29T22:31:42.592662+00:00",
    "videos": [
@@ -6217,7 +5539,10 @@
  "rejected": {
   "@TipsHacks1234": "The titles are hack and trick roundups, not explainers of how or why. The newest uploads sit at 0.0x to 0.7x the channel",
   "@Mapsnap2.0": "Map size comparisons and mirrored-map gimmicks, with no how-things-work format for us to learn from.",
-  "@animpulse-y9v": "Roblox falling-object and satisfying loops. They don't explain how anything works."
+  "@animpulse-y9v": "Roblox falling-object and satisfying loops. They don't explain how anything works.",
+  "@animazacky": "Satisfying 3D loops with no explanation. They are animation, but offer no explainer format for us to learn from.",
+  "@AnimationHustle": "Titles point to commentary on other studios' animation and films, probably built on clips. It does not show how things w",
+  "@LOOPZY3D-s4j": "Brick and block loops made for satisfaction, with no how-it-works content."
  },
  "looked": {
   "yt_tew8CkDDPVk": "2026-12-26",
@@ -6253,97 +5578,102 @@
  },
  "learned": {
   "date": "2026-12-29",
-  "at": "2026-12-29T12:32:16.983203+00:00",
+  "at": "2026-12-29T23:31:45.073037+00:00",
   "lessons": [
    {
-    "lesson": "A plain \"How does X work?\" about a familiar vehicle or its engine system is a repeat winner. It is not enough by itself, since the same shape also appears among weak videos.",
-    "evidence": "Manual Transmission 1000000 (20.4x), Car Drivetrain 1000000 (16.3x), Motorcycle Engine 973000 (15.8x), Stapler 2000000 (100.0x). Weak with the same shape: Diesel Turbocharger 2000, Electric Guitar 2300.",
+    "lesson": "Familiar, big machines seen from inside or as they develop travel well: ships, planes, tanks, engines, gearboxes.",
+    "evidence": "Warship 18M (13.8x), Tank 9.8M, Passenger Plane 8.6M, car engines 2.4M (61.5x), manual transmission 1M (20x) and 766K (42.6x). Bicycle got 1.3M (1.0x) on the same Evolution shape.",
     "confidence": "repeats across channels"
    },
    {
-    "lesson": "A question built around a puzzling constraint (without electricity, impossible, a strange shape) has produced large hits.",
-    "evidence": "Pump Water Without Electricity 20000000 (289.9x), engine design 'impossible to build' 147000 (81.7x), Triangle Engine 100000 (159.5x), Dome With Nothing Holding It Up 860000 (187.0x).",
+    "lesson": "A title with an impossible-sounding condition pulls: something works with no power source.",
+    "evidence": "'Pump Water Automatically Without Electricity' 21M (328x) and 'Battery-Free Watch' 1.8M (857x). The condition is not enough alone: the Spiral Pump 'How ... Without Electricity' statement has 27K (0.4x, may still be growing).",
     "confidence": "repeats across channels"
    },
    {
-    "lesson": "Putting two versions side by side, with the difference visible or audible, works repeatedly.",
-    "evidence": "Rotary vs Piston 5600000 (23.7x), 2-Stroke vs 4-Stroke 4099999 (17.4x), Water Cement Ratio 1400000 (22.8x), Lapping Zone 175000 (35.7x), 90 vs 135 Degree Hook 350000 (71.4x). Later comparisons on wonky3d fell to 2200 (0.0x), though newest videos may still be growing.",
-    "confidence": "repeats across channels"
-   },
-   {
-    "lesson": "An 'Evolution of' a universally known vehicle, shown version by version, keeps performing on one channel. Results depend heavily on the subject.",
-    "evidence": "Warship 16000000 (15.2x), Tank 9700000 (9.2x), Passenger Plane 8300000 (7.9x), Fighter Jet 8100000 (7.7x). Bicycle 41000 (0.0x) and Burger 521000 (0.5x) are in NEWEST and may still be growing.",
+    "lesson": "A predicament already under way, with the next threat named, can be huge. It needs a clear, instant trouble.",
+    "evidence": "Elevator top floor pressed 15M (49.7x), limo and low bridge 10M (33.1x). The same channel also has 11K to 20K flops with this shape, so the shape alone does not carry it.",
     "confidence": "repeats on one channel"
    },
    {
-    "lesson": "Very short mechanism loops and explainers of 60 seconds or more can both be hits, so length alone does not separate winners from weak videos.",
-    "evidence": "8-10s: Manual Transmission 1000000, Clutch System 746000. 74-77s: Hill climber bike 3900000. 165-179s: Water pump 20000000, Mars wheel 4500000.",
+    "lesson": "A plain everyday question about a known thing beats an obscure or abstract subject.",
+    "evidence": "'Where do pilots sleep' 26M, 'How A Battery-Free Watch Works' 1.8M, 'How a stapler works' 2M (100x). Weak: 'Geometry of Light' 4.9K, PIR Motion Sensor 6.7K, Steam Turbine stages 4.6K.",
+    "confidence": "repeats across channels"
+   },
+   {
+    "lesson": "Length does not decide it: hits run from about 8 seconds to 3 minutes. The subject and the opening promise matter more in these numbers.",
+    "evidence": "Gearbox 8s 1M, engines comparison 14s 5.7M, warship 84s 18M, water pump 179s 21M.",
     "confidence": "repeats across channels"
    }
   ],
   "avoid": [
-   "Abstract physics or space thought experiments with no object to handle: Geometry of Light 4800, Magnets That Rip Atoms Apart 6400, Fall Into a Black Hole 1600.",
-   "Titles that are just a technical system name plus 'components' or 'wiring diagram': ATS Wiring 652, Engine Cooling System 2000, Turn Signal wiring 207.",
-   "Maintenance or advice angles: Tyre replacement 774, Capacitors to cut electricity bills 1000, Headlight comparison 8200.",
-   "Speculation about branded gadgets and companies: Neuralink battery 1200, Waymo vs Tesla 1100, AI data center in space 1100."
+   "Wiring diagrams and parts-list titles about car or electrical systems: 871 to 4K views on several of these.",
+   "Abstract science or niche components as the subject: light geometry 4.9K, PIR sensor 6.7K, steam turbine stages 4.6K.",
+   "Flat 'How does X work' on gadgets as a series without a puzzle: drone 1.9K, switchboard 2K, electric guitar 2.3K (stapler and lighter did hit).",
+   "Space what-ifs about falling in or being destroyed: 1.6K to 9.1K, and outside our subject."
   ],
   "ideas": [
    {
-    "idea": "How Do You Raise Water From Deep Underground Without Electricity? Build a hand pump; suction gives up at roughly eight metres, so the piston must move down the well.",
+    "idea": "The Lift's Rope Just Snapped. Why Doesn't It Fall? Build from a box on one rope; end on a brake that the falling itself switches on.",
     "shape": "build",
+    "inspired_by": "He's on Top of the Elevator, and Somebody Just Pressed the Top Floor"
+   },
+   {
+    "idea": "How Does Steel Float When a Steel Nail Sinks? A sinking block becomes a hull, then fixes leaks and tipping with bulkheads and low ballast until it's a cargo ship.",
+    "shape": "build",
+    "inspired_by": "The Evolution of the Warship 🚢⚓"
+   },
+   {
+    "idea": "How Do You Pull Water From Deep Underground Without Electricity? Suction fails at about ten metres, so the workbench hand pump must move its piston down to the water.",
+    "shape": "goal",
     "inspired_by": "How Do You Pump Water Automatically Without Electricity?"
    },
    {
-    "idea": "Why Does This Engine Spin a Triangle? Build a rotary engine from a piston's stop-and-start flaw; the triangle makes three chambers, then leaking corners demand sliding seals.",
+    "idea": "How Does a Watch Run for Years With No Battery? A spring runs too fast, then runs out; a balance wheel tames it and a swinging weight rewinds it.",
     "shape": "build",
-    "inspired_by": "How Does This Triangle Engine Run? | Mecha Pulse"
+    "inspired_by": "How A Battery-Free Watch Works Inside"
    },
    {
-    "idea": "How Does a Gear Stick Actually Change Gear? Build a gearbox where every pair stays meshed, so the stick only locks one to the shaft. Then add the clutch.",
+    "idea": "How Does Something Heavier Than a House Hang on Thin Air? A flat board stalls and tips; curve, tail and flaps each fix one flaw and reveal the next.",
+    "shape": "build",
+    "inspired_by": "The Evolution of the Passenger Plane 🛫"
+   },
+   {
+    "idea": "Your Engine Hates Going Slowly. So How Does Your Car Crawl? One direct shaft stalls; add clutch, gear pairs, then sliding collars that stop the grinding.",
     "shape": "build",
     "inspired_by": "How Does a Manual Transmission Work? ⚙️ | Car Gearbox Explained"
    },
    {
-    "idea": "How a Stapler Knows to Fold the Legs: build one from a hammer and wire. The twist: turn the little metal plate and the legs bend outward instead.",
+    "idea": "How Can a Few Drops of Fuel Push a Whole Car? One piston pops once and stops; add crank, valves, flywheel and more cylinders until it runs smoothly.",
     "shape": "build",
-    "inspired_by": "How a stapler works inside⁉️#howitworks #didyouknow #howtomake #funfacts #learnontiktok #engine"
+    "inspired_by": "How do car engines work?"
    },
    {
-    "idea": "From Paper Dart to Airliner: each wing version fixes one flaw and creates another: curve for lift, tail for balance, hinged edges to turn, flaps to land slowly.",
-    "shape": "evolution",
-    "inspired_by": "The Evolution of the Passenger Plane 🛫"
-   },
-   {
-    "idea": "How Does a Bike Make a Steep Hill Feel Easy? Build the gears one flaw at a time, ending with the sprung arm that takes up the slack chain.",
-    "shape": "goal",
-    "inspired_by": "Hill climber bike explained in a simple way"
-   },
-   {
-    "idea": "Why Don't Your Car's Wheels Skid on Every Corner? Build the drive from engine to road; a solid axle drags one tyre, until small gears let the wheels differ.",
+    "idea": "Where Do Escalator Steps Go When They Vanish? A moving ramp turns slippery, so build steps that stay level, flatten at the ends and ride home underneath.",
     "shape": "build",
-    "inspired_by": "How Does a Car Drivetrain Work? 🚗 | 3D Animation"
+    "inspired_by": "How An Escalator Actually Works Inside"
    }
   ],
   "usage": {
    "models": {
     "claude-sonnet-5-6": {
      "inputTokens": 2,
-     "outputTokens": 3639,
+     "outputTokens": 3092,
      "cacheReadInputTokens": 0,
-     "cacheCreationInputTokens": 13155,
+     "cacheCreationInputTokens": 13673,
      "webSearchRequests": 0,
-     "costUSD": 0.089014,
+     "costUSD": 0.085616,
      "contextWindow": 1000000,
      "maxOutputTokens": 128000,
-     "thinkingTokens": 1467,
+     "thinkingTokens": 961,
      "cacheCreationEphemeral5mInputTokens": 0,
-     "cacheCreationEphemeral1hInputTokens": 13155,
+     "cacheCreationEphemeral1hInputTokens": 13673,
      "canonicalModel": "claude-sonnet-5-6",
      "provider": "firstParty",
      "costBasis": "list"
     }
    },
-   "api_price_usd": 0.089014
+   "api_price_usd": 0.085616
   }
  }
 }
