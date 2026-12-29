@@ -1,6 +1,6 @@
 # Katha Unheard: the picture standard
 What Kavan asked for on 2026-12-29: painted, expressive characters whose feelings read without a word. References (study them, never copy shots, words or designs): instagram.com/reel/DhQgdkiS6KC (Draupadi), DhDljQRI5rr (Hanuman and Garuda), DhSCYRrBs56 (Karna: the closest, vertical).
-**Status: being tested. Kavan has not yet approved the 10-second test clip.** Tools: `film.py`. Everything is free and runs on the Mac.
+**Status: being tested. The 11-second test clip was sent to Kavan on 2026-12-29 and waits for an answer.** Tools: `film.py`. Everything is free and runs on the Mac.
 
 ## What the references share
 - A face, a pair of eyes or a hand fills the frame in more than half of the shots.
@@ -50,3 +50,6 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - "Fire reflected in the eyes" gives demon eyes. Put the warm light on the cheek instead.
 - Close the painter before LTX runs: both want the same memory. A 4-second shot took 7 minutes on the M5 with 16 GB, using under 6 GB.
 - LTX's licence asks that published videos are marked as machine-made: the platforms' own AI switch stays on.
+- LTX breaks the moment an arrow is let go: the string floats loose and the hand smears. Cut just before the release, then show where it lands or who sees it.
+- Look at fast moments at 12 frames a second, enlarged. A row of 3 frames a second hid that fault.
+- One 65-frame shot takes about 5 minutes. Six shots made 11 seconds of film in about 33 minutes.
