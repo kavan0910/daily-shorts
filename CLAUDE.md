@@ -19,10 +19,10 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 
 ## Katha Unheard (second channel, YouTube only)
 - Kavan makes these on another Mac with `./shorts katha`; do not make one on the main Mac unasked. Two a day is the aim, each needs Kavan's yes.
-- English voice, real public-domain Indian paintings, for viewers in India and anyone drawn to Hindu stories. Popular gods, little-known episodes.
-- Paintings first: only tell a story the paintings truly show. Bright pictures, a new view at least every 5 seconds, the right god at the right age.
+- English voice (the same one as the first channel), 3D lacquered figures on a carved stage (`katha3d.js`), for viewers in India and anyone drawn to Hindu stories. Popular gods, little-known episodes.
+- As finely made and lively as the machine videos: figures act, something big changes in every scene, a new view at least every 5 seconds.
 - Respectful and true to a named scripture. No politics, no comparing religions, no invented verses.
-- The first try, "Why No Rope Could Tie Little Krishna", was rejected: too dark, and pictures that did not match the words.
+- Kavan rejected camera moves over old paintings, and the Hindi voice pack (2026-12-29). Do not go back to either.
 
 ## Working
 - Smallest complete change, reuse what is here, leave one small test for new logic. Run the matching `tests/test_*.py` with `.venv/bin/python`.

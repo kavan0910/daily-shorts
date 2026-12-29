@@ -47,7 +47,7 @@ The private GitHub repo holds the program, its lessons, the scripts and drawings
 Posting accounts, keys, logins and Kavan's yes stay on the main Mac, so nothing can be posted twice. Do not run `./shorts on` on the second Mac or make videos on both at the same moment.
 
 ### Katha Unheard on the other Mac
-The second channel (youtube.com/@katha.unheard): stories of Hindu gods in English over real, public-domain Indian paintings. `katha.py` makes them and `state/art/library.json` lists the paintings.
+The second channel (youtube.com/@katha.unheard): stories of Hindu gods in English, played by lacquered 3D figures on a carved stage. `katha.py` writes the story and holds the drawing rules, `katha3d.js` is the stage and its figures; everything else is shared with the first channel.
 1. Set the other Mac up as above, then run `./shorts katha`. It makes the next free slot (8:30 AM or 9:30 PM Toronto) and sends it to GitHub. Run it twice for a full day.
 2. To change how the videos look or sound, run `claude` in this folder and ask; `CLAUDE.md` tells it the rules.
 3. The main Mac redraws the video at its next time slot without Claude tokens, shows it in Review and posts it after Kavan's yes.
