@@ -1,0 +1,46 @@
+# Katha Unheard: the picture standard
+What Kavan asked for on 2026-12-29: painted, expressive characters whose feelings read without a word. References (study them, never copy shots, words or designs): instagram.com/reel/DhQgdkiS6KC (Draupadi), DhDljQRI5rr (Hanuman and Garuda), DhSCYRrBs56 (Karna: the closest, vertical).
+**Status: being tested. Kavan has not yet approved the 10-second test clip.** Tools: `film.py`. Everything is free and runs on the Mac.
+
+## What the references share
+- A face, a pair of eyes or a hand fills the frame in more than half of the shots.
+- A new shot about every 1.5 to 2 seconds; each shot carries one feeling or one action.
+- One strong light with a meaning. Few colours per scene.
+- A wide, mighty shot follows close ones, so it feels big.
+
+## The process
+1. **Emotion line first.** Before any picture, write the feeling of every shot in one word (hope, grief, resolve, awe). Two shots in a row never have the same one.
+2. **Master portrait** (`film.paint`): one for each character, kept in `cast/`. Three-quarter close-up, calm face, full costume. Paint a few and keep one.
+3. **Every other frame comes from the portrait** (`film.repaint`, portrait as first reference), never from words alone. Say what stays the same, then what changes.
+   For a new feeling start again from the calm portrait. A face already painted sad stays sad whatever the words say.
+4. **Check each painted frame** against the list below. Paint again until it passes: it costs a minute, a moving shot costs five to seven.
+5. **Movement** (`film.act`, LTX-2.5 in Phosphene): 2.7 seconds or more for each shot. Describe camera, body, face, wind, then sound. One action per shot. Always say "his mouth stays closed, he does not speak".
+6. **Watch the moving shot** as a row of frames: same face at the end as at the start, hands still right.
+7. **Cut** (`film.cut`): use the best 1.3 to 2.5 seconds of each shot, hard cuts, on the movement.
+
+## Emotions, written as things that can be seen
+Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and light.
+| Feeling | Face | Light and camera |
+|---|---|---|
+| Hope | brows relaxed, slightly raised in the middle, eyes on the distance, lips softly closed | dusk or dawn gold, slow push in |
+| Grief | inner ends of the brows up and together, heavy lids, gaze falling, lips pressed, ONE tear | cold teal, rain, very close, nearly still |
+| Resolve | brows low and straight, eyes fixed on the viewer, jaw set, one deep breath, no tears | warm light growing on one side of a cold face, push in |
+| Power | whole body, one clear line from hand to target | low angle, storm, lightning, wind in hair and cloth |
+| Awe | eyes widen, brows lift gently, mouth closed | gold light arriving on the face |
+| Surrender | eyes close, head bows over joined palms | light softens, slow pull back |
+
+## A frame is refused if
+- The face, crown, tilak, beads or clothes differ from the master portrait.
+- The skin colour drifts. Rama and Krishna stay deep blue in every light and every distance; wide shots lose it most.
+- A god has glowing or strangely coloured eyes, looks frightened in a comic way, cruel, hurt or undignified. Bare skin beyond the traditional dress.
+- Fingers, bow string, arrow or limbs are wrong, or a weapon touches a face.
+- The feeling cannot be named in two seconds by somebody who does not know the story.
+- The feeling does not follow from the shot before (a smile right after a tear).
+- It has lettering, or looks like another studio's character.
+
+## What we learned the hard way
+- Camera moves over old temple paintings, wooden 3D figures and the Hindi voice pack: all rejected or replaced. Do not go back.
+- Morphing between two painted faces works but looks like a slideshow next to LTX. Keep it only as a spare.
+- "Fire reflected in the eyes" gives demon eyes. Put the warm light on the cheek instead.
+- Close the painter before LTX runs: both want the same memory. A 4-second shot took 7 minutes on the M5 with 16 GB, using under 6 GB.
+- LTX's licence asks that published videos are marked as machine-made: the platforms' own AI switch stays on.

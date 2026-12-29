@@ -2,87 +2,93 @@
  "channels": {
   "@MildlyElsewhere": {
    "status": "watch",
-   "tried": "2026-12-29T16:31:42.517027+00:00",
+   "tried": "2026-12-29T19:33:14.227137+00:00",
    "videos": [
+    {
+     "id": "MIe8_uuoac8",
+     "title": "He Won't Let You Stand on the Bus, So You Water-Ski Behind It",
+     "views": 1100,
+     "per_hour": null
+    },
     {
      "id": "Ko4xY7NNEeY",
      "title": "He Dug a Ditch Through His Living Room and Sent the Flood Out the Back Door",
-     "views": 19000,
-     "per_hour": null
+     "views": 47000,
+     "per_hour": 9255
     },
     {
      "id": "1zK6ZBysNP8",
      "title": "He's Stuck in Wet Cement, and They're Lowering a House on Him",
-     "views": 9200,
-     "per_hour": 766
+     "views": 11000,
+     "per_hour": 595
     },
     {
      "id": "VWtfi86zmdQ",
      "title": "He's Stuck Halfway Down the Zip Line, and the Next Guy Just Let Go",
-     "views": 230000,
-     "per_hour": 14324
+     "views": 271000,
+     "per_hour": 13552
     },
     {
      "id": "znvzZT4b-q0",
      "title": "The Only Thing Holding Him Is the Guard Dog",
-     "views": 38000,
-     "per_hour": 666
+     "views": 39000,
+     "per_hour": 331
     },
     {
      "id": "4IhoomUvLJ8",
      "title": "Runaway Trucks Kept Hitting His House, So He Built a Ramp",
-     "views": 180000,
-     "per_hour": 4663
+     "views": 184000,
+     "per_hour": 1322
     },
     {
      "id": "_cSFf_CC0Eo",
      "title": "Two Couples Are in a Hot Tub, and It's Sliding Down a Ski Slope",
-     "views": 341000,
-     "per_hour": 5663
+     "views": 359000,
+     "per_hour": 5949
     },
     {
      "id": "IQYcnfz4ky8",
      "title": "He Was Burning Weeds Off a Cliff, and He Just Lit His Own Rope",
-     "views": 1100000,
-     "per_hour": 0
+     "views": 1200000,
+     "per_hour": 33053
     },
     {
      "id": "KmgmI8TUhJw",
      "title": "He's Water-Skiing, and There's Nobody Driving the Boat",
-     "views": 438000,
-     "per_hour": 999
+     "views": 441000,
+     "per_hour": 992
     },
     {
      "id": "H6u375Xpmpk",
      "title": "He Fell Off a Ship in the Middle of the Pacific, and Nobody Saw Him Go",
-     "views": 3600000,
+     "views": 3700000,
      "seconds": 76,
      "date": "2026-12-27",
-     "per_hour": 33311
+     "per_hour": 33053
     },
     {
      "id": "4CuPx3WTJEQ",
      "title": "He Licked a Frozen Train on a Dare, and It's Leaving",
      "views": 16000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "vLBJS-XEKG4",
      "title": "If You Lose This Tug of War, Your Tractor Goes in the Ravine",
      "views": 1300000,
-     "per_hour": 33311
+     "per_hour": 0
     },
     {
      "id": "BI7C3pcUKmo",
      "title": "He Caught a Giant Tuna, and It Dragged Him Fifty Feet Down",
      "views": 1300000,
-     "per_hour": 33311
+     "per_hour": 0
     },
     {
      "id": "tWnquKVS3Os",
      "title": "He Flooded His Own Basement the Day Before the River Could",
-     "views": 558000,
-     "per_hour": 3997
+     "views": 566000,
+     "per_hour": 2644
     },
     {
      "id": "PUZus0yb1HQ",
@@ -93,8 +99,8 @@
     {
      "id": "FIcmLW2K4EA",
      "title": "Your Dog's Under the Ice, and the Sea Is Coming Back",
-     "views": 658000,
-     "per_hour": 7995
+     "views": 682000,
+     "per_hour": 7933
     },
     {
      "id": "PZN3E-LqOn8",
@@ -115,14 +121,14 @@
     {
      "id": "nY26OFxEtqA",
      "title": "You Can Swing All the Way Over the Top. You Just Need a Hole and a Pigeon",
-     "views": 248000,
-     "per_hour": 1666
+     "views": 251000,
+     "per_hour": 992
     },
     {
      "id": "yjYwW5eJY-U",
      "title": "Nobody Lets You Onto the Highway, So You Launch Your Car",
-     "views": 273000,
-     "per_hour": 4330
+     "views": 284000,
+     "per_hour": 3636
     },
     {
      "id": "1s53UkONIzc",
@@ -133,20 +139,20 @@
     {
      "id": "ceNQ1VQOpf4",
      "title": "He's Holding an Alligator's Mouth Shut, and His Hands Are Slipping",
-     "views": 18000,
-     "per_hour": 0
+     "views": 19000,
+     "per_hour": 331
     },
     {
      "id": "-f2by6H1jUc",
      "title": "He Fell Through the Ice and Can't Find the Hole",
-     "views": 518000,
-     "per_hour": 2332
+     "views": 524000,
+     "per_hour": 1983
     },
     {
      "id": "AucUceNDVso",
      "title": "He Ran Off a Mountain on a Hang Glider, and Nobody Clipped Him On",
-     "views": 581000,
-     "per_hour": 1666
+     "views": 591000,
+     "per_hour": 3305
     },
     {
      "id": "WyHxdKOqH_k",
@@ -165,14 +171,14 @@
     {
      "id": "q52l-dW1U8w",
      "title": "He Put His Whole House on an Elevator to Hide It From a Tornado",
-     "views": 685000,
-     "per_hour": 3331
+     "views": 691000,
+     "per_hour": 1983
     },
     {
      "id": "N6FUqbCpE0c",
      "title": "He Drained a Whole Lake to Catch One Fish",
-     "views": 372000,
-     "per_hour": 1332
+     "views": 376000,
+     "per_hour": 1322
     },
     {
      "id": "7kn6E3lfPfg",
@@ -183,8 +189,8 @@
     {
      "id": "Up_PBSZZBTc",
      "title": "He Pulled the Plug Out of His Own Sinking Boat",
-     "views": 147000,
-     "per_hour": 0
+     "views": 148000,
+     "per_hour": 331
     },
     {
      "id": "Ck65_scHRGY",
@@ -209,58 +215,58 @@
     {
      "id": "p2XyaKv43LM",
      "title": "Why He Broke Open a River of Lava",
-     "views": 208000,
-     "per_hour": 333
+     "views": 210000,
+     "per_hour": 661
     },
     {
      "id": "_x5paGaWwGU",
      "title": "The Captain Who Stayed on His Sinking Ship",
-     "views": 287000,
-     "per_hour": 333
+     "views": 288000,
+     "per_hour": 331
     },
     {
      "id": "tUldp_qkusM",
      "title": "He Fell 70 Feet Into a Glacier Getting Water for Coffee",
-     "views": 6800000,
+     "views": 6900000,
      "seconds": 74,
      "date": "2026-12-22",
-     "per_hour": 0
+     "per_hour": 33053
     },
     {
      "id": "3fk5SQKfxFA",
      "title": "Why Two Billion Mice Fled a Lake",
      "views": 207000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "wt_nLMhF-vY",
      "title": "A Water Slide for Trees",
-     "views": 622000,
-     "per_hour": 1332
+     "views": 626000,
+     "per_hour": 1322
     },
     {
      "id": "FJwfxZWYCcY",
      "title": "He Blew Up a Dam From His Desk",
-     "views": 271000,
-     "per_hour": 333
+     "views": 273000,
+     "per_hour": 661
     },
     {
      "id": "wC61VTc8dbM",
      "title": "Why They Dug Under the Sea to Blow Up a Mountain",
-     "views": 527000,
-     "per_hour": 0
+     "views": 528000,
+     "per_hour": 331
     },
     {
      "id": "_de9pMb_Hgc",
      "title": "He Drove a Tractor Straight Into Molten Iron",
-     "views": 424000,
-     "per_hour": 0
+     "views": 425000,
+     "per_hour": 331
     },
     {
      "id": "BaTkKKdkv9M",
      "title": "Seattle Washed Away the Hill Around His House",
-     "views": 552000,
-     "per_hour": 333
+     "views": 553000,
+     "per_hour": 331
     },
     {
      "id": "sDJ_EYiRIP8",
@@ -268,7 +274,7 @@
      "views": 9000000,
      "seconds": 61,
      "date": "2026-12-21",
-     "per_hour": 33311
+     "per_hour": 0
     },
     {
      "id": "7NrV1yKEMxY",
@@ -279,8 +285,8 @@
     {
      "id": "KZ6_wvHRTV4",
      "title": "Can You Stop a Sinkhole by Digging a Hole?",
-     "views": 1200000,
-     "per_hour": 0
+     "views": 1300000,
+     "per_hour": 33053
     },
     {
      "id": "PzKCGYjZtdI",
@@ -299,16 +305,10 @@
      "title": "The Great White They Rescued Twice",
      "views": 110000,
      "per_hour": 0
-    },
-    {
-     "id": "TcNARiMQH0g",
-     "title": "How Can One Canoe Lift a Yacht 65 Feet?",
-     "views": 23000,
-     "per_hour": 0
     }
    ],
-   "median": 280000,
-   "read": "2026-12-29T16:31:42.517027+00:00",
+   "median": 286000,
+   "read": "2026-12-29T19:33:14.227137+00:00",
    "fails": 0
   },
   "@TheUniverseDisagrees": {
@@ -1402,47 +1402,47 @@
   "@How.BuildingsWork": {
    "status": "watch",
    "found_by": "90 Degree Hook vs 135 Degree Hook: Which Column Survives?",
-   "tried": "2026-12-29T15:31:53.684255+00:00",
+   "tried": "2026-12-29T19:32:54.303280+00:00",
    "videos": [
     {
      "id": "q3huSuZR4NQ",
      "title": "Stirrup Spacing in Column: 100 mm vs 300 mm, Which Survives?",
      "views": 16000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "QJFWYELoUJ0",
      "title": "How Do They Build a Tunnel Under Running Trains?",
      "views": 2600,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "8qR7AJkOJ6o",
      "title": "Lapping Zone in Column: Bottom vs Middle, Which Survives?",
-     "views": 188000,
+     "views": 206000,
      "seconds": 39,
      "date": "2026-12-25",
-     "per_hour": 4332
+     "per_hour": 4481
     },
     {
      "id": "9FAPwwHVIm4",
      "title": "90 Degree Hook vs 135 Degree Hook: Which Column Survives?",
-     "views": 362000,
+     "views": 379000,
      "seconds": 34,
      "date": "2026-12-24",
-     "per_hour": 3999
+     "per_hour": 4232
     },
     {
      "id": "sUBX1XXQ23I",
      "title": "Why Cover Block Is Used? Your House Can Rust Without It 😱",
-     "views": 7700,
-     "per_hour": 33
+     "views": 7800,
+     "per_hour": 25
     },
     {
      "id": "Qx5aujipFxI",
      "title": "Young's Modulus Explained: Rubber vs Steel #civilengineering #engineering",
      "views": 6700,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "xUVc8CvXwzE",
@@ -1460,7 +1460,7 @@
      "id": "TIoRh-luOFA",
      "title": "Hydraulic Jump Explained in 3D! 🌊 | Civil Engineering #shorts",
      "views": 3300,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "_Hf9ukKpOQU",
@@ -1470,19 +1470,19 @@
     }
    ],
    "median": 5000,
-   "read": "2026-12-29T15:31:53.684255+00:00",
+   "read": "2026-12-29T19:32:54.303280+00:00",
    "fails": 0
   },
   "@GeoAnd_More": {
    "status": "watch",
    "found_by": "these are the BIGGEST seas on earth! #history #geography",
-   "tried": "2026-12-29T16:31:39.977822+00:00",
+   "tried": "2026-12-29T19:33:10.019916+00:00",
    "videos": [
     {
      "id": "3Fso9zyK4dg",
      "title": "what if the United States gave back all its land to its former owners #geography #history",
-     "views": 8900,
-     "per_hour": 2065
+     "views": 18000,
+     "per_hour": 3008
     },
     {
      "id": "F7LqXKTO114",
@@ -1493,14 +1493,14 @@
     {
      "id": "V_m1TXSrfj4",
      "title": "imagine if the biggest country on each continent took over its neighbours! #history #geography",
-     "views": 138000,
-     "per_hour": 0
+     "views": 139000,
+     "per_hour": 331
     },
     {
      "id": "x3_DHjrCk_8",
      "title": "what if countries only kept territories outside their capital's continent? #history #geography",
-     "views": 188000,
-     "per_hour": 333
+     "views": 189000,
+     "per_hour": 331
     },
     {
      "id": "HqTYk7VSX4Q",
@@ -1517,14 +1517,14 @@
     {
      "id": "XIkPmai8PJI",
      "title": "What if countries only kept land on the same continent as their capital? #history #geography",
-     "views": 691000,
-     "per_hour": 0
+     "views": 692000,
+     "per_hour": 331
     },
     {
      "id": "YT68dYDh8IA",
      "title": "What If America Actually Gained Every Territory It Tried To Buy? #history #geography",
      "views": 428000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "Aph84Y4n21Y",
@@ -1536,7 +1536,7 @@
      "id": "DaFqaSzjo5Y",
      "title": "what if every Christian country merged? #history #geography",
      "views": 198000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "R7aiUz09xPs",
@@ -1661,8 +1661,8 @@
     {
      "id": "aBRLw7OlA1A",
      "title": "If the Roman empire was a modern country #history #whatif",
-     "views": 371000,
-     "per_hour": 0
+     "views": 372000,
+     "per_hour": 331
     },
     {
      "id": "TXf0Wsy-LeY",
@@ -1733,8 +1733,8 @@
     {
      "id": "r1jampx37tk",
      "title": "Why New Zealand REFUSED to join Australia #history",
-     "views": 95000,
-     "per_hour": 0
+     "views": 96000,
+     "per_hour": 331
     },
     {
      "id": "jGv9OUMPaOc",
@@ -1776,7 +1776,7 @@
     }
    ],
    "median": 193500,
-   "read": "2026-12-29T16:31:39.977822+00:00",
+   "read": "2026-12-29T19:33:10.019916+00:00",
    "fails": 0
   },
   "@homie.engineer": {
@@ -4234,7 +4234,7 @@
   "@curiosity.explained.4u": {
    "status": "watch",
    "found_by": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howi",
-   "tried": "2026-12-29T16:31:37.522964+00:00",
+   "tried": "2026-12-29T19:33:05.002421+00:00",
    "videos": [
     {
      "id": "JooQso_UcuY",
@@ -4251,8 +4251,8 @@
     {
      "id": "NAc1cOeSGqg",
      "title": "How does a switchboard work⁉️⚡️ #didyouknow #howitworks #switchboard",
-     "views": 1900,
-     "per_hour": 0
+     "views": 2000,
+     "per_hour": 33
     },
     {
      "id": "8NrpNMrIn1s",
@@ -4406,7 +4406,7 @@
     }
    ],
    "median": 20000,
-   "read": "2026-12-29T16:31:37.522964+00:00",
+   "read": "2026-12-29T19:33:05.002421+00:00",
    "fails": 0
   },
   "@Innerkraft": {
@@ -4484,18 +4484,18 @@
   "@whatsinside3dlab": {
    "status": "new",
    "found_by": "What's Inside Nothing? 🕳️ (it isn't empty)",
-   "tried": "2026-12-29T15:31:50.822411+00:00",
+   "tried": "2026-12-29T19:32:51.573661+00:00",
    "videos": [
     {
      "id": "xYzFpxR4P_U",
      "title": "What's Inside Nothing? 🕳️ (it isn't empty)",
-     "views": 115000,
-     "per_hour": 1000
+     "views": 119000,
+     "per_hour": 996
     },
     {
      "id": "xj2mjBQSep4",
      "title": "What's Inside Your Dog's Nose? 🐶 (you never really leave)",
-     "views": 42,
+     "views": 44,
      "per_hour": 0
     },
     {
@@ -4507,8 +4507,8 @@
     {
      "id": "0Ud8KQ1EUBw",
      "title": "What's Inside Your Eye? 👁️ (it's lying to you)",
-     "views": 1200,
-     "per_hour": 0
+     "views": 1300,
+     "per_hour": 25
     },
     {
      "id": "YCcvKJ-JZsY",
@@ -4518,7 +4518,7 @@
     }
    ],
    "median": 1400,
-   "read": "2026-12-29T15:31:50.822411+00:00",
+   "read": "2026-12-29T19:32:51.573661+00:00",
    "fails": 0
   },
   "@getlayerwise": {
@@ -5098,83 +5098,83 @@
   "@LOOPZY3D-s4j": {
    "status": "new",
    "found_by": "This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysati",
-   "tried": "2026-12-29T16:31:35.014192+00:00",
+   "tried": "2026-12-29T19:32:59.231501+00:00",
    "videos": [
     {
      "id": "EKf33aoQvrM",
      "title": "Satisfying Bowling Balls Smash… Then REWIND! 🎳 Perfect Loop",
-     "views": 957,
-     "per_hour": null
+     "views": 1400,
+     "per_hour": 147
     },
     {
      "id": "ghTzPQOBAVA",
      "title": "80 Tiny Bricks Create a MIND-BLOWING Infinite Loop! 🤯",
-     "views": 42000,
-     "per_hour": 6329
+     "views": 44000,
+     "per_hour": 662
     },
     {
      "id": "LAfmtVl5Ofs",
      "title": "Satisfying Tables Loop 🪵 Can You Spot Where It Restarts?",
-     "views": 41000,
-     "per_hour": 333
+     "views": 42000,
+     "per_hour": 331
     },
     {
      "id": "bndomdUtlsw",
      "title": "Spinning Blocks Swallow Every Color… But What's in the Hole? 🌀👀",
-     "views": 24000,
-     "per_hour": 0
+     "views": 25000,
+     "per_hour": 331
     },
     {
      "id": "llqVpFbatTc",
      "title": "They Smash… Then Magically Fix Themselves 🤯🎄",
-     "views": 34000,
-     "per_hour": 0
+     "views": 35000,
+     "per_hour": 331
     },
     {
      "id": "1nXeLGb12vA",
      "title": "This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysatisfying #blender3d",
-     "views": 898000,
-     "per_hour": 53963
+     "views": 1000000,
+     "per_hour": 33737
     },
     {
      "id": "2hKNj72BwWo",
      "title": "Can You Spot Where The Loop Restarts? 🎲👀 #3danimation #satisfying",
-     "views": 42000,
-     "per_hour": 0
+     "views": 43000,
+     "per_hour": 331
     },
     {
      "id": "j7yVmZFhtrM",
      "title": "Wooden Tables Spin Into the Floor 🪵 Perfect Loop #3danimation #blender #blender3d #loop",
      "views": 40000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "NQFTImA5vNk",
      "title": "This LEGO Loop NEVER Ends 🤯🧱",
-     "views": 48000,
-     "per_hour": 666
+     "views": 49000,
+     "per_hour": 331
     },
     {
      "id": "VAVwPP-Fz-w",
      "title": "A Rainbow Wave of Cubes Takes Over the Floor! 🌈🧊 | Perfect Loop #Shorts",
-     "views": 49000,
-     "per_hour": 0
+     "views": 50000,
+     "per_hour": 331
     },
     {
      "id": "TSDnG_GXS3Y",
      "title": "Every Block Clicks Into Place 🟣🔴🟡🟢 Satisfying Loop",
      "views": 19000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "Mn2W_HY2vxU",
      "title": "80 Tiny Bricks Create a MIND-BLOWING Tornado! 🌪️🤯",
-     "views": 807000,
-     "per_hour": 2332
+     "views": 815000,
+     "per_hour": 2646
     }
    ],
-   "median": 41500,
-   "read": "2026-12-29T16:31:35.014192+00:00",
+   "median": 42500,
+   "read": "2026-12-29T19:32:59.231501+00:00",
    "fails": 0
   },
   "@ThatBritishGuy008": {
@@ -5478,299 +5478,299 @@
   "@animazacky": {
    "status": "new",
    "found_by": "This 3D Loop Is Oddly Relaxing 🏐🌀",
-   "tried": "2026-12-29T16:31:32.422464+00:00",
+   "tried": "2026-12-29T19:32:56.757659+00:00",
    "videos": [
     {
      "id": "gfQJmNpFgwQ",
      "title": "Infinite Chessboard Layers♟️✨",
-     "views": 369000,
-     "per_hour": null
+     "views": 439000,
+     "per_hour": 23153
     },
     {
      "id": "_VPi_DCIkrs",
      "title": "Relaxing Lipstick Loop Animation 💄🌀",
-     "views": 742000,
-     "per_hour": null
+     "views": 792000,
+     "per_hour": 16538
     },
     {
      "id": "PQz_D1P70M0",
      "title": "Endless Rubik's Cube 🧩🌀",
-     "views": 159000,
-     "per_hour": null
+     "views": 161000,
+     "per_hour": 662
     },
     {
      "id": "SRFEk74FwGc",
      "title": "Relaxing Ball Loop Animation 🌀",
-     "views": 133000,
-     "per_hour": null
+     "views": 135000,
+     "per_hour": 662
     },
     {
      "id": "D9jcwY7OR10",
      "title": "This 3D Loop Is Oddly Relaxing 🏐🌀",
-     "views": 139000,
-     "per_hour": null
+     "views": 143000,
+     "per_hour": 1323
     },
     {
      "id": "WCeqS1ua-vE",
      "title": "Relaxing Lipstick Loop Animation 💄🌀",
      "views": 2400000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "kL6YY_sbPO0",
      "title": "Infinite Hexagon Rings 🕸️🌀",
-     "views": 64000,
-     "per_hour": null
+     "views": 65000,
+     "per_hour": 331
     },
     {
      "id": "ffgR-ZWoRkM",
      "title": "Angry, Happy & Nervous Emoji Balls Falling #shorts",
-     "views": 310000,
-     "per_hour": null
+     "views": 311000,
+     "per_hour": 331
     },
     {
      "id": "GcVTlEq6Imk",
      "title": "Mind Relaxing Illusion Ball #satisfying #roblox",
-     "views": 244000,
-     "per_hour": null
+     "views": 245000,
+     "per_hour": 331
     },
     {
      "id": "WxZr3xQHnc4",
      "title": "Spiderman's super Infinite Illusion Balls #satisfying #roblox",
      "views": 59000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "kBnsegHqx_8",
      "title": "Doomsday Infinite Cube Layers 🧊🌀 #satisfying #roblox",
      "views": 244000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "qwq-7PLKXJQ",
      "title": "Polka dot Moon ball falling 3D loop #satisfying #roblox",
      "views": 1000000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "uqy-0O0Ayqs",
      "title": "Candy face balls falling 3D loop #satisfying​ #roblox",
      "views": 367000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "X8orR0VVS4A",
      "title": "4D Infinite Square Layers #satisfying​​ #roblox​​",
-     "views": 433000,
-     "per_hour": null
+     "views": 435000,
+     "per_hour": 662
     },
     {
      "id": "kQ5-uc6ywzM",
      "title": "Polka dot balls falling 3D loop #satisfying #roblox",
      "views": 1400000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "h7UNqkyNx40",
      "title": "Scariest ball satisfying 3D loop 😱🌀 #satisfying #roblox",
-     "views": 415000,
-     "per_hour": null
+     "views": 417000,
+     "per_hour": 662
     },
     {
      "id": "nAofB3UiNg0",
      "title": "Doomsday Infinite Rhombus Layers ♦️🌀 #satisfying #roblox",
      "views": 1900000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "eIXwhDza3Z4",
      "title": "Infinite Triangle Layers 🔺🌀 #satisfying #roblox",
      "views": 452000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "dcKviGgoasc",
      "title": "Satisfying Dice Roll and Drop Perfect loop #roblox",
      "views": 65000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "YX5PCjJ98ZE",
      "title": "Marble face ball falling 🌀 #satisfying #roblox",
-     "views": 753000,
-     "per_hour": null
+     "views": 758000,
+     "per_hour": 1654
     },
     {
      "id": "A6MSVgRUCK4",
      "title": "This 3D loop is oddly satisfying #satisfying #roblox",
-     "views": 182000,
-     "per_hour": null
+     "views": 183000,
+     "per_hour": 331
     },
     {
      "id": "4BewaPMdGzk",
      "title": "Oddly satisfying dice 3D loop 🌀 #satisfying #roblox",
      "views": 78000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "Efw7lRsQ_Iw",
      "title": "Mysterious ball satisfying 3D loop 🌀🏀 #satisfying #roblox",
      "views": 112000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "a3BaKZSWfHg",
      "title": "Infinite strawberry satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 341000,
-     "per_hour": null
+     "views": 342000,
+     "per_hour": 331
     },
     {
      "id": "vD6QpysfQrU",
      "title": "Funniest Grapes face relaxing loop 🌀 #satisfying #roblox",
      "views": 173000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "-lpuIYS6agI",
      "title": "Oddly satisfying 3D Loop 🌀 #satisfying #roblox",
      "views": 82000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "i4oQyeWr21k",
      "title": "most expensive ball satisfying 3D loop 🌀 #satisfying #roblox",
      "views": 126000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "ksIH_X0gsho",
      "title": "Horror ball satisfying 3D loop 🌀😱 #satisfying #roblox",
      "views": 1600000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "a45VYJCPhC8",
      "title": "Satisfying Rubik's Cube Slide and Drop 3D Loop #satisfying #roblox",
      "views": 36000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "KSMbKWBsl3o",
      "title": "Chinese hybrid tomato 3D loop 🌀 #satisfying #roblox",
      "views": 61000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "pDBDhDSnllo",
      "title": "Oddly satisfying 3D loop 🌀 #satisfying #roblox",
      "views": 93000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "NcM3Zw60A14",
      "title": "Funniest duck 3D loop funny 🤣#satisfying #roblox",
      "views": 57000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "N4bcpyxVfjg",
      "title": "Dice roll Satisfying 3D loop #satisfying #roblox",
      "views": 77000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "AV1p2M2IGgM",
      "title": "sweetest gem satisfying 3D loop 🌀💎 #satisfying #roblox",
      "views": 83000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "lZC-z8Jd2ts",
      "title": "Ball satisfying 3D loop 🌀 #satisfying #roblox",
-     "views": 106000,
-     "per_hour": null
+     "views": 107000,
+     "per_hour": 331
     },
     {
      "id": "bz0xiXAd6as",
      "title": "Football satisfying 3D loop ⚽🌀 #satisfying #roblox",
      "views": 43000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "wmVW9eiCVx0",
      "title": "The Funniest 3D loop 😱 #roblox #satisfying",
      "views": 159000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "sG3_p5DsKfU",
      "title": "Oddly satisfying 3D loop 🌀 #roblox #satisfying #shorts",
      "views": 52000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "mVgfA7LG2b4",
      "title": "Oddly satisfying 3D loop 🌀 #satisfying #roblox",
      "views": 94000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "RRpkw6waEdU",
      "title": "Oddly satisfying 3D dice loop 🎲🌀 #satisfying #roblox",
      "views": 67000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "eq6dWz6dxSk",
      "title": "Oddly satisfying 3D Loop 🌀 #satisfying #roblox",
      "views": 402000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "b4_egJAciog",
      "title": "Christmas tree Oddly relaxing 3D Loop🎄🌈 #satisfying #roblox",
      "views": 45000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "GjCJTHOnmLY",
      "title": "Oddly relaxing 3D Loop 🌈 #satisfying #roblox",
      "views": 241000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "E65exPIzeXE",
      "title": "Relaxing Lipstick loop Animation",
      "views": 24000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "AGu_47kz60w",
      "title": "This 3D loop is oddly relaxing #relaxing #shorts",
      "views": 48000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "MVOPMEdKrW0",
      "title": "Relaxing Ball loop Animation",
      "views": 22000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "r1FkmAYCWUw",
      "title": "Why Is This 3D Broccoli Loop So Relaxing?🥦",
      "views": 16000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "Er1L8KG22Xg",
      "title": "Why Is This 3D Lipstick Loop So Satisfying?💄🌀",
-     "views": 80000,
-     "per_hour": null
+     "views": 81000,
+     "per_hour": 331
     }
    ],
-   "median": 129500,
-   "read": "2026-12-29T16:31:32.422464+00:00",
+   "median": 130500,
+   "read": "2026-12-29T19:32:56.757659+00:00",
    "fails": 0
   },
   "@AnimationHustle": {
@@ -6070,6 +6070,148 @@
    "median": 85500,
    "read": "2026-12-29T17:31:35.035174+00:00",
    "fails": 0
+  },
+  "@ReelsByMotion": {
+   "status": "new",
+   "found_by": "How A Plane Actually Flies: Step By Step",
+   "tried": "2026-12-29T19:32:47.223889+00:00",
+   "videos": [
+    {
+     "id": "88UglWWCdi0",
+     "title": "How A Plane Actually Flies: Step By Step",
+     "views": 146000,
+     "per_hour": null
+    },
+    {
+     "id": "Amz2teXl_4s",
+     "title": "How An Escalator Actually Works Inside",
+     "views": 462000,
+     "per_hour": null
+    },
+    {
+     "id": "NSHF13Lhzmc",
+     "title": "How A Drone Works: Frame To Flight",
+     "views": 43000,
+     "per_hour": null
+    },
+    {
+     "id": "ywupg5beO8Q",
+     "title": "How Engineers Build Bridge Pillars 60 Feet Underwater",
+     "views": 66000,
+     "per_hour": null
+    },
+    {
+     "id": "MTE8dOmt7-8",
+     "title": "How A Battery-Free Watch Works Inside",
+     "views": 1800000,
+     "per_hour": null
+    },
+    {
+     "id": "FxqCmm1_-84",
+     "title": "How Does a V8 Engine Work",
+     "views": 3000,
+     "per_hour": null
+    },
+    {
+     "id": "8nFT8pqOcQ4",
+     "title": "How Does a Jet Engine Work",
+     "views": 2800,
+     "per_hour": null
+    },
+    {
+     "id": "81F7L3vq1IY",
+     "title": "How Does a Chainsaw Cut Wood",
+     "views": 2900,
+     "per_hour": null
+    },
+    {
+     "id": "7RMFhMUrDSY",
+     "title": "How Does a Helicopter Rotor Work?",
+     "views": 2300,
+     "per_hour": null
+    },
+    {
+     "id": "XdACR8NFD6s",
+     "title": "How Does a Rotary Engine Work?",
+     "views": 2500,
+     "per_hour": null
+    },
+    {
+     "id": "svOPArwJHAc",
+     "title": "How Does a Turbocharger Work?",
+     "views": 2000,
+     "per_hour": null
+    },
+    {
+     "id": "oPLDDCZewU8",
+     "title": "How Does a Drill Work?",
+     "views": 1800,
+     "per_hour": null
+    },
+    {
+     "id": "qYIGeWUesKM",
+     "title": "How A Roller Coaster Launches In 2 Seconds",
+     "views": 1100,
+     "per_hour": null
+    },
+    {
+     "id": "Wpy6IFCdt_0",
+     "title": "How A 4-Stroke Engine Works At 7,000 RPM",
+     "views": 1700,
+     "per_hour": null
+    },
+    {
+     "id": "Z54v4u-cKyY",
+     "title": "How A Kevlar Helmet Stops A Bullet",
+     "views": 1600,
+     "per_hour": null
+    },
+    {
+     "id": "MHOpDSqaSYk",
+     "title": "If The Moon Vanished, What Happens Next?",
+     "views": 1400,
+     "per_hour": null
+    },
+    {
+     "id": "kTXcK6tbEog",
+     "title": "Stuck in an Elevator? Do This to Survive! 🛗",
+     "views": 1100,
+     "per_hour": null
+    },
+    {
+     "id": "XSaq_KmGHTw",
+     "title": "जेल के अंदर से बैंक की चोरी! 😱 | द परफेक्ट अलिबाई",
+     "views": 925,
+     "per_hour": null
+    },
+    {
+     "id": "TMAPgoS18gw",
+     "title": "The Kid Who Called Santa, and Got the Military",
+     "views": 1400,
+     "per_hour": null
+    },
+    {
+     "id": "peICnSY_Mro",
+     "title": "What happens inside an airbag during a crash?",
+     "views": 1000,
+     "per_hour": null
+    },
+    {
+     "id": "G3h0TPE16m0",
+     "title": "Why Astronauts Can't Flush In Space 🚀🚽?",
+     "views": 1400,
+     "per_hour": null
+    },
+    {
+     "id": "n0id3snnH5I",
+     "title": "What Happens Inside a Bulletproof Vest When It's Hit?",
+     "views": 2200,
+     "per_hour": null
+    }
+   ],
+   "median": 2100,
+   "read": "2026-12-29T19:32:47.223889+00:00",
+   "fails": 0
   }
  },
  "rejected": {
@@ -6106,7 +6248,8 @@
   "yt_IVx4lAEA54Y": "2026-12-29",
   "yt_D9jcwY7OR10": "2026-12-29",
   "yt_SRFEk74FwGc": "2026-12-29",
-  "yt_wxqHilNOYi4": "2026-12-29"
+  "yt_wxqHilNOYi4": "2026-12-29",
+  "yt_88UglWWCdi0": "2026-12-29"
  },
  "learned": {
   "date": "2026-12-29",

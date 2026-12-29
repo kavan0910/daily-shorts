@@ -1,6 +1,6 @@
 # What comes next
 
-Written by the program, 2026-12-29 10:38. `./shorts make` does the next one.
+Written by the program, 2026-12-29 14:54. `./shorts make` does the next one.
 
 **Build next:** nothing, the coming days are covered
 
