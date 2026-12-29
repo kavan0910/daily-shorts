@@ -1,0 +1,20 @@
+SCENE 1
+Start: frame relaxed, slider near top, spike in, tab flat, cap on. "Many": close, right three-quarter, slider fills 70%; camera pushes towards the red tip in the cut-away side. Label SPIKE on red tip. "It doesn't": front close, lower, meshed teeth fill 80%; camera drifts down, each tooth sits in the opposite gap, no red nearby. Label TEETH on one meshed tooth. "So what's": right side macro, red tip and its two teeth fill 60%. Tab and cap never cross the window. End: unchanged.
+
+SCENE 2
+Start: Scene 1's end. "Take": left three-quarter, slider fills 65%; cap leaves with link and spring, spike slides out to bench. "zip up": front wide, full height; tab pulls slider halfway down and up, drops flat. "The cloth": front close above slider, 75%; frame pulls outward, teeth spread, press slider's inner walls, shove it down one tooth. Label TEETH PUSH on contact. Tab hangs below. "Your zip": low right wide, full height; slider runs down, V gapes. End: frame wide, slider low, tab flat, cap off, spike on bench.
+
+SCENE 3
+Start: Scene 2's end; frame relaxes, slider rises to middle. "So pinch": left side close, slider 60%; clamp narrows plate gap beside old-gap outline, backs away. Label GAP between plates. "Tug": front medium, slider and teeth 70%; frame pulls, slider slips two teeth past chalk mark. "Pinch harder": left side macro, plates 75%; jaws squeeze further, leave; frame pulls, slider holds. "Now try": right three-quarter wide, full height; tab strains up, slider shudders, V open above. Jaws never cross the gap. End: frame relaxed, slider middle, pinched, tab raised.
+
+SCENE 4
+Start: Scene 3's end. "So loosen": left three-quarter, slider 60%; plates reopen to original outline, tab pulls slider near top, drops flat. "drop the spike": right side macro, tip and teeth 70%; red spike crosses empty hole, tip seats. "Tug": front wide, full height; frame pulls, slider stays on its mark. "But now": right side close, slider 65%; tab swings out, pulls down; tip presses tooth below, slider stops. Label BLOCKED on that tooth. Tab below window. End: frame relaxed, slider near top, spike in, tab out.
+
+SCENE 5
+Start: Scene 4's end; tab falls flat. "So hook": left three-quarter close, spike's arm 60%; it hooks over tab's hinged end. "Lift": right side macro, tip 60%; tab rises, pushes arm outward, tip clears teeth. "you're free": front medium, zip 80%; slider runs down and up. "Now lay": low right close, tip 60%; tab folds flat, spike stays out. Label GAP between tip and teeth. Arm clear of window. "And there": left wide, full height; frame pulls, slider runs down, V gapes. End: frame wide, slider low, tab flat, spike out.
+
+SCENE 6
+Start: Scene 5's end; frame relaxes, raised tab draws slider near top. "So add": left three-quarter close, arm 60%; yellow spring seats over arm, bowed outward. Label SPRING on it. "Tab flat": right side macro, tip and teeth 75%; tab folds, spring straightens, red tip snaps in. "Sit down": front wide, full height; frame pulls exactly as in Scene 2, slider stays on its mark. Tab and spring stay outside the window. End: frame wide, slider near top, tab flat, spike in, spring fitted, cap off.
+
+SCENE 7
+Start: Scene 6's end; frame relaxes. "No spring": right side close, second slider 70%; fixed tab folds, carrying red tip between teeth, then leaves. "So that": low right close, giant slider 65%; tab lifts, tip slides out. "Up": front wide, full height; slider runs down, back up. "Flat": right side macro, tip 60%; tab folds, spring snaps tip in. Label LOCK on tip. "Go on": front, whole closed zip, full height; cap settles over spring, camera eases to Scene 1's opening view. Nothing crosses window. End: Scene 1's start.

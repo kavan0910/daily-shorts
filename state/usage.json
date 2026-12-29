@@ -14,5 +14,13 @@
   "tokens": 315967,
   "week_before": 89,
   "week_after": 91
+ },
+ {
+  "what": "2026-12-29-noon",
+  "at": "2026-12-29T11:27",
+  "calls": 22,
+  "tokens": 1426566,
+  "week_before": 91,
+  "week_after": 92
  }
 ]

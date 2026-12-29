@@ -1,0 +1,84 @@
+{
+ "ok": false,
+ "score": 6.6,
+ "improvements": [
+  {
+   "shots": "2 (12%, 90%), 3 (90%), 4 (90%), 5 (90%), 6 (90%)",
+   "lost": "The proof moments return to the same distant wide view, where the zip fills only about 60% of the width and the spike, spring and tab that decide the outcome are a few pixels across.",
+   "change": "For every wide shot, K.fit to the wooden frame plus the slider so the frame spans 85% of the picture width, with the cupboards cropped out. On each payoff word ('telling you', 'Stuck halfway', the end of scene 4, 'your zip again', 'It holds!'), start on that wide for 1 s, then cut to a close shot with the slider and the three teeth below it filling 60% of the width. Use a different azimuth each time (30° left, then 30° right) so the failing slide or the held tip is seen large. In 'It holds!', leave a thin white outline at the slider's starting height to show it has not moved.",
+   "points": 0.8
+  },
+  {
+   "shots": "1 (first frame, 0.5 s, middle), 7 (90%)",
+   "lost": "The title asks about a hidden spike, but the spike is a tiny red dot half hidden beside a large blank grey box, and the first two frames look identical.",
+   "change": "Start the camera close, about 25° to the cut-away side, with the slider filling 70% of the width below the title. Shrink the steel cap to 60% of its width so it ends left of the spike. Open the cutaway so at least a third of the spike's length and both neighbouring teeth show, and give the red an emissive glow that pulses 1.0 to 1.6 every 0.8 s. From frame 1, tug the denim so the slider strains against the spike, and push in 15% over the first 2 s. End scene 7 on exactly this new view.",
+   "points": 0.7
+  },
+  {
+   "shots": "4 (50%), 5 (all), 6 (50%), 7 (50%)",
+   "lost": "The thick red rod lies across the slider's cut edge and is seen nearly end-on or from the front, so the viewer cannot tell whether its tip is between two teeth, pressing on one, or clear of them.",
+   "change": "For each in or out moment, use a close camera level with the spike and perpendicular to its travel, so the tip is seen in side profile. Cut a window in the slider plate two teeth tall around the tip. When the spike is clear, show a dark gap at least half a tooth wide and a white outline of the engaged position. When it snaps in, seat the tip fully in the tooth gap with no overlap and flash the two touching teeth pale yellow for 0.3 s. Reduce the ring handle on the spike's end by 35% so it stops covering the shaft.",
+   "points": 0.6
+  },
+  {
+   "shots": "All scenes, most visibly 1 (middle) and 2",
+   "lost": "Blue denim on a blue wall and blue cupboards flattens the machine, the slider is a flat grey slab, and the teeth are plain rounded bricks that do not look as if they hook together.",
+   "change": "Change the wall and cupboards to the benchmark's lighter muted teal or a warm light grey, at least two value steps lighter than the denim. Add a warm rim light from upper right on the slider and teeth. Model the slider with bevelled edges, a raised centre bridge, a Y-shaped inner channel visible in the cut face, and brushed-metal roughness. Give each tooth a domed nub and matching socket, and overlap opposite teeth by 40% of their length so no wall shows between meshed rows.",
+   "points": 0.5
+  },
+  {
+   "shots": "3 (12%, 50%)",
+   "lost": "The clamp's teal bar and dark jaws cross in front of the slider and tab, and the tiny closing of the plates, which is the whole idea of the scene, cannot be seen.",
+   "change": "Bring the clamp in from the left side so only its two jaw tips touch the front and back plates, with its teal bar entirely outside the slider's outline. View from 80° side-on, with the plate gap filling 40% of the width. Exaggerate the closure to half the original gap, with the original plate positions left as white outlines. Stand the clamp on a visible post down to the bench.",
+   "points": 0.3
+  },
+  {
+   "shots": "7 (12%)",
+   "lost": "The second slider is crowded against the giant zip behind it, its curved red claw looks unlike the spike we have learned, and 'NO SPRING' points at a bare bracket.",
+   "change": "Slide the giant zip fully out of frame, or blur and darken it by 50%, while the second slider is shown. Build that slider with the same straight red spike, rigidly joined to its tab by a short steel link, on its own small stand, filling 65% of the width. As its tab folds down, show the spike entering between two teeth in side profile, and end the label pointer on the rigid link.",
+   "points": 0.2
+  },
+  {
+   "shots": "4 (90%)",
+   "lost": "A LIKE and SUBSCRIBE card interrupts at the very moment the viewer should be watching the slider stop dead on the new problem.",
+   "change": "Remove the card and its spoken line from scene 4 and place it in the last 1.5 s, after the closed-up view has been seen. Fill the freed time with a close shot of the red spike jammed against the tooth below, with the tab pulling down and the slider not moving.",
+   "points": 0.2
+  },
+  {
+   "shots": "2 (50%), 3 (90%)",
+   "lost": "'TEETH PUSH' is jammed against the right edge and points beside a tooth, and 'STUCK' points at the notch instead of the jammed plates.",
+   "change": "Move 'TEETH PUSH' to the left of the slider, at least 5% in from the edge, with its dot on the face of the tooth touching the slider's inner wall. Put the 'STUCK' dot on the point where the front plate scrapes the brass row, shown in a close shot.",
+   "points": 0.1
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "The red tip is barely visible on the first frame. Move close, narrow the steel cap to 60% and show at least a third of the spike between two teeth."
+  },
+  {
+   "scene": 2,
+   "fix": "The 'TEETH PUSH' label sits on the right frame edge with its pointer beside the tooth. Move it left of the slider and put the dot on the contacting tooth."
+  },
+  {
+   "scene": 3,
+   "fix": "The clamp bar and jaws cover the slider and tab. Bring the clamp in from the side and show the plate gap in profile with white outlines of the old position."
+  },
+  {
+   "scene": 4,
+   "fix": "The LIKE and SUBSCRIBE card breaks into the problem beat. Move it to the end and show the jammed spike close up instead."
+  },
+  {
+   "scene": 5,
+   "fix": "The small gap between tip and teeth, which is the flaw, does not read. Hold a side-profile close-up with a dark gap half a tooth wide and an outline of the engaged position."
+  },
+  {
+   "scene": 6,
+   "fix": "The yellow spring is cut off at the left edge in the close shot. Refit so the whole spring, arm and tip are inside the frame with a 10% margin."
+  },
+  {
+   "scene": 7,
+   "fix": "The second slider overlaps the giant zip visually and has an unfamiliar curved red claw. Clear the background and use the same straight spike. Make the red tip clearly visible in the final view."
+  }
+ ]
+}
