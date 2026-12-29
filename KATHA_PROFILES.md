@@ -35,6 +35,14 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - One red and orange sky from start to end; gold light only when the divine shows.
   - The last picture is the first field again, changed: calm, with light breaking through.
   - The caption tells the story in four short lines and ends with a yes or no question.
+- **DhR2BUGAIdg** (instagram.com/reel/DhR2BUGAIdg, 22 Dec 2026, 42 seconds, wide; 75K likes; labelled AI content; same maker as DhXtpkaBMfr, which has 255K): Abhimanyu, 16, alone inside the Chakravyuha. Looked at as frames only.
+  - The first picture explains the danger with no words: huge rings of soldiers from above, one tiny chariot at the edge.
+  - He loses things one at a time: bow, chariot, then only a broken wheel is left. Each loss makes him braver.
+  - The odds are drawn, not only told: seven chariots in a ring from above, then seven dark shapes facing one boy.
+  - At the scream the style breaks for a moment: black and white ink, then pure red. Once only, at the peak.
+  - The hero shot is a dark shape against the sun, wheel held high.
+  - The death is not shown: a hand reaching, then an empty field. Then his father holds him, and the last word is "tomorrow", which leads to the next episode.
+  - The caption asks a yes or no question: "Was that dharma?"
 
 ## Story type Kavan wants: the power-up (2026-12-29)
 A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.

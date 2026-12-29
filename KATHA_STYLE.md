@@ -9,6 +9,9 @@ What Kavan asked for on 2026-12-29: painted, expressive characters whose feeling
 - A wide, mighty shot follows close ones, so it feels big.
 - An action is split into small shots (eyes, hand reaching, hand gripping, the lift), and then we see the face of somebody who saw it.
 - The turn of the story is one small thing filling the frame: a tear, a hand, closed eyes.
+- The danger is drawn in one picture from above or far away, so it is clear with the sound off.
+- At the peak, and only there, the style may break for a moment (ink lines, one flat colour).
+- Death and wounds are not shown: a reaching hand, an empty field, the face of who is left.
 - One sky colour holds the whole video together. Gold light is kept for the divine moment.
 
 ## The process
