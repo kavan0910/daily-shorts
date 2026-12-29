@@ -7,6 +7,9 @@ What Kavan asked for on 2026-12-29: painted, expressive characters whose feeling
 - A new shot about every 1.5 to 2 seconds; each shot carries one feeling or one action.
 - One strong light with a meaning. Few colours per scene.
 - A wide, mighty shot follows close ones, so it feels big.
+- An action is split into small shots (eyes, hand reaching, hand gripping, the lift), and then we see the face of somebody who saw it.
+- The turn of the story is one small thing filling the frame: a tear, a hand, closed eyes.
+- One sky colour holds the whole video together. Gold light is kept for the divine moment.
 
 ## The process
 1. **Emotion line first.** Before any picture, write the feeling of every shot in one word (hope, grief, resolve, awe). Two shots in a row never have the same one.

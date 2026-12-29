@@ -23,3 +23,14 @@ The full analysis is still to do. First looks at single reels (frames only, soun
 - **ray.creativee, DhQgdkiS6KC** (22 Dec 2026, 45 seconds; 5.5M likes): grey court against golden memory, the red cloth ties every shot together, faces and hands close up.
 - **ray.creativee, DhDljQRI5rr** (17 Dec 2026, 45 seconds; 1.3M likes): giant against small, eyes before every clash, gold and sky blue.
 - **fabulo.studios, DhSCYRrBs56** (22 Dec 2026, 67 seconds, vertical; 2.5M likes): one sunset palette, a question held to the end (why does Krishna praise the enemy?), small movements in strong paintings.
+
+## Single reels to study (the reel only, not the account)
+- **DhXtpkaBMfr** (instagram.com/reel/DhXtpkaBMfr, 25 Dec 2026, 38 seconds, wide; 255K likes; labelled AI content): Krishna breaks his vow. He runs at Bhishma with a chariot wheel, Arjuna holds his legs, Bhishma folds his hands. Looked at as frames only.
+  - One rule is set, then broken: "He promised never to fight." The whole story is that one promise.
+  - Every action is split into small shots: eyes, jump, landing, run, hand reaching, hand gripping, wheel raised.
+  - Every big action is followed by the face of somebody who sees it.
+  - Small against huge: two wide shots with tiny figures on an empty red field.
+  - The turn is a tiny thing: one tear landing on a foot. Then the eyes close and the anger is gone.
+  - One red and orange sky from start to end; gold light only when the divine shows.
+  - The last picture is the first field again, changed: calm, with light breaking through.
+  - The caption tells the story in four short lines and ends with a yes or no question.
