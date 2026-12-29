@@ -50,7 +50,7 @@ def days(limit=30):
     """What the Review tab shows, newest first."""
     out = []
     for ep in sorted((d for d in EPISODES.glob("????-??-??*") if DAY.fullmatch(d.name)), reverse=True):
-        versions = [{"id": w, "label": n, "score": r.get("score"), "problems": [(p.get("problem") or p.get("fix", ""))[:200] for p in r.get("problems", [])][:5], "gains": [{"points": g["points"], **{k: timed(ep / w, g.get(k, "")) for k in ("shots", "lost", "change")}} for g in r.get("improvements", [])][:8], "megabytes": round(video(ep.name, w).stat().st_size / 1e6, 1),
+        versions = [{"id": w, "label": _read(ep / "post.json", {}).get("labels", {}).get(w, n), "score": r.get("score"), "problems": [(p.get("problem") or p.get("fix", ""))[:200] for p in r.get("problems", [])][:5], "gains": [{"points": g["points"], **{k: timed(ep / w, g.get(k, "")) for k in ("shots", "lost", "change")}} for g in r.get("improvements", [])][:8], "megabytes": round(video(ep.name, w).stat().st_size / 1e6, 1),
                      "rework": reworking(ep, w), "made_from": (_read(ep / w / "notes.json") or [None])[-1]}
                     for w, n in LABELS.items() if video(ep.name, w) for r in [_read(ep / w / "review.json", {})]]
         if not versions:
