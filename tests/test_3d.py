@@ -45,6 +45,14 @@ class ThreeD(unittest.TestCase):
         loud = sum(diff.convert("L").histogram()[13:])
         self.assertLess(loud, 500, f"{what}: {loud} pixels differ visibly")
 
+    def test_fit_fills_the_picture(self):
+        with shorts.Stage(self.episode([s_box("red", "#c33")])) as st:
+            for box, yaw in (([[-1, 0, -.5], [1, 1, .5]], 0), ([[-.4, 0, -.2], [.4, 3, .2]], 35)):
+                w, h, y = st.page.evaluate("""([b, yaw]) => { K3.fit({ on: b, fill: .8, yaw }, null, 0); K3.cam.updateMatrixWorld(); const X = [], Y = [];
+                  for (let i = 0; i < 8; i++) { const v = K3.ball(.1, 'matte').position.clone().set(b[i & 1][0], b[(i >> 1) & 1][1], b[(i >> 2) & 1][2]).project(K3.cam); X.push(v.x); Y.push(v.y); }
+                  const s = a => Math.max(...a) - Math.min(...a); return [s(X) / 2, s(Y) / .9, (Math.max(...Y) + Math.min(...Y)) / 2]; }""", [box, yaw])
+                self.assertTrue(.68 < max(w, h) < .82, (w, h)); self.assertTrue(0 < y < .15, y)
+
     def test_frames_do_not_depend_on_what_was_drawn_before(self):
         ep = self.episode(MIXED)
         times = [.5, 2.1, 2.6, 3.7]  # 2.1 is inside the slide from the 2D scene to a 3D one

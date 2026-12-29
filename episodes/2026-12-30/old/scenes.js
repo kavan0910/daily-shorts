@@ -46,70 +46,175 @@ const h_escwheel = K => { const pts = [], D = h_PI / 180, root = .134; for (let 
   return K.group(K.slab(pts, .02, 'metal', { color: h_COL.brass, bevel: .001, holes }), K.cyl(.032, .032, .034, 'metal', { color: '#f0c568', rot: [h_PI / 2, 0, 0] })); };
 
 // ---------- the one machine ----------
-const h_machine = (K, k, stage) => {
-  const w = K.bench(), o = { world: w, stage, p: {} }, C = h_COL, cut = (a, b, x, y, z, r) => K.box(a, b, .008, 'matte', { color: K.CUT, at: [x, y, z], r: 0, rot: r || [0, 0, 0] });
+const h_machine = Object.defineProperty((K, k, stage) => {
+  /* The one machine. h_machine(K, k, stage) and h_machine.v2(K, k, stage) are the same thing; place it with o.pose(state).
+     o.c also holds: PAD (front of the red brake pad, left of the drum), TOPY (top of the finial), HUB (hub of the centre gear), TIP (where the right arm stops a tooth), OPEN (first and last camera view).
+     pose options besides th, phi, L, Lr, lev, conn, off, on, m, brk, pad:
+       fade 1..0.15  whole dial, all three hands and the small 12:1 gears fade, fully gone at .15
+       op {part: 0..1}, dark {part: 0..1}  see-through or dimmed parts, e.g. dark: { dw: .4, third: .4, centre: .4 }
+       edge true     solid yellow wedge on both tips, with the old blunt outline as white dashes (m 0..1 slopes them)
+       flash 0..1    the caught tooth and the tip that holds it light up (right arm after an odd step, left after an even one)
+       arm {L, R} 0..1  that arm of the catch glows;  rod 0..1  a glow runs down the pendulum rod
+       run (seconds) or lit ['dw','centre','third','esc']  yellow rings on the gears, drum side first
+       on: { back: true }  plain dark plate behind the tips for the extreme close-up
+     The brake sits on the LEFT post (off.brake x is counted outwards). The drum's lower axle, rD, must come from behind (negative z). */
+  const w = K.bench(), C = { ...h_COL, brass: '#D4A63A', cop: '#B86B3C', mid: '#A9713F', pale: '#efd2a0', core: '#d3a868', gold: '#edc766', bronze: '#c08a2c' }, HP = h_PI / 2, DG = h_PI / 180;
+  const R = .11, PW = .0096, S = .012, q0 = S / 2 / R, FR = PW / (R * h_STEP), f2 = 1 - Math.acos(q0 / h_A) / h_PI;
+  // wheel sizes and shafts: every wheel clears each shaft that crosses its plane
+  const R3 = .128, RN = .134, RD = .15, a3 = R3 * 8 / 60, aN = RN * 8 / 64, aD = RD * 8 / 96, TX = .0688, DX = -.06;
+  const P = [0, 2.26], W = [0, 2.26 - R * Math.SQRT2], T = [TX, W[1] - Math.sqrt((R3 + a3) ** 2 - TX * TX)], N = [0, T[1] - Math.sqrt((RN + aN) ** 2 - TX * TX)], D = [DX, N[1] - Math.sqrt((RD + aD) ** 2 - DX * DX)], M = [.072, N[1]];
+  const r = .085, TOP = 1.6, TOPB = 1.18, LOW = .14, TURN = (TOP - LOW) / r, HOOK = [.16, 2.335, 0];
+  const o = { world: w, stage, p: {}, c: { P, W, T, N, D, M, r, R, TOP, LOW, TURN, SHORT: .36, LONG: 1.95, SEC: 1.44, OPEN: [.04, 1.94, 1.75, .22, .1, 0], PAD: [-.1125, W[1] + .015, .066], TOPY: 2.756, HUB: [0, N[1], -.07], TIP: [R * Math.SQRT1_2, W[1] + R * Math.SQRT1_2, .127] } };
+  // escape wheel angle after x swings; the drop lands just after the slope ends
+  o.th = (x, soft = 1) => { if (x <= 0) return 0; const n = Math.floor(x), f = x - n; let g; if (!soft) g = k.clamp((f - .5) / .04); else { const c = h_A * Math.cos(h_PI * f); g = c > q0 ? 0 : c > -q0 ? (q0 - c) / (2 * q0) * FR : Math.min(1, FR + (f - f2) / .03 * (1 - FR)); } return (n + g) * h_STEP; };
+  o.tip = th => [.088 * Math.sin(th + 2.6), W[1] + .088 * Math.cos(th + 2.6), .25];
   const part = (n, at, from, to, ...kids) => { const g = K.group(...kids); g.position.set(...at); w.put(g); o.p[n] = { g, at, from, to }; return g; };
-  // oak frame: full height in every scene, right post and top beam sawn in half
-  w.put(K.group(
-    K.box(1.4, .1, .56, 'wood', { color: C.oak, at: [0, .05, 0], r: .015 }),
-    K.box(.09, 2.28, .44, 'wood', { color: C.oak, at: [-.62, 1.24, -.02], r: .01 }),
-    K.box(.09, 2.28, .22, 'wood', { color: C.oak, at: [.62, 1.24, -.13], r: .01 }), cut(.088, 2.26, .62, 1.24, -.018),
-    K.box(1.4, .08, .22, 'wood', { color: C.oak, at: [0, 2.4, -.13], r: .01 }), cut(1.31, .076, .04, 2.4, -.018),
-    ...[h_P[1], h_W[1], h_C[1], h_D[1]].map(y => K.box(1.17, .046, .08, 'wood', { color: '#cf9f60', at: [0, y, -.16], r: .008 })),
-    K.box(.036, .24, .03, 'steel', { color: '#8f98a5', at: [h_T[0], 1.835, -.135], r: .006 }),
-    h_bear(K, h_P), h_bear(K, h_W), h_bear(K, h_C), h_bear(K, h_D), h_bear(K, h_T),
-    K.box(.27, .04, .02, 'metal', { color: C.cast, at: [-.46, h_Q[1], -.052], r: .006 }), h_rod(K, .01, -.06, .032, C.steel, h_Q[0], h_Q[1]),
-    ...[-.6, .6].flatMap(x => [.16, 2.3].map(y => K.cyl(.014, .014, .012, 'metal', { color: C.brass, at: [x, y, x < 0 ? .204 : -.01], rot: [h_PI / 2, 0, 0] })))
-  ));
-  o.pad = K.cyl(.12, .12, .05, 'cloth', { color: '#8f9bb0', at: [-.42, .125, 0] }); w.put(o.pad);
-  // guide pulley, string, iron weight
-  o.pulley = K.group(K.cyl(.062, .062, .02, 'metal', { color: C.brass, rot: [h_PI / 2, 0, 0] }), ...[-.013, .013].map(z => K.cyl(.078, .078, .006, 'metal', { color: C.brass, at: [0, 0, z], rot: [h_PI / 2, 0, 0] })), K.many(4, K.cyl(.012, .012, .002, 'matte', { color: '#4a3512' }), i => ({ at: [.045 * Math.cos(i * 1.571), .045 * Math.sin(i * 1.571), .0175], rot: [h_PI / 2, 0, 0] })));
-  o.pulley.position.set(h_Q[0], h_Q[1], 0);
-  o.s1 = K.cyl(.006, .006, 1, 'cloth', { color: C.cream, seg: 12 }); o.s2 = K.cyl(.006, .006, 1, 'cloth', { color: C.cream, seg: 12 });
-  o.arc = K.tube(Array.from({ length: 25 }, (_, i) => [h_Q[0] + h_pr * Math.cos(h_PI - i * h_PI / 24), h_Q[1] + h_pr * Math.sin(h_PI - i * h_PI / 24), 0]), .006, 'cloth', { color: C.cream, seg: 60 });
-  o.weight = K.group(K.cyl(.075, .075, .29, 'metal', { color: C.iron, at: [0, .15, 0], mat: { rough: .42 } }), ...[.02, .28].map(y => K.cyl(.078, .078, .02, 'metal', { color: '#59616f', at: [0, y, 0] })), K.cyl(.02, .03, .03, 'metal', { color: '#59616f', at: [0, .305, 0] }), K.ring(.016, .005, 'steel', { color: C.steel, at: [0, .334, 0] }));
-  w.put(o.pulley, o.s1, o.s2, o.arc, o.weight);
+  const cut = (a, b, x, y, z) => K.box(a, b, .008, 'matte', { color: K.CUT, at: [x, y, z], r: 0 }), face = (a, b, x, y, z) => K.box(a, b, .006, 'matte', { color: C.mid, at: [x, y, z], r: 0 });
+  const fx = (col, power) => { const m = K.mat('glow', col, { power }).clone(); m.transparent = true; m.depthWrite = false; m.opacity = 0; return m; };
+  // oak frame, always the same height
+  w.put(K.group(K.box(.66, .1, .5, 'wood', { color: C.oak, at: [0, .05, -.03], r: .012 }),
+    ...[-.305, .305].flatMap(x => [K.box(.05, 2.28, .22, 'wood', { color: C.oak, at: [x, 1.24, -.13], r: .006 }), face(.046, 2.26, x, 1.24, -.018)]),
+    K.box(.66, .08, .22, 'wood', { color: C.oak, at: [0, 2.4, -.13], r: .008 }), face(.65, .074, 0, 2.4, -.018),
+    ...[-.305, .305].flatMap(x => [.16, 2.4].map(y => K.cyl(.01, .01, .01, 'metal', { color: C.brass, at: [x, y, -.012], rot: [HP, 0, 0] })))));
+  o.pad = K.box(.5, .04, .2, 'cloth', { color: '#8f9bb0', at: [0, .12, 0], r: .012 });
+  o.hook = K.group(K.box(.03, .012, .12, 'metal', { color: C.brass, at: [.16, 2.356, -.03], r: .003 }), K.ring(.013, .004, 'metal', { color: C.brass, at: HOOK }));
+  o.str = K.cyl(.005, .005, 1, 'cloth', { color: C.cream, seg: 12 });
+  o.weight = K.group(K.cyl(.058, .058, .29, 'metal', { color: '#5a6271', at: [0, .15, 0], mat: { rough: .4 } }), ...[.02, .28].map(y => K.cyl(.061, .061, .02, 'metal', { color: '#8790a0', at: [0, y, 0] })), K.cyl(.016, .025, .03, 'metal', { color: '#8790a0', at: [0, .305, 0] }), K.ring(.014, .0045, 'steel', { color: C.steel, at: [0, .334, 0] }));
+  w.put(o.pad, o.hook, o.str, o.weight);
+  // warm rim light from the right: lifts the weight and the bob off the wall and the case
+  w.put(K.lamp('#ffb878', stage === 10 ? 2.4 : 1.2, [.75, 1.15, .4], 3)); if (stage === 10) w.put(K.lamp('#ffd9b0', 1.3, [-.55, .85, .75], 2.5));
+  // rails: each one comes only with the shaft it carries
+  const rail = (c, ...more) => [K.box(.56, .03, .07, 'wood', { color: '#cf9f60', at: [0, 0, -.16], r: .006 }), K.cyl(.024, .024, .1, 'metal', { color: C.brass, at: [c[0], 0, -.16], rot: [HP, 0, 0] }), ...more];
+  part('rP', [0, P[1], 0], 4, 99, ...rail(P)); part('rW', [0, W[1], 0], 2, 99, ...rail(W)); part('rT', [0, T[1], 0], 8, 99, ...rail(T)); part('rN', [0, N[1], 0], 8, 99, ...rail(N));
+  // the lower drum turns on a plain axle standing out of its rear bearing, nothing in front of it
+  part('rD', [0, D[1], 0], 8, 99, ...rail(D, h_rod(K, .0085, -.2, .066, C.steel, D[0], 0), K.cyl(.013, .013, .006, 'metal', { color: C.brass, at: [D[0], 0, .066], rot: [HP, 0, 0] })));
   // drum with its string
-  o.h1 = h_helix(K, -1); o.h2 = h_helix(K, 1);
-  part('drum', [...h_W, 0], 2, 99, K.cyl(.104, .104, .1, 'wood', { color: C.drum, rot: [h_PI / 2, 0, 0] }), ...[-.053, .053].map(z => K.cyl(.125, .125, .012, 'wood', { color: C.drum, at: [0, 0, z], rot: [h_PI / 2, 0, 0] })), K.cyl(.03, .03, .124, 'metal', { color: C.brass, rot: [h_PI / 2, 0, 0] }), K.many(5, K.cyl(.013, .013, .002, 'matte', { color: '#7a4a24' }), i => ({ at: [.08 * Math.cos(i * 1.2566), .08 * Math.sin(i * 1.2566), .06], rot: [h_PI / 2, 0, 0] })), o.h1, o.h2);
-  part('arbor', [...h_W, 0], 2, 99, h_rod(K, .0095, -.235, .252, C.steel), h_pinion(K, 8, .022, .04));
-  part('hand', [...h_W, .243], 2, 99, h_hand(K, .13, .011, 0));
-  // felt brake on a sprung rod
-  o.bm = K.group(K.box(.034, .1, .13, 'cloth', { color: C.red, at: [.1435, 0, 0], r: .008 }), K.box(.014, .11, .13, 'steel', { color: '#9aa2ad', at: [.168, 0, 0], r: .004 }), K.cyl(.009, .009, .33, 'steel', { color: C.steel, at: [.335, 0, 0], rot: [0, 0, h_PI / 2] }));
-  o.bs = K.spring(.024, .235, 8, .004, 'steel', { rot: [0, 0, -h_PI / 2] });
-  part('brake', [...h_W, 0], 3, 4, o.bm, o.bs, K.box(.03, .1, .1, 'metal', { color: C.cast, at: [.425, 0, 0], r: .006 }), K.box(.2, .03, .05, 'metal', { color: C.cast, at: [.53, -.045, .012], r: .006 }));
-  // pendulum, its arbor and the catch: one rigid rocking piece
-  part('parb', [...h_P, 0], 4, 99, h_rod(K, .0105, -.33, .135, C.steel));
-  o.pd = h_pendulum(K); part('pend', [...h_P, -.3], 4, 99, o.pd);
-  o.pals = [1, -1].map(s => { const m = K.slab([[0, 0], [h_PW, 0], [h_PW, .06], [0, .06]], .046, 'metal', { color: '#5aa6ff', bevel: 0 }), g = K.group(m); g.position.set(-s * h_R * Math.SQRT1_2, -h_R * Math.SQRT1_2, 0); g.rotation.z = s * h_PI / 4; m.userData.base = Float32Array.from(m.geometry.attributes.position.array); m.userData.m = 0; g.m = m; return g; });
-  part('catch', [...h_P, .1], 5, 99, K.slab([[-.187, -.082], [-.152, -.008], [-.06, .04], [.06, .04], [.152, -.008], [.187, -.082], [.142, -.086], [.11, -.045], [.04, -.03], [-.04, -.03], [-.11, -.045], [-.142, -.086]], .03, 'metal', { color: C.blue, bevel: .004 }), K.cyl(.027, .027, .056, 'metal', { color: C.brass, rot: [h_PI / 2, 0, 0] }), ...o.pals);
-  part('esc', [...h_W, .1], 5, 99, h_escwheel(K));
-  // gear train
-  part('third', [...h_T, 0], 8, 99, h_wheel(K, 60, .165, .04), h_pinion(K, 8, .022, -.085), h_rod(K, .009, -.235, .066, C.steel));
-  part('centre', [...h_C, 0], 8, 99, h_wheel(K, 64, .176, -.085, .014), h_pinion(K, 8, .02, .1), h_rod(K, .009, -.235, .29, C.steel));
-  part('dw', [...h_D, 0], 8, 99, h_wheel(K, 96, .24, .1), h_rod(K, .011, -.235, .125, C.steel));
-  // twelve-to-one reducing gears, hands, dial
-  part('bridge', [0, h_C[1], 0], 9, 99, K.box(.27, .026, .012, 'steel', { color: '#9aa2ad', at: [.205, 0, .137], r: .004 }), h_rod(K, .011, -.13, .137, C.steel, .325, 0), h_rod(K, .007, .13, .206, C.steel, h_M[0], 0));
-  part('mw', [...h_M, 0], 9, 99, h_wheel(K, 36, .075, .165, .012), h_pinion(K, 10, .02, .19, .014));
-  part('hw', [...h_C, 0], 9, 99, h_wheel(K, 40, .08, .19, .012), K.cyl(.017, .017, .08, 'metal', { color: C.brass, at: [0, 0, .225], rot: [h_PI / 2, 0, 0] }));
-  part('hh', [...h_C, .262], 9, 99, h_hand(K, .27, .021, 0));
-  part('mh', [...h_C, 0], 9, 99, h_pinion(K, 12, .025, .165, .012), h_rod(K, .0125, .155, .288, '#c4cad3'), h_hand(K, .4, .017, .282));
-  const a0 = -75 * h_PI / 180, a1 = 80 * h_PI / 180, win = [...h_circ(.405, 30, a0, a1), [.405 * Math.cos(a1), .405 * Math.sin(a1)], [.045 * Math.cos(a1), .045 * Math.sin(a1)], [.045, 0], [.045 * Math.cos(a0), .045 * Math.sin(a0)]];
-  part('dial', [...h_C, .222], 9, 99, K.slab(h_circ(.5, 72), .01, 'paint', { color: C.cream, bevel: .002, holes: [win] }), K.ring(.498, .011, 'metal', { color: C.brass }),
-    ...win.map((p, i) => { const q = win[(i + 1) % win.length], L = Math.hypot(q[0] - p[0], q[1] - p[1]); return K.box(L + .004, .007, .017, 'matte', { color: K.CUT, at: [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2, 0], rot: [0, 0, Math.atan2(q[1] - p[1], q[0] - p[0])], r: 0 }); }),
-    K.many(12, K.box(.014, .06, .004, 'paint', { color: C.black, r: 0 }), i => ({ at: [.452 * Math.sin(i * h_PI / 6), .452 * Math.cos(i * h_PI / 6), .008], rot: [0, 0, -i * h_PI / 6], s: i % 3 ? 1 : [1.8, 1.1, 1] })),
-    K.slab(h_circ(.135, 48), .006, 'paint', { color: '#fff7e2', at: [0, .23, .005], bevel: .001, holes: [h_circ(.088, 40)] }),
-    K.many(12, K.box(.005, .022, .003, 'paint', { color: C.black, r: 0 }), i => ({ at: [.116 * Math.sin(i * h_PI / 6), .23 + .116 * Math.cos(i * h_PI / 6), .01], rot: [0, 0, -i * h_PI / 6] })),
-    K.box(.27, .03, .014, 'steel', { color: '#8f98a5', at: [-.475, .3, -.016], r: .004 }), K.box(.27, .03, .014, 'steel', { color: '#8f98a5', at: [.485, .3, -.016], r: .004 }), h_rod(K, .012, -.24, -.016, C.steel, .605, .3));
-  if (stage === 10) { // walnut case: left shell, sawn right shell with the back, crown
-    const wal = (a, b, c, x, y, z, col) => K.box(a, b, c, 'wood', { color: col || C.walnut, at: [x, y, z], r: .01 });
-    part('caseL', [0, 0, 0], 10, 99, wal(.05, 1.32, .78, -.8, 1.8, -.03), wal(.05, .72, .74, -.725, .8, -.05), wal(.05, .44, .78, -.8, .22, -.03), wal(.13, .05, .82, -.775, 1.14, -.03, '#8f5a3a'), wal(.13, .05, .82, -.775, .45, -.03, '#8f5a3a'), wal(.07, 1.3, .04, -.79, 1.8, .36), wal(.06, .66, .04, -.72, .8, .32), wal(.09, .42, .04, -.78, .22, .36), K.cyl(.024, .024, 1.18, 'metal', { color: C.brass, at: [-.835, 1.8, .37] }));
-    part('caseR', [0, 0, 0], 10, 99, wal(1.56, 2.44, .03, 0, 1.23, -.43, C.walnutD), wal(.05, 1.32, .3, .8, 1.8, -.27), wal(.05, .72, .3, .725, .8, -.27), wal(.05, .44, .3, .8, .22, -.27), wal(.13, .05, .3, .775, 1.14, -.27, '#8f5a3a'), wal(.13, .05, .3, .775, .45, -.27, '#8f5a3a'), cut(.05, 1.3, .8, 1.8, -.117), cut(.05, .68, .725, .8, -.117), cut(.05, .42, .8, .22, -.117), cut(.13, .05, .775, 1.14, -.117), cut(.13, .05, .775, .45, -.117));
-    part('caseT', [0, 0, 0], 10, 99, wal(1.7, .06, .84, 0, 2.49, -.03), wal(1.78, .035, .88, 0, 2.535, -.03, '#8f5a3a'), K.slab([[-.8, 0], [.8, 0], [.72, .05], [.4, .07], [.2, .14], [0, .165], [-.2, .14], [-.4, .07], [-.72, .05]], .1, 'wood', { color: C.walnut, at: [0, 2.555, .28], bevel: .008 }), K.ball(.035, 'metal', { color: C.brass, at: [0, 2.735, .28] }));
+  const w1 = TURN + .6, w2 = (TOPB - LOW) / r + .6, helix = (wr, f) => { const m = K.tube(Array.from({ length: 181 }, (_, i) => { const a = f(i / 180 * wr); return [r * Math.cos(a), r * Math.sin(a), -.04 + .08 * i / 180]; }), .005, 'cloth', { color: '#fffaf0', seg: 260 }); m.frustumCulled = false; return m; };
+  o.h1 = helix(w1, u => w1 - u); o.h2 = helix(w2, u => h_PI - w2 + u);
+  part('drum', [...W, 0], 2, 99, K.cyl(.08, .08, .1, 'paint', { color: C.core, rot: [HP, 0, 0] }), ...[-.053, .053].map(z => K.cyl(.1, .1, .012, 'paint', { color: C.pale, at: [0, 0, z], rot: [HP, 0, 0] })), ...[.042, .083].map(q => K.ring(q, .0011, 'matte', { color: '#cfa468', at: [0, 0, .0592], cast: false })),
+    K.cyl(.022, .022, .122, 'metal', { color: C.brass, rot: [HP, 0, 0] }), K.many(5, K.cyl(.01, .01, .002, 'matte', { color: '#7a4a24' }), i => ({ at: [.062 * Math.cos(i * 1.2566), .062 * Math.sin(i * 1.2566), .06], rot: [HP, 0, 0] })), o.h1, o.h2);
+  // open wheels: toothed rim, five thin spokes and a hub, so what is behind stays visible
+  const wheel = (n, rr, z, h, col) => K.group(K.gear(n, rr, h, 'metal', { color: col, at: [0, 0, z], hole: rr * .8 }), ...[0, 1, 2, 3, 4].map(i => K.box(rr * .66, rr * .1, h * .75, 'metal', { color: col, at: [rr * .5 * Math.cos(i * 1.2566), rr * .5 * Math.sin(i * 1.2566), z], rot: [0, 0, i * 1.2566], r: .001 })), K.cyl(rr * .2, rr * .2, h + .012, 'metal', { color: '#f6d88c', at: [0, 0, z], rot: [HP, 0, 0] }));
+  const halo = (rr, z) => K.ring(rr, .0045, 'glow', { color: '#FFD21F', at: [0, 0, z], cast: false, mat: { power: 2 } });
+  o.gl = [halo(RD * .88, .111), halo(RN * .88, -.075), halo(R3 * .88, .051), halo(.082, .013)];
+  part('arbor', [...W, 0], 2, 99, h_rod(K, .0075, -.215, .252, C.steel), h_pinion(K, 8, a3, .04));
+  part('hand', [...W, .243], 2, 99, h_hand(K, .088, .009, 0));
+  // felt brake, sprung against the left post, away from the string
+  o.bm = K.group(K.box(.022, .07, .13, 'cloth', { color: C.red, at: [.1125, 0, 0], r: .005 }), K.box(.008, .08, .13, 'steel', { color: '#9aa2ad', at: [.1275, 0, 0], r: .002 }), K.cyl(.006, .006, .13, 'steel', { color: C.steel, at: [.195, 0, 0], rot: [0, 0, HP] }));
+  o.bs = K.spring(.017, .102, 7, .003, 'steel', { rot: [0, 0, -HP] });
+  part('brake', [...W, 0], 3, 4, o.bm, o.bs, K.box(.014, .07, .07, 'metal', { color: '#6b7482', at: [.24, 0, 0], r: .003 }), K.box(.085, .022, .06, 'metal', { color: '#6b7482', at: [.28, -.03, .01], r: .004 })).rotation.y = h_PI;
+  // pendulum, arbor and catch rock as one piece
+  part('parb', [...P, 0], 4, 99, h_rod(K, .0085, -.39, .135, C.steel));
+  o.pd = h_pendulum(K); o.pd.children[1].scale.setScalar(.55); o.pd.children[2].scale.setScalar(.55);
+  o.rodGlow = K.cyl(.0145, .0145, .1, 'glow', { color: '#FFD21F', cast: false, mat: { power: 2 } }); o.rodGlow.visible = false; o.pd.add(o.rodGlow);
+  part('pend', [...P, -.36], 4, 99, o.pd);
+  const fT = fx('#fff2a0', 2.4), keep = m => { m.userData.base = Float32Array.from(m.geometry.attributes.position.array); return m; };
+  const wedge = (e, dep, m, mo) => keep(K.slab([[-e, -e], [PW + e, -e], [.0161 + e, .0145], [-e, .0145]], dep, m, { bevel: 0, cast: false, ...mo }));
+  o.pals = [1, -1].map(s => {
+    const m = keep(K.slab([[0, 0], [PW, 0], [.02, .026], [.02, .07], [0, .07]], .05, 'steel', { color: '#8e9aab', bevel: 0, mat: { rough: .35, metal: .55 } }));
+    const yel = wedge(.0002, .053, 'glow', { color: '#FFD21F', mat: { power: .9 } }), hot = wedge(.0005, .056, fT, {});
+    const dash = (x, y, a, b, rz = 0) => K.box(a, b, .0015, 'glow', { color: '#ffffff', at: [x, y, .0285], rot: [0, 0, rz], r: 0, cast: false, mat: { power: .9 } });
+    const e = [yel, ...[.0012, .0048, .0084].map(x => dash(x, -.0007, .0023, .0009)), ...[.003, .0075, .012].map(y => dash(-.001, y, .0009, .0028)), ...[.003, .0075, .012].map(y => dash(PW + .0011 + .4 * y, y, .0009, .0028, -.38))];
+    const g = K.group(m, hot, ...e); g.position.set(-s * R * Math.SQRT1_2, -R * Math.SQRT1_2, 0); g.rotation.z = s * h_PI / 4;
+    g.m = m; g.e = e; g.hot = hot; g.morph = [m, yel, hot]; g.at = 0; return g;
+  });
+  const half = [[0, .03], [.042, .03], [.108, .004], [.137, -.036], [.104, -.045], [.078, -.022], [.028, -.016], [0, -.016]];
+  o.arms = [half.map(q => [-q[0], q[1]]).reverse(), half].map(q => { const m = K.slab(q, .002, fx('#FFD21F', 1.2), { bevel: 0, cast: false, at: [0, 0, .02] }); m.visible = false; return m; });
+  part('catch', [...P, .1], 5, 99, K.slab([[-.137, -.036], [-.108, .004], [-.042, .03], [.042, .03], [.108, .004], [.137, -.036], [.104, -.045], [.078, -.022], [.028, -.016], [-.028, -.016], [-.078, -.022], [-.104, -.045]], .03, 'metal', { color: C.blue, bevel: .003 }), K.cyl(.018, .018, .05, 'metal', { color: C.brass, rot: [HP, 0, 0] }), ...o.arms, ...o.pals);
+  const ew = h_escwheel(K); ew.scale.set(R / .17, R / .17, 1); part('esc', [...W, .1], 5, 99, ew, o.gl[3]);
+  // plain dark plate behind the tips, on two pillars from the top rail; shown only with on: { back: true }
+  part('back', [0, 2.2, 0], 99, 99, K.box(.3, .19, .004, 'matte', { color: '#101a33', at: [0, 0, .066], r: 0 }), ...[-.13, .13].map(x => h_rod(K, .006, -.13, .066, C.steel, x, .06)));
+  // gear train: small drives large, shafts step right, centre, left
+  part('third', [...T, 0], 8, 99, wheel(60, R3, .04, .014, C.gold), h_pinion(K, 8, aN, -.085), h_rod(K, .0072, -.215, .062, C.steel), o.gl[2]);
+  part('centre', [...N, 0], 8, 99, wheel(64, RN, -.085, .013, C.bronze), h_pinion(K, 8, aD, .1), h_rod(K, .0072, -.215, .29, C.steel), o.gl[1]);
+  part('dw', [...D, 0], 8, 99, wheel(96, RD, .1, .015, C.gold), h_rod(K, .009, -.215, .122, C.steel), o.gl[0]);
+  // twelve-to-one gears and hands
+  part('bridge', [0, N[1], 0], 9, 99, K.box(.22, .02, .01, 'steel', { color: '#9aa2ad', at: [.177, 0, .137], r: .003 }), h_rod(K, .009, -.03, .137, C.steel, .278, 0), h_rod(K, .005, .13, .204, C.steel, M[0], 0));
+  part('mw', [...M, 0], 9, 99, wheel(36, .054, .165, .01, C.gold), h_pinion(K, 10, .0144, .19, .012));
+  part('hw', [...N, 0], 9, 99, wheel(40, .0576, .19, .01, C.bronze), K.cyl(.0135, .0135, .08, 'metal', { color: C.brass, at: [0, 0, .225], rot: [HP, 0, 0] }));
+  part('hh', [...N, .262], 9, 99, h_hand(K, .2, .017, 0));
+  part('mh', [...N, 0], 9, 99, h_pinion(K, 12, .018, .165, .01), h_rod(K, .0098, .155, .288, '#c4cad3'), h_hand(K, .3, .013, .282));
+  // dial, cut open on the right
+  if (stage >= 9) {
+    const arc = (rr, a, b, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const u = (a + (b - a) * i / n) * DG; return [rr * Math.cos(u), rr * Math.sin(u)]; });
+    const main = [...arc(.39, 95, 365, 60), ...arc(.3, 365, 285), ...arc(.04, 285, 450, 8), ...arc(.3, 90, 95, 2)], win = [...arc(.3, -75, 90, 33), ...arc(.04, 90, -75, 6)];
+    const trim = win.map((a, i) => { const b = win[(i + 1) % win.length]; return K.box(Math.hypot(b[0] - a[0], b[1] - a[1]) + .003, .006, .015, 'matte', { color: K.CUT, at: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0], rot: [0, 0, Math.atan2(b[1] - a[1], b[0] - a[0])], r: 0 }); });
+    const sy = W[1] - N[1];
+    part('dial', [...N, .222], 9, 99, K.slab(main, .01, 'paint', { color: C.cream, bevel: .001 }), K.slab([...arc(.39, 5, 95), ...arc(.3, 95, 5)], .01, 'paint', { color: C.cream, bevel: .001 }), K.ring(.388, .009, 'metal', { color: C.brass }), ...trim,
+      K.many(12, K.box(.011, .034, .004, 'paint', { color: C.black, r: 0 }), i => { const a = i * h_PI / 6; return { at: [.363 * Math.sin(a), .363 * Math.cos(a), .008], rot: [0, 0, -a], s: i % 3 ? 1 : [1.7, 1.05, 1] }; }),
+      K.slab(h_circ(.088, 48), .005, 'paint', { color: '#fff7e2', at: [0, sy, .006], bevel: .001, holes: [h_circ(.055, 40)] }), K.many(12, K.box(.004, .016, .003, 'paint', { color: C.black, r: 0 }), i => ({ at: [.074 * Math.sin(i * h_PI / 6), sy + .074 * Math.cos(i * h_PI / 6), .0105], rot: [0, 0, -i * h_PI / 6] })),
+      ...[[-.305, -.18], [-.305, .18], [.305, -.18], [.305, 0]].map(q => h_rod(K, .009, -.242, -.006, C.steel, q[0], q[1])));
   }
-  return o;
-};
+  if (stage === 10) {
+    const lt = '#9a6442', wal = (a, b, c, x, y, z, col) => K.box(a, b, c, 'wood', { color: col || C.walnut, at: [x, y, z], r: .006 }), panel = (a, b, y, col) => K.box(a, b, .02, 'matte', { color: col, at: [0, y, -.45], r: .004 });
+    // wide hood, narrow trunk, wide plinth
+    part('caseL', [0, 0, 0], 10, 99, wal(.022, 1.12, .7, -.469, 1.93, -.09), wal(.022, .86, .68, -.349, .93, -.1), wal(.022, .48, .72, -.449, .25, -.08),
+      wal(.15, .05, .74, -.415, 1.36, -.08, lt), wal(.98, .05, .04, 0, 1.36, .3, lt), wal(.14, .05, .74, -.4, .5, -.08, lt), wal(.94, .05, .04, 0, .5, .3, lt),
+      wal(.045, .82, .03, -.338, .93, .27), wal(.66, .45, .024, -.13, .25, .3), wal(.48, .3, .014, -.13, .27, .315, lt), wal(.7, .06, .04, -.12, .03, .31, lt), K.box(.006, .45, .026, 'matte', { color: K.CUT, at: [.203, .25, .3], r: 0 }),
+      K.cyl(.02, .02, 1.02, 'wood', { color: lt, at: [-.452, 1.93, .27] }), ...[1.42, 2.44].map(y => K.cyl(.027, .027, .035, 'metal', { color: C.brass, at: [-.452, y, .27] })));
+    // back: plain dark behind the brass works, pale behind the iron weight and the copper bob
+    part('caseR', [0, 0, 0], 10, 99, panel(.94, 1.12, 1.93, '#54362a'), panel(.7, .86, .93, '#dccdb0'), panel(.9, .48, .25, '#dccdb0'),
+      wal(.022, 1.12, .28, .469, 1.93, -.3), wal(.022, .86, .28, .349, .93, -.3), wal(.022, .48, .28, .449, .25, -.3), wal(.15, .05, .28, .415, 1.36, -.3, lt), wal(.14, .05, .28, .4, .5, -.3, lt),
+      cut(.022, 1.1, .469, 1.93, -.157), cut(.022, .84, .349, .93, -.157), cut(.022, .46, .449, .25, -.157), cut(.15, .05, .415, 1.36, -.157), cut(.14, .05, .4, .5, -.157));
+    // low crown and a short finial: the whole clock ends at o.c.TOPY, clear of the title
+    const h = [[.46, 0], [.46, .03], [.36, .045], [.25, .1], [.13, .135], [.075, .12], [.07, .07]];
+    part('caseT', [0, 0, 0], 10, 99, wal(.96, .03, .74, 0, 2.485, -.08), wal(1, .045, .78, 0, 2.522, -.08, lt), K.slab([...h, ...h.map(q => [-q[0], q[1]]).reverse()], .05, 'wood', { color: lt, at: [0, 2.546, .24], bevel: .006 }),
+      K.cyl(.016, .028, .04, 'metal', { color: C.brass, at: [0, 2.636, .24] }), K.ball(.03, 'metal', { color: C.brass, at: [0, 2.678, .24] }), K.cone(.013, .055, 'metal', { color: C.brass, at: [0, 2.728, .24] }));
+  }
+  // glowing copy of the one tooth that is being held
+  const tq = [[1.1, .0862], [-.35, R + .0005], [1.05, R + .0005], [6.4, .0862]].map(([a, q]) => [q * Math.cos(a * DG), q * Math.sin(a * DG)]);
+  o.flash = K.group(K.slab(tq, .026, fT, { bevel: 0, cast: false })); o.flash.position.set(W[0], W[1], .1); w.put(o.flash);
 
+  // see-through or dimmed parts: own copies of the materials, put back when not needed
+  const tone = (q, op, dk) => {
+    const plain = op > .985 && dk > .985; if (plain && !q.toned) return; q.toned = !plain;
+    if (!q.ms) { q.ms = []; q.g.traverse(m => { if (m.isMesh) q.ms.push({ m, a: m.material, c: m.castShadow }); }); }
+    q.ms.forEach(e => {
+      if (plain) { e.m.material = e.a; e.m.castShadow = e.c; return; }
+      if (!e.b) { e.b = e.a.clone(); e.b.transparent = true; }
+      e.b.opacity = e.a.opacity * op; e.b.depthWrite = op > .6; e.b.color.copy(e.a.color).multiplyScalar(dk); if (e.b.emissive) e.b.emissive.copy(e.a.emissive).multiplyScalar(dk);
+      e.m.material = e.b; e.m.castShadow = e.c && op > .6;
+    });
+  };
+  const FACE = { dial: 1, hand: 1, hh: 1, mh: 1, mw: 1, hw: 1, bridge: 1 }, TRAIN = ['dw', 'centre', 'third', 'esc'];
+
+  // ---------- places every moving part ----------
+  o.pose = s => {
+    const p = o.p, on = s.on || {}, off = s.off || {}, th = s.th || 0, phi = s.phi || 0, B = !!s.B, conn = s.conn ?? 1, side = s.side ?? (B ? -1 : 1), top = B ? TOPB : TOP, wr = B ? w2 : w1;
+    const fd = k.clamp(((s.fade ?? 1) - .15) / .85), ops = s.op || {}, dks = s.dark || {}, fl = k.clamp(s.flash || 0); fT.opacity = fl;
+    for (const n in p) {
+      const q = p[n], d = off[n] || [0, 0, 0], op = k.clamp(ops[n] ?? 1) * (FACE[n] ? fd : 1), see = on[n] !== undefined ? !!on[n] : stage >= q.from && stage <= q.to;
+      q.g.visible = see && op > .02; q.g.position.set(q.at[0] + (n === 'brake' ? -d[0] : d[0]), q.at[1] + d[1], q.at[2] + d[2]); tone(q, op, k.clamp(dks[n] ?? 1));
+    }
+    const lev = s.lev !== undefined ? s.lev : k.clamp(top - r * th, LOW, top), del = (top - lev) / r, dd = off.drum || [0, 0, 0], dc = (s.dc || [...(B ? D : W), 0]).map((v, i) => v + dd[i]);
+    p.drum.g.position.set(...dc); p.drum.g.rotation.z = B ? del : -del;
+    const f = k.clamp((wr - del) / wr), rng = Math.max(1, Math.floor(f * 260)) * 72;
+    o.h1.visible = !B && conn > .3; o.h2.visible = B && conn > .3; o.h1.geometry.setDrawRange(0, rng); o.h2.geometry.setDrawRange(0, rng);
+    const c = [dc[0] + side * r, dc[1] - Math.sqrt(Math.max(0, 1 - side * side)) * r, dc[2] - .04 + .08 * f], e = c.map((v, i) => k.lerp(HOOK[i], v, conn)), wz = k.clamp(e[2], -.05, .05);
+    o.weight.position.set(e[0], lev, wz); h_seg(o.str, e, [e[0], lev + .345, wz]); o.hook.visible = s.hook ?? stage === 2;
+    const sq = s.pad ?? 1; o.pad.scale.y = sq; o.pad.position.y = .1 + .02 * sq;
+    p.arbor.g.rotation.z = p.esc.g.rotation.z = -th; p.hand.g.rotation.z = -th - 2.6; p.catch.g.rotation.z = p.parb.g.rotation.z = phi;
+    const L = s.L ?? .36; o.pd.pose(phi, L, s.Lr ?? L + .02, s.bx || 0, s.b2 ?? 9);
+    const rg = s.rod || 0; o.rodGlow.visible = rg > 0 && rg < 1; o.rodGlow.position.set(0, -k.lerp(.06, Math.max(.07, L - .1), k.clamp(rg)), 0);
+    const arm = s.arm || {}; o.arms.forEach((m, i) => { const v = k.clamp((i ? arm.R : arm.L) || 0); m.visible = v > .01; const e2 = p.catch.toned && p.catch.ms.find(z => z.m === m); (e2 ? e2.a : m.material).opacity = v; });
+    // tips: blunt at m = 0, sloped at m = 1; the yellow wedge follows the same shape
+    const m = s.m ?? (stage > 6 ? 1 : 0), step = Math.round(th / h_STEP), odd = Math.abs(step) % 2;
+    o.pals.forEach((g, i) => {
+      g.e.forEach(x => { x.visible = !!s.edge; }); g.hot.visible = fl > .01 && i === odd;
+      if (g.at === m) return; g.at = m;
+      g.morph.forEach(q => { const a = q.geometry.attributes.position, b = q.userData.base; for (let j = 0; j < a.count; j++) { const v = b[j * 3 + 1]; a.setY(j, v < 1e-4 ? v + m * (S / 2 - S * k.clamp(b[j * 3] / PW)) : v); } a.needsUpdate = true; q.geometry.computeVertexNormals(); });
+    });
+    o.flash.visible = fl > .01; o.flash.rotation.z = (odd ? 45 : 135) * DG - (th - step * h_STEP);
+    const br = s.brk || 0; o.bm.position.x = br; o.bs.position.x = .1315 + br; o.bs.scale.y = (.102 - br) / .102;
+    const r3 = h_mesh(-th, 8, 60, h_ang(W, T)), rc = h_mesh(r3, 8, 64, h_ang(T, N)); p.third.g.rotation.z = r3; p.centre.g.rotation.z = rc; p.dw.g.rotation.z = h_mesh(rc, 8, 96, h_ang(N, D));
+    const m0 = 48 * DG, mn = s.min !== undefined ? s.min : m0 + th / 60, rm = h_mesh(-mn, 12, 36, 0);
+    p.mh.g.rotation.z = -mn; p.mw.g.rotation.z = rm; p.hw.g.rotation.z = h_mesh(rm, 10, 40, h_PI); p.hh.g.rotation.z = -(304 * DG + (mn - m0) / 12);
+    const run = s.run ?? -1, lit = s.lit || []; o.gl.forEach((g, i) => { g.visible = lit.includes(TRAIN[i]) || (run > i * .2 && run < i * .2 + .4); });
+  };
+  // yellow line with a head at both ends
+  o.dim = (a, b, p, lw = 9) => { if (p <= .01) return; const m = a.map((v, i) => (v + b[i]) / 2), e = u => m.map((v, i) => k.lerp(v, u[i], .94)); K.arrow(m, e(a), p, '#FFD21F', lw); K.arrow(m, e(b), p, '#FFD21F', lw); };
+  return o;
+}, 'v2', { get() { return h_machine; }, set() { /* older scene code assigns v2: this version stays */ } });
 // ---------- one function that places every moving part ----------
 const h_pose = (o, k, s) => {
   const P = o.p, on = s.on || {}, off = s.off || {}, th = s.th || 0, phi = s.phi || 0, B = !!s.B, conn = s.conn ?? 1;
@@ -478,35 +583,6 @@ window.SCENES[2] = {
     h_lab(K, k, t, 'SLIPS', [.1, y, .06], 3.4, 4.1, 230, 150);
   } };
 
-window.SCENES[3] = {
-  build(K, k) {
-    const o = h_machine.v2(K, k, 4), c = h_COL, y = 1.42, L = o.c.SHORT;
-    o.stand = K.group(K.box(.86, .07, .07, 'wood', { color: c.oak, at: [1, y, -.23], r: .01 }), ...[.61, 1.39].flatMap(x => [K.box(.055, y, .06, 'wood', { color: c.oak, at: [x, y / 2, -.23], r: .008 }), K.box(.09, .05, .44, 'wood', { color: c.oak, at: [x, .025, -.23], r: .01 })]), K.box(.76, .04, .04, 'wood', { color: '#cf9f60', at: [1, .3, -.23], r: .008 }), ...[.8, 1.2].flatMap(x => [h_rod(K, .0085, -.39, -.17, c.steel, x, y), K.cyl(.017, .017, .012, 'metal', { color: c.brass, at: [x, y, -.19], rot: [h_PI / 2, 0, 0] })]));
-    o.other = h_pendulum(K); o.other.children[1].scale.setScalar(.55); o.other.children[2].scale.setScalar(.55); o.other.position.set(1.2, y, -.36); o.stand.add(o.other);
-    // solid trails under the bobs and dashed centre lines
-    const tr = (x, a, col) => K.ring(L + .11, .0038, 'glow', { color: col, arc: 2 * a, at: [x, y, -.36], rot: [0, 0, -h_PI / 2 - a], cast: false, mat: { power: 1 } });
-    o.trs = [[.8, .1745, '#FFD21F'], [1.2, .0873, '#35e0ff']].map(([x, a, col]) => K.group(tr(x, a, col), ...[-1, 1].map(s => K.box(.0076, .035, .0076, 'glow', { color: col, r: 0, cast: false, at: [x + s * (L + .11) * Math.sin(a), y - (L + .11) * Math.cos(a), -.36], rot: [0, 0, s * a], mat: { power: 1 } }))));
-    o.dash = K.many(26, K.box(.005, .022, .004, 'matte', { color: '#f4f6fb', r: 0, cast: false }), i => ({ at: [i < 13 ? .8 : 1.2, y - .06 - (i % 13) * .04, -.395] }));
-    o.stand.add(...o.trs, o.dash); o.world.put(o.stand); return o;
-  },
-  draw(o, t, d, k, K) {
-    const cc = o.c, up = k.prog(t, 2.1, 3), c = t < 3.2 ? up : Math.cos(h_PI * (t - 3.2) / .5), sway = t < 2.1 ? .02 * Math.sin(t * 6.283) * (1 - k.prog(t, 1.4, 2.1)) : 0, amp = k.lerp(.1745, h_A, k.prog(t, 6.2, 7.9)), dy = 1.42 - cc.P[1];
-    const th = .15 * k.clamp(t / 7.9) + 12.9 * Math.pow(k.clamp((t - 7.95) / 2.75), 2), phi = amp * c + sway;
-    o.pose({ th, phi, brk: .045 * k.prog(t, 7.75, 8), off: { pend: h_key(k, t, [[6.7, [.8, dy, 0]], [6.95, [.8, dy, -.16]], [7.65, [0, 0, -.16]], [7.95, [0, 0, 0]]]) } });
-    o.p.parb.g.rotation.z = t > 7.95 ? phi : 0;
-    o.other.pose(.0873 * c + sway, cc.SHORT, cc.SHORT + .02);
-    const show = t > 3.3 && t < 6.7; o.trs.forEach(q => { q.visible = show; }); o.dash.visible = t > 1.6 && t < 6.7;
-    o.stand.position.x = 2.4 * k.prog(t, 7.2, 8.4); o.stand.visible = t < 8.4;
-    if (t < 6.5) h_cam(K, k, t, [[0, [.6, 1.25, 1.75, .05]], [1.7, [1, 1.14, 1.08, .08]], [6.5, [1, 1.16, .94, .14]]], k.inOut);
-    else if (t < 8.75) h_cam(K, k, t, [[6.5, [.4, 1.45, 1.75, -.1]], [8.75, [0, 1.62, 1.2, -.36]]]);
-    else h_cam(K, k, t, [[8.75, [0, 2.03, .74, -.45, .1, -.12]], [d, [0, 2.03, .6, -.64, .1, -.12]]]);
-    h_lab(K, k, t, 'EQUAL RODS', [1, 1.42, -.19], 2.3, 3.4, 0, -190);
-    h_lab(K, k, t, 'SAME TIME', [1, 1.42, -.19], 4.7, 6.2, 0, -190);
-    const a = [0, cc.W[1], .07], g = cc.P[1] - cc.W[1], b = [g * Math.tan(phi), cc.W[1], -.36];
-    if (t > 9.25) o.dim(a, b, k.prog(t, 9.3, 9.8), 9);
-    h_lab(K, k, t, 'NO LINK', [b[0] / 2, cc.W[1], -.145], 9.6, 10.75, -60, -330);
-  } };
-
 window.SCENES[4] = {
   build(K, k) { return h_machine.v2(K, k, 5); },
   draw(o, t, d, k, K) {
@@ -525,105 +601,353 @@ window.SCENES[4] = {
     h_lab(K, k, t, 'CAUGHT', [.08, y + .078, .125], 6.2, 7.0, 40, 310);
   } };
 
-window.SCENES[5] = {
-  build(K, k) { const o = h_machine.v2(K, k, 6); o.pulse = K.ball(.011, 'glow', { color: '#ffe27a', cast: false, mat: { power: 4 } }); o.halo = K.ring(.089, .005, 'glow', { color: '#ffe27a', cast: false, mat: { power: 3 } }); o.world.put(o.pulse, o.halo); return o; },
-  draw(o, t, d, k, K) {
-    const P = o.c.P, L = o.c.SHORT, y = o.c.W[1] + .078, die = u => .04 * k.prog(u, .3, 1.8) + h_A * Math.pow(k.clamp(1 - u / 3.6), 1.1) * Math.cos(2 * h_PI * u);
-    const x = h_key(k, t, [[6.2, 0], [6.9, .38], [8.5, .62], [9, 1], [9.4, 1.5], [10, 2.5], [d, 2.5 + (d - 10) * 2]], k.linear);
-    const phi = t < 5.85 ? die(t) : t < 6.2 ? k.lerp(die(5.85), h_A, k.prog(t, 5.85, 6.2)) : h_phi(x), th = h_free(Math.min(t, 4.5), die) + (t > 6.2 ? o.th(x) : 0);
-    o.pose({ th, phi, m: k.prog(t, 5, 5.8), edge: t > 5.05 && t < 6.6 });
-    // the push travels: tip, catch, arbor, rod, bob
-    const at = (r, z) => [r * Math.sin(phi), P[1] - r * Math.cos(phi), z], p = k.clamp((t - 7.2) / 1.4); o.pulse.visible = p > 0 && p < 1;
-    if (p < .35) { const q = p / .35, cs = Math.cos(phi), sn = Math.sin(phi), lx = -.095 * (1 - q), ly = q < .5 ? k.lerp(-.06, .008, q * 2) : k.lerp(.008, 0, q * 2 - 1); o.pulse.position.set(lx * cs - ly * sn, P[1] + lx * sn + ly * cs, .135); }
-    else if (p < .5) o.pulse.position.set(0, P[1], k.lerp(.135, -.335, (p - .35) / .15));
-    else o.pulse.position.set(...at(L * (p - .5) / .5, -.335));
-    const g = k.clamp(Math.min((t - 8.45) / .15, (9.6 - t) / .5)); o.halo.visible = g > .01; o.halo.position.set(...at(L, -.335)); o.halo.scale.setScalar(.96 + .06 * g);
-    if (t < 4.4) h_cam(K, k, t, [[0, [0, 2.03, .8, -.3]], [2.4, [0, 2.08, .6, -.26]], [4.4, [-.02, 2.13, .42, -.2]]]);
-    else if (t < 9) h_cam(K, k, t, [[4.4, [-.07, y + .008, .125, -.1, .04, .12]], [6.1, [-.072, y + .006, .1, -.12, .04, .12]], [6.9, [-.066, y + .004, .14, -.14, .05, .12]], [7.7, [-.05, 2.16, .26, -.18, .06, .1]], [8.3, [-.02, 2.1, .5, -.28, .08, 0]], [9, [0, 2.04, .62, -.32, .1, 0]]], k.inOut);
-    else h_cam(K, k, t, [[9, [0, 1.6, 1.15, -.3]], [d, [0, 1.27, 1.52, -.3]]]);
-    h_lab(K, k, t, 'STUCK', [-.078, y, .125], 3.4, 4.3, -120, 300);
-    h_lab(K, k, t, 'SLOPED TIPS', [-.074, y, .126], 5.15, 6.1, -215, 300);
-    h_lab(K, k, t, 'PUSH', [-.078, y, .126], 7.1, 8.1, -130, 290);
-  } };
+window.SFX = [[2, 0.8, 'tick'], [2, 5.4, 'pop'], [5, 3.2, 'tick'], [8, 5.95, 'tick'], [9, 5.1, 'tick'], [10, 11.1, 'ding']];
 
+window.SCENES[3] = {
+  build(K, k) {
+    const o = h_machine(K, k, 4), c = h_COL, y = 1.42, L = o.c.SHORT, HP = h_PI / 2, Z = -.36, RT = L + .125;
+    o.xa = .865; o.xb = 1.135; o.py = y;
+    // low oak stand: two pivots at one height
+    o.stand = K.group(K.box(.74, .07, .07, 'wood', { color: c.oak, at: [1, y, -.23], r: .01 }),
+      ...[.66, 1.34].flatMap(x => [K.box(.055, y, .06, 'wood', { color: c.oak, at: [x, y / 2, -.23], r: .008 }), K.box(.09, .05, .44, 'wood', { color: c.oak, at: [x, .025, -.23], r: .01 })]),
+      K.box(.66, .04, .04, 'wood', { color: '#cf9f60', at: [1, .3, -.23], r: .008 }),
+      ...[o.xa, o.xb].flatMap(x => [h_rod(K, .0085, -.39, -.17, c.steel, x, y), K.cyl(.017, .017, .012, 'metal', { color: c.brass, at: [x, y, -.19], rot: [HP, 0, 0] })]));
+    o.other = h_pendulum(K); o.other.children[1].scale.setScalar(.55); o.other.children[2].scale.setScalar(.55); o.other.position.set(o.xb, y, Z); o.stand.add(o.other);
+    // thick trails, drawn by the first swing from the release end to the far end
+    o.trs = [[o.xa, .1745, '#FFD21F'], [o.xb, .0873, '#35e0ff']].map(([x, a, col]) => {
+      const pts = Array.from({ length: 13 }, (_, i) => { const u = a - 2 * a * i / 12; return [x + RT * Math.sin(u), y - RT * Math.cos(u), Z]; });
+      const line = K.tube(pts, .0115, 'glow', { color: col, seg: 60, cast: false, mat: { power: 1 } });
+      const end = s => K.box(.016, .06, .024, 'glow', { color: col, r: 0, cast: false, at: [x + s * RT * Math.sin(a), y - RT * Math.cos(a), Z], rot: [0, 0, s * a], mat: { power: 1 } });
+      const near = end(1), far = end(-1); o.stand.add(line, near, far); return { line, near, far };
+    });
+    // white dashes: where each rod hangs at rest
+    o.dash = K.many(22, K.box(.005, .022, .004, 'matte', { color: '#f4f6fb', r: 0, cast: false }), i => ({ at: [i < 11 ? o.xa : o.xb, y - .06 - (i % 11) * .04, -.397] }));
+    o.stand.add(o.dash); o.world.put(o.stand);
+    // a bright ring round each bob, lit at both ends of the swing
+    o.fl = [o.pd, o.other].map(g => { const q = K.ring(.094, .008, 'glow', { color: '#fff2a0', at: [0, -L, 0], cast: false, mat: { power: 2 } }); q.visible = false; g.add(q); return q; });
+    // red dashes with a cross, in the open air between the drum and the rod
+    const red = { color: '#ff2424', r: 0, cast: false, mat: { power: 1.1 } };
+    o.gap = [-.04, -.09, -.14, -.19, -.3].map(z => K.box(.008, .008, .03, 'glow', { ...red, at: [0, 1.988, z] }));
+    o.cross = K.group(...[-1, 1].map(s => K.box(.074, .011, .008, 'glow', { ...red, rot: [0, 0, s * h_PI / 4] }))); o.cross.position.set(0, 1.988, -.245);
+    o.world.put(...o.gap, o.cross);
+    return o;
+  },
+  draw(o, t, d, k, K) {
+    const cc = o.c, L = cc.SHORT, y = o.py, T0 = d - 8, STOP = 10.2; // released at T0, one swing each half second, so the scene ends on a full swing
+    const c = t < T0 ? k.prog(t, 2.1, 3) : Math.cos(h_PI * (t - T0) / .5), sway = .035 * Math.sin(t * 6.2832) * (1 - k.prog(t, 1.3, 2.1));
+    const phi = k.lerp(.1745, h_A, k.prog(t, 6.6, 7.9)) * c + sway, ph2 = .0873 * c + sway;
+    // creeping under the brake, then racing until the weight is down
+    const th0 = 8.8 + .15 * k.clamp(t / 7.8), th = t < 7.8 ? th0 : k.lerp(8.95, cc.TURN, Math.pow(k.clamp((t - 7.8) / (STOP - 7.8)), 1.6));
+    const dx = o.xa, dy = y - cc.P[1];
+    o.pose({ th, phi, brk: .045 * k.prog(t, 7.62, 7.88), off: { pend: h_key(k, t, [[6.65, [dx, dy, 0]], [6.87, [dx, dy, -.16]], [7.42, [0, 0, -.16]], [7.66, [0, 0, 0]]]) } });
+    o.p.parb.g.rotation.z = t > 7.66 ? phi : 0;
+    o.other.pose(ph2, L, L + .02);
+    // trails grow with the first swing and then stay as marks
+    const show = t > T0 && t < 6.6, grown = t < T0 + .5 ? (1 - c) / 2 : 1;
+    o.trs.forEach(q => { q.line.visible = show && grown > .02; q.line.geometry.setDrawRange(0, Math.max(1, Math.round(grown * 60)) * 72); q.near.visible = show; q.far.visible = show && t >= T0 + .47; });
+    o.dash.visible = t > 1.6 && t < 6.6;
+    // both rings follow one clock: they can only light together
+    const h = (t - T0) / .5, n = Math.round(h), f = n >= 1 && t < 6.5 ? k.clamp(1.25 - Math.abs(h - n) * .5 / .11) : 0;
+    o.fl.forEach(q => { q.visible = f > .05; q.scale.setScalar(.92 + .12 * f); });
+    o.stand.position.x = 2.4 * k.prog(t, 7.25, 8.4); o.stand.visible = t < 8.4;
+
+    let yaw = 0;
+    if (t < 6.6) h_cam(K, k, t, [[0, [1, .98, .84, .04, .06, -.36]], [1.9, [1, 1.05, .69, .07, .06, -.36]], [6.6, [1, 1.05, .655, .12, .06, -.36]]], k.inOut);
+    else if (t < 9.1) h_cam(K, k, t, [[6.6, [.42, 1.48, 1.45, -.15, .06, -.2]], [6.85, [.4, 1.5, 1.42, -.17, .06, -.2]], [7.9, [0, 1.93, .86, -.46, .1, -.12]], [9.1, [0, 1.95, .76, -.5, .1, -.12]]], k.inOut);
+    else { yaw = k.lerp(.47, .55, k.clamp((t - 9.1) / (d - 9.1))); h_cam(K, k, t, [[9.1, [.04, 1.97, .54, .47, .1, -.15]], [d, [.04, 1.97, .5, .55, .1, -.15]]]); }
+
+    // one tag tied to two parts: both lines end in the same box
+    const tag = (s, A, B, a, b, by) => {
+      const p = Math.min(k.prog(t, a, a + .3), 1 - k.prog(t, b, b + .2)); if (p <= .01) return;
+      K.cam.updateMatrixWorld();
+      const px = v => { const q = new THREE.Vector3(...v).project(K.cam); return [540 + 540 * q.x, 960 - 960 * q.y]; }, u = px(A), v = px(B), X = by ? 540 : (u[0] + v[0]) / 2, Y = by || (u[1] + v[1]) / 2;
+      K.label(s, A, { p, dx: X - u[0], dy: Y - u[1] }); K.label(s, B, { p, dx: X - v[0], dy: Y - v[1] });
+    };
+    const on = (x, a, r, z) => [x + r * Math.sin(a), y - r * Math.cos(a), z];
+    tag('EQUAL', on(o.xa, phi, .15, -.348), on(o.xb, ph2, .15, -.348), 2.2, 2.95, 0);
+    tag('SAME TIME', on(o.xa, phi, L, -.336), on(o.xb, ph2, L, -.336), 4.6, 6.3, 1262);
+
+    // nothing between drum and rod
+    const end = t < d - .12;
+    o.gap.forEach((q, i) => { q.visible = end && t > 9.3 + i * .07; });
+    const g = k.prog(t, 9.62, 9.85, k.back); o.cross.visible = end && t > 9.63; o.cross.scale.setScalar(Math.max(.01, g)); o.cross.rotation.y = yaw;
+    h_lab(K, k, t, 'NO LINK', [0, 1.988, -.24], 9.65, 10.7, -320, 235);
+  } };
+window.SCENES[5] = {
+  build(K, k) {
+    const o = h_machine(K, k, 6), P = o.c.P, r = o.c.SHORT + .11;
+    // the dying swing: carries on from scene 5 (x = 6.6, two swings a second) and settles with a tooth on the left arm
+    o.die = u => .028 * k.prog(u, .3, 2.5) + h_A * k.clamp(1 - u / 5) * (1 - k.prog(u, 4.2, 4.7)) * Math.cos(h_PI * (6.6 + 2 * u));
+    // one mark is left at the end of every swing, so each can be compared with the last
+    const mark = a => { const b = K.box(.0055, .03, .0055, 'glow', { color: '#FFD21F', at: [0, -r, 0], r: 0, cast: false, mat: { power: 1.1 } }), g = K.group(b); g.position.set(0, P[1], -.36); g.rotation.z = a; g.b = b; return g; };
+    o.marks = [{ u: -1, g: mark(h_A) }, ...Array.from({ length: 9 }, (_, i) => { const u = .2 + i * .5; return { u, g: mark(o.die(u)) }; })];
+    o.even = [mark(h_A), mark(-h_A)];
+    o.arcLine = K.ring(r, .0014, 'matte', { color: '#f4f6fb', arc: 2 * h_A, at: [0, P[1], -.36], rot: [0, 0, -h_PI / 2 - h_A], cast: false });
+    o.halo = K.ring(.089, .005, 'glow', { color: '#FFD21F', cast: false, mat: { power: 2.4 } });
+    o.world.put(...o.marks.map(m => m.g), ...o.even, o.arcLine, o.halo);
+    // a point on an arm's tip (s = 1 left, -1 right), in the tip's own directions, wherever the catch has rocked to
+    o.onTip = (s, lx, ly, phi, z) => {
+      const a = s * h_PI / 4, q = o.c.R * Math.SQRT1_2, x = -s * q + lx * Math.cos(a) - ly * Math.sin(a), y = -q + lx * Math.sin(a) + ly * Math.cos(a);
+      return [P[0] + x * Math.cos(phi) - y * Math.sin(phi), P[1] + x * Math.sin(phi) + y * Math.cos(phi), z];
+    };
+    return o;
+  },
+  draw(o, t, d, k, K) {
+    const P = o.c.P, L = o.c.SHORT, CLOSE = 4.7, GO = 6.2, WIDE = 7.6, TICK = 9.1;
+    // swings after the restart: held, slow slide along the slope, drop, then Tick (9.4) and Tock (10.0)
+    const x = h_key(k, t, [[GO, 0], [6.7, .35], [8.5, .65], [8.6, .68], [9.4, 1.68], [10, 2.68], [d, 4.8]], k.linear);
+    const phi = t < CLOSE ? o.die(t) : h_phi(x);
+    const th = 7 * h_STEP + h_free(Math.min(t, CLOSE), u => -o.die(u)) + (t > GO ? o.th(x) : 0);
+    const bump = (a, b) => (t > a && t < b ? Math.sin((t - a) / (b - a) * h_PI) : 0), fall = (a, len) => (t >= a && t < a + len ? 1 - (t - a) / len : 0);
+    const rod = t < TICK ? k.prog(t, 7.9, 8.6, k.linear) : t < 10.01 ? k.prog(t, 9.4, 10, k.linear) : k.prog(t, 10.02, 10.6, k.linear);
+    o.pose({
+      th, phi, m: k.prog(t, 4.95, 5.4), edge: t >= CLOSE, on: { back: t >= CLOSE && t < WIDE }, rod,
+      flash: Math.max(fall(8.6, .35), fall(9.4, .35), fall(10, .35), fall(10.48, .3)),
+      arm: { L: Math.max(t >= WIDE ? bump(7.3, 8.7) : 0, bump(9.72, 10.12)), R: Math.max(bump(9.1, 9.5), bump(10.25, 10.58)) }
+    });
+    // white dashes: the old blunt outline; solid yellow: the new slope
+    o.pals.forEach(g => g.e.forEach((e, i) => { e.visible = i ? t >= CLOSE && t < GO : t >= 4.95; }));
+
+    // swing marks: closing in while it dies, equal once it is kept going
+    const dying = t < CLOSE, last = o.marks.reduce((n, m, i) => (t >= m.u ? i : n), 0);
+    o.marks.forEach((m, i) => { m.g.visible = dying && t >= m.u; m.g.b.scale.y = i === last ? 1.5 : 1; });
+    o.even.forEach(g => { g.visible = t >= WIDE; }); o.arcLine.visible = dying || t >= WIDE;
+    // the push arrives at the bob
+    const h = Math.max(bump(8.5, 9.1), bump(9.95, 10.3), bump(10.55, 10.95));
+    o.halo.visible = h > .01; o.halo.position.set(L * Math.sin(phi), P[1] - L * Math.cos(phi), -.335); o.halo.scale.setScalar(.94 + .1 * h);
+
+    if (t < 3.2) h_cam(K, k, t, [[0, [0, 1.91, .42, -.34, .04, -.36]], [3.2, [0, 1.905, .37, -.3, .04, -.36]]]);
+    else if (t < CLOSE) h_cam(K, k, t, [[3.2, [0, 2.15, .39, -.42, .06, .1]], [CLOSE, [-.01, 2.155, .34, -.36, .06, .1]]]);
+    else if (t < WIDE) h_cam(K, k, t, [[CLOSE, [0, 2.175, .208, 0, 0, .12]], [5.08, [0, 2.175, .2, 0, 0, .12]], [5.5, [-.068, 2.177, .076, 0, 0, .12]], [GO, [-.069, 2.177, .07, 0, 0, .12]], [6.8, [-.075, 2.18, .115, -.04, .02, .12]], [WIDE, [-.077, 2.182, .103, -.06, .02, .12]]], k.inOut);
+    else if (t < TICK) h_cam(K, k, t, [[WIDE, [0, 2.04, .54, -.5, .08, -.05]], [TICK, [0, 2.035, .5, -.52, .08, -.05]]]);
+    else h_cam(K, k, t, [[TICK, [-.05, 2.12, .322, -.55, .06, .1]], [10.3, [-.05, 2.12, .305, -.55, .06, .1]], [d, [0, 2.0, .58, -.5, .08, -.05]]], k.inOut);
+
+    h_lab(K, k, t, 'STUCK', o.onTip(1, .001, .002, phi, .126), 3.85, 4.42, -150, 290);
+    h_lab(K, k, t, 'SLOPE', o.onTip(1, .0075, .003, phi, .127), 5.2, 6.1, 270, -210);
+    // the tooth pushes this arm outward
+    if (t > 6.85 && t < WIDE) K.arrow(o.onTip(1, -.011, .012, phi, .126), o.onTip(1, -.011, .036, phi, .126), k.prog(t, 6.9, 7.25), '#FFD21F', 14);
+    h_lab(K, k, t, 'PUSH', o.onTip(1, .0075, .003, phi, .127), 6.95, 7.34, 270, -210);
+  }
+};
 window.SCENES[6] = {
   build(K, k) {
-    const o = h_machine.v2(K, k, 7), c = o.c;
+    const o = h_machine.v2(K, k, 7), c = o.c, P = c.P;
     o.len = t => h_key(k, t, [[6.5, c.SHORT], [7.7, c.LONG], [9.1, c.LONG], [10.1, c.SEC]]);
     o.sw = t => { let x = 0; const n = Math.floor(t / .01); for (let i = 0; i < n; i++) x += .01 / Math.sqrt(o.len(i * .01 + .005) / c.SEC); return x + (t - n * .01) / Math.sqrt(o.len(t) / c.SEC); };
     o.x1 = o.sw(11.1);
-    o.caps = K.group(...[c.P[1], c.P[1] - c.SEC].map(y => K.box(.2, .006, .006, 'glow', { color: '#FFD21F', at: [-.12, y, -.33], r: 0, cast: false, mat: { power: 1 } }))); o.world.put(o.caps); return o;
+    // cyan target hand on the same shaft: one step a second, the pace the black hand should keep
+    o.aim = h_hand(K, .106, .0135, 0, .006); o.aim.position.set(c.W[0], c.W[1], .226);
+    const cy = K.mat('glow', '#35e0ff', { power: .7 }); o.aim.children.forEach(m => { m.material = cy; m.castShadow = false; });
+    o.th0 = o.th(o.sw(.9) - o.x1 + 20.5);
+    // the old bob stays beside the new one as a ghost pendulum of the same length
+    o.gb = h_bob(K); o.gb.scale.setScalar(.55); o.gb.position.y = -c.SHORT; o.gm = [];
+    o.gb.traverse(m => { if (m.isMesh) { m.material = m.material.clone(); m.material.transparent = true; m.castShadow = false; o.gm.push(m.material); } });
+    o.gr = K.cyl(.008, .008, c.SHORT - .08, 'steel', { color: '#e8edf5', at: [0, -(c.SHORT - .08) / 2, 0], cast: false }); o.gr.material = o.gr.material.clone(); o.gr.material.transparent = true;
+    o.gd = K.many(20, K.box(.015, .0042, .003, 'glow', { color: '#ffffff', r: 0, cast: false, mat: { power: .9 } }), i => { const a = i * h_PI / 10; return { at: [.087 * Math.cos(a), -c.SHORT + .087 * Math.sin(a), .012], rot: [0, 0, a + h_PI / 2] }; }); o.gd.castShadow = false;
+    o.ghost = K.group(o.gb, o.gr, o.gd);
+    // yellow mark on the rod: where the bob has to stop
+    o.mark = K.ring(.0165, .0052, 'glow', { color: '#FFD21F', at: [0, -c.SEC, 0], rot: [h_PI / 2, 0, 0], cast: false, mat: { power: 1.4 } }); o.pd.add(o.mark);
+    // end caps of the measure, left of the post
+    o.caps = [P[1], P[1] - c.SEC].map(y => K.box(.075, .007, .007, 'glow', { color: '#FFD21F', at: [-.44, y, -.36], r: 0, cast: false, mat: { power: 1 } }));
+    o.world.put(o.aim, o.ghost, ...o.caps);
+    return o;
   },
   draw(o, t, d, k, K) {
-    const c = o.c, x = o.sw(t) - o.x1 + 20.5, L = o.len(t), Lr = t < 9 ? L + .02 : k.lerp(c.LONG + .02, c.SEC + .02, k.prog(t, 10.15, 10.75));
-    o.pose({ th: o.th(x), phi: h_phi(x), L, Lr, bx: -1.5 * k.prog(t, 3.75, 4.35), b2: t < 4.05 ? 9 : 1.39 * (1 - k.prog(t, 4.05, 4.75)) });
-    if (t < 3.5) h_cam(K, k, t, [[0, [0, 1.27, 1.53, -.3]], [3.5, [0, 1.6, 1.08, -.32]]]);
-    else if (t < 6.2) h_cam(K, k, t, [[3.5, [-.03, 1.98, .76, -.34]], [6.2, [-.03, 1.99, .6, -.38]]]);
-    else h_cam(K, k, t, [[6.2, [0, 1.27, 1.53, -.3]], [9, [0, 1.26, 1.48, -.3]], [d, [-.02, 1.45, 1.32, -.3]]], k.inOut);
-    h_lab(K, k, t, 'HEAVIER', [0, c.P[1] - c.SHORT - .04, -.33], 4.75, 5.95, -40, 250);
-    h_lab(K, k, t, 'TOO LONG', [.02, c.P[1] - L + .06, -.34], 7.75, 8.9, 250, -400);
-    const p = k.prog(t, 10.15, 10.7); o.caps.visible = p > .5;
-    if (p > 0) o.dim([-.19, c.P[1], -.33], [-.19, c.P[1] - c.SEC, -.33], p, 9);
-    h_lab(K, k, t, '0.99 m', [-.19, c.P[1] - c.SEC / 2, -.33], 10.4, 12.8, -130, 0);
-  } };
+    const c = o.c, P = c.P, W = c.W, x = o.sw(t) - o.x1 + 20.5, L = o.len(t), phi = h_phi(x), th = o.th(x), f = x - Math.floor(x);
+    const Lr = t < 9 ? L + .02 : k.lerp(c.LONG + .02, c.SEC + .02, k.prog(t, 10.12, 10.45));
+    const lit = t > 10.5 && f > .66 && f < .96 ? Math.sin((f - .66) / .3 * h_PI) : 0;
+    o.pose({ th, phi, L, Lr, b2: 0, flash: lit });
+    // bob swap: the old one leaves the rod, the heavier one climbs the same rod to the same height
+    const bob = o.pd.children[1], heavy = o.pd.children[2];
+    bob.visible = t < 3.7; heavy.visible = t >= 3.95;
+    heavy.position.y = -L - .6 * (1 - k.prog(t, 3.95, 4.5));
+    const g = h_key(k, t, [[3.7, [0, 0]], [3.85, [0, .07]], [4.3, [-.18, .07]], [4.45, [-.18, 0]]]);
+    o.ghost.visible = t >= 3.7 && t < 6.3; o.ghost.position.set(P[0] + g[0], P[1], -.36 + g[1]); o.ghost.rotation.z = phi;
+    const go = k.lerp(1, .46, k.prog(t, 3.9, 4.4)); o.gm.forEach(m => { m.opacity = go; });
+    o.gr.material.opacity = .5 * k.prog(t, 4.1, 4.45); o.gr.visible = t > 4.1; o.gd.visible = t > 4.3;
+    // target hand: starts level with the black hand, then falls behind
+    const u = Math.max(0, t - .9), n = Math.floor(u), ta = o.th0 + (n + k.clamp((u - n - .85) / .15)) * h_STEP, gs = k.prog(t, .6, .9, k.out);
+    o.aim.visible = t > .6 && t < 3.65; o.aim.scale.set(Math.max(.01, gs), Math.max(.01, gs), 1); o.aim.rotation.z = -ta - 2.6;
+    o.mark.visible = t >= 9.15 && t < 10.2;
 
+    const bx = L * Math.sin(phi), by = P[1] - L * Math.cos(phi);
+    if (t < 3.65) h_cam(K, k, t, [[0, [.02, 2.04, .56, -.3, .1, -.1]], [3.65, [.02, 2.04, .51, -.3, .1, -.1]]]);
+    else if (t < 6.3) h_cam(K, k, t, [[3.65, [-.085, 1.88, .56, -.06, 0, -.36]], [6.3, [-.085, 1.88, .53, -.06, 0, -.36]]]);
+    else if (t < 9.15) h_cam(K, k, t, [[6.3, [0, 1.98, .82, -.2, .06, 0]], [6.5, [0, 1.98, .8, -.2, .06, 0]], [7.7, [0, .96, 2.02, -.08, .04, 0]], [9.15, [0, .96, 1.99, -.06, .04, 0]]], k.inOut);
+    else if (t < 10.5) h_cam(K, k, t, [[0, [.25 * bx, P[1] - L - .04, k.lerp(.64, .6, k.clamp((t - 9.15) / 1.35)), 0, -.1, -.36]]]);
+    else h_cam(K, k, t, [[10.5, [-.06, 1.28, 1.6, -.13, .1, -.1]], [d, [-.06, 1.28, 1.52, -.13, .1, -.1]]]);
+
+    // measure from the pivot to the centre of the bob, clear of post and bob
+    const p = t > 10.5 ? k.prog(t, 10.55, 10.95) : 0;
+    o.caps.forEach(q => { q.visible = p > .02; });
+    if (p > 0) o.dim([-.44, P[1], -.36], [-.44, P[1] - c.SEC, -.36], p, 9);
+
+    // the box stands still at X, Y while its dot rides on the moving part
+    K.cam.updateMatrixWorld();
+    const pin = (s, at, a, b, X, Y) => { if (t < a || t > b + .25) return; const v = new THREE.Vector3(...at).project(K.cam); h_lab(K, k, t, s, at, a, b, X - (v.x + 1) * 540, Y - (1 - v.y) * 960); };
+    pin('1 A MINUTE', [W[0] + .1 * Math.sin(ta + 2.6), W[1] + .1 * Math.cos(ta + 2.6), .23], 1.2, 2.3, 760, 1272);
+    pin('2 A MINUTE', o.tip(th), 2.6, 3.38, 760, 1272);
+    pin('HEAVIER, SAME PACE', [bx, by, -.33], 4.6, 6.04, 540, 1265);
+    pin('TOO LONG', [bx, by, -.33], 7.8, 8.88, 810, 1125);
+    pin('0.99 m', [-.44, P[1] - c.SEC / 2, -.36], 10.75, d + 1, 228, 775);
+    pin('1 SECOND', [bx, by, -.33], 11.75, d + 1, 810, 1060);
+  } };
 window.SCENES[7] = {
-  build(K, k) { return h_machine.v2(K, k, 8); },
+  build(K, k) {
+    const o = h_machine.v2(K, k, 8), Y = '#FFD21F', glow = (a, b, c, x, y, z) => K.box(a, b, c, 'glow', { color: Y, at: [x, y, z], r: 0, cast: false, mat: { power: 1.1 } });
+    // a yellow mark on the drum, in line with the clock hand: both sweep round together
+    o.mark = K.group(glow(.05, .013, .004, .072, 0, .0615), glow(.008, .024, .015, .102, 0, .053), glow(.008, .024, .015, .102, 0, -.053));
+    o.mark.rotation.z = h_PI / 2 - 2.6; o.p.drum.g.add(o.mark);
+    // bracket along the full drop of the weight, beside the left post
+    o.br = { bar: glow(.018, 1, .012, -.37, .6, .03), top: glow(.164, .014, .012, -.297, 1.12, .03), low: glow(.164, .014, .012, -.297, 1.12, .03) };
+    o.world.put(o.br.bar, o.br.top, o.br.low); return o;
+  },
   draw(o, t, d, k, K) {
-    const c = o.c, D = c.D, x = t < 2.9 ? h_key(k, t, [[0, 0], [.5, .5], [2.9, 48]], k.linear) : 48 + (t - 2.9);
-    const th = 116 * h_STEP + (t < 2.9 ? o.th(x) : 48 * h_STEP + (t > 6.9 ? o.th(x - 52) : 0)), B = t > 3.45;
-    // the wheel slides straight out along its own axis, lets the drum go, and slides home
-    const z = h_key(k, t, [[2.95, [0, 0, 0]], [3.17, [0, 0, .42]], [3.5, [0, 0, .42]], [3.8, [0, 0, 0]]]);
-    const dc = h_key(k, t, [[3.17, [...c.W, 0]], [3.72, [D[0], 1.2, 0]], [5.2, [D[0], 1.2, 0]], [5.6, [...D, 0]]]);
-    const rise = (a, b) => h_key(k, t, [[a, [.5, -.46, .5]], [a + .3, [0, -.42, .35]], [a + .42, [0, -.42, 0]], [b, [0, 0, 0]]]), t3 = rise(4.02, 4.75), tn = rise(4.62, 5.25);
-    const cr = h_key(k, t, [[3.2, [1, dc[1] - D[1], .45]], [3.6, [0, dc[1] - D[1], .3]], [3.85, [0, dc[1] - D[1], 0]]]);
-    o.pose({ B, side: t < 3.17 ? 1 : k.lerp(1, -1, k.prog(t, 3.17, 3.72, k.linear)), th, phi: h_phi(x), L: c.SEC, dc, lev: t < 2.9 ? undefined : k.lerp(c.LOW, 1.18, k.prog(t, 5.8, 6.75)),
-      off: { arbor: z, esc: z, hand: z, third: t3, rT: t3, centre: tn, rN: tn, rD: cr, dw: h_key(k, t, [[5.45, [0, -.9, .5]], [5.75, [0, 0, .4]], [5.95, [0, 0, 0]]]) },
-      on: { third: t > 4.02, rT: t > 4.02, centre: t > 4.62, rN: t > 4.62, rD: t > 3.2, dw: t > 5.45 }, run: t < 5.95 ? -1 : t < 6.95 ? (t - 5.95) : (t - 6.95) });
-    if (t < 2.95) h_cam(K, k, t, [[0, [0, 1.27, 1.53, -.3]], [2.95, [.03, 1.12, 1.36, -.3]]]);
-    else if (t < 6.45) h_cam(K, k, t, [[2.95, [0, 1.8, 1.0, .02, .06]], [4.4, [0, 1.78, .88, .08, .07]], [6.45, [0, 1.85, .7, .2, .08]]]);
-    else h_cam(K, k, t, [[6.45, [0, 1.3, 1.5, .3]], [d, [0, 1.48, 1.2, .3]]]);
-    h_lab(K, k, t, 'RUNS OUT', [.1, .42, .05], 2.2, 2.85, 200, -330);
-    h_lab(K, k, t, 'GEARS', [.17, c.T[1], .055], 4.8, 5.75, 110, -300);
-    h_lab(K, k, t, 'DAYS', [-.16, 1.34, .05], 7.4, 8.5, -130, 170);
-  } };
+    const c = o.c, D = c.D, W = c.W, HIGH = 1.12, PARK = 1.42, B = t >= 3.5;
+    // swings: on from the last scene in real time, then time-lapse; after the refit one swing a second, ending where the next scene begins
+    const u = Math.max(0, t - .5), fast = u < .4 ? u + 26.25 * u * u : 4.6 + 22 * (u - .4);
+    const x = t < 2.4 ? 22.42 + Math.min(t, .5) + fast : t < 6.02 ? 7.5 : t + 1.48;
+    const phi = t >= 2.4 && t < 3.5 ? h_A * Math.cos(2 * h_PI * (t - 2.4)) * (1 - k.prog(t, 3, 3.5)) : t >= 3.5 && t < 6.02 ? 0 : h_phi(x);
+    // the weight: carried by the string, down on the felt, wound up again
+    const hit = t >= 3.2 && t < 3.5 ? Math.exp(-(t - 3.2) * 6) : 0, sq = 1 - .25 * hit;
+    const lev = t < 2.4 ? undefined : t < 3.2 ? k.lerp(.48, c.LOW, (t - 2.4) / .8) : t < 3.5 ? .1 + .04 * sq : k.lerp(c.LOW, HIGH, k.prog(t, 5.42, 5.85));
+    // wheel, shaft and hand slide straight out along their own axis, let the drum go, and slide home
+    const z = h_key(k, t, [[3.5, [0, 0, 0]], [3.72, [0, 0, .46]], [4.05, [0, 0, .46]], [4.4, [0, 0, 0]]]);
+    // the drum comes off forwards, goes down, seats on its own axle and rises with it
+    const dc = h_key(k, t, [[3.6, [...W, 0]], [3.82, [...W, .14]], [4.2, [D[0], PARK, .14]], [4.42, [D[0], PARK, 0]], [5.2, [D[0], PARK, 0]], [5.42, [...D, 0]]]);
+    const axle = [0, h_key(k, t, [[3.5, .6], [3.95, PARK], [5.2, PARK], [5.42, D[1]]]) - D[1], 0];
+    // each gear comes with its rail: in from the left, back between the posts, up into mesh
+    const seat = (a, b, e, f) => h_key(k, t, [[a, [-1.1, -.16, .4]], [b, [0, -.16, .4]], [e, [0, -.16, 0]], [f, [0, 0, 0]]]);
+    const t3 = seat(4.1, 4.4, 4.55, 4.75), tn = seat(4.55, 4.85, 5, 5.2);
+    const dw = h_key(k, t, [[5.35, [-1.1, 0, .4]], [5.68, [0, 0, .4]], [5.72, [0, 0, .4]], [5.95, [0, 0, 0]]]);
+    const lit = []; if (t > 4.72 && t < 5) lit.push('third'); if (t > 5.17 && t < 5.45) lit.push('centre');
+    o.pose({ B, th: o.th(x), phi, L: c.SEC, dc, lev, pad: sq, lit, run: t - 5.95,
+      off: { arbor: z, esc: z, hand: z, third: t3, rT: t3, centre: tn, rN: tn, rD: axle, dw },
+      on: { rD: B, third: t > 4.1, rT: t > 4.1, centre: t > 4.55, rN: t > 4.55, dw: t > 5.35 } });
+    o.mark.visible = t > .3 && t < 2.4; o.mark.scale.setScalar(Math.max(.01, k.prog(t, .3, .6)));
+    // the bracket runs down the whole drop
+    const g = k.prog(t, 6.95, 7.55), bot = k.lerp(HIGH, c.LOW + .01, g), b = o.br;
+    b.bar.visible = b.top.visible = b.low.visible = t > 6.95;
+    b.bar.scale.y = Math.max(.001, HIGH - bot); b.bar.position.y = (HIGH + bot) / 2; b.low.position.y = bot;
 
+    if (t < 2.4) h_cam(K, k, t, [[0, [0, 2.04, .54, .7, .12, .07]], [2.4, [0, 2.05, .47, .8, .12, .07]]]);
+    else if (t < 3.5) h_cam(K, k, t, [[2.4, [.05, .3, .58, .2, .05]], [3.5, [.06, .29, .5, .12, .05]]]);
+    else h_cam(K, k, t, [[3.5, [0, 1.64, 1.02, .55, .1]], [5.1, [0, 1.68, .92, .58, .1]], [5.95, [0, 1.78, .8, .5, .1]], [6.5, [0, 1.79, .78, .45, .1]], [7.2, [-.03, .81, 2, .08, .06]], [d, [-.03, .82, 1.94, .03, .06]]], k.inOut);
+
+    h_lab(K, k, t, 'DRUM', [.098, W[1] + .02, -.047], .45, 1.7, 50, -210);
+    h_lab(K, k, t, 'GEARS', [c.T[0] + .115 + t3[0], c.T[1] + t3[1], .05 + t3[2]], 4.6, 5.1, 220, -70);
+    h_lab(K, k, t, 'DRUM', [dc[0] + .098, dc[1], .053], 5.25, 5.65, 230, 70);
+    h_lab(K, k, t, 'DAYS', [-.37, (HIGH + c.LOW) / 2, .036], 7.5, 9.5, -130, 0);
+  } };
 window.SCENES[8] = {
-  build(K, k) { return h_machine.v2(K, k, 9); },
+  build(K, k) {
+    const o = h_machine.v2(K, k, 9), c = o.c, N = c.N, w = o.world, sy = c.W[1] - N[1], brass = '#D4A63A', DG = h_PI / 180;
+    const A = (r, a, b, n = 24, y = 0) => Array.from({ length: n + 1 }, (_, i) => { const u = (a + (b - a) * i / n) * DG; return [r * Math.cos(u), y + r * Math.sin(u)]; });
+    // the dial as two halves that close behind the hands, each with a notch for the shafts in the middle
+    const trim = (a, b) => K.box(Math.hypot(b[0] - a[0], b[1] - a[1]) + .003, .006, .015, 'matte', { color: K.CUT, at: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0], rot: [0, 0, Math.atan2(b[1] - a[1], b[0] - a[0])], r: 0 });
+    const marks = (n, i0) => [
+      K.many(n, K.box(.011, .034, .004, 'paint', { color: h_COL.black, r: 0 }), j => { const i = i0 + j, a = i * h_PI / 6; return { at: [.363 * Math.sin(a), .363 * Math.cos(a), .008], rot: [0, 0, -a], s: i % 3 ? 1 : [1.7, 1.05, 1] }; }),
+      K.many(n, K.box(.004, .016, .003, 'paint', { color: h_COL.black, r: 0 }), j => { const a = (i0 + j) * h_PI / 6; return { at: [.074 * Math.sin(a), sy + .074 * Math.cos(a), .0105], rot: [0, 0, -a] }; })];
+    const plate = (pts, z, dep, color) => K.slab(pts, dep, 'paint', { color, at: [0, 0, z], bevel: .001 });
+    const post = (x, y) => h_rod(K, .009, -.236, -.006, h_COL.steel, x, y);
+    const win = [...A(.3, -75, 90, 33), ...A(.04, 90, -75, 6)], edge = win.map((a, i) => [a, win[(i + 1) % win.length]]);
+    o.left = K.group(plate([...A(.39, 90, 270, 48), ...A(.0145, 270, 90, 10), ...A(.0085, 270, 90, 8, sy)], 0, .01, h_COL.cream),
+      plate([...A(.088, 90, 270, 24, sy), ...A(.055, 270, 90, 20, sy)], .006, .005, '#fff7e2'),
+      K.ring(.388, .009, 'metal', { color: brass, arc: h_PI, rot: [0, 0, h_PI / 2] }), ...marks(7, 6), trim(...edge[33]), post(-.305, -.18), post(-.305, .18));
+    o.right = K.group(plate([...A(.39, 270, 450, 48), ...A(.3, 450, 285, 40), ...A(.04, 285, 450, 8), ...A(.0145, 90, -90, 10)], 0, .01, h_COL.cream),
+      plate([...A(.088, -90, 90, 24, sy), ...A(.055, 90, -90, 20, sy)], .006, .005, '#fff7e2'),
+      K.ring(.388, .009, 'metal', { color: brass, arc: h_PI, rot: [0, 0, -h_PI / 2] }), ...marks(5, 1), ...edge.filter((_, i) => i !== 33).map(e => trim(...e)), post(.305, -.18), post(.305, 0));
+    // which way the centre gear turns: an arrow bent round its rim, clear of the neighbouring shafts
+    o.a0 = 46 * DG; o.a1 = -58 * DG; o.ar = .156;
+    o.turn = K.tube(Array.from({ length: 25 }, (_, i) => { const a = k.lerp(o.a0, o.a1, i / 24); return [o.ar * Math.cos(a), o.ar * Math.sin(a), 0]; }), .0045, 'glow', { color: '#FFD21F', seg: 60, cast: false, mat: { power: 1.4 } });
+    o.tipc = K.cone(.013, .032, 'glow', { color: '#FFD21F', cast: false, mat: { power: 1.4 } });
+    o.turnG = K.group(o.turn, o.tipc); o.turnG.position.set(N[0], N[1], -.085);
+    w.put(o.left, o.right, o.turnG); return o;
+  },
   draw(o, t, d, k, K) {
-    const c = o.c, N = c.N, x = 10 + t + .2, th = o.th(x), m0 = 48 * h_PI / 180, min = m0 + th / 60 - 2 * h_PI * (1 - k.prog(t, 6.45, 7.6));
-    const lift = (a, b, z) => [[a, [0, 0, 0]], [a + .2, [0, 0, z]], [b, [0, 0, z]], [b + .25, [0, 0, 0]]];
-    const mh = t < 5.3 ? h_key(k, t, [[4.45, [.5, -.2, .45]], [4.8, [0, 0, .35]], [5.1, [0, 0, 0]]]) : t < 7 ? h_key(k, t, lift(5.4, 6.15, .45)) : h_key(k, t, lift(7.6, 8.2, .45));
-    const mg = h_key(k, t, [[5.4, [1, 0, .24]], [5.85, [0, 0, .24]], [6.1, [0, 0, 0]]]), hl = h_key(k, t, lift(7.6, 8.15, .4));
-    o.pose({ B: 1, th, phi: h_phi(x), L: c.SEC, lev: 1.12, min, off: { mh, mw: mg, hw: mg, bridge: h_key(k, t, [[5.3, [1, 0, .24]], [5.7, [0, 0, .24]], [5.9, [0, 0, 0]]]), hh: t < 7 ? mg : hl, hand: hl, dial: h_key(k, t, [[7.5, [-1.4, 0, .24]], [7.98, [0, 0, .24]], [8.2, [0, 0, 0]]]) },
-      on: { mh: t > 4.45, mw: t > 5.4, hw: t > 5.4, hh: t > 5.4, bridge: t > 5.3, dial: t > 7.5 } });
-    if (t < 2.15) h_cam(K, k, t, [[0, [0, 2.08, .64]], [2.15, [0, 2.07, .5]]]);
-    else if (t < 5.3) h_cam(K, k, t, [[2.15, [0, 1.96, .64]], [3.1, [0, 1.87, .5]], [4.5, [0, 1.87, .54]], [5.3, [.02, 1.89, .74]]], k.inOut);
-    else h_cam(K, k, t, [[5.3, [.02, 1.86, .56]], [7.3, [0, 1.84, .82]], [d, [0, 1.82, 1.02]]], k.inOut);
-    h_lab(K, k, t, 'SECONDS', o.tip(th), .8, 1.95, -90, 230);
-    h_lab(K, k, t, 'CENTRE GEAR', [-.1, N[1] + .03, -.075], 2.7, 4.3, -20, -230);
-    h_lab(K, k, t, 'MINUTES', [.3 * Math.sin(min) + mh[0], N[1] + .3 * Math.cos(min) + mh[1], .285 + mh[2]], 4.9, 5.25, -20, -240);
-    const ha = 304 * h_PI / 180 + (min - m0) / 12, ho = t < 7 ? mg : hl; h_lab(K, k, t, 'HOURS', [.2 * Math.sin(ha) + ho[0], N[1] + .2 * Math.cos(ha), .265 + ho[2]], 7.3, 8.45, 0, 300);
-  } };
+    const c = o.c, N = c.N, W = c.W, DG = h_PI / 180, x = .9 + t, th = o.th(x), m0 = 48 * DG;
+    const c1 = 2.2, c2 = 4.6, c3 = 5.5, c4 = 7.2, shut = 7.66;
+    // one full turn of the minute hand moves the hour hand one twelfth
+    const min = m0 + th / 60 - 2 * h_PI * (1 - k.prog(t, 6.38, 7.16, u => u * u * (3 - 2 * u)));
+    const mh = h_key(k, t, [[c2, [.42, -.1, .2]], [4.92, [0, 0, .2]], [5.1, [0, 0, 0]]]);
+    const inner = h_key(k, t, [[c3, [0, .42, .12]], [5.82, [0, 0, .12]], [5.97, [0, 0, 0]]]);
+    const sleeve = h_key(k, t, [[5.7, [0, .5, .16]], [6.05, [0, 0, .16]], [6.2, [0, 0, 0]]]);
+    const lift = .24 * Math.min(k.prog(t, c3, 5.68), 1 - k.prog(t, 6.2, 6.36));
+    // what is not being talked about steps back
+    const op = {}, dark = {};
+    if (t < c1) ['third', 'centre', 'dw', 'drum'].forEach(n => { dark[n] = .65; });
+    else if (t < c2) { const v = k.lerp(1, .25, k.prog(t, 2.25, 2.65)); ['third', 'dw', 'drum'].forEach(n => { op[n] = v; }); }
+    else if (t >= c3) { const v = t < c4 ? k.lerp(1, .4, k.prog(t, c3, 5.7)) : k.lerp(.55, 1, k.prog(t, 7.9, 8.5)); ['third', 'centre', 'dw', 'drum', 'esc'].forEach(n => { dark[n] = v; }); }
+    o.pose({ B: 1, th, phi: h_phi(x), L: c.SEC, Lr: c.SEC + (t < c4 ? .02 : .11), lev: t < c4 ? 1.18 : 1, min, op, dark, lit: t > 2.5 && t < c2 ? ['centre'] : [],
+      off: { mh, bridge: inner, mw: inner, hw: sleeve, hh: sleeve },
+      on: { mh: t >= c2, bridge: t >= c3, mw: t >= c3, hw: t >= 5.7, hh: t >= 5.7, dial: t >= shut } });
+    // only the blade draws forward; its tube and small gear stay on the shaft
+    o.p.mh.g.children[2].position.z = lift;
+    // dial halves close from both sides behind the hands
+    const s = .45 * (1 - k.prog(t, c4, 7.64)), half = t >= c4 && t < shut;
+    o.left.visible = o.right.visible = half; o.left.position.set(N[0] - s, N[1], .222); o.right.position.set(N[0] + s, N[1], .222);
+    // turning arrow
+    const g = k.prog(t, 2.95, 3.9), n = Math.round(g * 60), a = k.lerp(o.a0, o.a1, n / 60);
+    o.turnG.visible = t < c2 && n > 1; o.turn.geometry.setDrawRange(0, Math.max(1, n) * 72);
+    o.tipc.position.set(o.ar * Math.cos(a - .06), o.ar * Math.sin(a - .06), 0); o.tipc.rotation.z = a - .06 + h_PI;
 
+    if (t < c1) h_cam(K, k, t, [[0, [0, 2.075, .39, .1, .06, .12]], [c1, [0, 2.07, .31, .04, .05, .12]]]);
+    else if (t < c2) h_cam(K, k, t, [[c1, [0, 1.825, .5, .56, .1, -.085]], [c2, [0, 1.82, .44, .46, .08, -.085]]]);
+    else if (t < c3) h_cam(K, k, t, [[c2, [.07, 1.93, .6, 0, -.1, .25]], [c3, [.07, 1.93, .54, .04, -.12, .25]]]);
+    else if (t < c4) h_cam(K, k, t, [[c3, [0, 1.83, .54, .98, .1, .28]], [6.3, [0, 1.82, .52, .86, .1, .27]], [c4, [0, 1.82, .54, .66, .08, .25]]]);
+    else h_cam(K, k, t, [[c4, [0, 1.8, 1.0, 0, .04, .22]], [d, [0, 1.8, .95, .05, .05, .22]]]);
+
+    h_lab(K, k, t, 'SECONDS', o.tip(th), .75, 1.9, 240, -30);
+    h_lab(K, k, t, 'CENTRE GEAR', c.HUB, 2.5, 4.33, 210, -410);
+    h_lab(K, k, t, 'MINUTES', [N[0] + .29 * Math.sin(min) + mh[0], N[1] + .29 * Math.cos(min) + mh[1], .288 + mh[2]], 4.88, 5.24, 0, -230);
+    h_lab(K, k, t, '12 : 1', [N[0] + .02, N[1] + .05, .196], 6.3, 6.93, 130, -330);
+    const ha = 304 * DG + (min - m0) / 12;
+    h_lab(K, k, t, 'HOURS', [N[0] + .15 * Math.sin(ha), N[1] + .15 * Math.cos(ha), .268], 7.36, 8.3, -225, -330);
+  } };
 window.SCENES[9] = {
-  build(K, k) { return h_machine.v2(K, k, 10); },
+  build(K, k) {
+    const o = h_machine.v2(K, k, 10), c = o.c;
+    // end caps of the one-metre line: pivot height and bob-centre height, outside the case
+    o.caps = K.group(...[c.P[1], c.P[1] - c.SEC].map(y => K.box(.12, .008, .008, 'glow', { color: '#FFD21F', at: [.56, y, -.36], r: 0, cast: false, mat: { power: 1 } })));
+    o.world.put(o.caps); return o;
+  },
   draw(o, t, d, k, K) {
-    const c = o.c, y = c.W[1] + .078, x = 20.5 + (t - 11), sL = 1 - k.prog(t, 5.3, 6.1), sR = 1 - k.prog(t, 5.4, 6.25), sT = 1 - k.prog(t, 5.85, 6.55);
-    const fade = 1 - .85 * Math.max(Math.min(k.prog(t, 2.7, 3.1), 1 - k.prog(t, 3.8, 4.1)), Math.min(k.prog(t, 9.5, 10.1), 1 - k.prog(t, 11.7, 12.4)));
-    o.pose({ B: 1, th: o.th(x), phi: h_phi(x), L: c.SEC, Lr: c.SEC + .11, lev: 1, fade, flash: t > 11.1 && t < 11.3 ? Math.sin((t - 11.1) / .2 * h_PI) : 0,
-      off: { caseL: [-2.2 * sL, 0, 0], caseR: [2.2 * sR, 0, 0], caseT: [0, 1.6 * sT, 0] }, on: { caseL: t > 5.2, caseR: t > 5.2, caseT: t > 5.8 } });
-    if (t < 5.15) h_cam(K, k, t, [[0, [0, 1.3, 1.6]], [1.1, [-.02, 1.36, 1.35]], [1.8, [-.08, 1.32, .85]], [2.6, [.02, 1.86, .66]], [3.4, [.04, 2.17, .42]], [4.3, [.02, .98, .8]], [5.15, [.02, .94, .72]]], k.inOut);
-    else if (t < 8.5) h_cam(K, k, t, [[5.15, [.03, 1.55, 2.08]], [8.5, [.03, 1.52, 1.99]]]);
-    else h_cam(K, k, t, [[8.5, [.03, .95, .85]], [10.1, [.07, 2.15, .36, .1, .06, .1]], [10.9, [.08, y, .2, .06, .05, .12]], [11.5, [.08, y, .185, .06, .05, .12]], [d, c.OPEN]], k.inOut);
-    if (t > 1.4 && t < 2.3) K.arrow([-.145, .95, .06], [-.145, .7, .06], k.prog(t, 1.5, 2), '#FFD21F');
-    h_lab(K, k, t, 'WEIGHT', [-.1, 1.2, .06], 1.55, 2.2, 300, 60);
-    h_lab(K, k, t, 'CATCH', [.05, 2.285, .115], 3.15, 3.65, 150, -210);
-    h_lab(K, k, t, 'PENDULUM', [.0, c.P[1] - c.SEC - .05, -.33], 4.1, 4.95, 60, 240);
-    if (t > 6.5 && t < 8.45) o.dim([.17, c.P[1], -.33], [.17, c.P[1] - c.SEC, -.33], k.prog(t, 6.6, 7.1), 9);
-    h_lab(K, k, t, '1 METRE', [.17, 1.2, -.33], 6.7, 8.2, 180, 0);
-    if (t > 7.4 && t < 8.45) K.arrow([-.145, .95, .06], [-.145, .3, .06], k.prog(t, 7.6, 8.3), '#FFD21F');
-    h_lab(K, k, t, 'ONE TOOTH', [.079, y - .004, .125], 10.4, 11.45, 170, 290);
-  } };
+    const c = o.c, CUT1 = 5.15, CUT2 = 7.4, CUT3 = 8.75, HIT = 11.18, A = t < CUT1, C = t >= CUT3;
+    // one clock number: carries on from scene 9, stops a tooth on "caught", ends on scene 1's first frame
+    const x = A ? 18.8 + t * (5.85 / CUT1) : 9.5 + t, th = o.th(x), phi = h_phi(x), lev = A ? 1.12 : 1;
+    const bob = r => [r * Math.sin(phi), c.P[1] - r * Math.cos(phi), -.335];
+    const back = k.prog(t, 12.1, 12.45);
+    const fade = A ? 1 - .85 * k.prog(t, .85, 1.2) : C ? .15 + .85 * back : 1;
+    const dk = C ? .4 + .6 * back : 1, dark = { third: dk, centre: dk, dw: dk, drum: dk, rP: dk, rW: dk, rT: dk, rN: dk, rD: dk };
+    const flash = t < HIT ? 0 : h_key(k, t, [[HIT, 0], [HIT + .03, 1], [HIT + .33, 1], [HIT + .42, .6], [11.74, .6], [11.84, 0]], k.linear);
+    const sL = 1 - k.prog(t, 5.2, 5.95), sR = 1 - k.prog(t, 5.25, 6.05), sT = 1 - k.prog(t, 5.6, 6.3);
+    const rod = A ? k.clamp((t - 3.5) / .75) : k.clamp((t - 6.4) / .9);
+    o.pose({ B: 1, th, phi, L: c.SEC, Lr: c.SEC + .11, lev, fade, dark, flash, rod, run: A ? t - 2.35 : -1,
+      off: { caseL: [-2.2 * sL, 0, 0], caseR: [2.2 * sR, 0, 0], caseT: [0, 1.7 * sT, 0] }, on: { caseL: t > 5.2, caseR: t > 5.2, caseT: t > 5.55 } });
 
-window.SFX = [[2, 0.8, 'tick'], [2, 5.4, 'pop'], [5, 3.2, 'tick'], [8, 5.95, 'tick'], [9, 5.1, 'tick'], [10, 11.1, 'ding']];
+    // ---------- camera ----------
+    let v;
+    if (A) { // travels along the force: weight, gears, catch, bob
+      v = h_key(k, t, [[0, [0, 1.75, 1.15, .5, .1, 0]], [.7, [0, 1.72, 1.08, .48, .1, 0]], [1.45, [-.12, 1.29, .55, .45, .1, 0]], [2, [-.11, 1.3, .52, .42, .1, 0]], [2.45, [0, 1.735, .58, .5, .1, 0]], [2.8, [0, 1.76, .57, .47, .1, 0]],
+        [3.12, [0, 2.15, .36, .28, .08, .1]], [3.6, [0, 2.155, .345, .22, .08, .1]], [4.2, [0, .8, .42, .04, .08, -.36]], [CUT1, [0, .8, .4, .04, .08, -.36]]], k.inOut).slice();
+      v[0] += .5 * c.SEC * Math.sin(phi) * k.prog(t, 3.6, 4.2);
+    } else if (t < CUT2) v = h_key(k, t, [[CUT1, [.03, 1.42, 2.1, .3, .1, 0]], [CUT2, [.05, 1.42, 2.02, .2, .1, 0]]], k.linear);
+    else if (!C) v = h_key(k, t, [[CUT2, [0, .62, 1.28, .38, .1, 0]], [CUT3, [0, .64, 1.16, .3, .1, 0]]], k.linear);
+    else { // up the rod to the catch, hold, then back to the opening view
+      v = h_key(k, t, [[CUT3, [.05, .9, .5, .08, .08, -.3]], [9.85, [0, 2.15, .355, .07, .06, .1]], [11.75, [0, 2.15, .34, .05, .06, .1]], [d, c.OPEN]], k.inOut).slice();
+      const u = t - HIT; if (u > 0 && t < 11.75) { const e = Math.exp(-u * 9); v[1] += .02 * v[2] * e * Math.sin(u * 50); v[2] *= 1 - .02 * e * Math.min(1, u * 30); }
+    }
+    h_cam(K, k, t, [[0, v]]);
+
+    // ---------- arrows and labels ----------
+    if (t > 1.6 && t < 2.15) K.arrow([-.245, lev + .3, .04], [-.245, lev + .05, .04], k.prog(t, 1.65, 2), '#FFD21F', 13);
+    h_lab(K, k, t, 'WEIGHT', [-.1, lev + .18, .08], 1.35, 1.95, 270, -70);
+    h_lab(K, k, t, 'CATCH', [.05, 2.278, .118], 3.12, 3.5, 170, -230);
+    if (t < CUT1) h_lab(K, k, t, 'PENDULUM', bob(c.SEC + .06), 4.15, 4.85, 0, 150);
+    const m = k.prog(t, 6.3, 6.6); o.caps.visible = t > 6.3 && t < CUT2;
+    if (o.caps.visible) { o.dim([.56, c.P[1], -.36], [.56, c.P[1] - c.SEC, -.36], m, 9); h_lab(K, k, t, '1 METRE', [.56, 1.2, -.36], 6.4, 7.8, 70, 0); }
+    if (t > 7.55 && t < CUT3) K.arrow([-.145, .95, .04], [-.145, .38, .04], k.prog(t, 7.6, 8.35), '#FFD21F');
+    // the label rides on the very tooth that is about to be stopped
+    const a = h_PI / 4 + 21 * h_STEP - th;
+    h_lab(K, k, t, 'ONE TOOTH', [c.W[0] + .102 * Math.cos(a), c.W[1] + .102 * Math.sin(a), .127], 10.35, 11.7, 50, 330);
+  } };

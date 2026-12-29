@@ -16,7 +16,7 @@
   "promo": "",
   "checker_model": "sonnet",
   "min_score": 8,
-  "max_rounds": 5,
+  "max_rounds": 3,
   "scout_model": "sonnet",
   "separate_tiktok": false,
   "browser_services": [

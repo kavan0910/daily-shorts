@@ -1,0 +1,39 @@
+SCENE 1
+"Why": front, dial 80% wide, seconds hand stepping. "tall": 35° right through the cut-away side, dropping down the case. "falling": close, iron weight half height, sinking, front-left of the pendulum; label "weight" on it. "long second": low front close-up, copper bob half the width, swinging. "But how": 35° left, frame full height; case and works glide out separately, string moving to a top-beam hook. Pale backing behind iron and copper; nothing crosses the weight.
+Start: finished clock running. End: bare frame, weight hanging low, right of centre.
+
+SCENE 2
+"Empty": 40° right, close, drum 60% wide; shaft seats in brass bearings, string moves from hook to drum, hand slides on. Winding lifts the weight. "let go": front, frame full height; bright dots left beside the weight at equal times spread wider apart as it falls. "thud": low side close-up, weight half height, squashing the felt. Drum and hand stop with it. String leaves the drum's right side. Label "drum" on its rim.
+Start: weight low on hook. End: weight on felt, drum still.
+
+SCENE 3
+"A brake": front close-up, drum 70% wide; weight already rewound, red pad on its frame-mounted arm pressing the rim's left edge, clear of the hand. Label "brake" on the pad. "Slower": 35° left, frame full height; weight creeps, jerks, almost stops. "No two": 25° right, close, hand and drum 70% wide; bright dots left at the hand's tip at equal times sit unevenly, some crowded, some far apart.
+Start: weight at top, drum held by brake. End: weight halfway, brake touching, drum creeping.
+
+SCENE 4
+"So what": front, oak stand 80% wide, brake holding the drum. Equal rods release together from ten and five degrees; bobs reach their ends together, trails showing wide and narrow arcs. "Put one": 35° left, upper frame 80% wide; one pendulum hangs behind the drum, stand leaves, brake lifts, hand races. "Nothing": exact side close-up, clear air between drum and rod half the width; label "no link" in that gap. The weight lands on "them"; the pendulum swings on.
+Start: weight halfway. End: weight on felt, drum stopped.
+
+SCENE 5
+"So swap": 40° right, wheel 60% wide; brake leaves, weight rewinds, hand draws forward, wheel locks on, hand returns. Pendulum is stilled; catch seats above, linked to its rod. "One tooth": front close-up, wheel and catch 80% wide, slow motion. Pendulum swings; one arm frees a tooth, wheel turns half a space, other arm stops it. "Tock" reverses this. Hand stays shorter than the teeth. Label "catch" on its blue body. "That's": 35° left, full height, hand and weight stepping.
+Start: weight on felt. End: running, weight near top.
+
+SCENE 6
+"Then": front close-up, bob's arc 70% wide, bright end marks closing inward. "until": 25° left, catch 70% wide, tooth resting on a blunt tip, everything still. "slope": front extreme close-up, both tips 80% wide; motion frozen, bright slopes form beside old outlines. Label "slope" on one face. "every tooth": 20° right, slow motion; pendulum restarted, tooth slides along the slope, pushing the arm outward, glow running down the rod. "Tick": 35° left, full height; arc marks stay equal.
+Start: running, blunt tips. End: running steadily, sloped tips.
+
+SCENE 7
+"But this": front close-up, wheel and hand 75% wide, two steps a second. "Try": 30° left, bob half the width; heavier bob, same centre height, same pace. "So stretch": 35° left, frame full height; rod grows to 1.5 metres, swing turns lazy. "Just under": low side view, bob half the width, sliding up; spare rod shortens. Label "0.99 m" on the rod, pivot to bob centre. "One swing": front, full height; one swing, one step. Weight stays high, clear of the bob.
+Start: short pendulum, running. End: one-second beat.
+
+SCENE 8
+"But the drum": 40° right, drum 60% wide, time-lapse, string emptying. "runs out": low front close-up, weight reaching felt; pendulum stops. "Put gears": 35° right, works 80% wide; rear bearing opens, drum slides off backwards, moves lower, rewinds. Staggered gears seat on shafts, large driving small. Drum now turns opposite to the wheel, string on its left. Label "drum" on its rim. "lasts": front, full height; pendulum restarted, wheel steps each second, weight looks still.
+Start: drum on wheel's shaft, weight high. End: geared, weight at top left.
+
+SCENE 9
+"Still": front close-up, seconds hand 60% high, stepping. "But one": 30° right, centre gear 60% wide, turning very slowly; label "1 turn an hour" on its shaft. "Give": low front, minute hand slides on, 70% high. "slow": 60° right, close; minute hand draws forward, reducing gears and hour-hand sleeve slide on, minute hand returns. "shorter": front, dial 80% wide; its two halves close from left and right behind all hands, hiding none. Label "hour" on the short hand.
+Start: geared, seconds hand only. End: three hands, dial, no case.
+
+SCENE 10
+"Now": 35° right, travelling close-up, each part half the picture: weight pulling, gears turning, catch rocking, bob swinging. "tall case": front, full height; walnut case closes from left and behind, right side open, glass front. "metre": 35° right, full height, rod and weight's drop both clear. "That tick": right side, behind the dial, catch and tooth 70% wide against pale oak, tooth stopping on the tick; label "one tooth" on it. "caught": pull back to the opening dial view.
+Start: uncased, running. End: exactly Scene 1's first frame.

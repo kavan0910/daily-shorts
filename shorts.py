@@ -428,10 +428,19 @@ def strip_code(s):
 
 
 def tidy(code):
-    """Drop scenes that a later fix replaced, so the file stays short. Anything unclear is kept as it is."""
+    """Drop scenes that a later fix replaced and put a changed h_ helper where the old one stood. Anything unclear is kept as it is."""
     parts = re.split(r"(?m)^(?=window\.SCENES\[\d+\]\s*=|(?:const|let|var|function|class|window)\b|//)", code)
     which = [re.match(r"window\.SCENES\[(\d+)\]\s*=", p) for p in parts]
     last = {m[1]: i for i, m in enumerate(which) if m}
+    names = {}
+    for i, p in enumerate(parts):
+        if m := re.match(r"(?:const|let|var|function|class)\s+(h_\w+)", p):
+            names.setdefault(m[1], []).append(i)
+    for at in names.values():
+        if len(at) > 1:
+            parts[at[0]] = parts[at[-1]].rstrip() + "\n"
+            for i in at[1:]:
+                parts[i] = ""
     short = "".join(p for i, p in enumerate(parts) if not which[i] or last[which[i][1]] == i)
     if short == code:
         return code
@@ -440,6 +449,77 @@ def tidy(code):
 
 
 NOTE_CAP = 4  # dollars at API prices for the one call that carries out a note. The plan itself is not charged
+
+
+def scenes_in(text):
+    """Scene numbers named in a reviewer's words: "Scenes 5-9", "scene 3, 12%", "Scenes 8 and 9"."""
+    out = set()
+    for run in re.findall(r"\bscenes?\s+((?:\d+(?!\d*\s*%)(?:\s*(?:-|–|to|,|and|&)\s*(?:scenes?\s+)?(?=\d+(?!\d*\s*%)))?)+)", text, re.I):
+        for a, b in re.findall(r"(\d+)(?:\s*(?:-|–|to)\s*(\d+))?", run):
+            out |= set(range(int(a), int(b or a) + 1))
+    return out
+
+
+def worst_scenes(review, total, most=6):
+    """The scenes that lost the most points, each cause shared between the scenes it touches. No scene named: all of them."""
+    cost = {}
+    for g in review.get("improvements", []):
+        at = [n for n in scenes_in(str(g["shots"])) if 1 <= n <= total]
+        for n in at:
+            cost[n] = cost.get(n, 0) + g["points"] / len(at)
+    for p in review.get("problems", []):
+        if 1 <= p["scene"] <= total:
+            cost[p["scene"]] = cost.get(p["scene"], 0) + .1
+    return sorted(sorted(cost, key=lambda n: -cost[n])[:most]) or list(range(1, total + 1))[:most]
+
+
+def fix_scenes(ep, tl, base, review, sheets, asked=""):
+    """One fix round: the shared machine first, then the worst scenes side by side, each with a call of its own. A scene that breaks goes back to how it was."""
+    from concurrent.futures import ThreadPoolExecutor
+    js, total = ep / "scenes.js", len(tl["scenes"])
+    lost = "\n".join([f"- {g['shots']} (-{g['points']}): {g['lost']} CHANGE: {g['change']}" for g in review.get("improvements", [])] + [f"- scene {p['scene']}: {p['fix']}" for p in review.get("problems", [])])
+    see = f"First use Read to open {', '.join(sheets)} in the current folder: each row is one scene at 12%, 50% and 90% (row one: the first frame, half a second in, the middle).\n" if sheets else ""
+
+    def ask(task):
+        return strip_code(claude(f"{base}\n\nYOUR CURRENT FILE:\n{js.read_text()}\n\n{see}{asked}\nWHERE THE REVIEWER TOOK POINTS OFF:\n{lost}\n\n{task}", timeout=1500, tools="Read" if sheets else "", cwd=ep, cap=NOTE_CAP))
+
+    def fine(code):
+        keep = js.read_text(); js.write_text(tidy(keep + "\n" + code)); faults, _ = inspect(ep, tl)
+        if faults:
+            js.write_text(keep); inspect(ep, tl)  # the sheets must show what is really there
+        return faults
+
+    machine = ask("Change ONLY what several scenes share: the h_ helpers that build and pose the machine (shapes, sizes, places, colours, supports, what hides what). Return each changed helper complete, as one top-level statement starting with `const h_name =` with its old name, plus new ones if needed. Every scene uses them, so names, arguments and returned fields that scenes already use must keep working, and parts that touch, mesh or hang must still agree. Return no scenes. If nothing shared must change, return only `// nothing`.")
+    if "const h_" in machine or "function h_" in machine:
+        log("The shared machine: " + ("; ".join(fine(machine)[:2]) or "changed"))
+    todo = worst_scenes(review, total)
+    log(f"Improving scenes {', '.join(map(str, todo))}")
+
+    def one(n):
+        try:
+            code = ask(f"Improve ONLY scene {n}: do everything above that concerns it, keep what already works, and join the scenes before and after (same sizes, places, and state at the start and end). Before you answer, go through the checklist above for this scene, moment by moment, and correct what fails. The helpers stay as they are; new ones go inside the scene. Return only `window.SCENES[{n - 1}] = {{ build(K, k) {{ ... }}, draw(o, t, d, k, K) {{ ... }} }};`")
+        except RuntimeError as e:
+            return n, log(f"Scene {n} stays as it was: {e}")
+        return n, code if f"window.SCENES[{n - 1}]" in code else None
+    with ThreadPoolExecutor(3) as pool:
+        new = {n: c for n, c in pool.map(one, todo) if c}
+    if new and fine("\n".join(new.values())):  # something broke: take them one at a time
+        for n, c in new.items():
+            if bad := fine(c):
+                log(f"Scene {n} stays as it was: {bad[0]}")
+
+
+def shot_list(ep, script, tl):
+    """Before anything is drawn, the reviewer says what a full-marks version of every scene shows."""
+    f = ep / "shots.txt"
+    if not f.exists():
+        log("The reviewer plans the shots")
+        words = "\n".join(f"SCENE {i + 1} ({s['dur']:.1f}s) SAYS: {sc['narration']} PLAN: {sc['visual']}" for i, (sc, s) in enumerate(zip(script["scenes"], tl["scenes"])))
+        f.write_text(claude(f"""You review this channel's videos and take points off for every mistake. Now plan the version you could take nothing off. Someone else draws it from code, so be exact.
+{builds.CHECKLIST}
+{words}
+For every scene give, in at most 90 words of plain text: each shot (from which spoken word; what fills the picture and how much of it; side or angle, different from the shot before), what moves in it and makes the point with the sound off, what must not hide it, the one or two labels and the exact part each points at, and the state of the machine at the start and the end, equal to the neighbouring scenes. Every statement must agree with real mechanics. No other text.""", timeout=600))
+    return f"\n\nSHOT LIST from the reviewer. Follow it, unless it breaks real mechanics:\n{f.read_text()}"
 
 
 def account(gains, score):
@@ -453,11 +533,34 @@ def passed(review):
     return bool(review and review["ok"] and review["score"] >= CFG["min_score"])
 
 
+REFERENCE = STATE / "reference"  # frames of the video Kavan chose as the standard; someone else's pictures, so they stay on this Mac
+
+
+def review_picture(ep, script, sheets, asked=""):
+    """One strict look at the contact sheets. For bench videos 8.0 means exactly as good as Kavan's reference video."""
+    bench, marks = script.get("format") == "bench", sorted(REFERENCE.glob("sheet*.jpg"))
+    first, scale = "", "Score 1 to 10, one decimal allowed, against a professional animated explainer."
+    if bench and marks:
+        for m in marks:
+            shutil.copy2(m, ep / f"benchmark-{m.name}")
+        first = f"First use Read to open {', '.join(f'benchmark-{m.name}' for m in marks)} in the current folder: frames in order from the video whose quality the owner wants to match. It is worth exactly 8.0, flaws included, and is not what you review. "
+        scale = "Score 1 to 10, one decimal allowed, by comparing with the benchmark: modelling, light, framing, movement, clarity with the sound off. 8.0 = exactly as good as the benchmark, 9 = clearly better, 7 = clearly worse, 5 = far worse. Most videos are worse than the benchmark."
+    return claude(f"""You are a strict art director. {first}Use Read to open {', '.join(sheets)} in the current folder. Each row is one scene in order, at 12%, 50% and 90% of its length, except row one, which shows the very first frame, half a second in, and the middle. Captions near the bottom are added separately, so ignore their position.
+Scene plan:
+{chr(10).join(f"{i + 1}. {s['visual']}" for i, s in enumerate(script['scenes']))}
+{builds.BENCH_REVIEW if bench else builds.REVIEW_RULES}
+{builds.LOST_POINTS}
+{scale} List concrete problems with a precise fix: overlapping or cut-off labels, unrecognisable or crude objects, empty compositions, wrong or misleading depictions, clashing colours, a subject that is small or hard to separate from its background on a phone, a flat empty lower third, a first frame that does not show the surprising thing, elements under the captions, scenes that do not show their idea. Set ok=true only if nothing is broken, misleading, or cut off. Score honestly: the score is compared with a fixed standard you are not told.{f" {asked}. If the pictures do not clearly show that this was done, add a problem with scene 0 that says what is still missing." if asked else ""}""", REVIEW, tools="Read", cwd=ep, timeout=600, model=CFG["checker_model"])
+
+
 def make_animation(ep, script, tl, must_pass=True, note=""):
     """With a note, only what it asks for is changed. Draw, review and fix until the picture reaches min_score. Below it: refused, or with must_pass=False the best version is kept for Kavan to judge."""
     if passed(read(ep / "review.json")):
         return
     base = animate_prompt(script, tl)
+    bench = script.get("format") == "bench"
+    if bench:
+        base += shot_list(ep, script, tl)
     js = ep / "scenes.js"
     if not js.exists():
         log("Animating the scenes")
@@ -475,7 +578,11 @@ def make_animation(ep, script, tl, must_pass=True, note=""):
         else:
             js.write_text(strip_code(claude(tail + "Return the complete file again.", timeout=1500, cap=cap)))
 
-    if note:
+    if note and bench:
+        log("Changing the scenes as asked")
+        _, sheets = inspect(ep, tl)
+        fix_scenes(ep, tl, base, read(ep / "before.json", {}), sheets, asked)
+    elif note:
         log("Changing the scenes as asked")
         redraw(f"- {asked}. Change everything this is about, and nothing that it is not about.", *inspect(ep, tl), cap=NOTE_CAP)
     rounds = 2 if note else CFG["max_rounds"]
@@ -485,24 +592,19 @@ def make_animation(ep, script, tl, must_pass=True, note=""):
         review = {"ok": False, "score": 0, "problems": []}
         if not faults:
             log(f"Reviewing the picture, round {n + 1}")
-            review = claude(f"""You are a strict art director. Use Read to open {', '.join(sheets)} in the current folder. Each row is one scene in order, at 12%, 50% and 90% of its length, except row one, which shows the very first frame, half a second in, and the middle. Captions near the bottom are added separately, so ignore their position.
-Scene plan:
-{chr(10).join(f"{i + 1}. {s['visual']}" for i, s in enumerate(script['scenes']))}
-{builds.BENCH_REVIEW if script.get("format") == "bench" else builds.REVIEW_RULES}
-{builds.LOST_POINTS}
-Score 1 to 10, one decimal allowed, against a professional animated explainer. List concrete problems with a precise fix: overlapping or cut-off labels, unrecognisable or crude objects, empty compositions, wrong or misleading depictions, clashing colours, a subject that is small or hard to separate from its background on a phone, a flat empty lower third, a first frame that does not show the surprising thing, elements under the captions, scenes that do not show their idea. Set ok=true only if nothing is broken, misleading, or cut off. Score honestly: the score is compared with a fixed standard you are not told.{f" {asked}. If the pictures do not clearly show that this was done, add a problem with scene 0 that says what is still missing." if note else ""}""", REVIEW, tools="Read", cwd=ep, timeout=600, model=CFG["checker_model"])
+            review = review_picture(ep, script, sheets, asked)
             review["improvements"] = account(review.get("improvements", []), review["score"])
             write(ep / "review.json", review)
             log(f"Picture score {review['score']}/10, {'passed' if passed(review) else 'needs fixes'}")
             missing = [p for p in review["problems"] if p["scene"] == 0]
-            if passed(review) or (note and not missing):
+            if passed(review) or (note and not missing and not bench):
                 return
         else:
             log("Technical faults: " + "; ".join(faults[:4]))
         (ep / "review.json").unlink(missing_ok=True)  # it did not pass, and the picture is about to change
         if n == rounds - 1:
             break
-        if best and not note and review["score"] < best[1]["score"]:
+        if best and (bench or not note) and review["score"] < best[1]["score"]:
             log(f"That change made it worse, going back to the {best[1]['score']}/10 version")
             js.write_text(best[0])
             faults, review, sheets = [], best[1], sheets or [True]
@@ -510,7 +612,10 @@ Score 1 to 10, one decimal allowed, against a professional animated explainer. L
             best = (js.read_text(), review)
         fixes = "\n".join(["- " + f for f in faults] + [f"- scenes {g['shots']}, worth +{g['points']} points: {g['lost']} CHANGE: {g['change']}" for g in review.get("improvements", []) if not note] + [f"- scene {p['scene']}: {p['fix']}" for p in review["problems"] if not note or p["scene"] == 0]) or "- Raise the overall quality: richer illustration, clearer subject, stronger contrast."
         try:
-            redraw(fixes, faults, sheets, NOTE_CAP if note else None)
+            if bench and not faults:
+                fix_scenes(ep, tl, base, review, sheets if sheets != [True] else [], asked)
+            else:
+                redraw(fixes, faults, sheets, NOTE_CAP if note else None)
         except RuntimeError as e:  # out of its token cap: a kept version is better than no video to judge
             if must_pass or not best:
                 raise
@@ -518,7 +623,7 @@ Score 1 to 10, one decimal allowed, against a professional animated explainer. L
             js.write_text(best[0])
             review = best[1]
             break
-    if note and review["score"]:
+    if note and not bench and review["score"]:
         best = (js.read_text(), review)  # the last version did most of what was asked
     if best and review["score"] < best[1]["score"]:
         js.write_text(best[0])
@@ -537,6 +642,8 @@ def make_old(ep, script, tl, note=""):
         shutil.copy2(ep / f, old / f)
     if note:
         shutil.copy2(ep / "old/scenes.js", old / "scenes.js")
+        if (ep / "old/review.json").exists():
+            shutil.copy2(ep / "old/review.json", old / "before.json")  # where this version lost its points
     if not (old / "review.json").exists():
         make_animation(old, script, tl, must_pass=False, note=note)
     render(old, tl)

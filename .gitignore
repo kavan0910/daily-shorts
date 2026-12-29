@@ -18,6 +18,7 @@ state/channels.json
 state/tailscale-before.json
 state/dashboard*.html
 state/thumbs/
+state/reference/
 state/lock
 approval.json
 rework.json

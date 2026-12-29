@@ -1,78 +1,86 @@
 {
  "ok": false,
- "score": 6.4,
+ "score": 6.5,
  "improvements": [
   {
-   "shots": "Scene 6 (all three frames), scene 5 close-up",
-   "lost": "The key fix, blunt tips becoming sloped faces, reads only as a thin yellow edge on a flat white tip, and the 'Tick.' payoff is so far away that the catch and wheel are tiny.",
-   "change": "On 'slope its tips', show each blunt tip as a white dashed ghost outline and morph the steel into a wedge whose sloped face is at least 3x wider than the current yellow line, filled solid glowing yellow. Frame it side-on so the profile is seen flat against a plain dark backing. On 'Tick.', keep the camera close enough that the catch spans 80% of frame width, and flash the pushed arm and a glow running down the rod.",
-   "points": 0.7
+   "shots": "Scene 1 (all three stills) and the start of scene 2",
+   "lost": "In the first seconds the clock's base and the height arrow run off the bottom under 'Why so tall?', and by 'Empty it' the picture is a thin, nearly empty frame with a small drum and weight.",
+   "change": "On frame one, fit the whole walnut clock from finial to plinth between the title and the bottom edge, with a two-headed yellow arrow whose both tips are visible, pendulum already swinging. Push to the dial by 0.8 s, then follow the plan down past the weight to the bob. On 'Empty it', have the parts fly out past the camera over about 1 s while the camera holds on the top 55% of the frame, with the drum already gliding in by the end of the word, so the drum fills at least 45% of the width and is never just a distant empty frame.",
+   "points": 1.0
   },
   {
-   "shots": "Scenes 8 and 9",
-   "lost": "The gear train is a stack of big copper discs that hides the drum and each other, so you cannot follow weight to drum to gears to hand, and at 'a shorter one' loose hands and small gears pile up into clutter.",
-   "change": "Scale the large gears to 75% and offset their shafts alternately left and right by one gear radius so every small-to-large mesh and the whole drum stay visible. Flash each mesh yellow in order from drum to toothed wheel as it is fitted. Delete the 'DAYS' tag on the weight and show a bracket along the full drop labelled 'DAYS'. Move the 'CENTRE GEAR' dot onto the hub of that gear with the gears in front faded to 25% opacity. During 'a shorter one', fade the gears behind to 40% brightness so the two hands and the reducing gears stand out.",
-   "points": 0.61
+   "shots": "Scene 3, 50% and 90%",
+   "lost": "'No two turns match' cannot be seen with the sound off, because there is only a drum, a hand and a weight with nothing to compare.",
+   "change": "From 'But it drags', frame drum, red pad and hand at 65% of the width. Draw a bright yellow arc segment on a ring around the hand for each equal half second, so the segments come out clearly long, short, almost nothing, long, and keep them on screen. On 'No two turns match', pull back slightly to show matching unequal yellow ticks beside the weight's string. Flash the red pad brighter each time the drum nearly stops.",
+   "points": 0.6
   },
   {
-   "shots": "Scene 10, last frame ('being caught')",
-   "lost": "The final payoff is a muddle: the gold dial rim slices across the blue catch, a ghosted dial veils the wheel, the clock hand is a cropped black stub, and no tooth is visibly stopped.",
-   "change": "Fade the dial, rim and clock hands to 0% before the camera reaches the catch. Frame both arm tips and the top half of the toothed wheel, centred in the upper 60% of the frame. On 'caught', stop the wheel with one tooth touching the tip, flash that tooth and tip white-yellow for 0.3 s with a 2% camera jolt, then pull back and fade the dial in.",
-   "points": 0.53
+   "shots": "Scene 8, 50% and 90%",
+   "lost": "The rebuild is already under way while the caption says 'runs out in minutes', and the final 'days' view is a tiny gear train in a narrow frame above a large area of empty mat and bench.",
+   "change": "Hold the shared-shaft drum in a close shot while the weight falls fast and hits the pad on the word 'minutes', and only then slide the drum down. On 'days', show the gear train first at 80% of the width with the toothed wheel ticking. Then tilt down to the weight in a shot where the frame spans the full height between the top edge and the bottom of the picture, with a bright yellow mark at the weight's start height that it barely leaves.",
+   "points": 0.5
   },
   {
-   "shots": "Scenes 4, 7 and 8 (wide views)",
-   "lost": "For long stretches the working parts are a small cluster at the top of a tall empty frame, with consecutive frames looking nearly identical, so the hurried stepping and the bob swap are hard to see.",
-   "change": "In scene 7, from the start until 'So stretch the rod', move the camera in so wheel, catch and short bob fill 75% of frame width. Cut in closer for the heavier bob, with a ghost of the old bob beside it and a 'HEAVIER, SAME PACE' tag. Pull out to the full frame only as the rod stretches. In scene 4, frame the two pendulums so they fill the upper two thirds, not the middle third with bare stand below.",
-   "points": 0.53
+   "shots": "Scene 3 at 12%, scene 4 at 90%, scene 10 at 90%",
+   "lost": "The BRAKE dot lands on a wooden rail instead of the red pad, 'NO LINK' is a red cross floating in air, and the ONE TOOTH box covers part of the gears.",
+   "change": "Anchor BRAKE on the red pad itself and move the camera left so the whole sprung arm is in frame. Delete the red cross, dashed line and 'NO LINK'; on 'Nothing connects them', light the empty gap between pendulum rod and drum shaft with a soft yellow outlined box while both keep moving. Move ONE TOOTH to the clear area at the upper right, outside both wheels, with its leader ending on the tooth tip resting on the pallet.",
+   "points": 0.4
   },
   {
-   "shots": "Scene 4 (50% and 90%), scene 7 (90%)",
-   "lost": "The diagrams mislead or hide things: 'SAME TIME' points at the wooden beam, the two arcs are tiny, 'NO LINK' is a double arrow drawn across the drum that reads as a connection, and the yellow arrow and arrowhead cover the long pendulum's bob.",
-   "change": "Draw the arcs as thick trails, yellow 10 degrees and cyan 5 degrees, three times heavier, with both bobs flashing together at each end and 'SAME TIME' tied to the two flashes. Put the 'NO LINK' mark in the empty space between the pendulum rod and drum shaft as a dashed red gap with a cross, viewed from a side angle that shows the depth separation. In scene 7, move the 0.99 m dimension line left of the frame post, ending level with the bob's centre, and raise the framing so the bob sits at 65% of frame height.",
-   "points": 0.44
+   "shots": "Scene 10, 50% and 90%",
+   "lost": "The finished clock fills only about half the width, and in the last close-up the lower brown gears sink into the dark brown backing.",
+   "change": "For the finished-clock view, fit the case to the full height between title and captions, finial to plinth, and keep it centred, using the same view as frame one for the loop. In the catch close-up, set the backboard behind the gears to pale cream, add a warm rim light on the brass, and fade the lower gears out of the framing by moving 25% closer to the catch and top wheel.",
+   "points": 0.4
   },
   {
-   "shots": "Scenes 1 and 2 (first ten seconds)",
-   "lost": "The opening clock is small and dim, with the dark weight and bob lost against dark walnut and the finial touching the title, and it is followed by a thin, almost empty frame.",
-   "change": "Open with the camera 20% closer on the dial and pendulum, finial kept below the title, and add a warm rim light on the weight and bob plus a lighter inner back panel behind them. Make the height arrow reach full length within 0.5 s. Start scene 2 at medium distance on the drum flying into its bearings, then pull out to the full frame as the weight rises.",
-   "points": 0.44
+   "shots": "Scene 9, 12% and 50%",
+   "lost": "Ghosted gears and a ghosted drum clutter the centre gear, and the reducing gears and hour sleeve cannot be picked out in the sampled frames.",
+   "change": "Remove the translucent ghosts and slide the drum and upper gear out of the line of sight. View the centre shaft from 35 degrees to the side. When 'a shorter one' is introduced, hold a 1.5 s close shot with the reducing gears filling 60% of the width, the sleeve in light blue and the hour hand sliding onto it, before the cream dial arrives.",
+   "points": 0.3
   },
   {
-   "shots": "Scene 3",
-   "lost": "The uneven creeping and jerking cannot be understood with the sound off, because the frames just show a drum, a brake and a weight, with the hand overlapping the brake.",
-   "change": "From 'But it drags', leave a yellow tick on a ring around the drum once every second so the gaps are visibly uneven, and flash the red pad with short friction streaks at each snag. Move the brake to the left side of the drum so the black hand no longer crosses it, and hold the camera close enough that the drum is 45% of frame width.",
-   "points": 0.35
+   "shots": "Scene 5 at 90%, scene 6 at 90%, scene 7 at 90%",
+   "lost": "Payoff moments are weakly framed: 'That's an escapement' is a small distant mechanism, the clock hand is clipped on 'Tick', and the 0.99 m swing ends on a tiny bob.",
+   "change": "On 'That's an escapement', keep the catch and wheel at 65% of the width and include only the top of the weight. On 'Tick', shift the camera right so the whole hand is inside the frame with a 10% margin. On 'One swing', fit the frame from pivot to bob to the full height, and add a bright yellow tick ring at the catch and a fan trail behind the bob for each one-way swing.",
+   "points": 0.3
   }
  ],
  "problems": [
   {
-   "scene": 10,
-   "fix": "The dial rim and ghosted dial cross the catch and wheel in the last close-up. Hide the dial completely until the pull-back, and show the tooth touching the tip."
-  },
-  {
-   "scene": 4,
-   "fix": "'SAME TIME' is pinned to the beam and 'NO LINK' is drawn as an arrow across the drum. Pin the first to the two bobs and replace the second with a dashed, crossed-out gap between rod and drum shaft."
-  },
-  {
-   "scene": 7,
-   "fix": "The dimension arrowhead and line cover the copper bob. Move the dimension left of the post and reframe so the bob is fully clear."
-  },
-  {
-   "scene": 8,
-   "fix": "Large gears hide the drum, shaft and each other, so the drive path cannot be read. Shrink and stagger them, and keep the drum and its string visible."
-  },
-  {
-   "scene": 9,
-   "fix": "The 'CENTRE GEAR' dot lands on the edge of a mostly hidden gear. Fade the front gears and pin the dot to the central hub."
-  },
-  {
-   "scene": 6,
-   "fix": "The sloped face is barely distinguishable from the blunt tip. Enlarge and colour the whole slope, show the old outline, and stay close on 'Tick.'"
+   "scene": 0,
+   "fix": "The owner's request for an 8 or more, backed by rules that stop mistakes, is not yet shown by the pictures: label targets (scene 3), subject size (scenes 2, 8 and 10), edge clipping (scenes 1, 3 and 6), sound-off clarity (scene 3) and contrast (scene 10) still fail. Add a gate before render that checks every shot at 12%, 50% and 90%: each label dot projects onto its named part, the subject fills at least 50% of the width, no key part or arrow crosses the frame edge, no translucent or other part covers the subject, and the picture matches the spoken line. Block the render until every check passes."
   },
   {
    "scene": 1,
-   "fix": "The finial touches the title and the weight and bob are lost against the dark case. Lower or rescale the clock and add a rim light."
+   "fix": "The clock base and the yellow height arrow are cut off at the bottom. Fit the whole clock and both arrowheads below the title on frame one, then push in."
+  },
+  {
+   "scene": 3,
+   "fix": "The BRAKE leader points at the wooden rail, not the red pad, and the sprung arm is cut off at the left edge. Anchor the label on the pad and reframe to include the whole arm."
+  },
+  {
+   "scene": 3,
+   "fix": "Uneven motion leaves nothing to compare. Add persistent yellow arc marks for equal time intervals so the unequal turns are visible with the sound off."
+  },
+  {
+   "scene": 4,
+   "fix": "The red cross and dashed line used for 'NO LINK' read as a floating object. Remove them and highlight the empty gap instead."
+  },
+  {
+   "scene": 8,
+   "fix": "At 'runs out in minutes' the drum has already moved and a gear is flying in. Show the weight falling and landing first, then rebuild."
+  },
+  {
+   "scene": 8,
+   "fix": "The 'days' view is tiny, with a large empty mat and bench below. Show the gear train close, then the drop at full picture height."
+  },
+  {
+   "scene": 9,
+   "fix": "Translucent ghost gears and a ghost drum clutter the centre gear. Remove them and give the reducing gears and hour sleeve a clear close shot."
+  },
+  {
+   "scene": 10,
+   "fix": "The ONE TOOTH box covers the gears, and the lower brown gears disappear into the dark backing. Move the label to clear space, use a pale backboard and add rim light. If the seconds hand is meant to be fitted here, show it on the top shaft."
   }
  ]
 }
