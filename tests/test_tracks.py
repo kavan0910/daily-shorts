@@ -237,7 +237,7 @@ class Tracks(unittest.TestCase):
 
     def test_katha_from_another_mac_is_drawn_here_even_when_switched_off(self):
         d = self.root / "ep" / f"{TODAY + dt.timedelta(days=1)}-katha1"
-        shorts.write(d / "status.json", {"finished": True}); shorts.write(d / "old/picks.json", {})
+        shorts.write(d / "status.json", {"finished": True}); shorts.write(d / "old/scenes.js", "s")
         with mock.patch.object(shorts, "make_day", self.made), mock.patch.dict(shorts.CFG, katha={"on": False, "times": ["08:30", "21:30"]}):
             shorts.fill_extras()
             self.made.assert_called_once_with(d, False)

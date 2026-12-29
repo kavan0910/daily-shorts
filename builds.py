@@ -34,6 +34,9 @@ LOOK = "What the owner means by the reference: realistic 3D story shorts such as
 def animate_rules(script, lines, kit2d, kit3d):
     if script.get("format") == "bench":
         return bench_rules(script, lines, kit2d, kit3d)
+    if script.get("format") == "katha":
+        import katha
+        return katha.rules(script, lines, kit2d, reference(kit3d))
     return f"""Build this episode as 3D scenes in code. Return ONLY JavaScript, with no markdown fence and no commentary.
 
 FORMAT: `window.SCENES = [ {{ build(K, k) {{ ...; return {{ world, ... }}; }}, draw(o, t, d, k, K) {{ ... }} }}, ... ];` with exactly {len(lines)} scenes. Put shared helpers above it at top level as `const h_name = ...` (every helper name starts with h_).

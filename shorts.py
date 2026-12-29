@@ -223,8 +223,8 @@ def make_voice(ep, script):
     import numpy as np, soundfile as sf
     from kokoro import KPipeline
     log("Recording the voice")
-    voice, katha = script.get("voice", CFG["voice"]), script.get("format") == "katha"
-    pipe = KPipeline(lang_code="a" if katha else voice[0], repo_id="hexgrad/Kokoro-82M")
+    voice = script.get("voice", CFG["voice"])
+    pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M")
     if script.get("say"):  # names the voice would get wrong, in its own sound spelling
         pipe.g2p.lexicon.golds.update(script["say"])
     audio, scenes, words, t, asks = [], [], [], 0.0, None
@@ -250,9 +250,8 @@ def make_voice(ep, script):
         audio += parts + [gap]
         t += len(gap) / SR
         scenes.append({"start": round(start, 4), "dur": round(t - start, 4)})
-    low = 35 if katha else MIN_S
-    if not low <= t <= MAX_S:
-        raise Rejected(f"Voice-over runs {t:.0f}s, outside {low}-{MAX_S}s")
+    if not MIN_S <= t <= MAX_S:
+        raise Rejected(f"Voice-over runs {t:.0f}s, outside {MIN_S}-{MAX_S}s")
     v = np.concatenate(audio)
     sf.write(ep / "voice.wav", v, SR)
     sf.write(ep / "music.wav", music(np, len(v), scenes, sum(map(ord, script["topic"]))), SR)
@@ -380,6 +379,7 @@ class Stage:
                 raise Stage.NoGPU(f"3D scenes need a GPU with WebGL2, but Chromium has {gpu or 'no WebGL2'}")
             add(ROOT / "vendor" / "three.bundle.js", "three.bundle.js")
             add(ROOT / "kit3d.js", "kit3d.js")
+            add(ROOT / "katha3d.js", "katha3d.js")
         add(ep / "scenes.js", "scenes.js")
         self.three = self.page.evaluate("() => (window.SCENES || []).some(s => typeof s === 'object' && !!s?.build)")
         if self.three:
@@ -459,7 +459,7 @@ def animate_prompt(script, tl):
     for i, (sc, s) in enumerate(zip(script["scenes"], tl["scenes"])):
         cues = " ".join(f"{w['word']}@{w['start'] - s['start']:.1f}" for w in tl["words"] if w["scene"] == i)
         c = tl.get("cta")
-        note = "\nThe sentence asking for a like is not part of the story: the machine simply keeps running, in a wide clear view, until it is over." if c and s["start"] <= c["start"] < s["start"] + s["dur"] else ""
+        note = "\nThe sentence asking for a like is not part of the story: what is on stage simply keeps moving, in a wide clear view, until it is over." if c and s["start"] <= c["start"] < s["start"] + s["dur"] else ""
         lines.append(f"SCENE {i + 1} (d={s['dur']:.2f}s)\nVISUAL: {sc['visual']}\nWORDS@SECONDS: {cues}{note}")
     return builds.animate_rules(script, lines, helper_reference(), (ROOT / "kit3d.js").read_text())
 
@@ -531,7 +531,7 @@ def fix_scenes(ep, tl, base, review, sheets, asked=""):
             js.write_text(keep); inspect(ep, tl)  # the sheets must show what is really there
         return faults
 
-    machine = ask("Change ONLY what several scenes share: the h_ helpers that build and pose the machine (shapes, sizes, places, colours, supports, what hides what). Return each changed helper complete, as one top-level statement starting with `const h_name =` with its old name, plus new ones if needed. Every scene uses them, so names, arguments and returned fields that scenes already use must keep working, and parts that touch, mesh or hang must still agree. Return no scenes. If nothing shared must change, return only `// nothing`.")
+    machine = ask("Change ONLY what several scenes share: the h_ helpers that build and pose the machine or stage (shapes, sizes, places, colours, supports, what hides what). Return each changed helper complete, as one top-level statement starting with `const h_name =` with its old name, plus new ones if needed. Every scene uses them, so names, arguments and returned fields that scenes already use must keep working, and parts that touch, mesh or hang must still agree. Return no scenes. If nothing shared must change, return only `// nothing`.")
     if "const h_" in machine or "function h_" in machine:
         log("The shared machine: " + ("; ".join(fine(machine)[:2]) or "changed"))
     todo = worst_scenes(review, total)
@@ -551,6 +551,14 @@ def fix_scenes(ep, tl, base, review, sheets, asked=""):
                 log(f"Scene {n} stays as it was: {bad[0]}")
 
 
+def looks(script):
+    """(wanted look, checklist, review rules) of a video on the stage: machines on the bench, or Katha's figures."""
+    if script.get("format") == "katha":
+        import katha
+        return katha.LOOK, katha.CHECKLIST, katha.REVIEW
+    return builds.BENCH_LOOK, builds.CHECKLIST, builds.BENCH_REVIEW
+
+
 def shot_list(ep, script, tl):
     """Before anything is drawn, the reviewer says what a full-marks version of every scene shows."""
     f = ep / "shots.txt"
@@ -558,9 +566,9 @@ def shot_list(ep, script, tl):
         log("The reviewer plans the shots")
         words = "\n".join(f"SCENE {i + 1} ({s['dur']:.1f}s) SAYS: {sc['narration']} PLAN: {sc['visual']}" for i, (sc, s) in enumerate(zip(script["scenes"], tl["scenes"])))
         f.write_text(claude(f"""You review this channel's videos and take points off for every mistake. Now plan the version you could take nothing off. Someone else draws it from code, so be exact.
-{builds.CHECKLIST}
+{looks(script)[1]}
 {words}
-For every scene give, in at most 90 words of plain text: each shot (from which spoken word; what fills the picture and how much of it; side or angle, different from the shot before), what moves in it and makes the point with the sound off, what must not hide it, the one or two labels and the exact part each points at, and the state of the machine at the start and the end, equal to the neighbouring scenes. Every statement must agree with real mechanics. No other text.""", timeout=600))
+For every scene give, in at most 90 words of plain text: each shot (from which spoken word; what fills the picture and how much of it; side or angle, different from the shot before), what moves in it and makes the point with the sound off, what must not hide it, the one or two labels and the exact part each points at, and the state of everything on stage at the start and the end, equal to the neighbouring scenes. Every statement must agree with real mechanics, except wonders the story itself tells. No other text.""", timeout=600))
     return f"\n\nSHOT LIST from the reviewer. Follow it, unless it breaks real mechanics:\n{f.read_text()}"
 
 
@@ -580,7 +588,7 @@ REFERENCE = STATE / "reference"  # frames of the video Kavan chose as the standa
 
 def review_picture(ep, script, sheets, asked=""):
     """One strict look at the contact sheets. For bench videos 8.0 means exactly as good as Kavan's reference video."""
-    bench, marks = script.get("format") == "bench", sorted(REFERENCE.glob("sheet*.jpg"))
+    bench, marks = script.get("format") in ("bench", "katha"), sorted(REFERENCE.glob("sheet*.jpg"))
     first, scale = "", "Score 1 to 10, one decimal allowed, against a professional animated explainer."
     if bench and marks:
         for m in marks:
@@ -590,7 +598,7 @@ def review_picture(ep, script, sheets, asked=""):
     return claude(f"""You are a strict art director. {first}Use Read to open {', '.join(sheets)} in the current folder. Each row is one scene in order, at 12%, 50% and 90% of its length, except row one, which shows the very first frame, half a second in, and the middle. Captions near the bottom are added separately, so ignore their position.
 Scene plan:
 {chr(10).join(f"{i + 1}. {s['visual']}" for i, s in enumerate(script['scenes']))}
-{builds.BENCH_REVIEW if bench else builds.REVIEW_RULES}
+{looks(script)[2] if bench else builds.REVIEW_RULES}
 {builds.LOST_POINTS}
 {scale} List concrete problems with a precise fix: overlapping or cut-off labels, unrecognisable or crude objects, empty compositions, wrong or misleading depictions, clashing colours, a subject that is small or hard to separate from its background on a phone, a flat empty lower third, a first frame that does not show the surprising thing, elements under the captions, scenes that do not show their idea. Set ok=true only if nothing is broken, misleading, or cut off. Score honestly: the score is compared with a fixed standard you are not told.{f" {asked}. If the pictures do not clearly show that this was done, add a problem with scene 0 that says what is still missing." if asked else ""}""", REVIEW, tools="Read", cwd=ep, timeout=600, model=CFG["checker_model"])
 
@@ -600,14 +608,14 @@ def make_animation(ep, script, tl, must_pass=True, note=""):
     if passed(read(ep / "review.json")):
         return
     base = animate_prompt(script, tl)
-    bench = script.get("format") == "bench"
+    bench = script.get("format") in ("bench", "katha")
     if bench:
         base += shot_list(ep, script, tl)
     js = ep / "scenes.js"
     if not js.exists():
         log("Animating the scenes")
         js.write_text(strip_code(claude(base, timeout=1800, cap=6)))  # the whole film in one answer; a cut-off one is thrown away
-    asked = f"The owner watched the video and asked for this change: {note}" + ("\n" + (builds.BENCH_LOOK if script.get("format") == "bench" else builds.LOOK) if "referen" in note.lower() else "") if note else ""
+    asked = f"The owner watched the video and asked for this change: {note}" + ("\n" + (looks(script)[0] if script.get("format") in ("bench", "katha") else builds.LOOK) if "referen" in note.lower() else "") if note else ""
 
     def redraw(fixes, faults, sheets, cap=None):
         tail = f"{base}\n\nYOUR CURRENT FILE:\n{js.read_text()}\n\nFIX THESE PROBLEMS and keep what works.\n{fixes}\n\n"
@@ -716,11 +724,7 @@ def rework():
                 log(f"--- {ep.name}: changing the {approve.LABELS[which]} as asked ---")
                 work.mkdir()
                 with counted(f"{ep.name} changed"):
-                    if track(ep)[0] == "katha":
-                        import katha
-                        katha.rework(sys.modules[__name__], ep, work, r["note"])
-                    else:
-                        make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
+                    make_old(ep, read(ep / "script.json"), read(ep / "timeline.json"), r["note"]) if which == "old" else make_new(ep, "rework")
             if approve.approved(ep):  # Kavan said yes meanwhile
                 f.unlink()
                 shutil.rmtree(work, ignore_errors=True)
@@ -1185,19 +1189,14 @@ def make_day(ep, post):
         t, day = track(ep)
         if t == "katha":
             import katha
-            katha.make(sys.modules[__name__], ep, [e["topic"] for e in ledger if e.get("track") == "katha"])
+            katha.write_script(sys.modules[__name__], ep, [e["topic"] for e in ledger if e.get("track") == "katha"])
         s = make_script(ep, ledger)
         if not any(e["date"] == day and e["topic"] == s["topic"] for e in ledger):
             ledger.append({"date": day, "track": t, "topic": s["topic"], "title": s["title"], "visual_style": s["visual_style"]})
             write(STATE / "ledger.json", ledger)
         tl = make_voice(ep, s)
         m = metadata(ep, s)
-        if t == "katha":
-            status["finished"] = True
-            write(ep / "status.json", status)
-            tell()
-            return True
-        if CFG.get("approval"):
+        if CFG.get("approval") or t == "katha":
             return make_both(ep, s, tl, status)
         make_animation(ep, s, tl)
         render(ep, tl)

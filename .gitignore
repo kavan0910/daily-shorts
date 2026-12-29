@@ -37,8 +37,3 @@ episodes/**/review/
 episodes/**/rework-*/
 episodes/**/before-*/
 episodes/**/new/
-
-# Katha: downloaded paintings (their list, library.json, travels), and scenes.js files that carry whole pictures
-state/art/*
-!state/art/library.json
-episodes/*-katha*/old/scenes.js

@@ -13,7 +13,7 @@ def _read(p, d):
 
 def covered(ep):
     """Nothing left to do for this day here. A day finished on another Mac arrives without its video, so it is drawn again from its scenes."""
-    away = any((ep / "old" / f).exists() for f in ("scenes.js", "picks.json")) and not any((ep / v).exists() for v in ("video.mp4", "old/video.mp4")) and not _read(ep / "published.json", {})
+    away = (ep / "old/scenes.js").exists() and not any((ep / v).exists() for v in ("video.mp4", "old/video.mp4")) and not _read(ep / "published.json", {})
     return bool(_read(ep / "status.json", {}).get("finished")) and not away
 
 

@@ -1,17 +1,13 @@
 {
- "title": "Rama Aimed at the Ocean. Why Did a Desert Appear?",
+ "title": "Rama Shot an Arrow at the Ocean. It Made a Desert.",
  "hook_text": "The arrow that made a desert",
- "topic": "In the Valmiki Ramayana, the arrow Rama draws against the Ocean cannot be wasted, so it creates a desert, which he then blesses.",
- "kind": "unheard",
- "voice": "hm_omega",
- "accent": "#FFC24B",
- "visual_style": "Old Indian paintings filling the vertical frame, with slow reverent push-ins and pans across faces, bow and waves; warm gold light, soft paper grain, deep sea-blue shadows and gentle dissolves.",
- "format": "katha",
- "description": "Rama drew an arrow to open a path to Sita, but the Ocean god rose before he could release it. Where that arrow fell, and what Rama did for the land it struck, is a rarely told part of the story. From the Valmiki Ramayana, Yuddha Kanda, sargas 21-22.",
+ "topic": "Rama's arrow at the ocean god, the desert it made and Nala's bridge",
+ "visual_style": "rich turquoise sea, golden sand, gold ornaments; daylight, then storm, night, gold and sunset as the story turns",
+ "description": "Rama drew an arrow to open a path to Sita, but the Ocean god rose before he could release it. Where that arrow fell, and who really knew how to cross the sea, is a part of the story few people tell. From the Valmiki Ramayana, Yuddha Kanda.",
  "hashtags": [
   "Ramayana",
   "Rama",
-  "HinduStories",
+  "HinduMythology",
   "RamSetu",
   "KathaUnheard"
  ],
@@ -29,89 +25,6 @@
   "In commonly printed versions of the text, the bridge is completed in five days (Yuddha Kanda, sarga 22)."
  ],
  "source": "Valmiki Ramayana, Yuddha Kanda, sargas 21-22 (main episode); Yuddha Kanda, sarga 19 (Vibhishana's advice); Sundara Kanda, sarga 22 (Ravana's two-month limit). Sarga numbers follow the commonly printed text and can vary by edition.",
- "say": {
-  "Rama": "ɹˈɑːmə",
-  "Ravana": "ɹˈɑːvənə",
-  "Sita": "sˈiːtɑː",
-  "Brahma": "bɹˈʌmhɑː",
-  "Nala": "nˈʌlə",
-  "Lanka": "lˈʌŋkɑː"
- },
- "scenes": [
-  {
-   "narration": "Rama aimed an arrow at the ocean, and it made a desert.",
-   "visual": "Ravi Varma's print of Rama confronting the sea god; slow push-in towards Rama and the waves.",
-   "art": [
-    "w71542893"
-   ]
-  },
-  {
-   "narration": "Across that water, Ravana had given Sita two months to live.",
-   "visual": "Ravana addresses Sita in the garden of Lanka, the golden city ringed by the sea; pan from the water to Sita.",
-   "art": [
-    "c142315"
-   ]
-  },
-  {
-   "narration": "How could Rama reach her? Ravana's own brother advised: ask the Ocean. For three nights, Rama waited on the shore.",
-   "visual": "Vibhishana, Ravana's brother, comes to meet Rama; drift from Vibhishana to Rama, then hold.",
-   "art": [
-    "w17071703"
-   ]
-  },
-  {
-   "narration": "No answer. So Rama fitted an arrow of Brahma's power, and the waters trembled.",
-   "visual": "A closer crop of Rama facing the sea god, with a faint tremble in the frame on the last words.",
-   "art": [
-    "w71542893"
-   ]
-  },
-  {
-   "narration": "The Ocean god rose with folded hands. So the arrow went back? No. Once drawn, it had to strike.",
-   "visual": "The sea god rises from the depths and begs Rama's forgiveness; upward move from the waves, then a cut in to Rama.",
-   "art": [
-    "w57413989"
-   ]
-  },
-  {
-   "narration": "The Ocean named a northern land where robbers troubled his waters. The arrow fell, and a desert was born.",
-   "visual": "The god of the ocean pays homage to Rama; slow pan between them as the colours warm to sand gold.",
-   "art": [
-    "w129772575"
-   ]
-  },
-  {
-   "narration": "But Rama blessed that desert with fruit, milk, honey and herbs. Sita still waited.",
-   "visual": "Begin on Rama receiving the ocean god's homage, then dissolve to Sita captive in the Ashoka Grove, with Hanuman watching.",
-   "art": [
-    "w129772575",
-    "c677522"
-   ]
-  },
-  {
-   "narration": "Would the sea part? No. The Ocean pointed to Nala, a builder already in Rama's army.",
-   "visual": "The sea god speaks before Rama, then dissolve to the monkey army at work on the shore.",
-   "art": [
-    "w57413989",
-    "w17069630"
-   ]
-  },
-  {
-   "narration": "Nala had kept quiet because nobody asked. In five days, his bridge reached Lanka.",
-   "visual": "The monkey army builds the bridge, then Rama and Lakshmana cross it to Lanka; pan along the bridge.",
-   "art": [
-    "w17069630",
-    "w128365930"
-   ]
-  },
-  {
-   "narration": "Rama's arrow made a desert. His blessing made it bloom.",
-   "visual": "Rama and Sita enthroned, honoured by their monkey and bear allies; slow, peaceful pull-back in golden light.",
-   "art": [
-    "c314368"
-   ]
-  }
- ],
  "sources": [
   {
    "claim": "Sarga 22: the Ocean names a northern place troubled by Abhira robbers, names Nala as builder, and the bridge is begun.",
@@ -126,78 +39,57 @@
    "url": "https://www.wisdomlib.org/hinduism/book/sundara-ramayana-translation-and-study/d/doc1503022.html"
   }
  ],
- "credits": [
+ "format": "katha",
+ "say": {
+  "Rama": "ɹˈɑmə",
+  "Rama's": "ɹˈɑməz",
+  "Sita": "sˈitə",
+  "Ravana": "ɹˈɑvənə",
+  "Ravana's": "ɹˈɑvənəz",
+  "Nala": "nˈʌlə",
+  "Lanka": "lˈʌŋkə",
+  "Brahma's": "bɹˈɑməz"
+ },
+ "scenes": [
   {
-   "title": "Rama conquers Varuna, the sea god",
-   "artist": "Raja Ravi Varma",
-   "date": "Unknown date",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Rama_conquers_Varuna,_the_sea_god.jpg",
-   "license": "Public domain"
+   "narration": "Rama once aimed an arrow at the ocean. And it made a desert.",
+   "visual": "A shore on the left, open sea on the right. Rama, large, already draws his glowing bow at the sea in frame one; the arrow flies out over the waves and, where it lands far off, the sea turns to golden dunes."
   },
   {
-   "title": "Ravana addresses Sita in the garden of Lanka, from Chapters 53 and 54 of the Aranya Kanda (Book of the Forest) of a Rama",
-   "artist": "Unknown",
-   "date": "c. 1725",
-   "museum": "Cleveland Museum of Art",
-   "page": "https://clevelandart.org/art/1966.143",
-   "license": "CC0"
+   "narration": "Across that ocean, Ravana held Sita. He had given her two months to live.",
+   "visual": "Night on Lanka: golden palace on an island in the sea, ten-headed Ravana towering in front of it, then close on Sita alone under a palm, hands joined, head low, looking over the water."
   },
   {
-   "title": "Vibhishana Meets Rama",
-   "artist": "Ramachandra Madhwa Mahishi Illustrated by Balasaheb Pandit Pant Pratinidhi",
-   "date": "1916 (author dead before 1952 (April 13, 1951) - see en:Bhawanrao Shriniwasrao Pant Pratinidhi",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Vibhishana_Meets_Rama.jpg",
-   "license": "Public domain"
+   "narration": "How do you cross a sea, with an army on foot? Ravana's own brother, now on Rama's side, said: ask the Ocean. So for three nights, Rama prayed on the shore.",
+   "visual": "Day on the shore: Rama looks out over a huge sea, two monkeys behind him look at each other. Vibhishana steps in and points to the water. Rama kneels with joined palms; the sky goes day to night three times over a calm sea."
   },
   {
-   "title": "Varuna himself arose from the depth of the ocean and begged to forgive Rama",
-   "artist": "Chitra Ramayana by Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi",
-   "date": "1916",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Varuna_himself_arose_from_the_depth_of_the_ocean_and_begged_to_forgive_Rama.jpg",
-   "license": "Public domain"
+   "narration": "No answer. So he stood up, and set an arrow with Brahma's power on his bow. The sky went dark. The waters shook.",
+   "visual": "Flat silent sea, Rama lifts his head, rises, sets a glowing arrow and draws. The sky turns to storm and the sea heaves higher and higher."
   },
   {
-   "title": "Varuna - the god of the Ocean pays homage to Rama",
-   "artist": "anonymous",
-   "date": "Mid 17th century",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Varuna_-_the_god_of_the_Ocean_pays_homage_to_Rama.jpg",
-   "license": "Public domain"
+   "narration": "And the Ocean god rose, with folded hands. So Rama put the arrow away? He couldn't. Once set, it had to strike.",
+   "visual": "The Ocean god rises huge out of the waves, water running off him, palms joined. Rama lowers the bow a little, the arrow glows brighter and trembles, he has to hold it back. During the like sentence both keep looking at the straining arrow."
   },
   {
-   "title": "Hanuman spies Sita in the Ashoka Grove, from the “Shangri” Ramayana",
-   "artist": "Unknown",
-   "date": "c. 1700–25",
-   "museum": "Cleveland Museum of Art",
-   "page": "https://clevelandart.org/art/2025.8",
-   "license": "CC0"
+   "narration": "So the Ocean named a far northern shore, where robbers troubled his waters. The arrow flew. The sea dried up. A desert was born.",
+   "visual": "The Ocean god points far off. The arrow streaks low over the waves, strikes with a burst of light, and from that spot the water turns into still golden dunes until the whole cut-open block is sand."
   },
   {
-   "title": "Building a Bridge to Sri Lanka",
-   "artist": "Ramachandra Madhwa Mahishi, Illustration:- Balasaheb Pandit Pant Pratinidhi (author dead before 1952 (April 13, 1951) - ",
-   "date": "1916 date QS:P571,+1916-00-00T00:00:00Z/9",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Building_a_Bridge_to_Sri_Lanka.jpg",
-   "license": "Public domain"
+   "narration": "But Rama did not leave it broken. He blessed that desert, with fruit, and honey, and healing herbs. But Sita was still across the water.",
+   "visual": "Golden light over the dunes. Rama raises his palm: green plants, fruit trees and flowers spring up across the sand one after another. Last shot: Sita, small and alone at night across the sea."
   },
   {
-   "title": "Setubandha - Rama and Lakshmana crossing the bridge to Lanka with the Monkey Army",
-   "artist": "Attributed to a Master of the First generation after Manaku and Nainsukh",
-   "date": "circa 1770 date QS:P571,+1770-00-00T00:00:00Z/9,P1480,Q5727902",
-   "museum": "Wikimedia Commons",
-   "page": "https://commons.wikimedia.org/wiki/File:Setubandha_-_Rama_and_Lakshmana_crossing_the_bridge_to_Lanka_with_the_Monkey_Army.jpg",
-   "license": "Public domain"
+   "narration": "Would the sea part? No. The Ocean pointed at a monkey in Rama's own army. Nala, son of the gods' own builder. He had known how all along. Nobody had asked him.",
+   "visual": "The Ocean god shakes his head and points past Rama. The monkeys step aside one by one until a single shy monkey is left, close up, slowly raising one hand. Label NALA."
   },
   {
-   "title": "Enthroned Rama and Sita receive homage from their monkey and bear Allies, from the Yuddha Kanda (Book of the War) of a R",
-   "artist": "Unknown",
-   "date": "c. 1765",
-   "museum": "Cleveland Museum of Art",
-   "page": "https://clevelandart.org/art/2018.117",
-   "license": "CC0"
+   "narration": "Stone by stone, in five days, his bridge reached Lanka.",
+   "visual": "Boulders fly in one after another and settle into a line across the rolling sea, faster and faster, monkeys passing them along, until the bridge touches Lanka's golden shore. Low camera travelling along it."
+  },
+  {
+   "narration": "The arrow made a desert. The blessing made it bloom. And asking the right one built the bridge.",
+   "visual": "Sunset. The same shore as the first picture, now with the bridge to Lanka. Rama stands on it, bow at his side, Nala next to him with joined palms, green dunes behind; the camera rises."
   }
  ]
 }
