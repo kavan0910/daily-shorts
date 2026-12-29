@@ -178,7 +178,7 @@ class Handler(BaseHTTPRequestHandler):
             import approve
             video = approve.video(m[1], m[2])
             self._video(video) if video else self.send_error(404)
-        elif m := re.fullmatch(r"/thumb/(\d{4}-\d\d-\d\d(?:-tiktok|-noon|-katha[12])?)\.jpg", self.path):
+        elif m := re.fullmatch(r"/thumb/(\d{4}-\d\d-\d\d(?:-noon|-katha[12])?)\.jpg", self.path):
             import tally
             picture = tally.thumb(m[1])
             self._send(200, picture.read_bytes(), "image/jpeg") if picture else self.send_error(404)

@@ -1,6 +1,6 @@
 # Daily Shorts
 
-Makes one original animated vertical video a day on this Mac and posts it to YouTube, TikTok and Instagram. TikTok can get its own, different video (`separate_tiktok` in `config.json`).
+Makes one original animated vertical video a day on this Mac and posts it to YouTube and Instagram.
 
 The videos are 3D build, goal or evolution stories (`builds.py`, `kit3d.js`, three.js on the Mac's own graphics chip).
 
@@ -68,13 +68,13 @@ Rules for every shot: no floating objects (use `Person`, `derrick` or `hang`), t
 Each day has `episodes/<day>/old` (three.js), and `new` (Blender) when that look is on. It waits in the dashboard's Review tab, and a mail says so (`approve.py`, sent with SpendLens's mail settings, to `SIGNIN_EMAIL_TO` only). Nothing is posted without a yes while `approval` is on in `config.json`. Versions below `min_score` are still shown, with their score. If a mail fails, the next time slot tries again. `./shorts old <day>` makes only the old look.
 
 ## Trend scout
-A separate agent (`scout.py`, LaunchAgent `com.kavan.trend-scout`). Every hour, at half past, it reads public YouTube Shorts search results and TikTok's public Explore page, logged out, with plain code and no Claude tokens. Once a day one small Sonnet call (low effort, about 7,000 tokens, `scout_model` in `config.json`) sorts the fastest-growing videos into topics. The analyst and script writer see the result as a hint.
+A separate agent (`scout.py`, LaunchAgent `com.kavan.trend-scout`). Every hour, at half past, it reads public YouTube Shorts search results, logged out, with plain code and no Claude tokens. Once a day one small Sonnet call (low effort, about 7,000 tokens, `scout_model` in `config.json`) sorts the fastest-growing videos into topics. The analyst and script writer see the result as a hint.
 - `./shorts trends` shows the latest report, `./shorts trends now` refreshes it, `./shorts trends on` / `off` controls the schedule.
 - It never copies videos, and stops at any login or puzzle page.
 
 It also runs these, each separate so one failure does not stop the rest:
 - `tally.py`: views, likes and followers from public pages into `state/history.json`. Instagram shows views only when signed in, so they are read once a day in the posting browser.
-- `watcher.py` and `tiktok_watch.py`: find and follow channels that get far more views than usual (`reports/channels.md`, `reports/tiktok.md`).
+- `watcher.py`: finds and follows channels that get far more views than usual (`reports/channels.md`).
 - `growth.py`: finds our own hits (3 times our usual). After a hit, four of every five videos follow it and the fifth tries something new.
 - `coach.py`: studies one video a day about growing a channel (`reports/strategies.md`). Our own numbers outrank its advice.
 
@@ -82,6 +82,6 @@ It also runs these, each separate so one failure does not stop the rest:
 The page is one hand-edited file, `dashboard.html` (four screens: Home, Review, Videos, Growth; light and dark). `dashboard.py` runs all the time (LaunchAgent `com.kavan.shorts-dashboard`) at http://127.0.0.1:8791 and answers only this Mac. `dashboard_host` in `config.json` is the one private Tailscale address it also accepts. Share it with `tailscale serve`, never `tailscale funnel`, which is public.
 
 ## Posting
-YouTube and TikTok go through a separate logged-in Chrome window (`webpost.py`, profile `~/.daily-shorts-chrome`), scheduled inside each site so the Mac can be off at 6 PM. Instagram goes through Buffer. `browser_services` in `config.json` decides.
+YouTube goes through a separate logged-in Chrome window (`webpost.py`, profile `~/.daily-shorts-chrome`), scheduled inside YouTube so the Mac can be off at 6 PM. Instagram goes through Buffer. `browser_services` in `config.json` decides.
 - `./shorts login` opens the window to sign in again when a login runs out.
 - An upload that stops before the final button is retried at the next slot. One with an unclear result is never repeated until the site has been checked.

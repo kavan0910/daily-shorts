@@ -12,7 +12,6 @@ class Tally(unittest.TestCase):
     def test_pages(self):
         self.assertEqual(tally.parse_youtube('"viewCount":"92" "likeCount":"8"'), {"views": 92, "likes": 8})
         self.assertEqual(tally.parse_youtube("nothing"), {"views": None, "likes": None})
-        self.assertEqual(tally.parse_tiktok('"authorStats":{"followerCount":4,"x":1} "stats":{"diggCount":1,"shareCount":2,"commentCount":3,"playCount":0}'), ({"views": 0, "likes": 1, "comments": 3, "shares": 2}, 4))
         self.assertEqual(tally.parse_instagram("1.2K likes, 1 comment - x"), {"likes": 1200, "comments": 1})
         self.assertEqual((tally.parse_followers("83 Followers, 0 Following"), tally.parse_followers("6 subscribers"), tally.parse_followers("1.5M subscribers"), tally.parse_followers("")), (83, 6, 1500000, None))
 
@@ -61,12 +60,12 @@ class Tally(unittest.TestCase):
             d = Path(tmp) / "2026-12-27"
             d.mkdir()
             rec = lambda at: {"service": "youtube", "status": "scheduled", "via": "browser", "at": at}
-            shorts.write(d / "published.json", {"1": rec("2020-01-01T18:00:00-05:00"), "2": {**rec("2999-01-01T18:00:00-05:00"), "service": "tiktok"}})
+            shorts.write(d / "published.json", {"1": rec("2020-01-01T18:00:00-05:00"), "2": {**rec("2999-01-01T18:00:00-05:00"), "service": "instagram"}})
             state = lambda: [r["status"] for r in shorts.read(d / "published.json").values()]
-            self.assertEqual((len(tally.posts("youtube")), len(tally.posts("tiktok"))), (1, 0))
+            self.assertEqual((len(tally.posts("youtube")), len(tally.posts("instagram"))), (1, 0))
             tally.save({"posts": {}}, "youtube", d.name, {"views": None}, T)
             self.assertEqual(state(), ["scheduled", "scheduled"])
-            tally.save({"posts": {}}, "youtube", d.name, {"views": 0}, T), tally.save({"posts": {}}, "tiktok", d.name, {"views": 0}, T)
+            tally.save({"posts": {}}, "youtube", d.name, {"views": 0}, T), tally.save({"posts": {}}, "instagram", d.name, {"views": 0}, T)
             self.assertEqual(state(), ["sent", "scheduled"])
 
 

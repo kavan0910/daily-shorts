@@ -1,82 +1,4 @@
 {
- "6b2f47449150bd720a885ffb": {
-  "date": "2026-12-25",
-  "service": "tiktok",
-  "title": "Why the Times Square Ball Drop Is Technically Backwards",
-  "hook": "The Times Square New Year's ball is doing its job backwards. To see why, you need a ship.",
-  "hook_type": null,
-  "style": "Layered paper-cut night harbour: outline-free silhouettes stacked in four or five flat depth layers, each with a small, ",
-  "seconds": 77.83500000000001,
-  "sent": "2026-12-26T04:50:51.446Z",
-  "snapshots": [
-   {
-    "age_h": 0.2,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 20.3,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 20.6,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 33.2,
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 57.2,
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 81.2,
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   }
-  ]
- },
  "6b2f47b4b240e18b87ca81ba": {
   "date": "2026-12-25",
   "service": "youtube",
@@ -229,74 +151,6 @@
    }
   ]
  },
- "6b2f47e66a8dfd2bf7118654": {
-  "date": "2026-12-26",
-  "service": "tiktok",
-  "title": "Why American Stop Signs Were Yellow for Decades",
-  "hook": "For decades, the standard American stop sign was yellow. Not faded. Not a prank. Yellow, on purpose.",
-  "hook_type": null,
-  "trend": null,
-  "style": "Mid-century highway-manual illustration: flat geometric vector shapes, thick rounded outlines, crisp cutaways and simple",
-  "seconds": 77.01500000000001,
-  "sent": "2026-12-26T23:03:37.335Z",
-  "snapshots": [
-   {
-    "age_h": 2.1,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 2.4,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 15.0,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 39.0,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   },
-   {
-    "age_h": 63.0,
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
-   }
-  ]
- },
  "youtube-2026-12-26": {
   "date": "2026-12-26",
   "service": "youtube",
@@ -373,32 +227,6 @@
    }
   ]
  },
- "tiktok-2026-12-27": {
-  "date": "2026-12-27",
-  "track": "main",
-  "service": "tiktok",
-  "title": "Build a Lighthouse on a Rock the Sea Keeps Swallowing",
-  "hook": "There's a rock at sea that keeps sinking ships. So you build a lighthouse on it. One problem. At high tide, the sea swallows almost all of y",
-  "hook_type": "impossible goal",
-  "trend": "goal story: you try, the sea wins, you try again",
-  "style": "Realistic Blender 3D, stormy sea",
-  "seconds": 78.205,
-  "sent": "2026-12-27T18:00:00-05:00",
-  "snapshots": [
-   {
-    "age_h": 15.0,
-    "views": 0,
-    "reactions": 1,
-    "comments": 0
-   },
-   {
-    "age_h": 39.0,
-    "views": 0,
-    "reactions": 1,
-    "comments": 0
-   }
-  ]
- },
  "youtube-2026-12-27": {
   "date": "2026-12-27",
   "track": "main",
@@ -446,26 +274,6 @@
     "totalTimeWatched": 46.49,
     "averageTimeWatched": 19.24,
     "reach": 142
-   }
-  ]
- },
- "tiktok-2026-12-28": {
-  "date": "2026-12-28",
-  "track": "main",
-  "service": "tiktok",
-  "title": "How Does a Lock Know It's Your Key?",
-  "hook": "How does a lock know it's your key? No battery. No memory. Just metal. So let's build one, and find out.",
-  "hook_type": "question",
-  "trend": "inside-a-machine engineering explainers",
-  "style": "One big pin tumbler lock cut open on a workbench in a calm blue workshop: dark steel block with bright orange sawn faces",
-  "seconds": 84.20500000000001,
-  "sent": "2026-12-28T18:00:00-05:00",
-  "snapshots": [
-   {
-    "age_h": 15.0,
-    "views": 0,
-    "reactions": 0,
-    "comments": 0
    }
   ]
  },

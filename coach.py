@@ -7,7 +7,7 @@ import shorts as base
 
 FILE, REPORT = base.STATE / "coach.json", base.REPORTS / "strategies.md"
 GIVEN = ["mq-lTGn-ykM", "1r0eyM7suUg"]  # from the owner, studied first
-QUERIES = ["youtube shorts strategy tested data", "how to grow youtube shorts channel", "why shorts get stuck views tested", "tiktok growth strategy tested", "youtube shorts algorithm study", "faceless animation channel growth", "youtube shorts retention hook analysis", "tiktok algorithm explained new account"]
+QUERIES = ["youtube shorts strategy tested data", "how to grow youtube shorts channel", "why shorts get stuck views tested", "youtube shorts algorithm study", "faceless animation channel growth", "youtube shorts retention hook analysis", "youtube shorts algorithm explained new channel"]
 AREAS = ["idea", "opening", "story", "title", "series", "posting", "money"]
 
 

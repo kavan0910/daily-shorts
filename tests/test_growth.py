@@ -2,7 +2,7 @@ import datetime as dt, json, sys, tempfile, unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import growth, tiktok_watch
+import growth
 
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -15,7 +15,7 @@ class Growth(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
 
     def video(self, days_ago, views, shape="build", platform="youtube", plan=None, sent=True):
-        d = self.state.parent / "episodes" / (str(dt.date.today() - dt.timedelta(days=days_ago)) + ("-tiktok" if platform == "tiktok" else ""))
+        d = self.state.parent / "episodes" / (str(dt.date.today() - dt.timedelta(days=days_ago)))
         d.mkdir(parents=True)
         (d / "script.json").write_text(json.dumps({"title": f"T{days_ago}", "topic": "x", "shape": shape, "scenes": [{"narration": "You dig."}], "plan": plan or {}}))
         if sent:
@@ -50,18 +50,12 @@ class Growth(unittest.TestCase):
         self.assertEqual(growth.decide(self.state, "youtube")["mode"], "explore")
 
     def test_platforms_learn_separately(self):
-        self.video(2, 9000, platform="tiktok")
+        self.video(2, 9000, platform="instagram")
         for d in (3, 4, 5):
-            self.video(d, 100, platform="tiktok")
-        self.assertEqual(len(growth.hits(self.state, "tiktok")), 1)
+            self.video(d, 100, platform="instagram")
+        self.assertEqual(len(growth.hits(self.state, "instagram")), 1)
         self.assertEqual(growth.hits(self.state, "youtube"), [])
 
-    def test_tiktok_page_rows(self):
-        t = dt.datetime(2026, 12, 27, tzinfo=dt.timezone.utc)
-        vid = str(int((t - dt.timedelta(days=10)).timestamp()) << 32)
-        r = tiktok_watch.parse([[f"https://www.tiktok.com/@a.b/video/{vid}", "843.4K", "A trench"], ["https://www.tiktok.com/@a/video/12", "1K", ""]], "engineering", t)
-        self.assertEqual([(x["by"], x["likes"]) for x in r], [("@a.b", 843400)])
-        self.assertAlmostEqual(tiktok_watch.per_day(r[0], t), 84340, delta=1)
 
 
 if __name__ == "__main__":

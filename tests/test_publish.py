@@ -5,8 +5,8 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import shorts, buffer_api as buf
 
-M = {"title": "T", "youtube_description": "D", "tiktok_caption": "C", "instagram_caption": "I"}
-CH = [{"id": "y", "service": "youtube", "org": "o", "name": "Y"}, {"id": "t", "service": "tiktok", "org": "o", "name": "T"}]
+M = {"title": "T", "youtube_description": "D", "instagram_caption": "I"}
+CH = [{"id": "y", "service": "youtube", "org": "o", "name": "Y"}, {"id": "i", "service": "instagram", "org": "o", "name": "I"}]
 
 
 class Publish(unittest.TestCase):
@@ -15,7 +15,7 @@ class Publish(unittest.TestCase):
         self.ep = root / "ep"; self.ep.mkdir()
         shorts.write(root / "channels.json", CH)
         self.create = mock.Mock(return_value="p1")
-        for p in (mock.patch.dict(shorts.CFG, approval=False, browser_services=[], separate_tiktok=False), mock.patch.object(shorts, "STATE", root), mock.patch.object(shorts, "notify"), mock.patch.object(buf, "get_key", lambda: "k"),
+        for p in (mock.patch.dict(shorts.CFG, approval=False, browser_services=[]), mock.patch.object(shorts, "STATE", root), mock.patch.object(shorts, "notify"), mock.patch.object(buf, "get_key", lambda: "k"),
                   mock.patch.object(buf, "upload", return_value="a"), mock.patch.object(buf, "create_post", self.create),
                   mock.patch.object(buf, "wait_sent", return_value={"status": "sent", "externalLink": "u", "error": None})):
             p.start(); self.addCleanup(p.stop)
@@ -74,9 +74,9 @@ class Publish(unittest.TestCase):
         self.create.assert_not_called()
 
     def test_payloads(self):
-        y = buf.post_input(CH[0], "a", M, "27"); t = buf.post_input(CH[1], "a", M, "27")
+        y = buf.post_input(CH[0], "a", M, "27");
         i = buf.post_input({"id": "i", "service": "instagram"}, "a", M, "27"); self.assertEqual((i["text"], i["metadata"]["instagram"]["type"]), ("I", "reel"))
-        self.assertEqual(y["metadata"]["youtube"]["privacy"], "public"); self.assertTrue(t["metadata"]["tiktok"]["isAiGenerated"])
+        self.assertEqual(y["metadata"]["youtube"]["privacy"], "public")
 
 
 class Description(unittest.TestCase):

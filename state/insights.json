@@ -1,11 +1,6 @@
 {
- "summary": "It's too early to say what works: the lock is the only video so far in the 3D invent-it-on-a-workbench format, and its numbers are only 15 hours old. TikTok shows 0 views on all four videos, even two that have a like, so please check that the posts are public, then look at Account Status and each video's in-app insights. On Reels, the lock has an encouraging 7 shares, but it held about 23% average watch time so far and ran 84 seconds, over our 65 to 80 second limit. Next, keep testing a short single-question opening (none of the 5 test videos is done yet) and compare results at 48 hours.",
+ "summary": "It's too early to say what works: the lock is the only video so far in the 3D invent-it-on-a-workbench format, and its numbers are only 15 hours old. On Reels, the lock has an encouraging 7 shares, but it held about 23% average watch time so far and ran 84 seconds, over our 65 to 80 second limit. Next, keep testing a short single-question opening (none of the 5 test videos is done yet) and compare results at 48 hours.",
  "findings": [
-  {
-   "finding": "TikTok numbers can't be used to judge content yet. The cause could be reporting, privacy or eligibility, and we don't know which.",
-   "evidence": "All 4 videos show 0 views at 15 to 81 hours, yet the lighthouse and the ball drop each show 1 like.",
-   "confidence": "early sign"
-  },
   {
    "finding": "The lock may be more shareable on Reels than the earlier videos.",
    "evidence": "7 shares from 142 reach at 15h. Lighthouse: 0 from 143 at 39h. Stop sign: 0 from 127 at 63h. Ball drop: 5 from 149 at 57h. Ages differ and this is one video.",
@@ -35,7 +30,7 @@
   "Keep it to 65 to 80 seconds (the lock ran 84; trim parts that don't fix a flaw). End on the finished object doing its job, with no outro.",
   "Burn in captions inside the safe area and use plain search words in the title and post caption. Use our own visuals and wording with no watermarks, and switch on the AI label if any footage is AI-generated and looks realistic."
  ],
- "experiment": "Unchanged, opening line only, for 5 videos (count: 0 of 5). Open with one spoken question of 12 words or fewer naming the object and its puzzle, such as 'How does a gear stick actually change gear?', with no extra fragments before the build starts. Keep length (65 to 80 seconds), style and the 6 pm ET posting time the same. At 48 hours, compare average watch time ÷ length on Reels, and record 'Stayed to watch' and engaged views on YouTube. Add TikTok once its views show.",
+ "experiment": "Unchanged, opening line only, for 5 videos (count: 0 of 5). Open with one spoken question of 12 words or fewer naming the object and its puzzle, such as 'How does a gear stick actually change gear?', with no extra fragments before the build starts. Keep length (65 to 80 seconds), style and the 6 pm ET posting time the same. At 48 hours, compare average watch time ÷ length on Reels, and record 'Stayed to watch' and engaged views on YouTube.",
  "topics": [
   {
    "idea": "How does a clock know how long a second is? Start with a falling weight that races away, add a catch that lets it drop one tooth at a time, then a pendulum to keep the beat even. Payoff: the tick is the catch stopping the wheel.",
@@ -80,12 +75,6 @@
    "trend": "A plain view counts when a Short starts playing; engaged views require a tap or watching past the opening seconds.",
    "use_for_us": "Don't read raw views as interest. Record engaged views too.",
    "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/"
-  },
-  {
-   "platform": "TikTok",
-   "trend": "Hootsuite's guide ranks watch time and completion among the strongest signals, and says captions, voiceover and on-screen text help categorise videos for search. This is third-party guidance.",
-   "use_for_us": "Say and show the object's plain name early, and cut any part that drags.",
-   "url": "https://blog.hootsuite.com/tiktok-algorithm/"
   },
   {
    "platform": "Instagram Reels",

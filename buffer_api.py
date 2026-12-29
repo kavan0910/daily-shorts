@@ -1,4 +1,4 @@
-"""Posting through Buffer (an approved YouTube/TikTok partner). The key lives in the macOS Keychain."""
+"""Posting through Buffer (an approved posting partner). The key lives in the macOS Keychain."""
 import base64, json, subprocess, time, urllib.error, urllib.request
 from pathlib import Path
 
@@ -78,13 +78,9 @@ def post_input(channel, asset, meta, category):
         inp["text"] = meta["youtube_description"]
         inp["metadata"] = {"youtube": {"title": meta["title"], "categoryId": category, "privacy": "public", "madeForKids": False, "isAiGenerated": True, "type": "short"}}
         inp["assets"] = [{"video": {"id": asset}}]
-    elif channel["service"] == "instagram":
+    else:
         inp["text"] = meta["instagram_caption"]
         inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
-        inp["assets"] = [{"video": {"id": asset, "metadata": {"thumbnailOffset": 1500}}}]
-    else:
-        inp["text"] = meta["tiktok_caption"]
-        inp["metadata"] = {"tiktok": {"isAiGenerated": True}}
         inp["assets"] = [{"video": {"id": asset, "metadata": {"thumbnailOffset": 1500}}}]
     return inp
 

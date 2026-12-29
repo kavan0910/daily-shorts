@@ -19,7 +19,7 @@ CLAUDE = shutil.which("claude", path="/opt/homebrew/bin:/usr/local/bin:" + str(P
 LABEL = "com.kavan.daily-shorts"
 SR = 24000
 MIN_S, MAX_S = 62, 115
-EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-tiktok|-noon|-katha[12])?")  # anything else, such as a -rejected- folder, is not an episode
+EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-noon|-katha[12])?")  # anything else, such as a -rejected- folder, is not an episode
 
 
 class Rejected(Exception):
@@ -51,7 +51,7 @@ def write(p, obj):
 
 # ---------- Tracks ----------
 def track(ep):
-    """("main", "noon", "tiktok" or "katha", date) for an episode folder. Noon is the first channel's second Short of the day. Katha is the second channel, with its own two times a day."""
+    """("main", "noon" or "katha", date) for an episode folder. Noon is the first channel's second Short of the day. Katha is the second channel, with its own two times a day."""
     m = EPISODE.fullmatch(ep.name)
     return (m[2].strip("-12") if m and m[2] else "main"), (m[1] if m else ep.name)
 
@@ -71,26 +71,7 @@ def episodes(last=None, root=None, katha=False):
 
 
 def meant_for(ep, service):
-    if track(ep)[0] == "tiktok":
-        return service == "tiktok"
-    if track(ep)[0] == "katha":
-        return service == "youtube"
-    return not (CFG.get("separate_tiktok") and service == "tiktok")
-
-
-def has_tiktok(ep):
-    """A TikTok record that may have reached TikTok. Only 'refused' is known not to have."""
-    return any(r["service"] == "tiktok" and r["status"] != "refused" for r in read(ep / "published.json", {}).values())
-
-
-def tiktok_taken(ep):
-    """The other track's video for this date already holds TikTok."""
-    t, day = track(ep)
-    return has_tiktok(ep.with_name(day if t == "tiktok" else f"{day}-tiktok"))
-
-
-def tiktok_connected():
-    return any(c["service"] == "tiktok" for c in read(STATE / "channels.json", []))
+    return track(ep)[0] != "katha" or service == "youtube"
 
 
 # ---------- Claude ----------
@@ -191,13 +172,12 @@ def make_script(ep, ledger):
     if (ep / "script.json").exists():
         return read(ep / "script.json")
     t, day = track(ep)
-    platform = "tiktok" if t == "tiktok" else "youtube"
     past = "\n".join(f"- {e['topic']}" for e in ledger[-120:] if e.get("track") != "katha") or "(none yet)"
     ref = read(STATE / "reference_scripts.json")
     examples, weak = [ref[k] for k in ref["examples"]], ref["weak"]
     stories.VIEWERS = growth.viewers(STATE) + (stories.NOON if t == "noon" else "")
     log("Thinking of story ideas")
-    ideas = read(ep / "ideas.json") or claude(stories.premise_rules(CFG["channel_theme"], CFG["topics_to_avoid"], day, past, analyst.advice(STATE, day, platform)), stories.PREMISES)["premises"]
+    ideas = read(ep / "ideas.json") or claude(stories.premise_rules(CFG["channel_theme"], CFG["topics_to_avoid"], day, past, analyst.advice(STATE, day, "youtube")), stories.PREMISES)["premises"]
     score, premise, s, verdict = stories.best_of(claude, ideas, day, SCRIPT, examples, weak, CFG["model"], CFG["model"], log)[0]
     for n in range(5):
         log(f"Fact-checking: {s['title']}")
@@ -209,7 +189,7 @@ def make_script(ep, ledger):
             score = verdict["score"]
             log(f"Script {score}/10 after corrections")
         if ok and score >= CFG["min_script"]:
-            s = growth.stamp({**s, "format": "bench", "sources": c["sources"], "script_score": score}, STATE, day, platform)
+            s = growth.stamp({**s, "format": "bench", "sources": c["sources"], "script_score": score}, STATE, day, "youtube")
             write(ep / "script.json", s)
             return s
         s = claude(stories.revise_rules(s, verdict, day, premise, examples, [] if ok else c["problems"]), SCRIPT)
@@ -843,7 +823,6 @@ def metadata(ep, s):
     promo = f"\n\n{CFG['promo']}" if CFG.get("promo") else ""
     m = {"title": s["title"][:100],
          "youtube_description": f"{s['description']}{promo}\n\n#shorts {tags}",  # Kavan: never source links or credits, only the description and hashtags
-         "tiktok_caption": f"{s['title']}{promo} {tags}"[:2000],
          "instagram_caption": f"{s['title']}\n\n{s['description']}{promo}\n\n{tags}"[:2000]}
     write(ep / "post.json", m)
     return m
@@ -908,19 +887,19 @@ def reconcile():
     """Settle queued posts, and speak up if a day was missed."""
     ask_buffer()
     y = f"{dt.date.today() - dt.timedelta(days=1)}"
-    if read(STATE / "channels.json") and not any(r.get("status") == "sent" for n in (y, f"{y}-tiktok") for r in read(EPISODES / n / "published.json", {}).values()):
+    if read(STATE / "channels.json") and not any(r.get("status") == "sent" for r in read(EPISODES / y / "published.json", {}).values()):
         log(f"WARNING: nothing went out on {y}")
         notify(f"Nothing was posted on {y}")
 
 
 def browser_check():
-    """Once a day, read both Studios: confirm what is really there and keep the numbers for the analyst."""
+    """Once a day, read YouTube Studio: confirm what is really there and keep the numbers for the analyst."""
     if not CFG["browser_services"] or read(STATE / "studio.json", {}).get("date") == str(dt.date.today()):
         return
     try:
         seen = webpost.stats(CFG["youtube_channel"], CFG.get("instagram"))
     except Exception as e:
-        return log(f"Could not read YouTube and TikTok Studio: {str(e)[:150]}")
+        return log(f"Could not read YouTube Studio: {str(e)[:150]}")
     for p in seen["problems"] + list(filter(None, [seen.get("instagram_problem")])):
         log(p)
         notify(p + (". Run: ./shorts login" if "log in" in p else ""))
@@ -937,14 +916,13 @@ def browser_check():
             reel = re.search(r"/reel/([\w-]+)", rec.get("link") or "") if rec["service"] == "instagram" else None
             if reel and reel[1] in seen.get("instagram_views", {}):
                 rec["numbers"] = {"views": seen["instagram_views"][reel[1]]}
-            name = rec.get("title") or title  # TikTok keeps its own caption when a title is changed on YouTube later
-            row = next((r for r in seen.get(rec["service"], []) if name and r["title"].startswith(name) and r["state"] != "Draft"), None)
+            row = next((r for r in seen.get(rec["service"], []) if title and r["title"].startswith(title) and r["state"] != "Draft"), None)
             if row and row.get("link") and not rec.get("link"):
                 rec["link"] = row["link"]
             if rec.get("via") != "browser" or not row:
                 continue
             if rec["status"] in ("attempting", "scheduled"):
-                rec["status"] = "sent" if dt.datetime.fromisoformat(rec["at"]) < now and row["state"] in ("Public", "Everyone") else "scheduled"
+                rec["status"] = "sent" if dt.datetime.fromisoformat(rec["at"]) < now and row["state"] == "Public" else "scheduled"
             rec["numbers"] = {k: row[k] for k in ("views", "reactions", "comments") if row.get(k) is not None}
         if done:
             write(d / "published.json", done)
@@ -985,9 +963,8 @@ def login():
     """Open the separate Chrome window so the owner can sign in."""
     with webpost.window() as page:
         page.goto("https://studio.youtube.com")
-        page.context.new_page().goto("https://www.tiktok.com/tiktokstudio")
         page.context.new_page().goto("https://www.instagram.com/")
-        input("Sign in to YouTube Studio, TikTok Studio and Instagram in the new window, then press Enter here. ")
+        input("Sign in to YouTube Studio and Instagram in the new window, then press Enter here. ")
 
 
 def analyst_run(force=False):
@@ -1005,8 +982,8 @@ def analyst_run(force=False):
         log(f"Analyst failed, continuing without it: {e}")
 
 
-def publish(ep, m, only=None):
-    """Post once per channel of this episode's track, or of `only`. 'attempting' is saved first, so a crash can never cause a double post."""
+def publish(ep, m):
+    """Post once per channel of this episode's track. 'attempting' is saved first, so a crash can never cause a double post."""
     if CFG.get("approval") and not approve.approved(ep):
         log(f"{ep.name}: waiting for Kavan's yes on the dashboard")
         return False
@@ -1019,7 +996,7 @@ def publish(ep, m, only=None):
         return False
     failed, assets = [], {}
     for c in chans:
-        if not (c["service"] in only if only else meant_for(ep, c["service"])) or (c["service"] == "tiktok" and tiktok_taken(ep)):
+        if not meant_for(ep, c["service"]):
             continue
         rec = done.get(c["id"], {})
         if rec.get("status") in ("sent", "sending", "scheduled", "error"):
@@ -1078,20 +1055,6 @@ def publish(ep, m, only=None):
     return True
 
 
-def tiktok_fallback(now=None):
-    """From 11:00, if TikTok's own video for today is not ready, today's main one goes there, so no day is missed."""
-    now = now or dt.datetime.now()
-    main, own = EPISODES / str(now.date()), EPISODES / f"{now.date()}-tiktok"
-    if not (CFG.get("separate_tiktok") and CFG["auto_post"] and now.hour >= 11 and tiktok_connected()):
-        return
-    if read(own / "status.json", {}).get("finished") or not ((main / "video.mp4").exists() and (main / "post.json").exists()):
-        return
-    if has_tiktok(main) or has_tiktok(own):
-        return
-    log("TikTok's own video is not ready, sending today's main one there")
-    publish(main, read(main / "post.json"), only={"tiktok"})
-
-
 # ---------- Commands ----------
 def run(post=True, job=None):
     """Keep today and the next days_ahead days filled. Buffer publishes from the cloud, so a sleeping Mac or a failed video does not mean a missed day."""
@@ -1125,11 +1088,7 @@ def fill(post):
                 shutil.rmtree(d, ignore_errors=True)
     days = [today + dt.timedelta(days=n) for n in range(CFG["days_ahead"] + 1)]
     eps = [EPISODES / str(d) for d in days]
-    if CFG.get("separate_tiktok") and tiktok_connected():  # after every main day, and never for today
-        eps += [EPISODES / f"{d}-tiktok" for d in days[1:]]
-    todo = [e for e in eps if not sync.covered(e) and not (track(e)[0] == "tiktok" and tiktok_taken(e))]
-    if post:
-        tiktok_fallback()
+    todo = [e for e in eps if not sync.covered(e)]
     if not todo:
         log("Every day is already covered")
         return fill_extras()
@@ -1138,8 +1097,6 @@ def fill(post):
     # one video per time slot, so a catch-up never drains the Claude plan
     with counted(todo[0].name):
         ok = make_day(todo[0], post)
-    if post:  # the main video may only just have been made, and this can be the last slot
-        tiktok_fallback()
     fill_extras()
     if not ok:
         sys.exit(1)
@@ -1204,7 +1161,7 @@ def make_day(ep, post):
         if post:
             publish(ep, m)
             sent = read(ep / "published.json", {})
-            if CFG["auto_post"] and any(c["id"] not in sent and meant_for(ep, c["service"]) and not (c["service"] == "tiktok" and tiktok_taken(ep)) for c in read(STATE / "channels.json", [])) and status["tries"] < 3:
+            if CFG["auto_post"] and any(c["id"] not in sent and meant_for(ep, c["service"]) for c in read(STATE / "channels.json", [])) and status["tries"] < 3:
                 log("Nothing was sent to at least one account. A later time slot will try again")
                 return False
         status["finished"] = True  # anything that may have reached Buffer is never repeated automatically
@@ -1272,9 +1229,9 @@ def connect():
     key = getpass.getpass("Key: ").strip()
     if not re.fullmatch(r"[\w\-.~+/=]{10,}", key):
         sys.exit("That does not look like an API key.")
-    found = [c for c in buf.channels(key) if c["service"] in ("youtube", "tiktok", "instagram")]
+    found = [c for c in buf.channels(key) if c["service"] in ("youtube", "instagram")]
     if not found:
-        sys.exit("The key works, but no YouTube, TikTok or Instagram channel is connected in Buffer yet.")
+        sys.exit("The key works, but no YouTube or Instagram channel is connected in Buffer yet.")
     import tempfile
     from PIL import Image
     with tempfile.TemporaryDirectory() as td:  # a tiny private test upload, which Buffer deletes by itself after 7 days
@@ -1297,8 +1254,6 @@ def waiting(katha=False):
     """Finished videos that were never sent, or that Buffer clearly refused."""
     for d in episodes(katha=katha):
         sent = [x for x in read(d / "published.json", {}).values() if meant_for(d, x["service"])]
-        if track(d)[0] == "tiktok" and tiktok_taken(d):
-            continue
         if (d / "video.mp4").exists() and (d / "post.json").exists() and (not sent or any(x["status"] == "refused" for x in sent)):
             yield d
 

@@ -183,9 +183,14 @@ def report(state):
     REPORT.write_text("\n".join(md) + "\n")
 
 
+def due(learned, hours=10):
+    """Lessons are refreshed about twice a day; the numbers under them every hour."""
+    at = (learned or {}).get("at")
+    return dt.datetime.now().hour >= 5 and (not at or (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(at)).total_seconds() / 3600 >= hours)
+
+
 def visit(trend_db, force=False):
     state = collect(trend_db)
-    from tiktok_watch import due
     if force or due(state.get("learned")):
         learn(state)
 

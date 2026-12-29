@@ -1,4 +1,4 @@
-"""Uploads to YouTube Studio and TikTok Studio through a separate, logged-in Chrome window on this Mac.
+"""Uploads to YouTube Studio through a separate, logged-in Chrome window on this Mac.
 
 Nothing is guessed: each step checks the page, and any surprise raises before the final button. The caller records
 'attempting' first, so a failure after the final button is never retried by itself."""
@@ -157,84 +157,6 @@ def youtube(page, video, meta, due, channel):
     return link
 
 
-# ---------- TikTok ----------
-def _dismiss(page, *names):
-    for n in names:
-        for b in page.get_by_role("button", name=n, exact=True).all():
-            if b.is_visible():
-                b.click()
-                page.wait_for_timeout(600)
-
-
-def tiktok(page, video, meta, due):
-    """Upload one video through TikTok Studio, which keeps HD on. `due` is a local datetime, or None to post now."""
-    if any(r["title"].startswith(meta["title"]) for r in _tt_rows(page)):
-        raise Unclear("a video with this title is already on the account")
-    page.goto("https://www.tiktok.com/tiktokstudio/upload", wait_until="domcontentloaded")
-    page.wait_for_timeout(4000)
-    if "/tiktokstudio/upload" not in page.url:
-        raise LoginNeeded("TikTok is asking you to log in again")
-    _attach(page, "input[type=file]", video)
-    page.get_by_text("Uploaded").first.wait_for(timeout=240000)
-    page.wait_for_timeout(2000)
-    _dismiss(page, "Cancel", "Got it")  # offers to turn on automatic checks, and news about features
-    box = page.locator('[data-e2e="caption_container"] [contenteditable="true"]').first
-    _type(page, box, meta["tiktok_caption"])
-    page.get_by_text("When to post", exact=True).first.click()  # closes hashtag suggestions
-    if page.get_by_text("Show more", exact=True).count():
-        page.get_by_text("Show more", exact=True).first.click()
-        page.wait_for_timeout(700)
-    switch = page.locator('[data-e2e="aigc_container"] .Switch__content').first
-    if switch.get_attribute("aria-checked") != "true":
-        switch.click()
-        page.wait_for_timeout(800)
-        _dismiss(page, "Turn on", "Got it")
-    if switch.get_attribute("aria-checked") != "true":
-        raise NotPosted("the AI-generated label did not turn on")
-    if "Everyone" not in page.locator('[data-e2e="video_visibility_container"]').inner_text():
-        raise NotPosted("the post is not set to Everyone")
-    if due:
-        page.locator('[data-e2e="schedule_container"]').get_by_text("Schedule", exact=True).click()
-        page.wait_for_timeout(1200)
-        _dismiss(page, "Allow")  # lets TikTok hold the video until its time
-        date, clock = page.locator('[aria-label="Select date"]'), page.locator('[aria-label="Select time"]')
-        date.click()
-        page.wait_for_timeout(700)
-        want = re.compile(rf"{due:%B} {due.day}(st|nd|rd|th), {due.year}$")
-        if not page.get_by_role("button", name=want).count():
-            page.get_by_role("button", name="Next month").click()
-            page.wait_for_timeout(700)
-        page.get_by_role("button", name=want).first.click()
-        page.wait_for_timeout(700)
-        if clock.get_attribute("aria-expanded") != "true":
-            clock.click()
-            page.wait_for_timeout(700)
-        page.get_by_role("option", name=f"Hours {due:%H}", exact=True).click()
-        page.wait_for_timeout(500)
-        page.get_by_role("option", name=f"Minutes {due:%M}", exact=True).click()
-        page.wait_for_timeout(500)
-        page.get_by_text("When to post", exact=True).first.click()
-        page.wait_for_timeout(500)
-        got = (date.inner_text().strip(), clock.inner_text().strip())
-        if got != (f"{due:%b} {due.day}, {due.year}", f"{due:%H:%M}"):
-            raise NotPosted(f"TikTok shows the wrong time: {got}")
-    button = page.locator('[data-e2e="post_video_button"]')
-    if button.inner_text().strip() != ("Schedule" if due else "Post") or not button.is_enabled():
-        raise NotPosted("TikTok's final button is not ready")
-    page.pressed = True
-    button.click()
-    for _ in range(20):
-        page.wait_for_timeout(1500)
-        if "/tiktokstudio/content" in page.url:
-            for _ in range(4):  # the list can lag a little behind
-                page.wait_for_timeout(4000)
-                if any(r["title"].startswith(meta["title"]) for r in _tt_rows(page)):
-                    return None
-            break
-        _dismiss(page, "Post now", "Schedule now", "Continue")  # asked when its optional check has not finished
-    raise Unclear("TikTok gave no clear confirmation")
-
-
 # ---------- Lists and numbers ----------
 def _num(s):
     m = re.fullmatch(r"([\d.,]+)([KMB]?)", s.strip(), re.I)
@@ -285,31 +207,6 @@ def _yt_watch(page, channel, last=8):
     return out[:last]
 
 
-def parse_tiktok_list(text):
-    """Each post reads: length, caption, date, privacy, views, likes, comments."""
-    lines, rows = [x.strip() for x in text.split("\n") if x.strip()], []
-    for i, x in enumerate(lines[:-6]):
-        if re.fullmatch(r"\d+:\d\d", x) and all(_num(n) is not None for n in lines[i + 4:i + 7]):
-            v = [_num(n) for n in lines[i + 4:i + 7]]
-            rows.append({"title": lines[i + 1], "date": lines[i + 2], "state": lines[i + 3], "views": v[0], "reactions": v[1], "comments": v[2]})
-    return rows
-
-
-def _tt_rows(page):
-    page.goto("https://www.tiktok.com/tiktokstudio/content", wait_until="domcontentloaded")
-    for _ in range(20):
-        page.wait_for_timeout(2000)
-        if "/tiktokstudio/content" not in page.url:
-            raise LoginNeeded("TikTok is asking you to log in again")
-        rows = parse_tiktok_list(page.locator("body").inner_text())
-        links = page.evaluate("[...document.querySelectorAll('a[href*=\"/video/\"]')].map(a => [a.innerText.trim(), a.href])")
-        for r in rows:
-            r["link"] = next((u for t, u in links if t and t == r["title"]), None)
-        if rows:
-            return rows
-    raise NotPosted("TikTok Studio's list of posts did not load")
-
-
 def parse_ig(cells):
     """[[href, first line of the tile]] from our own Reels tab, to {reel code: views}."""
     out = {}
@@ -334,35 +231,34 @@ def _ig_views(page, handle):
 
 
 def stats(channel, instagram=None):
-    """Recent posts with their numbers from both Studios, read only. A site that needs a login is reported in `problems`."""
+    """Recent posts with their numbers, read only. A site that needs a login is reported in `problems`."""
     out = {"problems": []}
     with window() as page:
-        for name, read in (("youtube", lambda: _yt_list(page, channel)), ("tiktok", lambda: _tt_rows(page))):
+        try:
+            out["youtube"] = _yt_list(page, channel)
+        except NotPosted as e:  # includes LoginNeeded
+            out["problems"].append(str(e))
+        if out.get("youtube"):
             try:
-                out[name] = read()
-            except NotPosted as e:  # includes LoginNeeded
-                out["problems"].append(str(e))
-            if name == "youtube" and out.get(name):
-                try:
-                    out["watch"] = _yt_watch(page, channel)
-                except Exception as e:  # only numbers, so it never holds up the rest
-                    out["watch_problem"] = str(e)[:150]
+                out["watch"] = _yt_watch(page, channel)
+            except Exception as e:  # only numbers, so it never holds up the rest
+                out["watch_problem"] = str(e)[:150]
         if instagram:
             try:
                 out["instagram_views"] = _ig_views(page, instagram)
-            except Exception as e:  # only numbers, so it never holds up the other two
+            except Exception as e:  # only numbers, so it never holds up the rest
                 out["instagram_problem"] = str(e)[:150]
     return out
 
 
 def post(service, video, meta, due, channel):
-    """Post one video. Any failure before the final button is NotPosted, anything after it is Unclear."""
+    """Post one video to YouTube. Any failure before the final button is NotPosted, anything after it is Unclear."""
     pressed = False
     try:
         with window() as page:
             page.pressed = False
             try:
-                return youtube(page, video, meta, due, channel) if service == "youtube" else tiktok(page, video, meta, due)
+                return youtube(page, video, meta, due, channel)
             finally:
                 pressed = page.pressed
     except (NotPosted, Unclear):

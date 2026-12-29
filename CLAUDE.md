@@ -15,7 +15,7 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - The reviewer lists where every point was lost and the exact change that wins it back; fix the biggest losses first.
 - Search words (Kavan, 2026-12-29): one main topic a video, in the words people type into YouTube, in the title and first two sentences of the description. `searched` in `stories.py` reads YouTube's own suggestions for ideas and titles.
 - Goal: more YouTube views each time, monetization as early as possible. The first ten seconds decide: see `state/viewers.json`.
-- YouTube and TikTok are posted through the logged-in browser, Instagram through Buffer, only from the main Mac. Never fake engagement.
+- No TikTok (Kavan, 2026-12-29): do not post, read or mention it. YouTube is posted through the logged-in browser, Instagram through Buffer, only from the main Mac. Never fake engagement.
 - The dashboard is private (Tailscale only, never Funnel): white, minimal, with a dark theme.
 
 ## Katha Unheard (second channel, YouTube only)
