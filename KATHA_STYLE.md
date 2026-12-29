@@ -87,3 +87,4 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - Look at fast moments at 12 frames a second, enlarged. A row of 3 frames a second hid that fault.
 - One 65-frame shot takes about 5 minutes. Six shots made 11 seconds of film in about 33 minutes.
 - Ask the repainter for one change at a time, on an enlarged crop of that part. Three changes at once lost the axe and the blessing hand. Then place the good part back on the good picture.
+- In a close view of a hand, LTX lets the camera drift and invents whoever is outside the picture: once a bearded man in place of Ganesha. Crop so tight that no ear, shoulder or face touches the edge, and write "locked camera, nobody else enters". Always look at the whole clip, never only its start.
