@@ -75,7 +75,7 @@ const h_diya = (K, at) => {
 const h_isle = (K, sx, sz) => { const q = K.lathe([[1.1, 0], [1.05, .2], [.95, .42], [.8, .49], [.001, .5]], 'sand', { color: '#ffd98a' }); q.scale.set(sx, 1, sz); return q; };
 const h_lanka = (K, sx, sz, ps, pz) => { const p = K.palace({ s: ps }), l = K.lamp('#ffc05a', 2.5, [0, .49 + ps * .8, pz + ps * .9], 3); p.position.set(0, .485, pz); return K.group(h_isle(K, sx, sz), p, l); };
 const h_sita = K => {
-  const s = K.doll({ who: 'sita' }), palm = K.palm(1.5, -.45), a = h_diya(K, [-.45, .49, .42]), b = h_diya(K, [.32, .49, .5]), g = K.group(h_isle(K, 1.25, .85), palm, a, b, s);
+  const s = K.doll({ who: 'sita', sad: 1 }), palm = K.palm(1.5, -.45), a = h_diya(K, [-.45, .49, .42]), b = h_diya(K, [.32, .49, .5]), g = K.group(h_isle(K, 1.25, .85), palm, a, b, s);
   palm.position.set(.52, .48, -.3); s.position.set(-.08, .49, .18); s.rotation.y = .4; g.sita = s; g.a = a; g.b = b; return g;
 };
 const h_groundBow = K => { const b = K.bow(.95); b.shaft.visible = false; b.position.set(-.42, .485, .42); b.rotation.x = Math.PI / 2; return b; };
@@ -160,13 +160,13 @@ window.SCENES = [
       const f1 = h_diya(K, [-.62, .49, .3]), f2 = h_diya(K, [.62, .49, .3]), key = K.lamp('#ffd2a0', 5, [-1.3, 2.2, 2], 7), smoke = K.puff({ n: 8, from: [.32, .6, .5], size: .13, color: '#9aa4c4', rise: .5, life: 1.2, opacity: .7 }), A = K.group(L, f1, f2); S.position.set(0, 0, -.05); smoke.position.z = -.05;
       w.put(sea, A, S, rv, key, smoke); return { world: w, sea, A, S, rv, f1, f2, smoke }; },
     draw(o, t, d, k, K) {
-      const one = t < 2.15, st = k.prog(t, .95, 1.8, k.out), arm = k.prog(t, 1.6, 2.05); h_roll(o.sea, t); o.A.visible = one; o.S.visible = !one; o.rv.visible = one && t > .95; o.f1.set(1, t); o.f2.set(1, t + 2);
+      const one = t < 2.35, st = k.prog(t, .35, 1.1, k.out), arm = k.prog(t, 1.15, 1.65); h_roll(o.sea, t); o.A.visible = one; o.S.visible = !one; o.rv.visible = one && t > .35; o.f1.set(1, t); o.f2.set(1, t + 2);
       h_go(o.rv, [-2.6, .49, .06], [0, .49, .06], st); o.rv.rotation.y = .3 * (1 - st);
       o.rv.pose({ L: [-.3, .52 + h_br(t), .13], R: h_mix([.26, .42, .08], [.5, .84, .2], arm), look: .16 * Math.sin(t * 3.2), nod: -.06 + .03 * Math.sin(t * 2.1), lean: -.05 * arm });
       const dn = k.prog(t, 2.3, 4.6); o.S.sita.pose({ L: 'fold', R: 'fold', sit: 1, look: .22 - .3 * k.prog(t, 3, 3.7) + .05 * Math.sin(t * 1.4), nod: .02 + .36 * dn + .02 * Math.sin(t * 2.2), lean: .04 + .05 * dn + h_br(t) });
       o.S.a.set(1, t); o.S.b.set(1 - k.prog(t, 3.75, 4.05), t + 1); o.smoke.tick(t - 4, 1);
-      if (one) K.fit({ on: [[-.95, .3, -1], [.95, 2.2, .3]], fill: .93, yaw: -10, pitch: 7 }, { on: [[-.85, .5, -.1], [.85, 2, .2]], fill: .98, yaw: -2, pitch: 3 }, .12 * t + .74 * k.prog(t, .9, 1.9), { t });
-      else K.fit({ on: [[-.62, .5, 0], [.5, 1.55, .4]], fill: 1, yaw: 16, pitch: 6 }, { on: [[-.48, .62, 0], [.36, 1.46, .4]], fill: 1.05, yaw: 8, pitch: 4 }, (t - 2.15) / 3.14, { t }); } },
+      if (one) K.fit({ on: [[-.95, .3, -1], [.95, 2.2, .3]], fill: .93, yaw: -10, pitch: 7 }, { on: [[-.85, .5, -.1], [.85, 2, .2]], fill: .98, yaw: -2, pitch: 3 }, .12 * t + .7 * k.prog(t, .4, 1.5), { t });
+      else K.fit({ on: [[-.62, .5, 0], [.5, 1.55, .4]], fill: 1, yaw: 16, pitch: 6 }, { on: [[-.48, .62, 0], [.36, 1.46, .4]], fill: 1.05, yaw: 8, pitch: 4 }, (t - 2.35) / 2.94, { t }); } },
 
   // 3. how to cross
   { build(K, k) {
@@ -221,13 +221,13 @@ window.SCENES = [
       const sl = k.prog(t, 3.35, 4.2) * (1 - k.prog(t, 4.6, 4.85)), hard = k.prog(t, 4.6, 5), tr = (.002 + .006 * hard) * Math.sin(t * 47); o.rama.rotation.y = .25 - .06 * sl;
       h_aim(o.rama, 1 - .4 * sl, { a: -.08 * k.prog(t, 3.2, 3.8) - .2 * sl + tr, y: .755 - .05 * sl + tr, look: .12 + .25 * k.prog(t, 3.2, 3.8) + .04 * Math.sin(t * 2), nod: .04 + .16 * k.prog(t, 3.3, 4), lean: -.06 * hard + .015 * Math.sin(t * 6) * hard }); h_tip(o.rama, .9 + .9 * hard + .3 * sl + .2 * Math.sin(t * 11), t);
       if (t < 3.05) K.fit({ on: [[-.3, .42, -1], [1.35, 1.98, -.4]], fill: .95, yaw: 12, pitch: 3 }, { on: [[-.2, .5, -1], [1.3, 1.96, -.4]], fill: 1.03, yaw: 5, pitch: 5 }, t / 3.05, { t });
-      else if (t < 5.5) K.fit({ on: [[-1.25, .5, 0], [.12, 1.76, .4]], fill: 1, yaw: 5, pitch: 5 }, { on: [[-1.15, .6, 0], [.1, 1.74, .4]], fill: 1.05, yaw: -3, pitch: 5 }, (t - 3.05) / 2.45, { t });
+      else if (t < 5.5) K.fit({ on: [[-1.2, .85, 0], [.02, 1.78, .4]], fill: 1, yaw: 26, pitch: 5 }, { on: [[-1.12, .92, 0], [-.05, 1.76, .4]], fill: 1.05, yaw: 20, pitch: 4 }, (t - 3.05) / 2.45, { t });
       else K.fit({ on: [[-1.0, .95, -.8], [.72, 1.8, .3]], fill: 1.02, yaw: -14, pitch: 15 }, { on: [[-.98, 1, -.8], [.66, 1.78, .3]], fill: 1.08, yaw: -9, pitch: 13 }, (t - 5.5) / 2.1, { t }); } },
 
   // 6. the northern shore dries up
   { build(K, k) {
       const o = h_shore(K, 'storm'); o.rama = h_rama(K); o.rama.position.set(-.75, .46, .15); o.god = h_god(K); o.key = K.lamp('#ffe2b8', 4, [-1.6, 2.4, 1.6], 7); o.B = h_north(K); o.boats = [0, 1, 2].map(i => h_boat(K, i));
-      o.from = [-1.5, .75, .8]; o.to = [.3, .4, -.6]; o.dart = K.dart({ glow: 1 }); o.dart.scale.setScalar(1.15); o.wake = h_wake(K, k, o.from, o.to, 1, 0); o.burst = h_burst(K, o.to);
+      o.from = [-1.5, .75, .8]; o.to = [.3, .4, -.6]; o.dart = K.dart({ glow: 1 }); o.dart.scale.setScalar(2.3); o.wake = h_wake(K, k, o.from, o.to, 1, 0); o.burst = h_burst(K, o.to);
       o.sparks = K.spray({ n: 100, kind: 'spark', from: o.to, dir: [0, 2.6, 0], spread: 1.6, life: .8, size: .02 }); o.steam = K.puff({ n: 16, from: [.2, .5, -.5], size: 1, color: '#fbe3b4', rise: .7, life: 1.6, opacity: .55 });
       o.wind = K.puff({ n: 14, from: [0, .5, -.4], size: 1, color: '#eebd72', rise: .22, life: 2.6, opacity: .32 }); o.grains = K.spray({ n: 120, kind: 'spark', from: i => [-1.8 + 2.6 * k.rand(i + 2), .55, -1.3 + 1.9 * k.rand(i + 7)], dir: [.8, .3, 0], spread: .15, life: 1.5, size: .006, gravity: .35 });
       o.B.add(...o.boats, o.dart, o.wake, o.burst, o.sparks, o.steam, o.wind, o.grains); o.world.put(o.rama, o.god, o.key, o.B); o.world.sky(0, 'dawn'); return o; },
@@ -236,13 +236,13 @@ window.SCENES = [
       const pt = k.prog(t, .55, 1.25), sw = k.prog(t, 1.1, 2); o.god.position.y = h_GY + .012 * Math.sin(t * 1.8); o.god.rotation.y = -.25 + .3 * pt;
       o.god.pose({ L: h_mix([-.022, .7, .2], [-.2, .6, .22], pt), R: h_mix([.022, .7, .2], [.45, .9, .14], pt), look: -.2 + .5 * pt - .35 * k.prog(t, 1.7, 2.2), nod: .04 * Math.sin(t * 2.4), lean: h_br(t) });
       o.rama.rotation.y = .25 - .18 * sw; h_aim(o.rama, 1, { a: -.08 + .36 * sw, y: .755 + .004 * Math.sin(t * 45), look: .35 + .06 * Math.sin(t * 2), nod: .12 - .2 * sw, lean: -.05 }); h_tip(o.rama, 1.6 + .2 * Math.sin(t * 11), t);
-      const R = 4 * k.prog(t, 5.78, 7.6, k.inOut), all = k.prog(t, 6.9, 7.8); h_roll(o.B.sea, t, { all, dry: t > 5.78 && all < 1 ? h_ring(.3, -.2, R) : null });
+      const R = 4 * k.prog(t, 5.78, 8.3, k.inOut), all = k.prog(t, 7.6, 8.4); h_roll(o.B.sea, t, { all, dry: t > 5.78 && all < 1 ? h_ring(.3, -.2, R) : null });
       const H = [[-.5, -.25, 1], [.42, .42, 1], [.35, -.95, -1]]; o.boats.forEach((b, i) => { const q = H[i], x = q[0] + .1 * Math.sin(t * .9 + i) + q[2] * 3.2 * k.prog(t, 3.75, 4.6, k.in), row = Math.sin(t * 5 + i); b.visible = t < 4.6; b.position.set(x, o.B.sea.top(Math.max(-2.2, Math.min(2.2, x)), q[1] + .4, t) + .02, q[1]); b.rotation.set(.07 * Math.sin(t * 2 + i), i === 2 ? .3 : -.2, .11 * Math.sin(t * 2.3 + i * 2)); b.oars.forEach(a => (a.rotation.z = .5 * row)); b.man.rotation.y = .3 * (i - 1); b.man.pose({ R: [.3, .95 + .06 * Math.sin(t * 6 + i), .12], L: [-.28, .6, .2 + .05 * row], look: .4 * Math.sin(t * 2.4 + i), lean: .08 * row }); });
-      const f = h_cl((t - 4.72) / 1.05); o.dart.visible = t > 4.6 && f < 1; h_fly(o.dart, o.from, o.to, .06, f); o.wake.tick(t - 4.72, 1.05); o.burst.tick(t - 5.77); o.sparks.tick(t - 5.77, .5); o.steam.tick(t - 5.9, 2); o.wind.tick(t - 7.4); o.grains.tick(t - 7.6);
+      const f = h_cl((t - 4.72) / 1.05); o.dart.visible = t > 4.6 && f < 1; h_fly(o.dart, o.from, o.to, .3, f); o.wake.tick(t - 4.72, 1.05); o.burst.tick(t - 5.77); o.sparks.tick(t - 5.77, .5); o.steam.tick(t - 5.9, 2); o.wind.tick(t - 7.4); o.grains.tick(t - 7.6);
       const b = { on: [[-1.15, .3, -1.4], [1.25, 1.35, .5]], fill: .98, yaw: 12, pitch: 29 };
       if (s1) K.fit({ on: [[-1.05, .46, -.9], [1.2, 1.98, .2]], fill: .97, yaw: -4, pitch: 8 }, { on: [[-.95, .5, -.9], [1.25, 1.98, .2]], fill: 1.03, yaw: 5, pitch: 7 }, t / 2.45, { t });
       else if (t < 4.6) K.fit({ on: [[-1, .3, -1], [1, 1.25, .6]], fill: .98, yaw: -12, pitch: 25 }, { on: [[-.95, .3, -1], [.95, 1.2, .6]], fill: 1.03, yaw: -3, pitch: 21 }, (t - 2.45) / 2.15, { t });
-      else if (t < 8.4) K.fit({ on: [[-1.3, .34, -.1], [-.05, 1.1, .8]], fill: 1, yaw: -14, pitch: 9 }, b, k.prog(t, 4.7, 7.6), { t });
+      else if (t < 8.4) K.fit({ on: [[-1.5, .3, -.7], [.5, 1.3, .8]], fill: 1, yaw: -10, pitch: 14 }, b, k.prog(t, 5.3, 7.4), { t });
       else K.fit(b, { on: [[-1.1, .3, -1.3], [1.15, 1.25, .5]], fill: 1.06, yaw: -4, pitch: 20 }, (t - 8.4) / 3.2, { t }); } },
 
   // 7. the blessing
@@ -271,7 +271,7 @@ window.SCENES = [
       o.world.put(o.rama, o.god, o.nala, ...o.ms, ...o.pile, o.top); return o; },
     draw(o, t, d, k, K) {
       const s1 = t < 1.95, s3 = t >= 5, ri = Math.sin(Math.PI * h_cl((t - .25) / 1.05)); h_roll(o.sea, t, { lift: s1 ? (x, z) => .15 * ri * Math.exp(-(((Math.abs(x - .55) - .5) / .14) ** 2)) * h_cl((z + .1) / .4) * h_cl((x + .1) / .15) : null }); h_foam(o, t);
-      o.god.visible = o.rama.visible = !s3; o.pile.forEach(q => (q.visible = s3)); o.top.visible = s3;
+      o.god.visible = o.rama.visible = !s3; o.pile.forEach(q => (q.visible = false)); o.top.visible = false;
       const no = h_cl((t - 1.15) * 5) * (1 - k.prog(t, 1.9, 2.3)), pt = k.prog(t, 2.15, 2.7); o.god.position.y = h_GY + .012 * Math.sin(t * 1.8); o.god.rotation.y = -.15 - .3 * pt;
       o.god.pose({ L: h_mix(h_mix([-.2, .55, .2], [-.3, .74, .27], no), [-.5, .8, .2], pt), R: [.2, .55 + h_br(t), .2], look: .34 * Math.sin((t - 1.15) * 7.5) * no - .15 * pt, nod: .06 * Math.sin(t * 2) + .04, lean: .02 + h_br(t) });
       o.rama.rotation.y = .1 - .35 * pt; h_rest(o.rama, t, { look: .3 - .75 * k.prog(t, 2.5, 3.1), nod: .04 * Math.sin(t * 2) });
@@ -280,7 +280,7 @@ window.SCENES = [
       const pl = k.prog(t, 5.4, 6.45), le = k.prog(t, 6.55, 6.95), ra = k.prog(t, 7.45, 9), sx = -.2 * (1 - pl), sy = .77 - .08 * pl + .05 * Math.sin(Math.PI * pl), sz = .345; o.nala.visible = !s1;
       o.nala.rotation.y = 0; o.top.position.set(-1.35 + sx * .9, .46 + sy * .9, .28 + sz * .9); o.top.rotation.y = .6 * pl;
       if (!s3) o.nala.pose({ L: [-.07, .62, .2], R: [.07, .6, .2], look: .2 * Math.sin(t * 2), nod: .22 + .05 * Math.sin(t * 3) });
-      else o.nala.pose({ L: h_mix([sx - .16, sy, sz], [-.14, .62 + h_br(t), .2], le), R: h_mix(h_mix([sx + .16, sy, sz], [.16, .6, .22], le), [.33, .96 + .012 * Math.sin(t * 5), .14], ra), look: .1 * Math.sin(t * 1.6) + .16 * Math.sin(Math.PI * h_cl((t - 8.9) / 1.5)), nod: .3 - .34 * k.prog(t, 7.2, 8.1) + .025 * Math.sin(t * 2.4), lean: h_br(t) });
+      else o.nala.pose({ L: h_mix([-.05, .66 + .02 * Math.sin(t * 5), .2], [-.14, .62 + h_br(t), .2], le), R: h_mix(h_mix([.05, .64 - .02 * Math.sin(t * 5), .21], [.16, .6, .22], le), [.33, .96 + .012 * Math.sin(t * 5), .14], ra), look: .1 * Math.sin(t * 1.6) + .16 * Math.sin(Math.PI * h_cl((t - 8.9) / 1.5)), nod: .3 - .34 * k.prog(t, 7.2, 8.1) + .025 * Math.sin(t * 2.4), lean: h_br(t) });
       if (t > 5.05 && t < 7) K.label('NALA', [-1.24, 1.06, .42], { p: k.prog(t, 5.05, 5.35) * (1 - k.prog(t, 6.6, 6.95)), dx: 270, dy: 40 });
       if (s1) K.fit({ on: [[-.15, .5, -.9], [1.25, 1.97, -.5]], fill: .98, yaw: -10, pitch: 3 }, { on: [[-.1, .62, -.9], [1.2, 1.96, -.5]], fill: 1.05, yaw: -3, pitch: 5 }, t / 1.95, { t });
       else if (!s3) K.fit({ on: [[-1.7, .45, -.6], [.75, 1.95, .5]], fill: 1, yaw: 6, pitch: 14 }, { on: [[-2.0, .46, 0], [-.7, 1.62, .6]], fill: 1, yaw: -4, pitch: 9 }, .1 * h_cl((t - 1.95) / 3) + .9 * k.prog(t, 2.75, 3.7), { t });
