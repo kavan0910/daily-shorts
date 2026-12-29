@@ -1,0 +1,86 @@
+{
+ "ok": false,
+ "score": 5.8,
+ "improvements": [
+  {
+   "shots": "9 (end), 8-9",
+   "lost": "The bridge payoff is a faint sketch on mostly blank paper with tiny figures, and no bridge reads.",
+   "change": "At 'In five days', cut to #8 cropped to the crowd and causeway, filling frame height from 20% to 85%, with contrast +35% and saturation +25%. Pan along the crossing toward Lanka until the end. If the bridge still doesn't read, stay on #7 and track along the stone causeway to the far shore.",
+   "points": 0.8
+  },
+  {
+   "shots": "6, 7",
+   "lost": "One crop of #5 is held almost still for two scenes, so no arrow falls and no desert or bloom is seen, and Lakshmana is cut at the left edge.",
+   "change": "Scene 6: start on the Ocean's face and pearls, then on 'arrow fell' whip down in 0.3s with a white flash and grade the frame to dry ochre. Scene 7: on 'blessed' sweep a green-gold light left to right that restores full colour. Frame Lakshmana, Rama and Varuna whole by scaling to about 85% over a blurred fill.",
+   "points": 0.8
+  },
+  {
+   "shots": "1, 4",
+   "lost": "Varuna is already visible before the story says he rises, and Rama leaves the frame just as he fits the Brahma arrow.",
+   "change": "Scene 1: crop to Rama, the arrow and the waves with the right edge left of Varuna's hand, then push 1.0 to 1.25 toward the arrow. Scene 4: hold on Rama and push to the arrow tip with a gold glow on 'Brahma', then tilt to the waves only and shake them 1% on 'trembled'. Keep Varuna out of frame.",
+   "points": 0.7
+  },
+  {
+   "shots": "3",
+   "lost": "A long, near-static pale crowd does not show who is Rama or Vibhishana, or three nights of waiting.",
+   "change": "On 'Ravana's own brother', push to 1.4 on Vibhishana's face. On 'three nights', cut to the #4 shore crop of Rama and Lakshmana without Varuna, and dim to blue night and back three times, one per second. Add 20% contrast to #3.",
+   "points": 0.6
+  },
+  {
+   "shots": "2, 7",
+   "lost": "Sita is cut at the right edge or tiny behind large demonesses, so the person the story is about barely registers.",
+   "change": "Scene 2: start on Ravana's court, then on 'Sita' move to a crop with Sita's whole body centred at 1.6x. Scene 7: on 'Sita still waited', frame Sita centred at 2x with the demonesses only at the lower edge, and push in slowly.",
+   "points": 0.5
+  },
+  {
+   "shots": "5, 8",
+   "lost": "Rama's face or body is sliced by the left edge, and the Ocean god starts tiny at the far right.",
+   "change": "Scene 5: open on Varuna alone at 1.5x, rising 8% upward over 1s. On 'So the arrow', pan to Rama and Lakshmana with 5% margin left of both heads. Scene 8: use the same margin.",
+   "points": 0.4
+  },
+  {
+   "shots": "8, 9",
+   "lost": "Nala is never singled out, so the viewer sees only a crowd of monkeys.",
+   "change": "On the word 'Nala' in scenes 8 and 9, push to 1.5x on the central monkey builder in the green cloth, brighten him 20% and darken the rest 30% with a soft radial mask.",
+   "points": 0.4
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "Crop out Varuna's cut-off hand and his early appearance."
+  },
+  {
+   "scene": 2,
+   "fix": "Sita is cut at the right edge; frame her whole."
+  },
+  {
+   "scene": 3,
+   "fix": "Identify Vibhishana and Rama by push-ins, and show the three-night wait."
+  },
+  {
+   "scene": 4,
+   "fix": "Keep Rama and his arrow on screen; do not show Varuna yet."
+  },
+  {
+   "scene": 5,
+   "fix": "Rama and Lakshmana are cut at the left edge; reframe."
+  },
+  {
+   "scene": 6,
+   "fix": "Lakshmana is cut at the left edge and no desert is shown; reframe and add the ochre grade."
+  },
+  {
+   "scene": 7,
+   "fix": "Sita is small and at the edge; centre and enlarge her."
+  },
+  {
+   "scene": 8,
+   "fix": "The left figure's face is at the frame edge; add margin."
+  },
+  {
+   "scene": 9,
+   "fix": "The final bridge image is faint and unreadable; tighten the crop and boost contrast."
+  }
+ ]
+}
