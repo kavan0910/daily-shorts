@@ -1,6 +1,6 @@
 # Katha Unheard: the picture standard
 What Kavan asked for on 2026-12-29: painted, expressive characters whose feelings read without a word. References (study them, never copy shots, words or designs): instagram.com/reel/DhQgdkiS6KC (Draupadi), DhDljQRI5rr (Hanuman and Garuda), DhSCYRrBs56 (Karna: the closest, vertical).
-**Status: being tested. The 11-second test clip was sent to Kavan on 2026-12-29 and waits for an answer.** Tools: `film.py`. Everything is free and runs on the Mac.
+**Status: Kavan approved the look and the movement on 2026-12-29, from an 11-second test. Not approved: how the shots connect. They felt like different themes with no link between them.** Tools: `film.py`. Everything is free and runs on the Mac.
 
 ## What the references share
 - A face, a pair of eyes or a hand fills the frame in more than half of the shots.
@@ -35,7 +35,15 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 | Awe | eyes widen, brows lift gently, mouth closed | gold light arriving on the face |
 | Surrender | eyes close, head bows over joined palms | light softens, slow pull back |
 
+## One film, not six pictures (Kavan's note on the test)
+- Before painting, write one line for the whole video: place, time of day, weather, two main colours, one light colour. Every prompt carries that line word for word.
+- The light may change only when the story changes it, and we see it happen in a shot.
+- One drawing style: same line weight, same shading, same face shape. Paint every shot from the master portrait, never from words alone.
+- Each shot hands over to the next: a look, then what is looked at; a hand moves, then what it touches; the same object, wind or light carries across the cut.
+- Lay all first frames side by side before any movement is made. If one looks like another film, paint it again.
+
 ## A frame is refused if
+- Beside the other frames it looks like a different film.
 - The face, crown, tilak, beads or clothes differ from the master portrait.
 - The skin colour drifts. Rama and Krishna stay deep blue in every light and every distance; wide shots lose it most.
 - A god has glowing or strangely coloured eyes, looks frightened in a comic way, cruel, hurt or undignified. Bare skin beyond the traditional dress.
