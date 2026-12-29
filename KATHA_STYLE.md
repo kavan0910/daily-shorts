@@ -42,6 +42,15 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - Each shot hands over to the next: a look, then what is looked at; a hand moves, then what it touches; the same object, wind or light carries across the cut.
 - Lay all first frames side by side before any movement is made. If one looks like another film, paint it again.
 
+## Fight scenes
+- Two sides, two colours, never mixed: one warm, one cold. The hero is the only warm thing in a cold picture, or the other way round.
+- Order: how big the danger is, one brave act, he loses something, quiet, the eyes, the rise, one great blow, stillness.
+- The god hardly moves. The enemy runs, he stands.
+- Camera: low and close for power; from behind the small one's shoulder for size; from the giant's shoulder looking down; straight above for a trap. A new view about every 2 seconds in a fight, one long view for awe.
+- Cover the hard frames: dust, a flash, a wheel or a wing passing the lens hides the cut. Our painter is weak at fast hands and weapons, so show the wind-up and the result, not the blow itself.
+- At the clash the drawing may break into ink on one flat colour for a few frames.
+- No blood, no cruelty. The loser keeps his dignity.
+
 ## Keep them watching (both channels, Kavan's plan, 2026-12-29)
 - The first 2 seconds hold the strongest picture. A video that begins in the dark shows a flash of its best moment first.
 - Cut dead pauses. No goodbye at the end: the last picture leads back to the first, so it loops.
@@ -49,6 +58,8 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 
 ## Music leads (Kavan, 2026-12-29: "one of the main reasons for the views")
 - Choose the music before the final cut, then cut to it: the reveal lands on the biggest drum hit, quiet pictures sit on quiet music.
+- **The drop:** the sound nearly stops for 2 to 6 seconds before the greatest moment. The picture goes dark and still with it (a kneeling figure, closed eyes). Then the hardest hit and the greatest picture arrive on the same frame, most often **eyes opening**. Keep the very loudest hit for the last blow.
+- Before any shot is animated, mark the hits in the track (`numpy` on the bass) and write one picture beside each big one.
 - Make at least two versions and let Kavan choose by ear. Claude cannot hear them: say so, and never call a track good.
 - Shape: something catches the ear in the first second, a quiet build, one big peak at the reveal, one bell to end, which leads back to the start.
 - Sacred words may be sung only after Kavan has checked every word by ear. A wrong syllable in a prayer is a reason to refuse the track.

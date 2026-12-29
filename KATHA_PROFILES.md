@@ -75,6 +75,23 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - One stone colour, one sky colour. In the Ganesha one, only the tilak glows.
   - For us: stillness is safe and strong. A still god with a moving camera, light and petals also hides the painter's weak spots.
 
+### Fights and power-ups, studied with their sound (2026-12-29)
+Pictures from 30 frames each. The sound was measured in the browser (loudness and bass, many times a second), not heard. "Beat" below means a loud bass hit.
+| Reel | Likes | What happens | What the sound does |
+|---|---|---|---|
+| DhCVPQUS0n3, Abhimanyu, 41 s | 431K | all blue; only the boy, his arrows and eyes are warm. He falls, seven giants rise behind him, he lifts the wheel | the wall breaks on a loud hit at 6.8 s; almost silent from 21 to 25.5 s while he kneels and his eyes light; full force at 25.8 s; the red slash lands on one of the loudest hits, 31.9 s |
+| DfpDgXcO_NI, Hanuman and an army, 28 s | 320K | mace falls, a demon runs at him, he stands with folded arms; eyes shut, eyes open burning, a roar, a giant fist of light | steady beat about every half second; bass nearly gone 18.1 to 19.8 s; biggest hit so far at 20.1 s as the eyes open; the loudest of all, 27.2 s, on the giant fist |
+| DafdgM6vNV3, Krishna's universal form, 36 s | 246K | a dark many-armed giant against fire; Arjuna small, praying, seen from behind, from the chariot, from the god's shoulder | even all the way, no drop; a new view about every 2 seconds |
+| DhCWjw9hth5, Krishna and Kaliya, 45 s | 185K | gold boy, green water; the snake wraps him; one eye opens between the coils; a peacock fan of light bursts out; flute at sunrise | very quiet 22 to 29 s in the coils; loud hit at 30.4 s with the peacock fan; soft ending |
+| Dcf3bNIzDOr, Shiva made of stars, 22 s | 160K | one shot: a galaxy turns out to be Shiva; hand, then trident, then burning eyes | quiet for 8 s, then the bass jumps to about three times as strong and stays |
+| Dg2JL1tRcu8, Shiva in blue flame, 9 s | 125K | one still picture that barely moves: hair, smoke, fire | rises in 3 s and stays even |
+| DgeBEhASU5T, the old king on the elephant, 84 s | 98K | a full story with talk: he begs not to kill his friend's son; ends "let him rest like one" | not measured |
+| DhXqg7GI5Ag, Shakti, 40 s | 43K | arms and weapons light up one at a time; all goes dark; the eyes blaze | dips at 20 to 22 s; the loudest hit at 24.7 s as the light returns |
+| DhBazczqLO4, Karna and Arjuna, 45 s | 25K | fire against water, snake against leap; the wheel sinks, the sky goes dark; two arrows meet, red and black ink | near silence 24 to 30 s at the stuck wheel; back at 31 s with the lightning bow; the loudest hit, 39.5 s, on the clash |
+
+**Kavan was right about the music:** in six of the eight measured, the biggest picture sits on the biggest change in the sound. Five of them go nearly quiet just before it. That fits choosing the music first, though it cannot prove it.
+**Likes do not follow polish:** the same maker's Kaliya has 185K and Karna 25K, posted the same day. Followers, song and subject matter too.
+
 ## Story type Kavan wants: the power-up (2026-12-29)
 A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.
 **Beats:** 1. the limit (a vow, a doubt, a stronger enemy, a forgotten gift). 2. The spark: one face, one word, one tear. 3. Stillness: eyes, breath, a hand closing. 4. The rise: light, wind, size, then the weapon, piece by piece. 5. Whoever sees it: awe or fear on a face. 6. One strike, or the choice not to strike. 7. Quiet, and what it meant.
