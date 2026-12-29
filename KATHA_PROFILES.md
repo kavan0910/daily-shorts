@@ -7,6 +7,7 @@ Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 J
 | https://www.instagram.com/ray.creativee | made two of Kavan's style references: Draupadi's Prayer (DhQgdkiS6KC), Hanuman vs Garuda (DhDljQRI5rr) | not yet |
 | https://www.instagram.com/fabulo.studios | made the closest style reference: Karna, vertical (DhSCYRrBs56) | not yet |
 | https://www.instagram.com/glitchtoreality | reel sent by Kavan, 2026-12-29 (Df4ggc7sFYc) | first look at one reel, below |
+| https://www.instagram.com/divine_visions_ai | sent by Kavan, 2026-12-29, with Shiva's cosmic dance (DgKt57FtnxG) | first look at one reel, below |
 
 ## How to analyse (say to Claude: "analyse the profiles in KATHA_PROFILES.md")
 1. Open each profile in the logged-in browser. Look only: never like, follow or comment.
