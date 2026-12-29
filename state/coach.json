@@ -39,17 +39,41 @@
    "result": "useful",
    "summary": "The only useful new point is a free, one-time check of the YouTube settings: channel keywords, an accurate \"not made for kids\" label, account verification and automatic dubbing. The \"trust score\" and \"warming up\" claims are unproven, and the creator's own channel growth doesn't show that settings caused it.",
    "changed": "Added the settings check as a low-ranked opinion, merged the short-shots advice into the opening entry to stay at 12, added this video as a source for the posting entry, and reworded the character entry to fit our no-people format."
+  },
+  "KNHzlTAAAHA": {
+   "title": "Why Your Shorts Stop at 1K Views (I Tracked 464 Shorts for 2 Days)",
+   "by": "Tested for Creators",
+   "views": 78945,
+   "at": "2026-12-29T10:32:39.009791+00:00",
+   "words": 1821,
+   "result": "useful",
+   "summary": "A creator tracked 464 new Shorts and found that early speed, especially views at 6 hours, largely predicted where each one ended up, and most views arrived within the first day. This is useful for reading our YouTube results sooner and putting effort into the idea and first second, though it is one creator's data and only shows correlation.",
+   "changed": "Added a 6-hour early check, reworded the results-review rule because late take-offs were rare in this data, and added support to the idea, series, length, posting and opening entries."
   }
  },
  "strategies": [
   {
    "area": "idea",
    "strategy": "Keep one format that is understood in a second, such as the hidden story behind an everyday thing, and put the effort into a strong new idea each time.",
-   "how_we_use_it": "Writer: pick only everyday objects a viewer recognises at once, with a surprising problem behind them, and skip famous stories most people have already heard.",
-   "evidence": "Creator reports that which channel posted explained 77% of the difference in views across 3,098 shorts from 47 channels; reading this as format and idea is the creator's interpretation.",
+   "how_we_use_it": "Writer: pick only everyday objects a viewer recognises at once, each with one clear surprising problem that is understood in the first second.",
+   "evidence": "Creator reports that which channel posted explained 77% of the difference in views across 3,098 shorts from 47 channels. A second test of 464 shorts found that within one channel the best was usually 10 times the worst over the same two days; crediting idea and first second is the creator's reading.",
    "proof": "measured across channels",
    "sources": [
-    "mq-lTGn-ykM"
+    "mq-lTGn-ykM",
+    "KNHzlTAAAHA"
+   ]
+  },
+  {
+   "area": "opening",
+   "strategy": "Make the first frame and first second show, with the sound off, what is happening and why it is strange, with something already moving, then keep shots short, uncluttered and matched with sound effects.",
+   "how_we_use_it": "Animator: open on the failure in progress with fast visible motion, then change shot or action every 1 to 3 seconds where easy to follow, add a sound effect to each action, and never put a wall of text over the animation.",
+   "evidence": "In 464 shorts, every one that passed 100,000 views already had over 10,000 at hour 6; that a stronger first second causes this is the creator's inference. Another creator's short opened with sudden movement had a swipe-through rate above 80% against 61% for the first, with other things also changed. Shot length and sound advice was not tested separately.",
+   "proof": "opinion",
+   "sources": [
+    "mq-lTGn-ykM",
+    "1r0eyM7suUg",
+    "seAD0XxksQQ",
+    "KNHzlTAAAHA"
    ]
   },
   {
@@ -59,14 +83,25 @@
    "evidence": "After a short did 5 times its channel's normal, the next 5 were twice as likely to hit; after a flop, about half as likely. This is a correlation.",
    "proof": "measured across channels",
    "sources": [
-    "mq-lTGn-ykM"
+    "mq-lTGn-ykM",
+    "KNHzlTAAAHA"
+   ]
+  },
+  {
+   "area": "series",
+   "strategy": "Read early speed as a first signal: a YouTube Short's views at 6 hours, compared with subscriber count, largely indicate where it will land, and most views arrive within a day.",
+   "how_we_use_it": "Schedule: record each YouTube Short's views at about hour 6 and hour 24; treat under 0.5% of subscribers at hour 6 as a weak idea or first second to learn from, and at least 2% as a promising one.",
+   "evidence": "In 464 shorts from 111 channels, none of 111 with under 300 views at hour 6 reached 10,000 the next day. Under 0.5% of subscribers at hour 6, 0 of 75 reached 10,000; at 2% or more, over 4 in 10 did. For the typical short past 1,000 views, 83% of two-day views came by 24 hours. Correlation from one test.",
+   "proof": "measured across channels",
+   "sources": [
+    "KNHzlTAAAHA"
    ]
   },
   {
    "area": "idea",
    "strategy": "Give an idea direction 20 to 30 videos before dropping it, and do not judge it by the first upload. If there is no real hit by then, change the idea, not the posting time.",
    "how_we_use_it": "Schedule: do not judge the direction on the first 10 videos; review it at 20 to 30 per platform.",
-   "evidence": "Among channels that passed 100,000 views, half did so within their first 7 shorts and only three needed more than 30; a channel's first 10 did a little worse than its normal. One creator's first short stalled near 30,000 views while the second reached 150,000; another's first two got 262 and 1,600 views by day 7 and the third 54,000.",
+   "evidence": "Among channels that passed 100,000 views, half did so within their first 7 shorts and only three needed more than 30; a channel's first 10 did a little worse than its normal. One creator's first two shorts got 262 and 1,600 views by day 7 and the third 54,000.",
    "proof": "measured across channels",
    "sources": [
     "mq-lTGn-ykM",
@@ -75,76 +110,48 @@
    ]
   },
   {
+   "area": "series",
+   "strategy": "Judge results against our own median and study what the outliers share. Late take-offs happen but are uncommon, so do not wait on a slow video before making the next.",
+   "how_we_use_it": "Schedule: per platform, compare videos at least 14 days old against the median of the last 20, mark those at 3 times or more, pass their shared topic type and first frame to the writer, and keep publishing meanwhile.",
+   "evidence": "Of 38 shorts past 1,000 views tracked two full days, only one got more views on day two than day one. Two creators saw late growth, one short reaching just under 50,000 by day 16. The median method is a suggestion, not a test.",
+   "proof": "their own result",
+   "sources": [
+    "mq-lTGn-ykM",
+    "1r0eyM7suUg",
+    "seAD0XxksQQ",
+    "KNHzlTAAAHA"
+   ]
+  },
+  {
    "area": "story",
    "strategy": "Make each video as long as the story needs, with no padding.",
-   "how_we_use_it": "Writer: cut any line that does not add a new problem, fix or reveal, and do not stretch to a target length.",
-   "evidence": "35 to 60 seconds did slightly worse than channel normal; under 20 seconds or over a minute and a half made almost no difference.",
+   "how_we_use_it": "Writer: cut any line that does not add a new problem, fix or reveal, and do not stretch or trim to a target length.",
+   "evidence": "One test found 35 to 60 seconds slightly worse than channel normal and under 20 seconds or over a minute and a half almost no different. A second found the typical short matched its channel's normal at any length.",
    "proof": "measured across channels",
    "sources": [
-    "mq-lTGn-ykM"
+    "mq-lTGn-ykM",
+    "KNHzlTAAAHA"
    ]
   },
   {
    "area": "posting",
    "strategy": "Do not spend effort on posting time or day, and do not expect extra uploads alone to raise views.",
    "how_we_use_it": "Schedule: keep the fixed one video a day per platform at whatever time is reliable.",
-   "evidence": "Every time slot landed within a few percent of channel normal, day of week the same; 3 a day did as well per short as 1. Another creator advises posting at most once a day and not spamming.",
+   "evidence": "Every time slot landed within a few percent of channel normal, day of week the same; 3 a day did as well per short as 1. A second test also found morning, afternoon, evening and night all at channel normal.",
    "proof": "measured across channels",
    "sources": [
     "mq-lTGn-ykM",
-    "jUoywEFYz74"
-   ]
-  },
-  {
-   "area": "title",
-   "strategy": "Add a few relevant hashtags to titles as a small extra, not a main lever.",
-   "how_we_use_it": "Schedule: append one or two accurate topic hashtags to each YouTube title.",
-   "evidence": "Shorts with hashtags in the title did about 5% better than their channel's normal.",
-   "proof": "measured across channels",
-   "sources": [
-    "mq-lTGn-ykM"
-   ]
-  },
-  {
-   "area": "series",
-   "strategy": "Judge results against our own median, give each video time because views can arrive late, and study what the outliers share.",
-   "how_we_use_it": "Schedule: per platform, compare videos at least 14 days old, using the median views of the last 20, mark those at 3 times or more, and pass their shared topic type and first frame to the writer.",
-   "evidence": "One creator's second short stalled after about 11,000 views, then reached just under 50,000 by day 16 and later 150,000. Another's second short had about 18 views at 13 hours, then 500 by the next check. The median method is a suggestion, not a test.",
-   "proof": "their own result",
-   "sources": [
-    "mq-lTGn-ykM",
-    "1r0eyM7suUg",
-    "seAD0XxksQQ"
+    "jUoywEFYz74",
+    "KNHzlTAAAHA"
    ]
   },
   {
    "area": "story",
-   "strategy": "Do not run in a straight line from problem to answer: add a believable setback the viewer did not expect, then recover before the payoff.",
-   "how_we_use_it": "Writer: in every script, let at least one promising fix visibly fail for a true, fact-backed reason before the final solution, without exaggerating the stakes.",
-   "evidence": "One creator used a hook, conflict, comeback and payoff structure and reports 38 seconds average view duration on a 43-second short, with no comparison. The same creator guessed that exaggerated conflict caused complaints on another video.",
+   "strategy": "Do not run in a straight line from problem to answer: add a believable setback the viewer did not expect, then recover before the payoff, and let each success or failure visibly land.",
+   "how_we_use_it": "Writer and animator: let at least one promising fix visibly fail for a true reason, shown through the object and its props (a jam, a spill, a wobble, a clean success) so it reads with the sound off.",
+   "evidence": "One creator reports 38 seconds average view duration on a 43-second short using hook, conflict, comeback and payoff, with no comparison. Another went from 1,600 to 500,000 views after adding expressive characters, with other things also changed; applying this to objects is untested.",
    "proof": "their own result",
    "sources": [
-    "1r0eyM7suUg"
-   ]
-  },
-  {
-   "area": "story",
-   "strategy": "Give the viewer something to feel for, so each success or failure visibly lands.",
-   "how_we_use_it": "Animator: with no people, show the stakes through the object and its props (a jam, a spill, a wobble, a clean success), readable with the sound off.",
-   "evidence": "One creator replaced blank crash dummies with expressive characters and went from 1,600 views on the second short to 500,000 on the third after about two weeks; interface, pacing, music, length and story also differed. Applying this to objects is our untested adaptation.",
-   "proof": "their own result",
-   "sources": [
-    "seAD0XxksQQ"
-   ]
-  },
-  {
-   "area": "opening",
-   "strategy": "Make the first frame show, with the sound off, what is happening and why it is strange, with something already moving, then keep shots short, uncluttered and matched with sound effects.",
-   "how_we_use_it": "Animator: open on the failure in progress with fast visible motion, then change shot or action every 1 to 3 seconds where easy to follow, add a sound effect to each action, and never put a wall of text over the animation.",
-   "evidence": "One creator's second short, opened with sudden movement, had a swipe-through rate above 80% against 61% for the first, with other things also changed. Advice on 1 to 3 second clips, sound effects and removing large text was not tested separately.",
-   "proof": "opinion",
-   "sources": [
-    "mq-lTGn-ykM",
     "1r0eyM7suUg",
     "seAD0XxksQQ"
    ]
@@ -161,37 +168,47 @@
    ]
   },
   {
+   "area": "title",
+   "strategy": "Add a few relevant hashtags to titles as a small extra, not a main lever.",
+   "how_we_use_it": "Schedule: append one or two accurate topic hashtags to each YouTube title.",
+   "evidence": "Shorts with hashtags in the title did about 5% better than their channel's normal.",
+   "proof": "measured across channels",
+   "sources": [
+    "mq-lTGn-ykM"
+   ]
+  },
+  {
    "area": "posting",
    "strategy": "Set up the YouTube channel once: accurate topic keywords and country, a truthful audience setting, account verification and automatic dubbing.",
    "how_we_use_it": "Schedule: ask the owner once to add keywords about how everyday machines work, set \"not made for kids\" since this is general family viewing, complete the free feature verification if willing, and turn on automatic dubbing if offered.",
-   "evidence": "One creator says these settings help YouTube know the channel's topic and that a real person runs it; no comparison was made, and the creator says trust score is not an official YouTube measure.",
+   "evidence": "One creator says these settings help YouTube know the channel's topic and that a real person runs it; no comparison was made.",
    "proof": "opinion",
    "sources": [
     "jUoywEFYz74"
    ]
   }
  ],
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "usage": {
   "models": {
    "claude-sonnet-5-6": {
     "inputTokens": 2,
-    "outputTokens": 3654,
+    "outputTokens": 3045,
     "cacheReadInputTokens": 0,
-    "cacheCreationInputTokens": 9453,
+    "cacheCreationInputTokens": 9187,
     "webSearchRequests": 0,
-    "costUSD": 0.074356,
+    "costUSD": 0.067202,
     "contextWindow": 1000000,
     "maxOutputTokens": 128000,
-    "thinkingTokens": 899,
+    "thinkingTokens": 0,
     "cacheCreationEphemeral5mInputTokens": 0,
-    "cacheCreationEphemeral1hInputTokens": 9453,
+    "cacheCreationEphemeral1hInputTokens": 9187,
     "canonicalModel": "claude-sonnet-5-6",
     "provider": "firstParty",
     "costBasis": "list"
    }
   },
-  "api_price_usd": 0.074356
+  "api_price_usd": 0.067202
  },
- "turn": 2
+ "turn": 3
 }

@@ -1,33 +1,20 @@
 {
- "visits": 58,
+ "visits": 69,
  "health": {
-  "youtube": "103 videos",
-  "tiktok": "112 videos"
+  "youtube": "98 videos",
+  "tiktok": "86 videos"
  },
- "visited": "2026-12-29T02:30:51.746350+00:00",
- "date": "2026-12-28",
+ "visited": "2026-12-29T13:30:54.005202+00:00",
+ "date": "2026-12-29",
  "sample": 90,
  "groups": [
   {
-   "topic": "How bridges are built",
+   "topic": "How bridges and domes are built",
    "fits_us": true,
-   "why": "Underwater bridge building drew 2.8M views in 21 days.",
+   "why": "Puzzle framing: underwater 2.8 million; unsupported dome 619,000 in two days.",
    "videos": 3,
-   "views": 2850000,
-   "median_views": 28000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How Engineers Build Bridges UNDERWATER #3danimation",
-   "url": "https://www.youtube.com/shorts/eex2Ug6xqqs"
-  },
-  {
-   "topic": "How domes and column joints hold buildings up",
-   "fits_us": true,
-   "why": "Dome hit 619K in two days; column test 176K in three.",
-   "videos": 3,
-   "views": 890000,
-   "median_views": 176000,
+   "views": 3447000,
+   "median_views": 619000,
    "platforms": [
     "youtube"
    ],
@@ -35,38 +22,25 @@
    "url": "https://www.youtube.com/shorts/tew8CkDDPVk"
   },
   {
-   "topic": "How car steering works",
+   "topic": "How motorcycle engines work",
    "fits_us": true,
-   "why": "One video reached 745K views in 14 days.",
-   "videos": 1,
-   "views": 745000,
-   "median_views": 745000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D Animation | Car",
-   "url": "https://www.youtube.com/shorts/ccWnhuw3SXk"
-  },
-  {
-   "topic": "How car and motorbike engines and carburettors work",
-   "fits_us": true,
-   "why": "477K in 11 days; 236K in 14 days.",
+   "why": "1.1 million and 966,000 views within nine days.",
    "videos": 2,
-   "views": 713000,
-   "median_views": 356500,
+   "views": 2066000,
+   "median_views": 1033000,
    "platforms": [
     "youtube"
    ],
-   "example": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
-   "url": "https://www.youtube.com/shorts/dWOdmpBeGV4"
+   "example": "Inside a Bike Engine at 12,000 RPM 🏍️",
+   "url": "https://www.youtube.com/shorts/AQxn8OJSqOc"
   },
   {
-   "topic": "How car gearboxes, clutches and drivetrains work",
+   "topic": "How car gears and drivetrains work",
    "fits_us": true,
-   "why": "203K and 359K views within four days.",
-   "videos": 3,
-   "views": 584000,
-   "median_views": 203000,
+   "why": "Four videos; the differential one reached 538,000 views in 14 days.",
+   "videos": 4,
+   "views": 1482000,
+   "median_views": 363500,
    "platforms": [
     "youtube"
    ],
@@ -74,12 +48,12 @@
    "url": "https://www.youtube.com/shorts/BGn4QKAZBFE"
   },
   {
-   "topic": "How the solar system and universe work",
+   "topic": "Space and universe questions",
    "fits_us": false,
-   "why": "285K in two days; 283K in 21 days.",
-   "videos": 2,
-   "views": 568000,
-   "median_views": 284000,
+   "why": "Curiosity questions; up to 285,000 views.",
+   "videos": 4,
+   "views": 681000,
+   "median_views": 192500,
    "platforms": [
     "youtube"
    ],
@@ -87,85 +61,111 @@
    "url": "https://www.youtube.com/shorts/KrTFaWdya3I"
   },
   {
-   "topic": "What if you dug through the Earth",
-   "fits_us": false,
-   "why": "Three videos on one question, 29K to 51K views.",
-   "videos": 3,
-   "views": 126000,
-   "median_views": 46000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "Dig a Hole to China? You'd Have to Start HERE 🌍",
-   "url": "https://www.youtube.com/shorts/mKLJfZiTsOk"
-  },
-  {
-   "topic": "How gears and kinetic mechanisms move",
-   "fits_us": false,
-   "why": "42K in a day and 63K in two days.",
-   "videos": 3,
-   "views": 115000,
-   "median_views": 42000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "Flywheel With 4 Magnet Arms 🧲 How the Star Crank Mechanism Works",
-   "url": "https://www.youtube.com/shorts/zwD_0IIBqZU"
-  },
-  {
-   "topic": "How clocks and watches keep time",
+   "topic": "How car steering works",
    "fits_us": true,
-   "why": "Three recent videos; the tick-tock one hit 66K in a day.",
-   "videos": 3,
-   "views": 100500,
-   "median_views": 29000,
+   "why": "321,000 views in 14 days for a familiar car part.",
+   "videos": 1,
+   "views": 321000,
+   "median_views": 321000,
    "platforms": [
     "youtube"
    ],
-   "example": "Why a clock goes tick tock · How a Watch Escapement Works",
-   "url": "https://www.youtube.com/shorts/MO2ux9wBT6c"
+   "example": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
+   "url": "https://www.youtube.com/shorts/xmiF-VcoYQg"
+  },
+  {
+   "topic": "How home and office machines work",
+   "fits_us": true,
+   "why": "The 3D printer question reached 252,000 views in 14 days.",
+   "videos": 2,
+   "views": 261200,
+   "median_views": 130600,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howitworks #printer",
+   "url": "https://www.youtube.com/shorts/cv_x8X3QXjE"
+  },
+  {
+   "topic": "How clocks keep time",
+   "fits_us": true,
+   "why": "Tick-tock question drew 82,000 views in two days.",
+   "videos": 2,
+   "views": 111000,
+   "median_views": 55500,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "One Falling Weight Becomes a Clock",
+   "url": "https://www.youtube.com/shorts/2gHDxf380NY"
+  },
+  {
+   "topic": "How ratchets and freewheels work",
+   "fits_us": true,
+   "why": "Everyday motion puzzles; modest views, up to 32,000.",
+   "videos": 3,
+   "views": 83400,
+   "median_views": 32000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "60 tiny teeth decide when your wheel is driven and when it rolls free 🚲⚙️",
+   "url": "https://www.youtube.com/shorts/tEn3if6YZuA"
   },
   {
    "topic": "How lifts work",
    "fits_us": true,
-   "why": "A plain title got 19K views in one day.",
+   "why": "Plain title, 30,000 views in one day.",
    "videos": 1,
-   "views": 19000,
-   "median_views": 19000,
+   "views": 30000,
+   "median_views": 30000,
    "platforms": [
     "youtube"
    ],
    "example": "How elevators work",
    "url": "https://www.youtube.com/shorts/IW7GOotltnk"
+  },
+  {
+   "topic": "How planes fly",
+   "fits_us": true,
+   "why": "Step-by-step framing; 4,500 views on its first day.",
+   "videos": 1,
+   "views": 4500,
+   "median_views": 4500,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How A Plane Actually Flies: Step By Step",
+   "url": "https://www.youtube.com/shorts/88UglWWCdi0"
   }
  ],
  "ideas": [
-  "Why does a bicycle let you stop pedalling while the wheels keep spinning? Build the freewheel's tiny clicking catches.",
-  "Why can a small push on the steering wheel turn heavy wheels, even while parking? Build steering assistance piece by piece.",
-  "Why does a wind-up kitchen timer ring at the right moment? Build its spring, gears and bell from nothing.",
-  "Why doesn't a lift fall when it stops between floors? Build the cables, counterweight and safety brake.",
-  "Why do bridges have little gaps in the road? Build a deck that grows and shrinks with the weather.",
-  "Why does a car's outer wheel need to spin faster on bends? Invent the differential on a workbench."
+  "Why does a bicycle stay upright while rolling but topple when it stops?",
+  "Why does a toilet tank stop filling by itself? Build the float valve from nothing.",
+  "Why can a small key turn a lock, but the wrong one can't? Build a pin lock part by part.",
+  "Why is the back of a fridge warm when the inside is cold?",
+  "Why does a retractable pen click out, then click back? Build its tiny turning cam.",
+  "Why can one person lift a whole car with a jack? Build one on the workbench."
  ],
  "usage": {
   "models": {
    "claude-sonnet-5-6": {
     "inputTokens": 2,
-    "outputTokens": 1386,
+    "outputTokens": 1352,
     "cacheReadInputTokens": 0,
-    "cacheCreationInputTokens": 5643,
+    "cacheCreationInputTokens": 5658,
     "webSearchRequests": 0,
-    "costUSD": 0.036435999999999996,
+    "costUSD": 0.036156,
     "contextWindow": 1000000,
     "maxOutputTokens": 128000,
-    "thinkingTokens": 387,
+    "thinkingTokens": 411,
     "cacheCreationEphemeral5mInputTokens": 0,
-    "cacheCreationEphemeral1hInputTokens": 5643,
+    "cacheCreationEphemeral1hInputTokens": 5658,
     "canonicalModel": "claude-sonnet-5-6",
     "provider": "firstParty",
     "costBasis": "list"
    }
   },
-  "api_price_usd": 0.036435999999999996
+  "api_price_usd": 0.036156
  }
 }
