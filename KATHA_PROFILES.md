@@ -128,3 +128,18 @@ Feelings: stillness, wonder, power, warmth. Words: at most one line in Hindi or 
 
 **Master portrait:** `cast/ganesha.png`, approved by Kavan on 2026-12-29, who asked for Mushak, his mouse, to be with him: always at the foot of the throne. Four arms: axe and rope noose above, blessing palm and modak below; his right tusk is the broken one. The video opens and ends on this same view: first dark with one lamp, last glowing with many.
 **The one line for every prompt of this video:** inside an ancient dark stone temple before dawn, deep indigo shadows and marigold orange, lit only by the golden flames of small oil lamps, thin incense smoke.
+
+## Next Katha video, chosen by Kavan (2026-12-29): how the 12 Jyotirlingas were made
+Topic reference: instagram.com/reel/DheZ-a8g6l1 (kaal.chakra.tales, 27 Dec 2026, 131 seconds, vertical; 402K likes, 2,438 comments in two days). Kavan wants the topic **with far better visuals**.
+**What it does well:** the title is the question people ask; the light pillar is the first frame; one Hindi storyteller; every shrine gets a name, a problem and an answer in about 7 seconds; a map holds it together; it ends on "twelve places, twelve stories, one light".
+**Where we beat it:** its figures are tiny flat paper cut-outs with no faces, Shiva stands the same way in every shrine, and the sound stays at one level for the whole 131 seconds, with no silence and no drop.
+**Our idea in one line:** one endless light, and the twelve places it touched the earth.
+**Our shape, 60 to 75 seconds:**
+1. (0 to 3) Dark. The ground cracks, and a pillar of fire goes up through the clouds, two tiny gods before it. "12 Jyotirlingas: how were they made?"
+2. (3 to 18) Who is greater? Brahma flies up as a swan, Vishnu digs down as a boar. Faces, effort, no end. Never mock either god.
+3. (18 to 24) Silence. In the light, one calm face: Shiva opens his eyes.
+4. (24 to 30) The drop: the pillar bursts into twelve lights over a night map of India. Like and subscribe line here.
+5. (30 to 62) Twelve shrines, one mighty picture each, on the beat, with its name; four get a real moment (Somnath's fading moon, Kedarnath in the snow, Kashi lifted on the trident, Rama at Rameshwaram).
+6. (62 to 70) All twelve lights join into one pillar, which is the first frame again.
+**Checked:** the twelve names and places in the Shiva Purana, Kotirudra Samhita 1.21-24 and Shatarudra Samhita 42; the pillar, swan and boar in Vidyeshvara Samhita 7. The light dividing into twelve is told by tradition: say "it is said". Still to check: each shrine's own story, Kotirudra 14 to 33. The places of Vaidyanath and Nageshwar are claimed by more than one temple, so the map shows lights, and the caption claims nothing about them.
+
