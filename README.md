@@ -10,7 +10,7 @@ The videos are 3D build, goal or evolution stories (`builds.py`, `kit3d.js`, thr
 | `./shorts connect` | Add the Buffer key and choose the accounts |
 | `./shorts post` | Post a finished video that was never sent |
 | `./shorts report` | The analyst's latest report on your numbers and trends |
-| `./shorts dashboard` | Open the stats page for all three platforms |
+| `./shorts dashboard` | Open the stats page for YouTube and Instagram |
 | `./shorts learn <YouTube link>` | Have the coach study a video about growing a channel |
 | `./shorts make` | Make the next missing video without posting |
 | `./shorts sync` | Bring this Mac and GitHub in step now (also happens before and after every job) |
