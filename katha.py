@@ -46,7 +46,7 @@ def write_script(base, ep, past):
         n = sum(len(x["narration"].split()) for x in s["scenes"])
         c = check(base, s) if WORDS[0] <= n <= WORDS[1] else {"ok": False, "sources": [], "problems": [f"{n} words, must be {WORDS[0]}-{WORDS[1]}"]}
         if c["ok"] and c["sources"]:
-            s.update(format="katha", say={x["name"]: x["ipa"] for x in s["say"]}, sources=c["sources"])
+            s.update(format="katha", accent="#FFC24B", say={x["name"]: x["ipa"] for x in s["say"]}, sources=c["sources"])
             return base.write(ep / "script.json", s)
         prompt = f"{first}\n\nRewrite this draft and fix every problem (or tell a different story if it cannot be fixed).\nDRAFT: {json.dumps(s, ensure_ascii=False)}\nPROBLEMS: {json.dumps(c['problems'], ensure_ascii=False)}"
     raise base.Rejected("The story did not pass: " + "; ".join(c["problems"])[:300])
