@@ -63,6 +63,17 @@
     "reach": 0,
     "totalTimeWatched": 0,
     "averageTimeWatched": 0
+   },
+   {
+    "age_h": 81.2,
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
    }
   ]
  },
@@ -110,6 +121,13 @@
     "comments": 0,
     "engagementRate": 13.33,
     "views": 15
+   },
+   {
+    "age_h": 81.2,
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "views": 26
    }
   ]
  },
@@ -147,6 +165,18 @@
     "totalTimeWatched": 56.86,
     "averageTimeWatched": 21.73,
     "reach": 149
+   },
+   {
+    "age_h": 81.2,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 8.67,
+    "views": 202,
+    "shares": 5,
+    "saves": 0,
+    "totalTimeWatched": 57.89,
+    "averageTimeWatched": 21.98,
+    "reach": 150
    }
   ]
  },
@@ -184,6 +214,18 @@
     "totalTimeWatched": 47.82,
     "averageTimeWatched": 21.9,
     "reach": 126
+   },
+   {
+    "age_h": 62.9,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 7.87,
+    "views": 171,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 47.85,
+    "averageTimeWatched": 21.75,
+    "reach": 127
    }
   ]
  },
@@ -241,6 +283,17 @@
     "reach": 0,
     "totalTimeWatched": 0,
     "averageTimeWatched": 0
+   },
+   {
+    "age_h": 63.0,
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
    }
   ]
  },
@@ -274,6 +327,11 @@
     "age_h": 37.0,
     "views": 1210,
     "comments": 0
+   },
+   {
+    "age_h": 61.0,
+    "views": 1221,
+    "comments": 0
    }
   ]
  },
@@ -300,6 +358,18 @@
     "totalTimeWatched": 84.11,
     "averageTimeWatched": 35.79,
     "reach": 140
+   },
+   {
+    "age_h": 39.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 6.29,
+    "views": 207,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 84.32,
+    "averageTimeWatched": 34.89,
+    "reach": 143
    }
   ]
  },
@@ -317,6 +387,12 @@
   "snapshots": [
    {
     "age_h": 15.0,
+    "views": 0,
+    "reactions": 1,
+    "comments": 0
+   },
+   {
+    "age_h": 39.0,
     "views": 0,
     "reactions": 1,
     "comments": 0
@@ -338,6 +414,76 @@
    {
     "age_h": 15.0,
     "views": 280,
+    "comments": 0
+   },
+   {
+    "age_h": 39.0,
+    "views": 297,
+    "comments": 0
+   }
+  ]
+ },
+ "6b32c90426472f34b8823a27": {
+  "date": "2026-12-28",
+  "track": "main",
+  "service": "instagram",
+  "title": "How Does a Lock Know It's Your Key?",
+  "hook": "How does a lock know it's your key? No battery. No memory. Just metal. So let's build one, and find out.",
+  "hook_type": "question",
+  "trend": "inside-a-machine engineering explainers",
+  "style": "One big pin tumbler lock cut open on a workbench in a calm blue workshop: dark steel block with bright orange sawn faces",
+  "seconds": 84.20500000000001,
+  "sent": "2026-12-28T23:03:07.170Z",
+  "snapshots": [
+   {
+    "age_h": 15.0,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 9.15,
+    "views": 174,
+    "shares": 7,
+    "saves": 0,
+    "totalTimeWatched": 46.49,
+    "averageTimeWatched": 19.24,
+    "reach": 142
+   }
+  ]
+ },
+ "tiktok-2026-12-28": {
+  "date": "2026-12-28",
+  "track": "main",
+  "service": "tiktok",
+  "title": "How Does a Lock Know It's Your Key?",
+  "hook": "How does a lock know it's your key? No battery. No memory. Just metal. So let's build one, and find out.",
+  "hook_type": "question",
+  "trend": "inside-a-machine engineering explainers",
+  "style": "One big pin tumbler lock cut open on a workbench in a calm blue workshop: dark steel block with bright orange sawn faces",
+  "seconds": 84.20500000000001,
+  "sent": "2026-12-28T18:00:00-05:00",
+  "snapshots": [
+   {
+    "age_h": 15.0,
+    "views": 0,
+    "reactions": 0,
+    "comments": 0
+   }
+  ]
+ },
+ "youtube-2026-12-28": {
+  "date": "2026-12-28",
+  "track": "main",
+  "service": "youtube",
+  "title": "How Does a Lock Know It's Your Key?",
+  "hook": "How does a lock know it's your key? No battery. No memory. Just metal. So let's build one, and find out.",
+  "hook_type": "question",
+  "trend": "inside-a-machine engineering explainers",
+  "style": "One big pin tumbler lock cut open on a workbench in a calm blue workshop: dark steel block with bright orange sawn faces",
+  "seconds": 84.20500000000001,
+  "sent": "2026-12-28T18:00:00-05:00",
+  "snapshots": [
+   {
+    "age_h": 15.0,
+    "views": 44,
     "comments": 0
    }
   ]

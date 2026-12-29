@@ -1,12 +1,12 @@
 # What comes next
 
-Written by the program, 2026-12-29 09:00. `./shorts make` does the next one.
+Written by the program, 2026-12-29 09:34. `./shorts make` does the next one.
 
-**Build next:** 2026-12-31, a new script
+**Build next:** 2026-12-31, "How Does a Click Pen Remember In or Out?", drawing not finished
 
 - **2026-12-29**: How Does a Toilet Flush With No Motor?: posted or scheduled
 - **2026-12-30**: Why Is a Grandfather Clock as Tall as a Person?: posted or scheduled
-- **2026-12-31**: (no title): nothing yet, needs a new script
+- **2026-12-31**: How Does a Click Pen Remember In or Out?: drawing not finished
 
 ## What our viewers taught us
 The stop sign Short held people better than the lighthouse: 85.0% against 69.2% were still there at 0:30, the average viewer saw 77% against 69%, and 65.6% against 61.3% did not swipe away. The likeliest reason is that it opens with a surprising fact about something everyone knows ("yellow, on purpose") and keeps the reason open, while the lighthouse opens with a less familiar object and a setup, then seems to solve its problem in the second beat. This is an early sign from two videos, and the gap in swipes is small; the Times Square video has only 27 views, so it proves nothing.
@@ -17,9 +17,9 @@ The stop sign Short held people better than the lighthouse: 85.0% against 69.2% 
 - When the first question is answered, open a second one at once, as the stop sign did with 'So how did a driver tell stop from, say, curve ahead?'. Save one last part for it, and end when that part clicks in and explains the machine's familiar look.
 
 ## Ideas in line
-- Why Does a Car Need Gears at All? Start with the engine joined straight to the wheels, so it stalls on a slope. Add a small and large cog, more pairs, a sliding collar, a clutch, then rings that match speeds to stop the crunch.
-- How Do You Push Water Uphill With No Electricity? A bucket is slow, so build a hand pump: piston, two one-way flaps, then an air chamber for a steadier flow. Payoff: suction alone cannot lift water much beyond about 10 metres, even with a perfect pump.
-- How Does a Clock Know When One Second Is Over? A falling weight spins the hands far too fast. Add a swinging pendulum and a rocking catch that lets one tooth through per swing and nudges the pendulum to keep it going.
-- How Can One Finger Turn a Heavy Car's Wheels? A bare steering rod is too stiff to turn. Add a long lever, a rack and pinion, then fluid pressure that helps only while you are turning.
-- How Does a Lift Stop Exactly Level With Your Floor? A motor and rope overshoot. Add a counterweight, floor markers, gentle slowing, a brake and a final tiny levelling move.
-- How Does Your Voice Travel Down a Wire? Two cans and a string fade fast. Add a thin skin that shakes, a magnet and coil to turn shaking into current, a matching pair to turn it back, then a stronger signal for distance.
+- How does a clock know how long a second is? Start with a falling weight that races away, add a catch that lets it drop one tooth at a time, then a pendulum to keep the beat even. Payoff: the tick is the catch stopping the wheel.
+- What does a gear stick really move inside your car? Build a gearbox where the gear pairs stay meshed and the stick only locks one to its shaft, then fix the crunch with a clutch and matching rings.
+- How can one engine turn two wheels at different speeds? Build a solid axle that drags a tyre on corners, then split it and add the small gears of a differential. Show both side by side on the same bend.
+- How does a motorcycle turn tiny explosions into a spinning wheel? Build one cylinder: piston, crank, valves, then a flywheel to carry it through the strokes that make no power. Keep it clean and calm, shown as a simple push of hot gas.
+- How does a stapler know which way to bend the legs? Build it from a hammer and a strip of wire: add a channel, pusher spring and shaped plate. Ending: turn the plate and the legs bend outward.
+- How does turning a small wheel steer a whole heavy car? Build a pivoting axle, then separate wheel pivots, a rack and pinion, angled arms so the inner wheel turns more, and power assist.

@@ -820,7 +820,7 @@ def metadata(ep, s):
     urls = list(dict.fromkeys(x["url"] for x in s["sources"] if x["url"].startswith("https://")))[:4]
     promo = f"\n\n{CFG['promo']}" if CFG.get("promo") else ""
     m = {"title": s["title"][:100],
-         "youtube_description": f"{s['description']}\n\nSources:\n" + "\n".join(urls) + promo + f"\n\nNarration and animation made with AI tools.\n\n{tags}",
+         "youtube_description": f"{s['description']}\n\nSources:\n" + "\n".join(urls) + promo + f"\n\nNarration and animation made with AI tools.\n\n#shorts {tags}",
          "tiktok_caption": f"{s['title']}{promo} {tags}"[:2000],
          "instagram_caption": f"{s['title']}\n\n{s['description']}{promo}\n\n{tags}"[:2000]}
     write(ep / "post.json", m)

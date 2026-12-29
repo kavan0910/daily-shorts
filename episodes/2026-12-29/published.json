@@ -10,13 +10,22 @@
   "status": "scheduled",
   "via": "browser",
   "at": "2026-12-29T18:00:00-05:00",
-  "link": null
+  "link": "https://www.tiktok.com/@onestrangereason1/video/7724469552305802514",
+  "numbers": {
+   "views": 0,
+   "reactions": 0,
+   "comments": 0
+  }
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
   "status": "scheduled",
   "via": "browser",
   "at": "2026-12-29T18:00:00-05:00",
-  "link": "https://youtube.com/shorts/nlOUMsHsv7s"
+  "link": "https://youtube.com/shorts/nlOUMsHsv7s",
+  "numbers": {
+   "views": 11,
+   "comments": 0
+  }
  }
 }
