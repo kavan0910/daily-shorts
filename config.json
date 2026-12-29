@@ -19,10 +19,8 @@
   "max_rounds": 2,
   "save_from_week_percent": 90,
   "scout_model": "sonnet",
-  "separate_tiktok": false,
   "browser_services": [
-    "youtube",
-    "tiktok"
+    "youtube"
   ],
   "youtube_channel": "UC0ZASA1f9rzxDk16jgqO2vQ",
   "dashboard_port": 8791,
