@@ -2,6 +2,22 @@
 What Kavan asked for on 2026-12-29: painted, expressive characters whose feelings read without a word. References (study them, never copy shots, words or designs): instagram.com/reel/DhQgdkiS6KC (Draupadi), DhDljQRI5rr (Hanuman and Garuda), DhSCYRrBs56 (Karna: the closest, vertical).
 **Status: Kavan approved the look and the movement on 2026-12-29, from an 11-second test. Not approved: how the shots connect. They felt like different themes with no link between them.** Tools: `film.py`. Everything is free and runs on the Mac.
 
+
+## The recipe: every Katha video passes these ten (from all the reels Kavan sent, 2026-12-29)
+1. **One idea in one line** that a child understands: "He promised never to fight." "Her weapons light up one by one." If it needs two lines, choose another.
+2. **A god people love, a moment they do not expect.** Checked in its scripture. Kinds that worked: power-up, vow broken, search, last stand, arrival, eyes opening.
+3. **The song first**, or our own track. Mark its quiet part and its biggest hit before painting.
+4. **First 2 seconds:** the strongest picture, clear with the sound off.
+5. **One world:** one place, one sky, two colours, one face from one master portrait.
+6. **Something is lost or waited for** before the power comes. Then the drop: dark, still, nearly silent.
+7. **The great moment on the biggest hit**, most often eyes opening or light arriving. The god stays calm.
+8. **A face that feels it:** Mushak, Arjuna, a brother. The viewer feels what that face feels.
+9. **The end leads into the beginning**, so it plays again. Ask for the like and subscribe once, in the middle, in a few words that fit the story.
+10. **The caption:** one line of feeling, a short telling, and one honest question people want to answer. Then only fitting hashtags.
+
+**Which kind to make:** short arrivals and "eyes open" videos (8 to 20 seconds) most often, because they are quick to make and hold people to the end; one longer story or fight (30 to 55 seconds) in between, because stories are what people follow a channel for. Run stories as named series with numbered episodes.
+**Learn from our own numbers:** change one thing at a time (song, length, god, or kind), wait three days, compare stayed to watch, average watched, likes and new subscribers for every 1,000 views. Keep what wins, drop what loses twice. Others' hits are clues, our own viewers decide. Never buy or fake views, likes or followers.
+
 ## What the references share
 - A face, a pair of eyes or a hand fills the frame in more than half of the shots.
 - A new shot about every 1.5 to 2 seconds; each shot carries one feeling or one action.
