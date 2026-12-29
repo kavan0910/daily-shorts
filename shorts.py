@@ -937,7 +937,8 @@ def browser_check():
             reel = re.search(r"/reel/([\w-]+)", rec.get("link") or "") if rec["service"] == "instagram" else None
             if reel and reel[1] in seen.get("instagram_views", {}):
                 rec["numbers"] = {"views": seen["instagram_views"][reel[1]]}
-            row = next((r for r in seen.get(rec["service"], []) if title and r["title"].startswith(title) and r["state"] != "Draft"), None)
+            name = rec.get("title") or title  # TikTok keeps its own caption when a title is changed on YouTube later
+            row = next((r for r in seen.get(rec["service"], []) if name and r["title"].startswith(name) and r["state"] != "Draft"), None)
             if row and row.get("link") and not rec.get("link"):
                 rec["link"] = row["link"]
             if rec.get("via") != "browser" or not row:
