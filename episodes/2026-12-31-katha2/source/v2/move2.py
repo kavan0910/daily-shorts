@@ -1,0 +1,9 @@
+import sys, time; sys.path.insert(0,'/Users/kavanbrahmbhatt/code/daily-shorts')
+import film
+d='/Users/kavanbrahmbhatt/.claude/jobs/bfc93866/tmp/art/g2/'; C=' The characters, their design and the place stay exactly the same.'
+S=[('face', 'p_face', 'The little mouse looks up full of hope and blinks, his whiskers tremble, he lifts the lamp a little higher; the flame flickers warmly on his face. Locked camera.', 2.7), ('out', 'p_face', 'A sudden wind blows from the side, his whiskers and fur flutter, the flame of the lamp bends and goes out, leaving only smoke; everything becomes dark and the mouse looks frightened. Locked camera.', 2.7), ('glow', 'p_glow2', 'Hundreds of oil lamp flames flicker, marigold petals fall slowly through golden light. The elephant-headed god sits still like a statue and holds all four hands exactly where they are, with the axe, the rope, the blessing palm and the sweet; only his ears fan softly. The little mouse looks up at him. Locked camera.', 2.7), ('ride', 'p_ride2', 'The gigantic mouse walks proudly towards us with heavy steps, carrying the elephant-headed god on his back; the god is calm and smiling, his ears sway, marigold petals fall, lamps flicker. The camera slowly moves back.', 2.0), ('lamp', 'p_lamp', 'The little brown mouse walks slowly forward towards the giant dark figure, carefully holding up his small lamp; the flame flickers and its warm light moves over the stone floor. The giant figure stays a still black shape. Very slow camera push in.', 3.0), ('eye', 'q_eye', 'The closed eye opens slowly and wide, and the iris shines bright glowing gold, throwing golden light over the dark skin. Nothing else moves. Locked camera.', 2.7)]
+S=[x for x in S if x[0] in sys.argv[1:]] or S
+for n,p,a,t in S:
+    s=time.time()
+    try: c=film.act(d+p+'.png',a+C,t); open(d+n+'.path2','w').write(str(c)); print(n,round(time.time()-s),c.name,flush=True)
+    except Exception as e: print(n,'FAILED',str(e)[:300],flush=True)
