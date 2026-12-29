@@ -12,10 +12,11 @@ Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 J
 1. Open each profile in the logged-in browser. Look only: never like, follow or comment.
 2. Note followers, how often it posts, and the views of the last 30 or so reels. Work out the usual (median) views.
 3. Take the reels with at least 3 times the usual views, and 3 weak ones to compare. For each: god or story, first picture and first words, length, number of shots, main feeling, music or voice, caption, hashtags.
-4. Write under "Findings" what the hits share and the weak ones lack. Numbers seen on the page, no guesses.
-5. Give 10 ideas for Katha Unheard: story, scripture and chapter, the question, the strongest picture, the feelings in order, and which hit pattern it uses. Mark each popular or little known.
-6. Borrow patterns, never shots, words, characters or music. Check every story against its scripture. Follow `KATHA_STYLE.md` and the story loop in `stories.py`.
-7. Kavan picks from the list. Make no video before that.
+4. Collect concepts, not only style: which moment of a story each hit is built on (a power-up, a vow broken, a test, a rescue, a secret). Kavan finds the ideas in all these reels and accounts worth exploring.
+5. Write under "Findings" what the hits share and the weak ones lack. Numbers seen on the page, no guesses.
+6. Give 10 ideas, at least 4 of them power-up scenes, for Katha Unheard: story, scripture and chapter, the question, the strongest picture, the feelings in order, and which hit pattern it uses. Mark each popular or little known.
+7. Borrow patterns, never shots, words, characters or music. Check every story against its scripture. Follow `KATHA_STYLE.md` and the story loop in `stories.py`.
+8. Kavan picks from the list. Make no video before that.
 
 ## Findings
 The full analysis is still to do. First looks at single reels (frames only, sound not heard; numbers as shown on 2026-12-29):
@@ -34,3 +35,19 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - One red and orange sky from start to end; gold light only when the divine shows.
   - The last picture is the first field again, changed: calm, with light breaking through.
   - The caption tells the story in four short lines and ends with a yes or no question.
+
+## Story type Kavan wants: the power-up (2026-12-29)
+A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.
+**Beats:** 1. the limit (a vow, a doubt, a stronger enemy, a forgotten gift). 2. The spark: one face, one word, one tear. 3. Stillness: eyes, breath, a hand closing. 4. The rise: light, wind, size, then the weapon, piece by piece. 5. Whoever sees it: awe or fear on a face. 6. One strike, or the choice not to strike. 7. Quiet, and what it meant.
+**Two lengths:** about 15 seconds for the power-up alone (like Df4ggc7sFYc), 40 to 70 seconds with the story around it.
+**First ideas, from memory: check each in its scripture before use.**
+| Moment | Weapon or power | Where to check |
+|---|---|---|
+| Hanuman has forgotten his strength; Jambavan reminds him, and he grows to leap the ocean | his own size | Ramayana, Kishkindha Kanda, last chapters |
+| Every god gives Durga a weapon, and she laughs | all of them, one by one | Devi Mahatmya, chapter 2 |
+| Arjuna fights a hunter, loses, and learns it is Shiva | Pashupatastra | Mahabharata, Vana Parva, Kairata |
+| Shiva waits for three flying cities to line up, for one arrow | the bow and a single arrow | Mahabharata, Karna Parva; Shiva Purana |
+| A small boy asks for three steps of land | Vamana grows past the sky | Bhagavata Purana, book 8 |
+| "Is your God in this pillar?" | Narasimha steps out | Bhagavata Purana, book 7 (keep it free of gore) |
+| Rama is tired before Ravana; a sage teaches him a hymn to the Sun | the arrow of Brahma | Ramayana, Yuddha Kanda |
+| Krishna shows Arjuna his universal form, and Arjuna begs him to stop | no weapon at all | Bhagavad Gita, chapter 11 |
