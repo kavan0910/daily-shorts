@@ -115,3 +115,6 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - 25 to 32 seconds, with a small story, even for an arrival: someone small wants something, loses it, is answered.
 - For weapons and objects a sharp painting with light moving over it beats an animated hand.
 - When a song fails for memory Phosphene pauses its whole queue: POST `/queue/resume`.
+
+## Approved: the first Katha video (Kavan, 2026-12-29)
+"One Tiny Lamp Went Out. Then Ganpati Opened His Eyes", 31 s, the version with the song (chosen over the shloka). **This is the standard for the next ones:** dark first frame with one small light, a small hero who loses something, quiet, one glowing eye, the light on the drop, objects on the drum hits, a last picture that surprises. Its clips, paintings and edit (`cut2.py`, `light.py`) are in `episodes/2026-12-31-katha2/source/v2/` on the main Mac; the three scripts are also in `katha_tools/` as examples (their paths are for that video).
