@@ -46,5 +46,13 @@
   "tokens": 345511,
   "week_before": 95,
   "week_after": 96
+ },
+ {
+  "what": "2026-12-31-katha2",
+  "at": "2026-12-29T14:07",
+  "calls": 1,
+  "tokens": 104575,
+  "week_before": 96,
+  "week_after": 96
  }
 ]

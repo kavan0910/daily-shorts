@@ -1,0 +1,90 @@
+{
+ "ok": false,
+ "score": 6.7,
+ "improvements": [
+  {
+   "shots": "Scene 6 (also the title promise)",
+   "lost": "On 'The arrow flew' no arrow or burst of light can be read, only a tiny splash and dark oval patches on the water, and the next sample is already an empty dune field.",
+   "change": "On 'The arrow flew', make the arrow about 3 times longer and thicker (about 25% of frame width), with a gold-white trail 40% of frame width. Follow it from a low camera just above the waves. At impact, add a white-gold burst 60% of frame width for 0.3 s. Then spread a ring of sand (#E0A445) with a bright foam-gold rim outward from that point over 2 s, with dunes rising behind the rim while sea is still visible around it. Remove the dark oval patches.",
+   "points": 0.8
+  },
+  {
+   "shots": "Scenes 9 and 10 (bridge)",
+   "lost": "The bridge reads as a brown mud ridge, two samples are nearly the same angle with a boulder hanging over the monkeys' heads, and no sampled frame shows the low run along it to Lanka.",
+   "change": "Build the bridge from separate rounded boulders about half a monkey wide, in two alternating greys (#8A8580, #6F6A66), with 10% gaps and foam rings, their tops just above the water. On 'Stone by stone' each one drops in with a splash, at intervals shortening from 0.5 s to 0.15 s. Arcs must pass well above or beside heads. On 'reached Lanka' put the camera at deck height, one monkey-height up, and dolly forward along the stones for 2 s until the palace fills 60% of the width.",
+   "points": 0.6
+  },
+  {
+   "shots": "Scenes 2, 3, 6, 7, 10",
+   "lost": "Subjects are often small, with large areas of table front, dark cabinet or bare sky around them: Ravana in front of the palace, Rama on the shore, the orchard and the last wide shot.",
+   "change": "Move the camera in so the subject is at least 60% of frame height and the table rim takes no more than 10% at the bottom. In scene 2 make Ravana 1.6 times taller, shot from below at his waist height, with all ten heads inside 90% of the width. In scene 3's opening, centre Rama and the two monkeys as one group filling the frame. In scene 10, end the rise with Rama still at least 35% of frame height and no dark cabinet visible.",
+   "points": 0.5
+  },
+  {
+   "shots": "Scenes 2, 5, 6, 8, 10",
+   "lost": "Ravana's outer heads, the Ocean god's pointing hand, and Nala at the last shot's middle sample are cut by the frame edge, and Rama shows only as a stray bow and hand at the side.",
+   "change": "Fit every named figure, including hands and heads, inside a 6% side margin. On 'named a far' pull back 15% so the pointing hand is whole. On 'And the Ocean' and 'Would the sea part?' either move the camera so Rama is entirely out of frame, or place him whole in the left third as an over-shoulder figure. Keep Nala wholly inside the frame throughout scene 10.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 5, scene 6 opening",
+   "lost": "The Ocean god barely towers over Rama and seems to sit on the water, his palms look like crossed fists, the arrow tip overlaps his body as if aimed into him, and the arrow does not visibly strain.",
+   "change": "Scale the Ocean god to twice Rama's height and sink him to the waist, with a foam collar and 6 to 8 streams of water falling from shoulders and arms as he rises on 'And the Ocean'. Set his flat palms vertical and touching. On 'it had to strike', lower the bow 25 degrees and turn it away from him. Double the arrow glow and shake the arrow and Rama's forearm by about 3% of frame width at 8 Hz.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scenes 1, 3, 4, 5, 10",
+   "lost": "Rama is shown again and again in the same three-quarter, eye-level view on the same sand slab, so the shots blur together and the storm never feels mighty.",
+   "change": "On 'power on his bow', cut to a close-up of his hands, string and glowing arrowhead filling 70% of the frame. On 'The waters shook', use a low camera at his knee height looking up, with a wave twice his height behind him. Begin scene 3 from behind his shoulder, looking out to sea.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 1 (first 3 seconds)",
+   "lost": "The opening barely changes in the first half second, the arrow's glow is a tiny dot and nothing on screen hints at the desert in the title.",
+   "change": "In frame one, make the arrowhead glow a gold halo about 20% of frame width, with the bow lit gold. Release at 0.3 s. Track the arrow from behind out to sea and, by 2.0 s, show a burst and golden dunes spreading over the far third of the water, filling at least 40% of the frame.",
+   "points": 0.2
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "Enlarge the arrow glow to about 20% of frame width in frame one and release at 0.3 s, so the flight and the golden dunes show within 2 s."
+  },
+  {
+   "scene": 2,
+   "fix": "Make Ravana 1.6 times taller with all ten heads inside the frame. Lift Sita's inner brows and lower her head 20 degrees so she looks sorrowful, not angry."
+  },
+  {
+   "scene": 3,
+   "fix": "Vibhishana's hand stays near his chest in the sampled frame. On the pointing words, extend his whole arm straight toward the sea and turn Rama's head to follow it."
+  },
+  {
+   "scene": 4,
+   "fix": "Change Rama's face with the story: lowered brows and a straight mouth from 'No answer'. Add a low-angle shot with a wave twice his height for 'The waters shook'."
+  },
+  {
+   "scene": 5,
+   "fix": "Sink the Ocean god to the waist at twice Rama's height, join flat palms, and aim the arrow clearly away from his body."
+  },
+  {
+   "scene": 6,
+   "fix": "Show a large arrow with a trail, a burst 60% of frame width and sand spreading in a ring from the impact. Keep the pointing hand inside the frame."
+  },
+  {
+   "scene": 7,
+   "fix": "Frame the orchard with Rama's raised palm large in the foreground, so the growth is clearly his blessing, and crop out the dark cabinet at the bottom."
+  },
+  {
+   "scene": 8,
+   "fix": "Nala is small in the wide shot: move in so he is at least 60% of frame height when labelled. Give him a full five-fingered or flat open palm, since the raised hand reads as a peg."
+  },
+  {
+   "scene": 9,
+   "fix": "Replace the continuous mud-like ridge with separate grey boulders with foam rings, keep flying rocks clear of heads, and add the low dolly along the bridge to Lanka."
+  },
+  {
+   "scene": 10,
+   "fix": "Keep Rama and Nala wholly in frame and at least 35% of frame height to the end of the rise, standing clearly on the bridge stones, with no dark cabinet filling the bottom."
+  }
+ ]
+}
