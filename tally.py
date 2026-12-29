@@ -219,7 +219,7 @@ def upcoming():
     out, today = [], dt.date.today()
     for n in range(base.CFG["days_ahead"] + 1):
         day = str(today + dt.timedelta(days=n))
-        for name in [day] + ([f"{day}-tiktok"] if base.CFG.get("separate_tiktok") and n else []):
+        for name in [day] + ([f"{day}-noon"] if base.CFG.get("noon", {}).get("on") and (n == 1 or (base.EPISODES / f"{day}-noon").exists()) else []) + ([f"{day}-tiktok"] if base.CFG.get("separate_tiktok") and n else []):
             d = base.EPISODES / name
             recs = [r for r in base.read(d / "published.json", {}).values()]
             if (n == 0 and any(r["status"] == "sent" for r in recs)) or (name.endswith("-tiktok") and base.tiktok_taken(d)):
@@ -228,7 +228,7 @@ def upcoming():
             busy = d.exists() and time.time() - max([f.stat().st_mtime for f in d.iterdir()] + [d.stat().st_mtime]) < 1800 and bool(s)
             state = "ready" if st.get("finished") else "making" if busy else "failed today" if st.get("tries", 0) >= 3 and st.get("tried_on") == str(today) else "planned"
             where = [r["service"] for r in recs if r["status"] in ("scheduled", "sent")] or (["tiktok"] if name.endswith("-tiktok") else ["youtube", "instagram"] + ([] if base.CFG.get("separate_tiktok") else ["tiktok"]))
-            out.append({"id": name, "date": day, "track": base.track(d)[0], "title": s.get("title"), "state": state, "platforms": where, "thumb": f"/thumb/{name}.jpg" if (d / "video.mp4").exists() else None, "at": base.CFG["post_time"]})
+            out.append({"id": name, "date": day, "track": base.track(d)[0], "title": s.get("title"), "state": state, "platforms": where, "thumb": f"/thumb/{name}.jpg" if (d / "video.mp4").exists() else None, "at": base.post_time(d)})
     return out
 
 

@@ -9,13 +9,15 @@
     load(ep);
     await Promise.all(D.imgs.map(async (src, i) => { const im = new Image(); im.src = src; await im.decode(); pics[i] = await createImageBitmap(im); }));
   };
+  // the painting stays bright: a light vignette, and a soft shade only where the captions sit
   const shade = document.createElement('canvas'); shade.width = 1080; shade.height = 1920;
   {
     const g = shade.getContext('2d');
-    const v = g.createRadialGradient(540, 820, 500, 540, 900, 1250); v.addColorStop(0, 'rgba(10,4,0,0)'); v.addColorStop(1, 'rgba(10,4,0,.55)');
+    const v = g.createRadialGradient(540, 900, 700, 540, 960, 1250); v.addColorStop(0, 'rgba(10,4,0,0)'); v.addColorStop(1, 'rgba(10,4,0,.22)');
     g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
-    const b = g.createLinearGradient(0, 1150, 0, 1920); b.addColorStop(0, 'rgba(8,3,0,0)'); b.addColorStop(.3, 'rgba(8,3,0,.55)'); b.addColorStop(1, 'rgba(8,3,0,.72)');
-    g.fillStyle = b; g.fillRect(0, 1150, 1080, 770);
+    g.translate(540, 1405); g.scale(1, .26);
+    const b = g.createRadialGradient(0, 0, 0, 0, 0, 620); b.addColorStop(0, 'rgba(8,3,0,.45)'); b.addColorStop(.6, 'rgba(8,3,0,.3)'); b.addColorStop(1, 'rgba(8,3,0,0)');
+    g.fillStyle = b; g.fillRect(-620, -620, 1240, 1240);
   }
   window.SCENES = D.scenes.map(sc => (c, t, d, k) => {
     const s = sc.shots.find(x => t < x.t1) || sc.shots[sc.shots.length - 1];
@@ -26,11 +28,11 @@
     const T = sc.start + t;
     c.save(); c.globalCompositeOperation = 'soft-light';
     const x = -900 + ((T / 11) % 1) * 2900, l = c.createLinearGradient(x - 450, 0, x + 450, 500);
-    l.addColorStop(0, 'rgba(255,190,90,0)'); l.addColorStop(.5, 'rgba(255,205,120,.5)'); l.addColorStop(1, 'rgba(255,190,90,0)');
+    l.addColorStop(0, 'rgba(255,190,90,0)'); l.addColorStop(.5, 'rgba(255,215,140,.3)'); l.addColorStop(1, 'rgba(255,190,90,0)');
     c.fillStyle = l; c.fillRect(0, 0, 1080, 1920); c.restore();
     c.drawImage(shade, 0, 0);
     c.save(); c.globalCompositeOperation = 'lighter';
-    for (let i = 0; i < 34; i++) {
+    for (let i = 0; i < 20; i++) {
       const y = 1960 - ((k.rand(i) * 2000 + T * (28 + 40 * k.rand(i + 50))) % 2000), ex = k.rand(i + 100) * 1080 + Math.sin(T * .6 + i) * 30, r = 2 + 3 * k.rand(i + 150);
       k.glow(c, ex, y, r * 4, '#ff9a2e', .35); k.circle(c, ex, y, r * .6, 'rgba(255,214,140,.55)');
     }

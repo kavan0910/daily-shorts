@@ -1,0 +1,82 @@
+{
+ "ok": false,
+ "score": 6.5,
+ "improvements": [
+  {
+   "shots": "Scene 5 (90%), 6 (12% and 90%), 7 (12%), 8 (50%), 9 (50% of the middle wide and 90%)",
+   "lost": "In the wide shots the submarine is a small strip, roughly half to two thirds of the frame width, with bare blue wall above and bench or cupboards below, so motor, weights, trim tanks and pipes can't be read on a phone.",
+   "change": "Run K.fit on the hull bounding box alone, not on the glass tank, so the hull spans 85-90% of frame width. Centre it at about 50% of frame height and let the glass tank walls leave the frame. Lower the camera to hull height so no cupboards show. For the half-depth shots in scene 8 and the 'It's flying' shot, let the camera travel with the boat and keep the glowing line crossing the full frame.",
+   "points": 0.8
+  },
+  {
+   "shots": "Scene 6",
+   "lost": "The trim fix can't be followed with the sound off: the middle close-up shows a pipe and a handwheel-like pump but neither tank level, the nose dips only a few degrees, and the green tanks are tiny in the wide.",
+   "change": "Tip the nose down 14 degrees when the weight slides, with a thin white dashed level line left beside the hull. Make both trim tanks 1.6 times taller and wider, opaque-rimmed, filled with saturated cyan water. On 'between them', frame side-on so nose tank, pipe and tail tank together fill 90% of the width. Over 2 s the nose level drops from 75% to 25% and the tail level rises from 25% to 75%, with bright dashes running tailward along the pipe, while the hull swings back onto the dashed line. Hide or fade the near side tank to 10% opacity during this shot.",
+   "points": 0.7
+  },
+  {
+   "shots": "Scenes 3 to 9, worst in 5, 6 and 7",
+   "lost": "The near side tank, its frame, roof valves and pipes sit across the cutaway, so the motor, weights, air bottles and trim tanks are dim shapes behind tinted acrylic, unlike the benchmark's clean open section.",
+   "change": "Whenever the script is about something inside the hull, fade the near side tank's walls, water and dots to 10% opacity, keeping only its yellow rim lines. Alternatively, lower the near tank so its roof is below the hull's mid-height. Make the two orange bottles 1.5 times larger, front and centre in the cradle, and thicken the air pipes to twice their diameter in opaque brass. Send large white dots along them in a continuous stream for 2 s from 'let it loose'. In scene 7 at 50%, use a camera only 20 degrees above level so tanks and pipes don't stack over each other.",
+   "points": 0.6
+  },
+  {
+   "shots": "Scenes 2, 3, 4, 5",
+   "lost": "Pale grey steel, pale blue water, glassy blue tanks and a blue wall all sit in the same cool range, so the parts separate weakly compared with the benchmark's red section against teal.",
+   "change": "Paint every cut edge and the inner back wall of the hull a saturated red-orange band three times the present width, with the inner wall a darker warm grey (about #6b6f76). Make side-tank water a deeper saturated blue (#1565c0 at 70% opacity) and air a near-white warm haze. Change the room wall to a muted teal or warm dark grey so it differs from the water. Add a rim light from the upper left on the motor, weights and brass.",
+   "points": 0.5
+  },
+  {
+   "shots": "Scenes 3 to 5, especially 4 at 12% and 50% and 5 at 50%",
+   "lost": "The key ideas are muddy: loose yellow plates float under the box, two white water lines cross the side tank so the stopped level is ambiguous, and the 'Equal push' label touches a tank corner instead of the arrow pairs and crowds the right edge over the motor.",
+   "change": "Remove the loose yellow plates, or hinge them visibly to the hole edges. In scene 4 show only one water line inside the tank, a 10 px bright cyan line at 10% of tank height, and hide the outer tank surface line where it crosses the box. Add a thin dashed mark at the hole level so the small rise can be compared. In scene 5 make one outside and inside arrow pair bright yellow and twice as thick, anchor 'Equal push' to the point where they meet, and place the label above the tank at least 8% of the width in from the edge.",
+   "points": 0.3
+  },
+  {
+   "shots": "Scene 10 (50%), scene 9 (12%), scene 1 (first two frames)",
+   "lost": "The camera glide shows mostly glass edge and bench with no subject, a glass corner post slices across the tail while the propeller arrives, and the opening barely changes in the first half second with the holes too small to see.",
+   "change": "In scene 10, cut the glide to 0.5 s and keep the yellow submarine entering frame before the cup leaves it, aiming the camera at a point that moves from cup to hull. In scene 9, orbit 25 degrees so no glass edge crosses the tail, or hide the near glass pane for this shot. Start scene 1 with the camera already just under the waterline, holes filling 70% of the width with their rims glowing orange, then pull out to the whole boat by 1.5 s.",
+   "points": 0.3
+  },
+  {
+   "shots": "Scene 8 (90%)",
+   "lost": "On the question the frame shows roof valves, the tap and dots, not the empty bronze pivots that set up the wings.",
+   "change": "On 'stay in between', push in from the side-on wide to the nose pivot so it fills 25% of the width, with a pulsing yellow ring around the empty socket and the glowing half-depth line clearly below it. In the last 0.8 s pull back to show both ringed pivots, nose and tail.",
+   "points": 0.3
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "The first frame shows a small boat with tiny, unreadable holes. Open just below the waterline with the holes filling 70% of the width and bright orange rims, then pull out by 1.5 s."
+  },
+  {
+   "scene": 4,
+   "fix": "Delete or visibly hinge the loose yellow plates floating under the box. Show a single bright water line inside the side tank at 10% of its height."
+  },
+  {
+   "scene": 5,
+   "fix": "Move the 'Equal push' label above the tank, at least 8% of the width from the right edge and clear of the motor. Point it at one highlighted outside and inside arrow pair."
+  },
+  {
+   "scene": 6,
+   "fix": "Frame both trim tanks and the pipe together at 90% of the width, with the near side tank faded to 10%. Show one level falling and the other rising while a 14 degree tilt corrects."
+  },
+  {
+   "scene": 7,
+   "fix": "Lower the camera to 20 degrees above level for the valve and tap shot. Thicken the air pipes to twice their diameter and run large white dots continuously from the bottles to the tank roofs."
+  },
+  {
+   "scene": 8,
+   "fix": "End on a push-in to the empty bronze nose pivot with a yellow ring and the half-depth line below, not on the roof valves and tap."
+  },
+  {
+   "scene": 9,
+   "fix": "Orbit 25 degrees or hide the near glass pane so the tank's corner post does not cross the stern and propeller."
+  },
+  {
+   "scene": 10,
+   "fix": "Replace the empty glass-and-bench glide with a 0.5 s move that always keeps either the cup or the yellow submarine at least half the frame wide."
+  }
+ ]
+}

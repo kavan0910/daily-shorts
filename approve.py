@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 EPISODES = ROOT / "episodes"
 MAIL_ENV = ROOT.parent / "spendlens/.env.local"
 LABELS = {"old": "Old look", "new": "New look (Blender)"}
-DAY = re.compile(r"\d{4}-\d\d-\d\d(-katha[12])?")
+DAY = re.compile(r"\d{4}-\d\d-\d\d(-noon|-katha[12])?")
 
 
 def _read(p, default=None):
@@ -139,7 +139,7 @@ def message(c, day, title, versions, link, again=None):
     m = email.message.EmailMessage()
     m["Subject"], m["From"], m["To"] = f"{'Changed as you asked' if again else 'Ready for review'}: {title}", c["ALERT_EMAIL_FROM"] or c["SMTP_USER"], c["SIGNIN_EMAIL_TO"]
     rows = [f"{v['label']}: " + (f"picture score {v['score']}/10" if v["score"] is not None else "not scored") for v in versions]
-    nice = f"{dt.date.fromisoformat(day[:10]):%A, %B} {int(day[8:10])}" + (f" on Katha Unheard, number {day[-1]} of 2," if "katha" in day else "")
+    nice = f"{dt.date.fromisoformat(day[:10]):%A, %B} {int(day[8:10])}" + (f" on Katha Unheard, number {day[-1]} of 2," if "katha" in day else " at noon" if "noon" in day else "")
     ready = f"The {LABELS[again]} for {nice} was made again with your note." if again else f"The video for {nice} is ready."
     m.set_content(f"{ready}\n\n{title}\n\n" + "\n".join(rows) + f"\n\nWatch and approve: {link}\n\nNothing is posted until you approve one.\n")
     m.add_alternative(f"<div style='font:16px/1.5 -apple-system,sans-serif;max-width:480px'><p>{ready}</p><h2 style='margin:0 0 8px'>{html.escape(title)}</h2><ul>" + "".join(f"<li>{html.escape(r)}</li>" for r in rows) +

@@ -19,7 +19,7 @@ CLAUDE = shutil.which("claude", path="/opt/homebrew/bin:/usr/local/bin:" + str(P
 LABEL = "com.kavan.daily-shorts"
 SR = 24000
 MIN_S, MAX_S = 62, 115
-EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-tiktok|-katha[12])?")  # anything else, such as a -rejected- folder, is not an episode
+EPISODE = re.compile(r"(\d{4}-\d\d-\d\d)(-tiktok|-noon|-katha[12])?")  # anything else, such as a -rejected- folder, is not an episode
 
 
 class Rejected(Exception):
@@ -51,13 +51,14 @@ def write(p, obj):
 
 # ---------- Tracks ----------
 def track(ep):
-    """("main", "tiktok" or "katha", date) for an episode folder. Katha is the second channel, with its own two times a day."""
+    """("main", "noon", "tiktok" or "katha", date) for an episode folder. Noon is the first channel's second Short of the day. Katha is the second channel, with its own two times a day."""
     m = EPISODE.fullmatch(ep.name)
     return (m[2].strip("-12") if m and m[2] else "main"), (m[1] if m else ep.name)
 
 
 def post_time(ep):
-    return CFG["katha"]["times"][int(ep.name[-1]) - 1] if track(ep)[0] == "katha" else CFG["post_time"]
+    t = track(ep)[0]
+    return CFG["katha"]["times"][int(ep.name[-1]) - 1] if t == "katha" else CFG["noon"]["time"] if t == "noon" else CFG["post_time"]
 
 
 def episodes(last=None, root=None, katha=False):
@@ -194,7 +195,7 @@ def make_script(ep, ledger):
     past = "\n".join(f"- {e['topic']}" for e in ledger[-120:] if e.get("track") != "katha") or "(none yet)"
     ref = read(STATE / "reference_scripts.json")
     examples, weak = [ref[k] for k in ref["examples"]], ref["weak"]
-    stories.VIEWERS = growth.viewers(STATE)
+    stories.VIEWERS = growth.viewers(STATE) + (stories.NOON if t == "noon" else "")
     log("Thinking of story ideas")
     ideas = read(ep / "ideas.json") or claude(stories.premise_rules(CFG["channel_theme"], CFG["topics_to_avoid"], day, past, analyst.advice(STATE, day, platform)), stories.PREMISES)["premises"]
     score, premise, s, verdict = stories.best_of(claude, ideas, day, SCRIPT, examples, weak, CFG["model"], CFG["model"], log)[0]
@@ -1088,7 +1089,7 @@ def tiktok_fallback(now=None):
 
 
 # ---------- Commands ----------
-def run(post=True):
+def run(post=True, job=None):
     """Keep today and the next days_ahead days filled. Buffer publishes from the cloud, so a sleeping Mac or a failed video does not mean a missed day."""
     for d in (EPISODES, STATE, LOGS):
         d.mkdir(exist_ok=True)
@@ -1099,7 +1100,7 @@ def run(post=True):
         return log("Already running")
     sync.sync(log)
     try:
-        fill(post)
+        job() if job else fill(post)
     finally:
         sync.sync(log)
 
@@ -1125,9 +1126,9 @@ def fill(post):
     todo = [e for e in eps if not sync.covered(e) and not (track(e)[0] == "tiktok" and tiktok_taken(e))]
     if post:
         tiktok_fallback()
-    fill_katha()
     if not todo:
-        return log("Every day is already covered")
+        log("Every day is already covered")
+        return fill_extras()
     if CFG.get("pause_making"):  # the old three.js look is retired; remove this once the Blender look is wired in
         return log("Making new videos is paused while the new look is built")
     # one video per time slot, so a catch-up never drains the Claude plan
@@ -1135,20 +1136,38 @@ def fill(post):
         ok = make_day(todo[0], post)
     if post:  # the main video may only just have been made, and this can be the last slot
         tiktok_fallback()
+    fill_extras()
     if not ok:
         sys.exit(1)
 
 
-def fill_katha():
-    """One Short for the second channel per time slot: two a day, up to a day ahead. A problem here never stops the first channel."""
-    k = CFG.get("katha", {})
-    if not k.get("on"):
-        return
-    days = [EPISODES / f"{dt.date.today() + dt.timedelta(days=n)}-katha{i}" for n in range(k["days_ahead"] + 1) for i in (1, 2)]
-    ep = next((e for e in days if due_time(e) and not sync.covered(e)), None)
-    if ep:
+def fill_extras():
+    """After the main video: one noon Short and one for Katha Unheard per time slot, up to a day ahead. They wait when the weekly Claude limit runs low, so the main video always has its share."""
+    for ep in sorted(EPISODES.glob("*-katha[12]")):  # finished on another Mac: drawn again here without Claude
+        if read(ep / "status.json", {}).get("finished") and due_time(ep) and not sync.covered(ep):
+            make_day(ep, False)
+    for kind, names in (("noon", ["noon"]), ("katha", ["katha1", "katha2"])):
+        if not CFG.get(kind, {}).get("on"):
+            continue
+        days = [EPISODES / f"{dt.date.today() + dt.timedelta(days=n)}-{name}" for n in (0, 1) for name in names]
+        ep = next((e for e in days if due_time(e) and not sync.covered(e)), None)
+        if not ep:
+            continue
+        if (used := week() or 0) >= CFG["extras_until_week_percent"]:
+            return log(f"{ep.name} waits: {used}% of the weekly Claude limit is used")
         with counted(ep.name):
             make_day(ep, False)
+
+
+def next_katha():
+    """`./shorts katha`: the next free Katha Unheard slot, on whichever Mac this is run. Works while katha.on is false."""
+    days = [EPISODES / f"{dt.date.today() + dt.timedelta(days=n)}-katha{i}" for n in range(7) for i in (1, 2)]
+    ep = next((e for e in days if due_time(e) and not read(e / "status.json", {}).get("finished")), None)
+    if not ep:
+        return log("Every Katha slot of the coming week is filled")
+    with counted(ep.name):
+        if not make_day(ep, False):
+            sys.exit(1)
 
 
 def make_day(ep, post):
@@ -1353,7 +1372,9 @@ if __name__ == "__main__":
     elif cmd == "dashboard":
         import dashboard
         dashboard.serve()
+    elif cmd == "katha":
+        run(post=False, job=next_katha)
     elif cmd in ("run", "make", "connect", "post", "status", "on", "off", "report", "login"):
         {"run": run, "make": lambda: run(post=False), "connect": connect, "post": post_waiting, "status": status, "on": schedule_on, "off": schedule_off, "report": report, "login": login}[cmd]()
     else:
-        sys.exit("Use: shorts [run | make | connect | post | status | report | trends | learn <link> | dashboard | login | sync | on | off]")
+        sys.exit("Use: shorts [run | make | katha | connect | post | status | report | trends | learn <link> | dashboard | login | sync | on | off]")

@@ -7,12 +7,20 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - Nothing is posted without Kavan's yes in Review. Show the real score; the aim is 8 or more.
 - Never pay for anything: no paid plans, trials or credits. No movie or anime clips.
 - Hits by others may lend an idea, question, title or caption pattern. Never their words, shots or whole scripts.
+- Two Shorts a day on One Strange Reason: noon (a short surprise about an everyday object, like the stop sign video) and 6 PM. Each asks for a like and subscribe once, partway through.
 - Nothing on screen may break physics. No swoosh or thud sounds.
 - Score scale (Kavan agreed on 2026-12-28): 8.0 = as good as the reference video, whose frames are in `state/reference/` on the main Mac only. Without them the reviewer uses the older scale.
 - The reviewer lists where every point was lost and the exact change that wins it back; fix the biggest losses first.
 - Goal: more YouTube views each time, monetization as early as possible. The first ten seconds decide: see `state/viewers.json`.
 - YouTube and TikTok are posted through the logged-in browser, Instagram through Buffer, only from the main Mac. Never fake engagement.
 - The dashboard is private (Tailscale only, never Funnel): white, minimal, with a dark theme.
+
+## Katha Unheard (second channel, YouTube only)
+- Kavan makes these on another Mac with `./shorts katha`; do not make one on the main Mac unasked. Two a day is the aim, each needs Kavan's yes.
+- English voice, real public-domain Indian paintings, for viewers in India and anyone drawn to Hindu stories. Popular gods, little-known episodes.
+- Paintings first: only tell a story the paintings truly show. Bright pictures, a new view at least every 5 seconds, the right god at the right age.
+- Respectful and true to a named scripture. No politics, no comparing religions, no invented verses.
+- The first try, "Why No Rope Could Tie Little Krishna", was rejected: too dark, and pictures that did not match the words.
 
 ## Working
 - Smallest complete change, reuse what is here, leave one small test for new logic. Run the matching `tests/test_*.py` with `.venv/bin/python`.

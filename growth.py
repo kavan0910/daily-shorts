@@ -44,11 +44,11 @@ def table(state, platform):
     stats = {(r["date"], r.get("track", "main")): r for r in _read(state / "metrics.json", {}).values() if r["service"] == platform}
     rows, seen = [], _read(state / "history.json", {}).get("posts", {})
     for d in sorted((state.parent / "episodes").glob("????-??-??*"), reverse=True):
-        m = re.fullmatch(r"(\d{4}-\d\d-\d\d)(-tiktok)?", d.name)
+        m = re.fullmatch(r"(\d{4}-\d\d-\d\d)(-tiktok|-noon)?", d.name)
         rec = next((r for r in _read(d / "published.json", {}).values() if r.get("service") == platform and r.get("status") == "sent"), None) if m else None
         if not rec:
             continue
-        s, date, track = _read(d / "script.json", {}), m[1], "tiktok" if m[2] else "main"
+        s, date, track = _read(d / "script.json", {}), m[1], m[2][1:] if m[2] else "main"
         r = stats.get((date, track), {})
         views = max([x[1] for x in own.get(re.sub(r"\W", "", s.get("title", "")).lower(), {}).get("snaps", [])] + [x.get("views") or 0 for x in r.get("snapshots", [])] + [x[1] or 0 for x in seen.get(f"{platform}:{d.name}", {}).get("snaps", [])] + [(rec.get("numbers") or {}).get("views") or 0])
         at = rec.get("at") or r.get("sent")
@@ -75,7 +75,7 @@ def planned(state, platform):
     """Scripts already written, newest first, posted or not: these count when taking turns."""
     out = []
     for d in sorted((state.parent / "episodes").glob("????-??-??*"), reverse=True):
-        if re.fullmatch(r"\d{4}-\d\d-\d\d" + ("-tiktok" if platform == "tiktok" else ""), d.name):
+        if re.fullmatch(r"\d{4}-\d\d-\d\d" + ("-tiktok" if platform == "tiktok" else "(-noon)?"), d.name):
             s = _read(d / "script.json", {})
             if s:
                 out.append({"id": d.name, "shape": s.get("shape"), "plan": s.get("plan") or {}})

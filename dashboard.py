@@ -174,11 +174,11 @@ class Handler(BaseHTTPRequestHandler):
                 self._json(200, {"days": approve.days(), "making": approve.making()})
             except Exception as e:
                 self._json(500, {"error": f"Could not read the videos. {type(e).__name__}: {e}"[:300]})
-        elif m := re.fullmatch(r"/review/(\d{4}-\d\d-\d\d(?:-katha[12])?)/(old|new)\.mp4", self.path):
+        elif m := re.fullmatch(r"/review/(\d{4}-\d\d-\d\d(?:-noon|-katha[12])?)/(old|new)\.mp4", self.path):
             import approve
             video = approve.video(m[1], m[2])
             self._video(video) if video else self.send_error(404)
-        elif m := re.fullmatch(r"/thumb/(\d{4}-\d\d-\d\d(?:-tiktok|-katha[12])?)\.jpg", self.path):
+        elif m := re.fullmatch(r"/thumb/(\d{4}-\d\d-\d\d(?:-tiktok|-noon|-katha[12])?)\.jpg", self.path):
             import tally
             picture = tally.thumb(m[1])
             self._send(200, picture.read_bytes(), "image/jpeg") if picture else self.send_error(404)

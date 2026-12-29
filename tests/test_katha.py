@@ -21,10 +21,26 @@ class Crop(unittest.TestCase):
         boxes = [(0, 0, .1, .1), (.9, .9, .3, .3), (0, 0, 1, 1), (.4, .2, .2, .6), (-1, 2, 5, 0)]
         for W, H in ((900, 900), (3400, 2000), (1000, 3000), (4000, 900)):
             for a in boxes:
-                for b in (None, boxes[1]):
-                    for start in ("wide", "close"):
-                        for cx, cy, w in katha.windows([katha.area(x, W, H) for x in (a, b) if x], start, W, H):
-                            self.assertTrue(w > 0 and cx - w / 2 >= -1e-6 and cx + w / 2 <= W + 1e-6 and cy - w * 8 / 9 >= -1e-6 and cy + w * 8 / 9 <= H + 1e-6, (W, H, a, b))
+                for pull in (0, 1):
+                    for cx, cy, w in katha.window(katha.area(a, W, H), pull, W, H):
+                        self.assertTrue(w > 0 and cx - w / 2 >= -1e-6 and cx + w / 2 <= W + 1e-6 and cy - w * 8 / 9 >= -1e-6 and cy + w * 8 / 9 <= H + 1e-6, (W, H, a))
+
+
+class Pictures(unittest.TestCase):
+    def test_no_framing_is_held_long_or_repeated(self):
+        shot = {"art": 1, "boxes": [[.2, .2, .5, .5]]}
+        row = katha.sequence({0: [shot]}, {"scenes": [{"dur": 12}]})[0]
+        self.assertEqual(len(row), 3)
+        self.assertTrue(all(a[1] != b[1] for a, b in zip(row, row[1:])))
+
+    def test_library_filter(self):
+        self.assertTrue(katha.suitable("Krishna lifts Mount Govardhan", ""))
+        for title in ("Portrait of a ruler worshiping Krishna", "Gopis bathing, Krishna steals clothes", "A nobleman", "Mahavira and Indra"):
+            self.assertFalse(katha.suitable(title, ""), title)
+
+    def test_library_lines_fit_the_budget(self):
+        lib = [{"id": f"c{i}", "title": "t" * 90, "note": "n" * 160, "group": f"g{i % 50}"} for i in range(2000)]
+        self.assertLessEqual(len(katha.library_lines(lib, "d")), katha.LINES_CHARS)
 
 
 def fake_base(tmp, answers):
@@ -48,11 +64,12 @@ def fake_base(tmp, answers):
 
 
 SCRIPT = {"title": "t", "hook_text": "h", "topic": "x", "kind": "famous", "voice": "hm_omega", "accent": "#FFC24B", "visual_style": "p", "format": "katha", "description": "d",
-          "hashtags": ["a", "b", "c"], "claims": ["c"], "source": "s", "say": [{"name": "Krishna", "ipa": "kɹˈɪʃnə"}], "scenes": [{"narration": "word " * 20, "visual": "v", "art": ["a", "b", "c"]}] * 7}
+          "hashtags": ["a", "b", "c"], "claims": ["c"], "source": "s", "say": [{"name": "Krishna", "ipa": "kɹˈɪʃnə"}], "scenes": [{"narration": "word " * 20, "visual": "v", "art": [f"c{i}"]} for i in range(7)]}
 CHECK = {"ok": True, "problems": [], "sources": [{"claim": "c", "url": "https://example.org"}]}
-PICK = {"scenes": [{"scene": i + 1, "shots": [{"art": i % 7 + 1, "inside": [0, 0, 1, 1], "boxes": [[.3, .3, .2, .2]], "start": "wide"}]} for i in range(7)]}
+SHOT = {"art": 1, "fits": True, "why": "", "inside": [0, 0, 1, 1], "boxes": [[.3, .3, .2, .2]]}
+PICK = {"scenes": [{"scene": i + 1, "shots": [{**SHOT, "art": i + 1}]} for i in range(7)]}
 REVIEW = {"ok": True, "score": 8, "improvements": [{"shots": "1", "lost": "l", "change": "c", "points": 1}] * 3, "problems": []}
-NEW = {"scenes": [{"scene": 2, "shots": [{**PICK["scenes"][1]["shots"][0], "art": 9}]}]}
+NEW = [{"scene": 2, "shots": [{**SHOT, "art": 7}]}]
 
 
 class Make(unittest.TestCase):
@@ -63,15 +80,11 @@ class Make(unittest.TestCase):
         self.tmp = Path(d.name)
         self.ep = self.tmp / "2026-12-30-katha1"
         Image.new("RGB", (1000, 1400), "orange").save(self.tmp / "a.jpg")
-        art = [{"title": f"p{i}", "artist": "a", "date": "1", "museum": "m", "page": "https://example.org", "license": "CC0", "url": "u", "file": str(self.tmp / "a.jpg"), "w": 1000, "h": 1400} for i in range(9)]
-
-        def collect(base, ep, script):
-            base.write(ep / "art.json", art)
-            return art
-
-        p = mock.patch.object(katha, "collect", collect)
-        p.start()
-        self.addCleanup(p.stop)
+        lib = [{"id": f"c{i}", "title": f"p{i}", "note": "", "group": "g", "artist": "a", "date": "1", "museum": "m", "page": "https://example.org", "license": "CC0", "url": "u", "w": 1000, "h": 1400} for i in range(7)]
+        for name, fn in (("library", lambda base: lib), ("download", lambda base, chosen: chosen), ("picture", lambda base, a: self.tmp / "a.jpg")):
+            p = mock.patch.object(katha, name, fn)
+            p.start()
+            self.addCleanup(p.stop)
 
     def titles(self, folder):
         return [c["title"] for c in json.loads((folder / "script.json").read_text())["credits"]]
@@ -85,21 +98,26 @@ class Make(unittest.TestCase):
         self.assertEqual(s["say"], {"Krishna": "kɹˈɪʃnə"})
         self.assertEqual(len(s["credits"]), 7)
         self.assertEqual(base.MIN_S, 62)
+        answer = {"hook_text": "", "narration": [{"scene": 1, "text": "new words"}], "shots": NEW}
+        before = (self.ep / "old/script.json").read_text()
         work = self.ep / "rework-old"
         work.mkdir()
-        base = fake_base(self.tmp, [{"hook_text": "", "narration": [{"scene": 1, "text": "new words"}], "shots": NEW["scenes"]}])
-        before = (self.ep / "old/script.json").read_text()
-        katha.rework(base, self.ep, work, "change it")
+        katha.rework(fake_base(self.tmp, [answer, CHECK]), self.ep, work, "change it")
         for f in (self.ep / "old").iterdir():
-            self.assertTrue((work / f.name).exists(), f.name)
+            if f.name != "first_review.json":
+                self.assertTrue((work / f.name).exists(), f.name)
         self.assertEqual((self.ep / "old/script.json").read_text(), before)
         self.assertEqual((self.ep / "script.json").read_text(), (work / "script.json").read_text())
-        self.assertIn("p8", self.titles(work))
+        import shutil
+        shutil.rmtree(work)
+        work.mkdir()
+        with self.assertRaises(shorts.Rejected):
+            katha.rework(fake_base(self.tmp, [{**answer, "narration": [{"scene": 1, "text": "wrong words"}]}, {"ok": False, "problems": ["no"], "sources": []}]), self.ep, work, "n")
 
-    def test_wrong_god_is_repicked(self):
+    def test_wrong_god_is_dropped(self):
         bad = {**REVIEW, "problems": [{"scene": 2, "fix": "WRONG GOD: x"}]}
-        katha.make(fake_base(self.tmp, [dict(SCRIPT), CHECK, PICK, bad, NEW]), self.ep, [])
-        self.assertIn("p8", self.titles(self.ep / "old"))
+        katha.make(fake_base(self.tmp, [dict(SCRIPT), CHECK, PICK, bad]), self.ep, [])
+        self.assertNotIn("p1", self.titles(self.ep / "old"))
 
     def test_plan_limit_passes_through(self):
         base = fake_base(self.tmp, [shorts.PlanLimit("used up")])

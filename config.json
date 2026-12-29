@@ -39,7 +39,11 @@
     "times": [
       "08:30",
       "21:30"
-    ],
-    "days_ahead": 1
-  }
+    ]
+  },
+  "noon": {
+    "on": true,
+    "time": "12:00"
+  },
+  "extras_until_week_percent": 94
 }

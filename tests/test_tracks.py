@@ -20,7 +20,7 @@ class Tracks(unittest.TestCase):
         t = tempfile.TemporaryDirectory(); self.addCleanup(t.cleanup); self.root = Path(t.name)
         shorts.write(self.root / "channels.json", CH)
         self.web, self.buffer, self.made = mock.Mock(return_value="link"), mock.Mock(return_value="p"), mock.Mock(return_value=True)
-        for p in (mock.patch.dict(shorts.CFG, approval=False, separate_tiktok=True, pause_making=False, auto_post=True, browser_services=["youtube", "tiktok"], days_ahead=2),
+        for p in (mock.patch.dict(shorts.CFG, noon={"on": False}, katha={"on": False}, approval=False, separate_tiktok=True, pause_making=False, auto_post=True, browser_services=["youtube", "tiktok"], days_ahead=2),
                   mock.patch.object(shorts, "STATE", self.root), mock.patch.object(shorts, "EPISODES", self.root / "ep"),
                   mock.patch.object(shorts, "LOGS", self.root / "logs"), mock.patch.object(shorts, "REPORTS", self.root / "reports"),
                   mock.patch.object(shorts, "notify"), mock.patch.object(shorts, "log"), mock.patch.object(shorts, "reconcile"), mock.patch.object(shorts, "browser_check"),
@@ -224,6 +224,31 @@ class Tracks(unittest.TestCase):
         with mock.patch("builtins.print") as out:
             shorts.report()
         out.assert_called_once_with("2026-01-02")
+
+    def test_noon_and_katha_follow_the_main_video_until_tokens_run_low(self):
+        tomorrow = TODAY + dt.timedelta(days=1)
+        with mock.patch.object(shorts, "make_day", self.made), mock.patch.dict(shorts.CFG, noon={"on": True, "time": "12:00"}, katha={"on": True, "times": ["08:30", "21:30"], "channel": "K"}), \
+             mock.patch.object(shorts, "due_time", lambda e: shorts.track(e)[1] == str(tomorrow)), mock.patch.object(shorts, "week", return_value=50) as week:
+            shorts.fill_extras()
+            self.assertEqual([c[0][0].name for c in self.made.call_args_list], [f"{tomorrow}-noon", f"{tomorrow}-katha1"])
+            self.made.reset_mock(); week.return_value = 95
+            shorts.fill_extras()
+            self.made.assert_not_called()
+
+    def test_katha_from_another_mac_is_drawn_here_even_when_switched_off(self):
+        d = self.root / "ep" / f"{TODAY + dt.timedelta(days=1)}-katha1"
+        shorts.write(d / "status.json", {"finished": True}); shorts.write(d / "old/picks.json", {})
+        with mock.patch.object(shorts, "make_day", self.made), mock.patch.dict(shorts.CFG, katha={"on": False, "times": ["08:30", "21:30"]}):
+            shorts.fill_extras()
+            self.made.assert_called_once_with(d, False)
+            self.made.reset_mock(); shorts.next_katha()  # the free slot after it, never the same one
+            self.assertRegex(self.made.call_args[0][0].name, r"-katha[12]$"); self.assertNotEqual(self.made.call_args[0][0], d)
+
+    def test_each_track_has_its_time_and_place(self):
+        with mock.patch.dict(shorts.CFG, noon={"time": "12:00"}, katha={"times": ["08:30", "21:30"]}, post_time="18:00", separate_tiktok=False):
+            for name, time, services in (("", "18:00", 3), ("-noon", "12:00", 3), ("-katha1", "08:30", 1), ("-katha2", "21:30", 1)):
+                ep = Path(f"2030-01-02{name}")
+                self.assertEqual((shorts.post_time(ep), sum(shorts.meant_for(ep, s) for s in ("youtube", "tiktok", "instagram"))), (time, services))
 
 
 if __name__ == "__main__":

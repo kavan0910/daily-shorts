@@ -54,6 +54,16 @@ Now try your neighbour's key. Almost the same. But one pin sits a hair too high,
 So the lock never knew it was you. It's just five little pins, waiting to line up. And those notches on the key in your pocket? Every one is a measurement."""
 
 
+# the second Short of the day copies what made our best one work (stop sign: 1,222 views, 65.6% stayed, against 48 to 299 views and 60% for the others)
+NOON = """
+THIS ONE IS A SHORT SURPRISE, like our stop sign video, our most watched. These rules win over any others here:
+- The subject is something people see almost every day, with one odd detail in plain sight that nobody can explain: a hole, a gap, a colour, a shape, a number, a sound. The detail must be real, visible in the very first picture, and have one satisfying documented reason.
+- First sentence: the odd fact, said flatly, under 10 words. Second: the obvious explanation, shut out in a few words. Then one question, and only at the end the full reason.
+- The model on the bench proves the reason: take the odd detail away, watch it fail, put it back.
+- 165 to 185 spoken words and 6 or 7 scenes. Nothing that is not needed for the reason.
+"""
+
+
 def premise_rules(theme, avoid, day, past, advice, feedback=""):
     return f"""Think of 10 machines or everyday objects for one short vertical engineering video, published {day}. Ideas only, no scripts yet.
 CHANNEL: {theme}
