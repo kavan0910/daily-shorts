@@ -1,4 +1,4 @@
-import json, sys, tempfile, unittest
+import json, os, sys, tempfile, unittest
 from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
@@ -37,6 +37,16 @@ class Pictures(unittest.TestCase):
         self.assertTrue(katha.suitable("Krishna lifts Mount Govardhan", ""))
         for title in ("Portrait of a ruler worshiping Krishna", "Gopis bathing, Krishna steals clothes", "A nobleman", "Mahavira and Indra"):
             self.assertFalse(katha.suitable(title, ""), title)
+
+    def test_unreachable_sources_leave_the_saved_library(self):
+        with tempfile.TemporaryDirectory() as d:
+            old = [{"id": str(i), "museum": "Wikimedia Commons" if i % 2 else "Cleveland Museum of Art"} for i in range(120)]
+            path = Path(d) / "art" / "library.json"
+            shorts.write(path, old)
+            os.utime(path, (0, 0))  # a month old, so it tries to refresh
+            base = SimpleNamespace(STATE=Path(d), read=shorts.read, write=shorts.write, log=lambda m: None, Rejected=shorts.Rejected)
+            with mock.patch.object(katha, "fetch", side_effect=OSError("down")), mock.patch.object(katha.time, "sleep"):
+                self.assertCountEqual([x["id"] for x in katha.library(base)], [x["id"] for x in old])
 
     def test_library_lines_fit_the_budget(self):
         lib = [{"id": f"c{i}", "title": "t" * 90, "note": "n" * 160, "group": f"g{i % 50}"} for i in range(2000)]

@@ -14,7 +14,7 @@ CATEGORIES = ("Paintings by Raja Ravi Varma", "Works by Raja Ravi Varma", "Ravi 
 STORY_CATEGORY = re.compile(r"Bhagavata|Gita Govinda|Razmnama|Ramayan|Krishna|Shiva|Durga|Hanuman")
 HINDU = re.compile(r"krishna|\brama|\bsita|shiva|\bsiva|parvati|durga|devi\b|vishnu|lakshmi|saraswati|ganesh|hanuman|arjuna|bhima|draupadi|ramayana|mahabharat|bhagavata|purana|\bnala|damayanti|ganga|jatayu|ravana|indra|brahma|\bkali|harishchandra|shakuntala|radha|yas?hoda|balarama|vamana|narasimha|matsya|kurma|varaha|avatar|pandava|kaurava|\bkarna|abhimanyu|savitri|markandeya|dhruva|prah?lada|mohini|kartt?ikeya|skanda|gopi|lakshmana|sugriva|vali\b|bharata|dasharatha|janaka|kamsa|putana|kaliya|govardhan|mahisha|samudra|churning", re.I)
 BAD_TITLE = re.compile(r"portrait|photo|sketch|drawing|damaged|fragment|temple|statue|sculpt|relief|mural|\bmap\b|stamp|\bcover\b|title page|text page|calligraph|colophon|logo|\bcoin\b|emperor|sultan|nawab|maharaj|maharan|nobleman|\bprince\b|akbar", re.I)
-BAD_ANY = re.compile(r"\bnude|naked|topless|\bbath|disrob|\bclothes|erotic|love.?mak|making love|amorous|lovers|behead|severed|cremat|buddh|\bjain|mahavira|kalpa.?sutra|tirthank|islam|\bsikh|nanak|christ", re.I)
+BAD_ANY = re.compile(r"\bnude|naked|topless|\bbath|disrob|\bclothes|erotic|love.?mak|textile|embroider|unfinished|preparatory|under.?drawing|making love|amorous|lovers|behead|severed|cremat|buddh|\bjain|mahavira|kalpa.?sutra|tirthank|islam|\bsikh|nanak|christ", re.I)
 
 
 # ---------- Script ----------
@@ -577,9 +577,9 @@ If pictures change, first use Read to open {', '.join(sheets)} in the current fo
             raise base.Rejected("The changed words did not pass the check: " + "; ".join(c["problems"])[:300])
         script["sources"] = c["sources"] or script["sources"]
     credit(base, work, script, art, picks)
-    if spoken:
+    if spoken or not (work / "timeline.json").exists():  # sound and timings do not travel with the repo
         for f in FILES[1:]:
-            (work / f).unlink()
+            (work / f).unlink(missing_ok=True)
         tl = base.make_voice(work, script)
         drone(work, tl)
     else:

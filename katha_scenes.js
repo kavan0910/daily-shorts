@@ -16,7 +16,7 @@
     const v = g.createRadialGradient(540, 900, 700, 540, 960, 1250); v.addColorStop(0, 'rgba(10,4,0,0)'); v.addColorStop(1, 'rgba(10,4,0,.22)');
     g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
     g.translate(540, 1405); g.scale(1, .26);
-    const b = g.createRadialGradient(0, 0, 0, 0, 0, 620); b.addColorStop(0, 'rgba(8,3,0,.45)'); b.addColorStop(.6, 'rgba(8,3,0,.3)'); b.addColorStop(1, 'rgba(8,3,0,0)');
+    const b = g.createRadialGradient(0, 0, 0, 0, 0, 620); b.addColorStop(0, 'rgba(8,3,0,.28)'); b.addColorStop(.6, 'rgba(8,3,0,.16)'); b.addColorStop(1, 'rgba(8,3,0,0)');
     g.fillStyle = b; g.fillRect(-620, -620, 1240, 1240);
   }
   window.SCENES = D.scenes.map(sc => (c, t, d, k) => {
