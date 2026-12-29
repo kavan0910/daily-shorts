@@ -40,7 +40,7 @@ A machine everyone knows is invented on a workbench, part by part, cut open, wit
 `stories.sharpen` runs on every script. It writes five openings from the 21 formulas of the YouTube agent skill (MIT, kept in `vendor/youtube_skill`) and up to ten titles, narrows them with the skill's `hookscore.py` and `title.py`, and a blind pick decides, with the present version in the running. The skill's own notes say its score cannot predict views, so it only narrows the list.
 
 ## Another Mac
-The private GitHub repo holds the program, its lessons, the scripts and drawings, and `NEXT.md` (what to build next). `sync.py` takes in and sends changes before and after every job.
+The GitHub repo (public, by Kavan's choice) holds the program, its lessons, the scripts and drawings, and `NEXT.md` (what to build next). `sync.py` takes in and sends changes before and after every job.
 1. On the other Mac (Apple chip, Homebrew): `gh auth login`, `gh repo clone kavan0910/daily-shorts`, `cd daily-shorts`, `./setup.sh`, then `claude` once to sign in.
 2. `./shorts make` there makes the next video and sends its script and scenes to GitHub.
 3. The main Mac takes it in at its next time slot (or `./shorts make`), draws the same video in about two minutes without Claude tokens, and shows it in Review.

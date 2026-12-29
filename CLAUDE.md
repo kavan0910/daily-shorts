@@ -28,4 +28,4 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 
 ## Working
 - Smallest complete change, reuse what is here, leave one small test for new logic. Run the matching `tests/test_*.py` with `.venv/bin/python`.
-- Do not name scratch scripts after Python modules. Keep keys and mail settings out of the repo.
+- Do not name scratch scripts after Python modules. The GitHub repo is public by Kavan's choice: never change that, and never put keys, mail settings, email addresses or account details in it.
