@@ -9,6 +9,7 @@ MOVE = "Hand-drawn 2D animated film, ink outlines and cel shading, dramatic ligh
 
 
 def _mflux(tool, model, base, out, prompt, steps, seed, *extra):
+    Path(out).unlink(missing_ok=True)  # mflux never overwrites: it would write name_1.png and leave the old picture here
     r = subprocess.run([ROOT / f".venv-art/bin/{tool}", "--model", model, "--base-model", base, "--prompt", prompt, "--width", "768", "--height", "1360", "--steps", str(steps), "--seed", str(seed), "--mlx-cache-limit-gb", "1", "--low-ram", "--output", str(out), *extra], capture_output=True, text=True, timeout=900)
     if r.returncode or not Path(out).exists():
         raise RuntimeError(f"The picture was not painted: {r.stderr[-300:]}")

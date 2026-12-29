@@ -50,6 +50,22 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - It starts and ends in the same pose, but the ring of fire has become a calm sunrise with petals.
   - Slow poses are held between fast turns, so each one can be admired.
   - For us: one body, one movement carried across every cut. A turn, a petal or a flame may hide the cut.
+- **DcTdNu9ssD4** (instagram.com/reel/DcTdNu9ssD4, 21 Aug 2026, 35 seconds, wide; 2M likes, the biggest here; described as AI-made): Krishna, with the four arms and discus of Vishnu, meets a dark giant among the stars. Looked at as frames only.
+  - The enemy is shown first, huge and burning. Then the camera stands behind him, and he is tiny against the god's chest.
+  - Two colours do the telling: cracked black and orange for the enemy, calm blue and violet for the god.
+  - The god never hurries or shows anger. Calm is what makes him powerful.
+  - The weapon is born in steps: a point of light, a small ring over the finger, then a sun behind his head.
+  - One strike, then dust, then quiet stars. The caption asks which moment to bring alive next.
+- **Df8xpvXt6Y_** (instagram.com/reel/Df8xpvXt6Y_, 19 Nov 2026, 31 seconds, wide; about 812K to 910K likes; labelled AI content, made with a paid tool): Rama comes home, Sita is gone, and he asks the trees, the deer and the river. Looked at as frames only. The best lesson in emotion so far.
+  - Her absence is told by things: a fallen water pot, scattered flowers, an empty hut.
+  - He asks three times (tree, deer, river) in a few plain words, and nobody answers.
+  - The answer is one yellow flower on the water. He holds it to his chest, and only then breaks.
+  - A brother's hand on his shoulder, a covered face, then the eyes lift, changed: grief has become resolve.
+  - The caption is one line of feeling: "A love that made a man ask the trees for help".
+- **Df_O5HvonzD** (instagram.com/reel/Df_O5HvonzD, 20 Nov 2026, 8 seconds, vertical; 918K likes): Shiva lifts his face out of the dark and opens his eyes. One shot, no cut, over a well-known devotional song.
+  - Almost everything is black; only the ash lines on the forehead and the eyes glow orange.
+  - One movement: the head rises, about five seconds pass, the eyes open. That is the whole film.
+  - For us: the cheapest kind of video to make, one or two shots each. A series of "the god opens his eyes" could fill the days between longer stories.
 
 ## Story type Kavan wants: the power-up (2026-12-29)
 A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.
