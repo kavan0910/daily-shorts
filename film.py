@@ -36,7 +36,7 @@ def port():
     return m[1]
 
 
-def act(picture, action, seconds=2.7, seed=7, wait=2400, size=(640, 1152)):
+def act(picture, action, seconds=2.7, seed=7, wait=2400, size=(576, 1024)):
     """LTX-2.5 moves a painted picture, with its own sound. Returns the clip, at 24 pictures a second."""
     base = f"http://127.0.0.1:{port()}"
     form = {"mode": "i2v", "image": str(Path(picture).resolve()), "prompt": MOVE + action, "width": size[0], "height": size[1], "frames": frames(seconds), "frame_rate": 24, "quality": "balanced", "seed": seed, "enhance": "false", "hdr": "false", "upscale": "off", "accel": "off", "temporal_mode": "native", "loras": "[]", "preset_label": f"Katha {Path(picture).stem}"}
@@ -44,6 +44,11 @@ def act(picture, action, seconds=2.7, seed=7, wait=2400, size=(640, 1152)):
         job = json.load(urllib.request.urlopen(base + "/queue/add", urllib.parse.urlencode(form).encode(), timeout=60))["id"]
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Phosphene refused the shot: {e.read().decode()[:300]}")
+    s = json.load(urllib.request.urlopen(base + "/status", timeout=60))
+    got = next(((int(j["params"]["width"]), int(j["params"]["height"])) for j in [s.get("current"), *s["queue"], *s["history"]] if j and j["id"] == job), size)
+    if got != tuple(size):  # it quietly makes a shot smaller when this Mac's memory is too small for the size
+        urllib.request.urlopen(base + "/queue/remove", urllib.parse.urlencode({"id": job}).encode(), timeout=60)
+        raise RuntimeError(f"Phosphene would shrink the shot to {got[0]}x{got[1]}")
     end = time.time() + wait
     while time.time() < end:
         for h in json.load(urllib.request.urlopen(base + "/status", timeout=60))["history"]:
