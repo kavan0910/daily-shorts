@@ -586,13 +586,13 @@
   },
   "@DenisShmalts": {
    "status": "watch",
-   "tried": "2026-12-28T22:31:39.038553+00:00",
+   "tried": "2026-12-29T01:31:34.024684+00:00",
    "videos": [
     {
      "id": "wKNcyVADkXQ",
      "title": "The Evolution of the Burger 🍔",
-     "views": 131000,
-     "per_hour": 13498
+     "views": 163000,
+     "per_hour": 10672
     },
     {
      "id": "TAJyyqzfIEI",
@@ -603,10 +603,10 @@
     {
      "id": "CDr8qFVuA3s",
      "title": "The Evolution of the Warship 🚢⚓",
-     "views": 14000000,
+     "views": 15000000,
      "seconds": 84,
      "date": "2026-12-26",
-     "per_hour": 0
+     "per_hour": 333488
     },
     {
      "id": "LfTU1mWzHRk",
@@ -614,13 +614,13 @@
      "views": 8000000,
      "seconds": 86,
      "date": "2026-12-25",
-     "per_hour": 49993
+     "per_hour": 0
     },
     {
      "id": "sOJ9X0YPbbw",
      "title": "The Evolution of the Fighter Jet ✈️",
-     "views": 7500000,
-     "per_hour": 0
+     "views": 7700000,
+     "per_hour": 66698
     },
     {
      "id": "vX-qyAJj4WU",
@@ -651,20 +651,20 @@
     {
      "id": "JQ_HCSFz9Nc",
      "title": "How Do You Put Out a Burning Torpedo? 🔥⚓",
-     "views": 267000,
-     "per_hour": 500
+     "views": 268000,
+     "per_hour": 333
     },
     {
      "id": "CbRu1hd38qQ",
      "title": "Car Evolution 🚗 #CarEvolution #CarHistory #Cars #3DAnimation",
-     "views": 80000,
-     "per_hour": 0
+     "views": 81000,
+     "per_hour": 333
     },
     {
      "id": "IKvuGg9oeu0",
      "title": "How to Survive on a Deserted Island 🏝️ (Real Story)",
-     "views": 513000,
-     "per_hour": 2500
+     "views": 521000,
+     "per_hour": 2668
     },
     {
      "id": "FLWslUwiSG0",
@@ -676,7 +676,7 @@
      "id": "Qj9k16t7Yxs",
      "title": "How She Survived A 16,000 Foot Fall From The Sky #shorts #aviation #survival",
      "views": 554000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "t_KDCWixHcs",
@@ -687,14 +687,14 @@
     {
      "id": "4cwyrQotL3c",
      "title": "POV: You Survived 9/11 From the 81st Floor",
-     "views": 96000,
-     "per_hour": 0
+     "views": 97000,
+     "per_hour": 333
     },
     {
      "id": "MJgii3hPI5k",
      "title": "How Was the Great Pyramid Built? A New Counterweight Theory",
-     "views": 383000,
-     "per_hour": 500
+     "views": 386000,
+     "per_hour": 1000
     },
     {
      "id": "M9G3Ljgr8gk",
@@ -705,20 +705,20 @@
     {
      "id": "_rqvAMUI7Xc",
      "title": "Pablo Escobar Built His Own Prison",
-     "views": 599000,
-     "per_hour": 1500
+     "views": 604000,
+     "per_hour": 1667
     },
     {
      "id": "Mt13VHYqzEw",
      "title": "The Most Dangerous Job Under a 1,000-Foot Tanker 🦈",
-     "views": 1600000,
-     "per_hour": 0
+     "views": 1700000,
+     "per_hour": 33349
     },
     {
      "id": "2zd5cRXrby8",
      "title": "Why Have These Ants Been at War for Decades? 🐜⚔️",
-     "views": 678000,
-     "per_hour": 3000
+     "views": 690000,
+     "per_hour": 4002
     },
     {
      "id": "cUBoCz2tNTY",
@@ -779,8 +779,8 @@
     {
      "id": "Htz-adQsv8w",
      "title": "What's Inside the Great Pyramid?",
-     "views": 590000,
-     "per_hour": 1000
+     "views": 591000,
+     "per_hour": 333
     },
     {
      "id": "x41f8rAh8uI",
@@ -791,14 +791,14 @@
     {
      "id": "qxeuxCD7veE",
      "title": "Inside the Doomsday Plane: Where the President Survives a Nuclear War",
-     "views": 892000,
-     "per_hour": 1500
+     "views": 895000,
+     "per_hour": 1000
     },
     {
      "id": "otMIyctonXs",
      "title": "The president's nuclear briefcase has no button inside 👀",
-     "views": 904000,
-     "per_hour": 500
+     "views": 906000,
+     "per_hour": 667
     },
     {
      "id": "lMmnBX86_FM",
@@ -827,8 +827,8 @@
     {
      "id": "MAbPrxKXX5Q",
      "title": "Neverland: Michael Jackson's Secret Ranch 🎢",
-     "views": 389000,
-     "per_hour": 0
+     "views": 390000,
+     "per_hour": 333
     },
     {
      "id": "WodoZGFhsyQ",
@@ -894,37 +894,43 @@
     }
    ],
    "median": 1050000,
-   "read": "2026-12-28T22:31:39.038553+00:00",
+   "read": "2026-12-29T01:31:34.024684+00:00",
    "fails": 0
   },
   "@BuiltDifAnimation": {
    "status": "watch",
    "found_by": "They Built This Giant Dome With Nothing Holding It Up",
-   "tried": "2026-12-28T23:31:31.542214+00:00",
+   "tried": "2026-12-29T01:31:39.417263+00:00",
    "videos": [
+    {
+     "id": "XAPm9Eu3AQA",
+     "title": "How Did They Build This on a Rock in the Sea? 🌊 #shorts",
+     "views": 9,
+     "per_hour": null
+    },
     {
      "id": "4vggQEKt-2Q",
      "title": "Two People Climb This Staircase and Never Cross Paths 🤯 #shorts",
-     "views": 2100,
-     "per_hour": 100
+     "views": 2200,
+     "per_hour": 50
     },
     {
      "id": "3Wg0rOPLHoo",
      "title": "They Built This With NO Mortar 🤯 #shorts",
-     "views": 18000,
-     "per_hour": 2002
+     "views": 20000,
+     "per_hour": 999
     },
     {
      "id": "klYrtxmxOHw",
      "title": "How Romans Built Bridges Without Steel 🌉 #shorts",
-     "views": 3800,
-     "per_hour": 67
+     "views": 3900,
+     "per_hour": 50
     },
     {
      "id": "MOMcAGT9-N0",
      "title": "How Medieval Builders Made Giant Cathedrals Without Collapse 🏰 #shorts",
-     "views": 6400,
-     "per_hour": 534
+     "views": 7700,
+     "per_hour": 649
     },
     {
      "id": "KEV3GV71rAw",
@@ -936,7 +942,7 @@
      "id": "PcJeCrnmhVU",
      "title": "How Ancient Humans Moved Water Across a Desert Without Pumps",
      "views": 34000,
-     "per_hour": 334
+     "per_hour": 0
     },
     {
      "id": "d78VTNdyKgs",
@@ -947,14 +953,14 @@
     {
      "id": "LDY3HJa7a-I",
      "title": "How Romans Made Water Flow Uphill (No Pumps!)",
-     "views": 4700,
-     "per_hour": 67
+     "views": 4900,
+     "per_hour": 100
     },
     {
      "id": "VQfRrDBe5ug",
      "title": "How Do You Build 80 Homes on Top of a Parking Garage? 🏔️",
      "views": 21000,
-     "per_hour": 334
+     "per_hour": 0
     },
     {
      "id": "d4A_574xXE8",
@@ -965,8 +971,8 @@
     {
      "id": "0rtFUpOfA9U",
      "title": "How Engineers Built a Bridge for Ships 🚢",
-     "views": 5100,
-     "per_hour": 33
+     "views": 5200,
+     "per_hour": 50
     },
     {
      "id": "J-4LeQKDS40",
@@ -977,10 +983,10 @@
     {
      "id": "tew8CkDDPVk",
      "title": "They Built This Giant Dome With Nothing Holding It Up",
-     "views": 840000,
+     "views": 843000,
      "seconds": 90,
      "date": "2026-12-24",
-     "per_hour": 2669
+     "per_hour": 1498
     },
     {
      "id": "nBzIo52PADc",
@@ -1068,27 +1074,27 @@
     }
    ],
    "median": 3900,
-   "read": "2026-12-28T23:31:31.542214+00:00",
+   "read": "2026-12-29T01:31:39.417263+00:00",
    "fails": 0
   },
   "@why_does_that_work": {
    "status": "watch",
    "found_by": "How the Solar System Really Moves 🪐",
-   "tried": "2026-12-28T23:31:36.772128+00:00",
+   "tried": "2026-12-29T01:31:44.380131+00:00",
    "fails": 0,
    "videos": [
     {
      "id": "KrTFaWdya3I",
      "title": "How the Solar System Really Moves 🪐",
-     "views": 324000,
+     "views": 335000,
      "seconds": 70,
      "date": "2026-12-25",
-     "per_hour": 3336
+     "per_hour": 5494
     },
     {
      "id": "ZbgtsYmmnOo",
      "title": "Missing Square Puzzle Same Pieces, New Hole",
-     "views": 283,
+     "views": 290,
      "per_hour": 3
     },
     {
@@ -1106,8 +1112,8 @@
     {
      "id": "n9T7xASYJnw",
      "title": "Why Microwave Plates Spin Both Ways 🔄",
-     "views": 564,
-     "per_hour": 2
+     "views": 579,
+     "per_hour": 7
     },
     {
      "id": "aSEiMpo0DS4",
@@ -1124,14 +1130,14 @@
     {
      "id": "zk-Ws7L6q4I",
      "title": "Guess the Country Before 256 Spinning Circles Finish 🗺️",
-     "views": 1400,
-     "per_hour": 0
+     "views": 1500,
+     "per_hour": 50
     },
     {
      "id": "O_fKxaeeVG0",
      "title": "Why the Younger Twin Is Older: Daylight Saving ⏰",
-     "views": 550,
-     "per_hour": 0
+     "views": 557,
+     "per_hour": 3
     },
     {
      "id": "dgl2CmF0p-c",
@@ -1143,13 +1149,13 @@
      "id": "598xofmFAVg",
      "title": "Why a Circle's Area Is Secretly a Rectangle 🍕",
      "views": 200,
-     "per_hour": 1
+     "per_hour": 0
     },
     {
      "id": "9dZw9F_2RuM",
      "title": "GPS Satellites Don’t Actually Track You 🛰️",
-     "views": 165,
-     "per_hour": 1
+     "views": 169,
+     "per_hour": 2
     },
     {
      "id": "nwPxzoCZsZA",
@@ -1172,8 +1178,8 @@
     {
      "id": "ZzatvFb_MY4",
      "title": "Zombie Apocalypse Math: How Fast Could Zombies Take Over? 🧟",
-     "views": 648,
-     "per_hour": 0
+     "views": 650,
+     "per_hour": 1
     },
     {
      "id": "0mNd1nwULpY",
@@ -1363,7 +1369,7 @@
     }
    ],
    "median": 1400,
-   "read": "2026-12-28T23:31:36.772128+00:00"
+   "read": "2026-12-29T01:31:44.380131+00:00"
   },
   "@androkidstv": {
    "status": "new",
@@ -2578,31 +2584,31 @@
   "@AutoMechanicWorld-w2s": {
    "status": "watch",
    "found_by": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D",
-   "tried": "2026-12-28T22:31:30.733259+00:00",
+   "tried": "2026-12-29T01:31:26.037365+00:00",
    "videos": [
     {
      "id": "xc82q1cHlhI",
      "title": "Inside a Transparent Car! 🤯 How Every Part Works Together ⚙️🚗 | 3D Animation #Shorts",
-     "views": 645,
-     "per_hour": 0
+     "views": 702,
+     "per_hour": 19
     },
     {
      "id": "4x0v6ugMOIk",
      "title": "How Does a Brake Booster Work? 🚗 The Secret Behind Easy Braking! 🔥 #Shorts",
-     "views": 18000,
-     "per_hour": 3000
+     "views": 22000,
+     "per_hour": 1334
     },
     {
      "id": "CK_Awgv99a8",
      "title": "How Does a Car Alternator Charge the Battery? ⚡ Inside the Alternator",
-     "views": 2200,
-     "per_hour": 100
+     "views": 2300,
+     "per_hour": 33
     },
     {
      "id": "fNg7SNl3T1o",
      "title": "How Hydraulic Brakes Work 🚗 | From Pedal to Caliper",
-     "views": 17000,
-     "per_hour": 0
+     "views": 18000,
+     "per_hour": 333
     },
     {
      "id": "HXJw5eA7Css",
@@ -2778,7 +2784,7 @@
      "views": 749000,
      "seconds": 10,
      "date": "2026-12-10",
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "HBHiIHdiJXc",
@@ -2872,63 +2878,63 @@
     }
    ],
    "median": 4000,
-   "read": "2026-12-28T22:31:30.733259+00:00",
+   "read": "2026-12-29T01:31:26.037365+00:00",
    "fails": 0
   },
   "@Engineering_adda_11": {
    "status": "watch",
    "found_by": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
-   "tried": "2026-12-28T22:31:33.282690+00:00",
+   "tried": "2026-12-29T01:31:28.567598+00:00",
    "videos": [
     {
      "id": "zXbx2y9rX-M",
      "title": "How Does a Four-Stroke Engine Work? ⚙️ | Intake, Compression, Power & Exhaust",
-     "views": 11000,
-     "per_hour": 1300
+     "views": 14000,
+     "per_hour": 1000
     },
     {
      "id": "PsdJEsrH6AE",
      "title": "How a Car Front Suspension System Works 🚗 | All Parts Explained",
-     "views": 34000,
-     "per_hour": 2500
+     "views": 39000,
+     "per_hour": 1667
     },
     {
      "id": "wNJw5H5jkm4",
      "title": "How a Scooter Engine Works 🛵 | Parts & Working Explained",
-     "views": 48000,
-     "per_hour": 500
+     "views": 49000,
+     "per_hour": 333
     },
     {
      "id": "oln67_guZyU",
      "title": "How Does a Wheel Loader Transmission System Work? 🚜⚙️ #Shorts",
-     "views": 14000,
-     "per_hour": 0
+     "views": 15000,
+     "per_hour": 333
     },
     {
      "id": "CXieWPWmHDI",
      "title": "How Does a Manual Transmission & Clutch System Work? ⚙️🚗 #Shorts",
-     "views": 493000,
+     "views": 494000,
      "seconds": 8,
      "date": "2026-12-27",
-     "per_hour": 1000
+     "per_hour": 333
     },
     {
      "id": "YYmuPutWW9I",
      "title": "How Does a Differential Gear Work? 🚗 | Wheel Speed Explained #Shorts",
      "views": 76000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "PRNvSZpZIpo",
      "title": "How Does a Diesel Engine Air Intake & Exhaust System Work? 🚛🔥 #Shorts",
-     "views": 44000,
-     "per_hour": 0
+     "views": 45000,
+     "per_hour": 333
     },
     {
      "id": "G4RzzFWWGFY",
      "title": "How Does a Wheel Loader Work? 🚜 | Working Principle & Key Components",
      "views": 9700,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "yiuXrnd_vsY",
@@ -2939,10 +2945,10 @@
     {
      "id": "6SHwxOVLLoM",
      "title": "How Does an Air Suspension System Work? 🚗 | Explained",
-     "views": 475000,
+     "views": 477000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 1000
+     "per_hour": 667
     },
     {
      "id": "2hJqG3aQieM",
@@ -2953,10 +2959,10 @@
     {
      "id": "unWPah2kYrc",
      "title": "How Does a Manual Transmission Work? ⚙️ | Car Gearbox Explained",
-     "views": 987000,
+     "views": 990000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 1500
+     "per_hour": 1000
     },
     {
      "id": "voQV_0H5tSA",
@@ -2968,19 +2974,19 @@
      "id": "ThwB3hxjemM",
      "title": "How Does a Car Fuel Pump & Injector System Work? ⛽ | Explained",
      "views": 46000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "z6juyXT4LNg",
      "title": "How Does a Car Power Window Work? 🚗 | Window Regulator Explained",
      "views": 81000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "fFjlbn7bJuM",
      "title": "Your Car's Alternator Does More Than You Think! ⚡🚗",
      "views": 259000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "gG89GG9YhFc",
@@ -3088,7 +3094,7 @@
      "id": "xfEnk6b99G4",
      "title": "Steam Turbine Working Explained ⚡ | HP, IP & LP Stages",
      "views": 4500,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "3ew3hOhD4xQ",
@@ -3182,25 +3188,25 @@
     }
    ],
    "median": 49500,
-   "read": "2026-12-28T22:31:33.282690+00:00",
+   "read": "2026-12-29T01:31:28.567598+00:00",
    "fails": 0
   },
   "@RamanScinX": {
    "status": "watch",
    "found_by": "Bike Carburetor Working Explained 🔥 | How Air & Fuel Mix in a Carburetor | 3D An",
-   "tried": "2026-12-28T22:31:36.421437+00:00",
+   "tried": "2026-12-29T01:31:31.123051+00:00",
    "videos": [
     {
      "id": "GsHjJCUl7Lg",
      "title": "8 Types of Car Fluids Explained! 🚗 | Engine Oil, Coolant, Brake Fluid & More | Car Science#shorts",
-     "views": 468,
-     "per_hour": 85
+     "views": 736,
+     "per_hour": 89
     },
     {
      "id": "Jj2c9hBXyFc",
      "title": "Types of Car Smoke Explained! 🚗💨 What Your Exhaust Smoke Reveals About Your Engine#shorts",
      "views": 4000,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "OX68205jUDo",
@@ -3212,13 +3218,13 @@
      "id": "Te9cHWLb3WE",
      "title": "4 Types of Engine Timing Chains You Must Know!#shorts 🔥😱",
      "views": 486,
-     "per_hour": 2
+     "per_hour": 0
     },
     {
      "id": "XthwZVLIYUQ",
      "title": "12 Important Car Sensors You Must Know!#shorts 🔥😱",
      "views": 27000,
-     "per_hour": 500
+     "per_hour": 0
     },
     {
      "id": "uJez5CXkoQQ",
@@ -3313,10 +3319,10 @@
     {
      "id": "kddoEIGqyb8",
      "title": "Bike Carburetor Working Explained 🔥 | How Air & Fuel Mix in a Carburetor | 3D Animation#shorts",
-     "views": 241000,
+     "views": 242000,
      "seconds": 10,
      "date": "2026-12-08",
-     "per_hour": 0
+     "per_hour": 333
     },
     {
      "id": "XgWwFtuHQrY",
@@ -3454,7 +3460,7 @@
     },
     {
      "id": "4Mo1sGddx5w",
-     "title": "पानी में पेंसिल टूटी हुई क्यों दिखाई देती है? 😱 | Light Refraction Explained in Hindi",
+     "title": "Why does a pencil look broken in water? 😱 | Light Refraction Explained",
      "views": 1300,
      "per_hour": 0
     },
@@ -3484,7 +3490,7 @@
     }
    ],
    "median": 2000,
-   "read": "2026-12-28T22:31:36.421437+00:00",
+   "read": "2026-12-29T01:31:31.123051+00:00",
    "fails": 0
   },
   "@Engineeringforall26": {
@@ -3796,7 +3802,7 @@
    "fails": 0
   },
   "@wonky3d": {
-   "status": "new",
+   "status": "watch",
    "found_by": "What Happens When You Shift Gears? ⚙️",
    "tried": "2026-12-28T23:31:39.513283+00:00",
    "videos": [
@@ -3878,7 +3884,7 @@
    "fails": 0
   },
   "@Sometip": {
-   "status": "new",
+   "status": "watch",
    "found_by": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
    "tried": "2026-12-28T23:31:41.969847+00:00",
    "videos": [
@@ -4175,306 +4181,8 @@
    "read": "2026-12-28T23:31:41.969847+00:00",
    "fails": 0
   },
-  "@animpulse-y9v": {
-   "status": "new",
-   "found_by": "Gears Falling⚙️ #roblox #satisfying",
-   "tried": "2026-12-28T23:31:34.031747+00:00",
-   "videos": [
-    {
-     "id": "oTjQgxBpjIM",
-     "title": "Cherries Falling🍒 #roblox #satisfying",
-     "views": 16000,
-     "per_hour": 334
-    },
-    {
-     "id": "p7u6eb7cYPY",
-     "title": "These Bowling Balls Are Made of Tiny Bowling Balls 🤯 #satisfying #shorts",
-     "views": 29000,
-     "per_hour": 334
-    },
-    {
-     "id": "gQ1eyIxphYE",
-     "title": "Mangosteen Face Falling😱🤢 #roblox #satisfying",
-     "views": 38000,
-     "per_hour": 334
-    },
-    {
-     "id": "YJ1gY7LpK7c",
-     "title": "These Basketballs Shatter Instead of Bouncing 🤯 #satisfying #shorts",
-     "views": 65000,
-     "per_hour": 667
-    },
-    {
-     "id": "xaL9IpQ8ChU",
-     "title": "Toy Cars Falling🚗 #roblox #satisfying",
-     "views": 73000,
-     "per_hour": 334
-    },
-    {
-     "id": "3wZ8tRVklP8",
-     "title": "Gears Falling⚙️ #roblox #satisfying",
-     "views": 134000,
-     "per_hour": 334
-    },
-    {
-     "id": "mqsxE-IgH7c",
-     "title": "Basketballs Falling🏀 #roblox #satisfying",
-     "views": 91000,
-     "per_hour": 0
-    },
-    {
-     "id": "WeqawJvcXFY",
-     "title": "Billiard Balls Falling🎱 #roblox #satisfying",
-     "views": 128000,
-     "per_hour": 334
-    },
-    {
-     "id": "0v38rNikqf8",
-     "title": "Neon Balls Falling✨ #roblox #satisfying",
-     "views": 63000,
-     "per_hour": 334
-    },
-    {
-     "id": "_Kfic1wF5H0",
-     "title": "Party Hats Falling🎉 #roblox #satisfying",
-     "views": 113000,
-     "per_hour": 0
-    },
-    {
-     "id": "_uPSku5OQ0I",
-     "title": "Balls Face Falling⚽ #roblox #satisfying",
-     "views": 133000,
-     "per_hour": 334
-    },
-    {
-     "id": "-bj4L56er1A",
-     "title": "Dice Falling🎲 #roblox #satisfying",
-     "views": 51000,
-     "per_hour": 0
-    },
-    {
-     "id": "G9kns0A32EY",
-     "title": "Mushrooms Falling🍄 #roblox #satisfying",
-     "views": 99000,
-     "per_hour": 334
-    },
-    {
-     "id": "NujCGBUHt-Y",
-     "title": "Candies Falling🍬 #roblox #satisfying",
-     "views": 100000,
-     "per_hour": 0
-    },
-    {
-     "id": "Ou90TH_RhTY",
-     "title": "Cucumbers Falling🥒 #roblox #satisfying",
-     "views": 403000,
-     "per_hour": 334
-    },
-    {
-     "id": "X9tTYd1BpAk",
-     "title": "Cherries Falling🍒 #roblox #satisfying",
-     "views": 244000,
-     "per_hour": 0
-    },
-    {
-     "id": "sVgUSJOgAMI",
-     "title": "Easter Eggs Falling🥚✨ #roblox #satisfying",
-     "views": 131000,
-     "per_hour": 0
-    },
-    {
-     "id": "qlUCmoSAoOQ",
-     "title": "Peas Face Falling 😨😫 #roblox #satisfying",
-     "views": 160000,
-     "per_hour": 0
-    },
-    {
-     "id": "TwFqQZKtwe4",
-     "title": "Oranges Falling🍊 #roblox #satisfying",
-     "views": 108000,
-     "per_hour": 0
-    },
-    {
-     "id": "jDMds-Olb7c",
-     "title": "Purple & Teal Candy Sprouting Layers 😝 #3danimation #satisfying",
-     "views": 164000,
-     "per_hour": 0
-    },
-    {
-     "id": "AyXe0teysq4",
-     "title": "Ball Face Falling😭 #roblox #satisfying",
-     "views": 193000,
-     "per_hour": 0
-    },
-    {
-     "id": "aA7g0_gewQQ",
-     "title": "Ice Cream Falling #roblox #satisfying",
-     "views": 81000,
-     "per_hour": 0
-    },
-    {
-     "id": "ph9nRsI_u2U",
-     "title": "Donuts Falling🍩 #roblox #satisfying",
-     "views": 122000,
-     "per_hour": 0
-    },
-    {
-     "id": "XkX0C17fab0",
-     "title": "Christmas Ornaments Falling🎄 #roblox #satisfyin",
-     "views": 60000,
-     "per_hour": 334
-    },
-    {
-     "id": "uVBVFlb3b4I",
-     "title": "Pineapple Face Falling🍍 #roblox #satisfying",
-     "views": 192000,
-     "per_hour": 0
-    },
-    {
-     "id": "4JpQRrz5lQc",
-     "title": "Grapes Falling🍇 #roblox #satisfying",
-     "views": 96000,
-     "per_hour": 0
-    },
-    {
-     "id": "bjYRuDEm9Dg",
-     "title": "Tomatoes Falling🍅 #roblox #satisfying",
-     "views": 178000,
-     "per_hour": 0
-    },
-    {
-     "id": "XUaFLH9pAX8",
-     "title": "Cucumbers Falling🥒 #roblox #satisfying",
-     "views": 417000,
-     "per_hour": 0
-    },
-    {
-     "id": "x2IStFV97CA",
-     "title": "Apples Face Falling🍎 #roblox #satisfying",
-     "views": 147000,
-     "per_hour": 0
-    },
-    {
-     "id": "kwQQX3-I7FU",
-     "title": "DragonFruits Face Falling🥶 #roblox #satisfying",
-     "views": 49000,
-     "per_hour": 0
-    },
-    {
-     "id": "M6p7KMJxCQY",
-     "title": "Polka dot Balloons Falling🎈 #roblox #satisfying",
-     "views": 2000000,
-     "per_hour": 0
-    },
-    {
-     "id": "rDY-7ckQg3I",
-     "title": "Metal Spiral Dice🎲 #satisfying #3danimation",
-     "views": 78000,
-     "per_hour": 0
-    },
-    {
-     "id": "g9wD_iVIpcM",
-     "title": "Strawberries Falling 🍓 #roblox #satisfying",
-     "views": 149000,
-     "per_hour": 0
-    },
-    {
-     "id": "jmOwXKGBAbk",
-     "title": "Snowman Face Falling☃️ #roblox #satisfying",
-     "views": 94000,
-     "per_hour": 0
-    },
-    {
-     "id": "5YLtDfxZJn4",
-     "title": "Pumpkins Face Falling🎃 #roblox #satisfying",
-     "views": 174000,
-     "per_hour": 0
-    },
-    {
-     "id": "9k1BLD2rtdE",
-     "title": "KpopDemonHunter Face Falling #roblox #satisfying",
-     "views": 71000,
-     "per_hour": 334
-    },
-    {
-     "id": "YsIs8nItEAU",
-     "title": "Easter Eggs Falling🥚✨ #roblox #satisfying",
-     "views": 399000,
-     "per_hour": 334
-    },
-    {
-     "id": "pf6rIL_bsK4",
-     "title": "Christmas Trees Falling🎄 #roblox #satisfying",
-     "views": 100000,
-     "per_hour": 0
-    },
-    {
-     "id": "3uP_6pWY79E",
-     "title": "Christmas Ornaments Falling 🎄#roblox #satisfying",
-     "views": 490000,
-     "per_hour": 0
-    },
-    {
-     "id": "MiucOpHEOoA",
-     "title": "Endless Triangle Layers #3danimation #satisfying",
-     "views": 137000,
-     "per_hour": 0
-    },
-    {
-     "id": "dbnzzWnM1Rc",
-     "title": "Ball Face Falling😭 #roblox #satisfying",
-     "views": 252000,
-     "per_hour": 0
-    },
-    {
-     "id": "Up7YK7qajKs",
-     "title": "Pacman Face Falling😭 #roblox #satisfying",
-     "views": 195000,
-     "per_hour": 0
-    },
-    {
-     "id": "qpQkFqB34y8",
-     "title": "Santa Claus Falling🎅 #roblox #satisfying",
-     "views": 114000,
-     "per_hour": 0
-    },
-    {
-     "id": "tOT4S9OaHLs",
-     "title": "Infinite Hexagon Layers 🌟 #3danimation #satisfying",
-     "views": 96000,
-     "per_hour": 0
-    },
-    {
-     "id": "aZO5HQWf-OY",
-     "title": "Cherries Falling🍒 #roblox #satisfying",
-     "views": 221000,
-     "per_hour": 0
-    },
-    {
-     "id": "qBCxO8g6YEY",
-     "title": "Mandarins Falling🍊 #roblox #satisfying",
-     "views": 92000,
-     "per_hour": 0
-    },
-    {
-     "id": "ScVJBdAD5DY",
-     "title": "Roblox Face Falling😵 #roblox #satisfying",
-     "views": 406000,
-     "per_hour": 0
-    },
-    {
-     "id": "j4hiqlYdnHU",
-     "title": "Christmas Ornaments Falling 🎄#roblox #satisfying",
-     "views": 71000,
-     "per_hour": 0
-    }
-   ],
-   "median": 118000,
-   "read": "2026-12-28T23:31:34.031747+00:00",
-   "fails": 0
-  },
   "@curiosity.explained.4u": {
-   "status": "new",
+   "status": "watch",
    "found_by": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howi",
    "tried": "2026-12-29T00:31:29.690295+00:00",
    "videos": [
@@ -4646,79 +4354,80 @@
    "fails": 0
   },
   "@Innerkraft": {
-   "status": "new",
+   "status": "watch",
    "found_by": "What If a Car Had No Differential? Built Piece by Piece #shorts",
-   "tried": "2026-12-28T23:31:29.079536+00:00",
+   "tried": "2026-12-29T01:31:36.553602+00:00",
    "videos": [
     {
      "id": "IYQ4x8ApAxM",
      "title": "Your Foot Can't Stop a Car. This Liquid Can. #shorts",
      "views": 1400,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "l8PvukOXP40",
      "title": "The Little Arm That Shifts Your Bike's Chain Mid-Ride #shorts",
      "views": 1700,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "HL73lH1ngjE",
      "title": "Lift a Car With One Hand? A Screw and a Diamond #shorts",
      "views": 1400,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "irUPkprKB-8",
      "title": "This Zipper Has Hundreds of Teeth and One Tiny Trick #shorts",
      "views": 2700,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "jsXK4d4AM7w",
      "title": "What Stops a Toilet Tank From Overflowing? #shorts",
      "views": 1400,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "JaAiFNZ1VEg",
      "title": "Why a Click Pen Stays Out: The Hidden Twist Inside #shorts",
      "views": 1500,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "heeTF8_cDVk",
      "title": "How a Watch Spring Lasts for Days, Not Seconds #shorts",
      "views": 1300,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "UOa8L5ODc3w",
      "title": "This Lock Opens With the Wrong Key (Until You Add 5 Pins) #shorts",
      "views": 2600,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "8ts6yk1AcaI",
      "title": "What If a Car Had No Differential? Built Piece by Piece #shorts",
      "views": 538000,
-     "per_hour": null
+     "per_hour": 0
     },
     {
      "id": "CRqMW0FVdD0",
      "title": "How a Mechanical Watch Works Without a Battery #shorts",
      "views": 701,
-     "per_hour": null
+     "per_hour": 0
     }
    ],
    "median": 1450,
-   "read": "2026-12-28T23:31:29.079536+00:00",
+   "read": "2026-12-29T01:31:36.553602+00:00",
    "fails": 0
   }
  },
  "rejected": {
   "@TipsHacks1234": "The titles are hack and trick roundups, not explainers of how or why. The newest uploads sit at 0.0x to 0.7x the channel",
-  "@Mapsnap2.0": "Map size comparisons and mirrored-map gimmicks, with no how-things-work format for us to learn from."
+  "@Mapsnap2.0": "Map size comparisons and mirrored-map gimmicks, with no how-things-work format for us to learn from.",
+  "@animpulse-y9v": "Roblox falling-object and satisfying loops. They don't explain how anything works."
  },
  "looked": {
   "yt_tew8CkDDPVk": "2026-12-26",
@@ -4745,102 +4454,101 @@
  },
  "learned": {
   "date": "2026-12-28",
-  "at": "2026-12-28T13:32:05.412259+00:00",
+  "at": "2026-12-29T01:32:10.695489+00:00",
   "lessons": [
    {
-    "lesson": "Ask how one familiar vehicle system works, naming the whole thing people own: gearbox, engine, starting, steering.",
-    "evidence": "Manual transmission 961000 (18.7x) and 728000 (36.4x); power steering 747000 (207.5x); bike carburetor 238000 (122.1x). Weak: knock sensor 7400, mirror housing 1100.",
+    "lesson": "Name a familiar machine and ask how it works. Car drivetrain, gearbox and engine subjects recur among the hits, though the same kind of title also appears among weak videos.",
+    "evidence": "Manual transmission 990K (20x), starter motor 509K (10.3x), Sometip drivetrain 1M (13x), stapler 2M (100x). Weak: diesel turbocharger 2K, PIR sensor 6.3K, electric guitar 2.3K.",
     "confidence": "repeats across channels"
    },
    {
-    "lesson": "A title about an action or result (start, kick start, pump water) is a strong pattern. Pair it with an everyday object.",
-    "evidence": "Car engine start 509000 (9.9x); kick start 186000 (95.4x); pumping water without electricity 19000000 (327.6x). Weak: 'Steam Turbine Working Explained' 4400.",
+    "lesson": "Put two or three versions side by side so the difference can be seen or heard.",
+    "evidence": "Rotary vs Piston 5.3M (17.3x), 2-Stroke vs 4-Stroke 3.9M, water-cement ratio 1.4M (18.2x), column hooks 323K (66.6x), lapping zone 145K (29.9x). Not automatic: V-Twin vs Inline-4 shows 893, though it is among the newest.",
     "confidence": "repeats across channels"
    },
    {
-    "lesson": "'The Evolution of the [machine]' keeps working on one channel, so a step-by-step improvement shape suits big, famous machines.",
-    "evidence": "Warship 13000000 (11.3x), tank 9300000 (8.1x), passenger plane 7500000 (6.5x), fighter jet 6900000 (6.0x). Crane, still new, 2500000 (2.2x).",
+    "lesson": "A concrete predicament or goal with a visible stake can pull far above a channel's norm.",
+    "evidence": "Elevator-top predicament 14M (57.4x), limo sunroof 9.8M (40.2x), pumping water without electricity 20M (347.8x). Weak titles also use predicaments (frozen train 12K), so the shape alone isn't enough.",
+    "confidence": "repeats across channels"
+   },
+   {
+    "lesson": "\"The Evolution of X\" keeps working for large vehicles everyone recognises.",
+    "evidence": "Warship 15M (14.3x), tank 9.6M, passenger plane 8M, fighter jet 7.7M. The burger version shows 163K (0.2x).",
     "confidence": "repeats on one channel"
    },
    {
-    "lesson": "A concrete predicament with a clear next danger or obstacle in the title pulls strongly, though the same shape also has flops.",
-    "evidence": "Elevator top floor 12000000 (58.4x, 78s); limo and low bridge 9100000 (44.3x, 74s). But alligator 17000, and newest hot tub 9600.",
-    "confidence": "repeats on one channel"
-   },
-   {
-    "lesson": "Longer videos of about 60-90s, and even 3 minutes, can be big hits when the question carries them. Length alone shows no cause.",
-    "evidence": "Denis hits 60-86s; MildlyElsewhere top four 61-78s; water pump 179s at 19000000; traffic jams 61s at 15000000.",
-    "confidence": "repeats across channels"
+    "lesson": "Removing one part and building the fix piece by piece suits our format, but it rests on a single video.",
+    "evidence": "\"What If a Car Had No Differential? Built Piece by Piece\" 538K (371x). Other Innerkraft titles sit between 701 and 2,700.",
+    "confidence": "one hit"
    }
   ],
   "avoid": [
-   "Component lists, 'types of' and 'main parts' round-ups, and wiring diagrams: EGR components 102, car fluids 55, headlight types 322, fog light wiring 748.",
-   "Niche parts or industrial gear the public rarely names: knock sensor 7400, diaphragm pump 1000, bearing puller 1400, steam turbine 4400.",
-   "Abstract physics or space titles without an everyday object: geometry of light 4600, magnets ripping atoms 6200, circle area 192.",
-   "War machines, buildings and disaster hooks, even where they score (warship, tank, Twin Towers): they break our rules."
+   "Niche component titles with technical names: PIR motion sensor 6.3K, engine knock sensor 7.4K, AODD pump 1.1K, hydraulic bearing puller 2.9K.",
+   "Wiring diagrams and parts-list titles: ATS wiring 491, fog light relay 872, power factor capacitors 969.",
+   "Vague or poetic titles with no familiar object: \"The Geometry of Light\" 4.7K, \"The Invisible Line That Destroys Moons\" 8.7K."
   ],
   "ideas": [
    {
-    "idea": "How Does a Car Change Gears? One cog can't both climb and cruise. Add pairs, a sliding collar, a clutch, then rings that match speeds so nothing crunches.",
-    "shape": "build",
-    "inspired_by": "How Does a Manual Transmission Work? ⚙️ | Car Gearbox Explained"
-   },
-   {
-    "idea": "How Do You Get Water Uphill Without Electricity? A bucket is slow. Build a hand pump: piston, two flap valves, air chamber for steady flow, and why suction alone stops near ten metres.",
+    "idea": "Can Water Push Itself Uphill With No Plug? Build a ram pump from a downhill pipe; a slamming valve kicks a little water high. The catch: most water is spent doing it.",
     "shape": "goal",
     "inspired_by": "How Do You Pump Water Automatically Without Electricity?"
    },
    {
-    "idea": "How Does Turning a Key Wake a Car Engine? A sleeping engine can't start itself. Add a small motor, a flywheel ring, then a gear that jumps in and retreats before it's wrecked.",
+    "idea": "If a Lift's Rope Broke, What Would Catch It? Start with a box on one rope, then add spare ropes, spring catches, and a speed-sensing governor that wedges brakes onto the rails.",
+    "shape": "build",
+    "inspired_by": "He's on Top of the Elevator, and Somebody Just Pressed the Top Floor"
+   },
+   {
+    "idea": "Why Can't Two Car Wheels Share One Stick? A solid axle scrubs on corners. Add gears so wheels differ, then watch one spin uselessly on ice, and fix that too.",
+    "shape": "build",
+    "inspired_by": "What If a Car Had No Differential? Built Piece by Piece #shorts"
+   },
+   {
+    "idea": "How Does a Stapler Know to Give Just One? Build it from a bent wire: blade, spring pusher, curling grooves. Twist: turn the little metal plate for a removable pin.",
+    "shape": "build",
+    "inspired_by": "How a stapler works inside⁉️#howitworks #didyouknow #howtomake #funfacts #learnontiktok #engine"
+   },
+   {
+    "idea": "Why Does a Car Need So Many Gears? One gear stalls on hills or screams on flat roads. Add gear pairs, a clutch, then rings that match speeds to stop grinding.",
+    "shape": "build",
+    "inspired_by": "How Does a Manual Transmission Work? ⚙️ | Car Gearbox Explained"
+   },
+   {
+    "idea": "How Does a Tiny Motor Wake a Huge Engine? Add a small gear to turn a big wheel, then make it leap away before the engine spins it to pieces.",
     "shape": "build",
     "inspired_by": "How Does a Car Engine Start? 🔑 | Starter Motor & Flywheel Explained"
    },
    {
-    "idea": "Someone Presses the Top Floor. How Does the Lift Know Where to Stop? A motor overshoots. Add floor sensors, gentle slowing, a brake, levelling, then buffers as backup.",
-    "shape": "goal",
-    "inspired_by": "He's on Top of the Elevator, and Somebody Just Pressed the Top Floor"
-   },
-   {
-    "idea": "The Evolution of the Passenger Plane Wing ✈️ A flat plank barely lifts. Curve it, stiffen it, store fuel inside, sweep it back, then add flaps so fast wings can land slowly.",
+    "idea": "The Passenger Plane, Invented on a Workbench: a flat board becomes a curved wing, gains a tail, hinged flaps, a sealed round cabin and jet engines, each curing the last flaw.",
     "shape": "evolution",
     "inspired_by": "The Evolution of the Passenger Plane 🛫"
    },
    {
-    "idea": "How Can One Finger Turn a Heavy Car's Wheels? Start with a bare steering rod. Add leverage, rack and pinion, then oil pressure that helps only while you're turning.",
+    "idea": "One Stroke or Another: Why Does a Mower Buzz but a Car Purr? Build both engines side by side, slow the sound, and match each bang to its piston.",
     "shape": "build",
-    "inspired_by": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D Animation | Ca"
-   },
-   {
-    "idea": "How Does a Helicopter Fly Sideways Without Tilting Its Engine? Spin blades, stop the body spinning, then tilt one hidden plate that changes each blade's angle as it goes round.",
-    "shape": "build",
-    "inspired_by": "🚁 HELICOPTER COMPLETE MAIN ROTOR & TRANSMISSION SYSTEM | HOW IT WORKS"
-   },
-   {
-    "idea": "How Does a Submarine Sink and Still Come Back Up? A sealed can just floats. Add flooding tanks, compressed air to empty them, fins to steer, and trim tanks to stay level.",
-    "shape": "build",
-    "inspired_by": "The First Submarine (1620)"
+    "inspired_by": "2-Stroke vs 4-Stroke: Hear the Difference 🏍️"
    }
   ],
   "usage": {
    "models": {
     "claude-sonnet-5-6": {
      "inputTokens": 2,
-     "outputTokens": 3565,
+     "outputTokens": 3511,
      "cacheReadInputTokens": 0,
-     "cacheCreationInputTokens": 12424,
+     "cacheCreationInputTokens": 13281,
      "webSearchRequests": 0,
-     "costUSD": 0.08535,
+     "costUSD": 0.08823799999999998,
      "contextWindow": 1000000,
      "maxOutputTokens": 128000,
-     "thinkingTokens": 1233,
+     "thinkingTokens": 1313,
      "cacheCreationEphemeral5mInputTokens": 0,
-     "cacheCreationEphemeral1hInputTokens": 12424,
+     "cacheCreationEphemeral1hInputTokens": 13281,
      "canonicalModel": "claude-sonnet-5-6",
      "provider": "firstParty",
      "costBasis": "list"
     }
    },
-   "api_price_usd": 0.08535
+   "api_price_usd": 0.08823799999999998
   }
  }
 }
