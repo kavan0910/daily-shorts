@@ -43,6 +43,12 @@ The full analysis is still to do. First looks at single reels (frames only, soun
   - The hero shot is a dark shape against the sun, wheel held high.
   - The death is not shown: a hand reaching, then an empty field. Then his father holds him, and the last word is "tomorrow", which leads to the next episode.
   - The caption asks a yes or no question: "Was that dharma?"
+- **DgKt57FtnxG** (instagram.com/reel/DgKt57FtnxG, 25 Nov 2026, 25 seconds, vertical; 351K likes; labelled AI content, made with a paid tool): Shiva's cosmic dance. Looked at as frames only.
+  - It feels like one unbroken dance. The figure stays whole and centred while the world behind changes: stars, storm, fire, galaxy, sunrise.
+  - The changes hide inside his turns: he spins, his back fills the picture, and a new world is there when he faces us again.
+  - It starts and ends in the same pose, but the ring of fire has become a calm sunrise with petals.
+  - Slow poses are held between fast turns, so each one can be admired.
+  - For us: one body, one movement carried across every cut. A turn, a petal or a flame may hide the cut.
 
 ## Story type Kavan wants: the power-up (2026-12-29)
 A god's full power wakes, in a war or alone, with the main weapon or weapons. DhXtpkaBMfr was sent for this idea, not only for its look.
