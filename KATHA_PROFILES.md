@@ -59,3 +59,13 @@ A god's full power wakes, in a war or alone, with the main weapon or weapons. Dh
 - The turn is gentleness: after the roar the giant closes his eyes and bows, and Shiva smiles. Power, then love.
 - Weather acts too: grey calm, black storm at the roar, sun rays at the bow.
 - For us: the same order (call, crack, eye, rise, roar, bow) works for Hanuman growing, Garuda answering Vishnu, or Shesha rising from the sea. Our painted look, our own shots. The giant size is the reel's invention, so where we use a story, keep to what its scripture tells.
+- **Reference for a short god reveal: DfzqP-gT0Gg** (instagram.com/reel/DfzqP-gT0Gg, 16 Nov 2026, 14 seconds; 896K likes): Hanuman. Six slow shots and a name card at the end: closed eyes very close, walking away with the mace through a ruined gate in a storm, half a face, tiny on the steps, chest and shoulders from below, the back with the mace. No fight and no story: he only arrives. The picture is turned on its side so a phone held sideways shows it large. It rides on a film song ("Kalki, Tere Kan Bhar Raha hu"), and the shots are slow enough to let the music lead.
+
+## Kavan's decisions for Katha (2026-12-29)
+- **The first video on the channel is Ganpati ji (Ganesha)**, as an intro or power-up: he is worshipped before every beginning.
+- **Hindi is welcome** where characters speak, and in videos like DfzqP-gT0Gg. This changes the English-only rule for Katha. The old Hindi voice pack stays rejected: a new Hindi voice needs Kavan's yes on a sample first.
+- **Strong Indian music** that fits the picture and lifts the feeling. Songs from films belong to somebody: never bake one into a file. Use music made on this Mac, music that is free for commercial use, or a song added inside the app from its own library when posting.
+
+## Ganpati ji intro: first idea, 15 to 20 seconds (not started, for Kavan to judge)
+1. Dark. One small lamp is lit. 2. Its light finds an eye, calm, slowly opening. 3. An ear moves like a great fan, and dust turns to gold. 4. A hand: the axe. Another: the noose. Another: the sweet modak. 5. The broken tusk, very close, light sliding along it. 6. His little mouse looks up in wonder. 7. Wide and low: Ganesha seated, huge, the temple waking around him, petals falling. 8. He raises his palm in blessing. The channel's name.
+Feelings: stillness, wonder, power, warmth. Words: at most one line in Hindi or Sanskrit, for example the known prayer "Vakratunda Mahakaya". Check the objects in his hands and the side of the broken tusk against a trusted source before painting.

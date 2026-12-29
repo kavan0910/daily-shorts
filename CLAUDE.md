@@ -23,6 +23,7 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - As finely made and lively as the machine videos: figures act, something big changes in every scene, a new view at least every 5 seconds.
 - Respectful and true to a named scripture. No politics, no comparing religions, no invented verses.
 - **To do from Friday 2027-01-01, 6 PM Toronto (weekly limit resets):** analyse the creators in `KATHA_PROFILES.md`, on either Mac, and write 10 ideas there. Remind Kavan if the table still says "not yet".
+- First video: Ganpati ji. Hindi is welcome for dialogue, and strong Indian music (never a film song baked into the file). See "Kavan's decisions" in `KATHA_PROFILES.md`.
 - **New look being tested (2026-12-29): painted characters that act, see `KATHA_STYLE.md` and `film.py`.** It replaces the 3D figures once Kavan approves the test clip. Make no full Katha video before that.
 - Kavan rejected camera moves over old paintings, and the Hindi voice pack (2026-12-29). Do not go back to either.
 
