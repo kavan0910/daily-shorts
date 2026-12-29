@@ -1374,13 +1374,13 @@
   "@androkidstv": {
    "status": "new",
    "found_by": "How Engineers Build Bridges UNDERWATER #3danimation",
-   "tried": "2026-12-28T23:31:47.518683+00:00",
+   "tried": "2026-12-29T02:31:28.341010+00:00",
    "videos": [
     {
      "id": "6JNn6P9vobs",
      "title": "Baby Elephant Teases the Dog! 🐘🐶 Wait for the Bark! #3danimation",
      "views": 852,
-     "per_hour": 2
+     "per_hour": 0
     },
     {
      "id": "eex2Ug6xqqs",
@@ -1396,47 +1396,47 @@
     }
    ],
    "median": 3800,
-   "read": "2026-12-28T23:31:47.518683+00:00",
+   "read": "2026-12-29T02:31:28.341010+00:00",
    "fails": 0
   },
   "@How.BuildingsWork": {
    "status": "watch",
    "found_by": "90 Degree Hook vs 135 Degree Hook: Which Column Survives?",
-   "tried": "2026-12-29T00:31:27.183514+00:00",
+   "tried": "2026-12-29T02:31:33.230003+00:00",
    "videos": [
     {
      "id": "q3huSuZR4NQ",
      "title": "Stirrup Spacing in Column: 100 mm vs 300 mm, Which Survives?",
      "views": 14000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "QJFWYELoUJ0",
      "title": "How Do They Build a Tunnel Under Running Trains?",
-     "views": 2400,
-     "per_hour": 0
+     "views": 2500,
+     "per_hour": 50
     },
     {
      "id": "8qR7AJkOJ6o",
      "title": "Lapping Zone in Column: Bottom vs Middle, Which Survives?",
-     "views": 145000,
+     "views": 148000,
      "seconds": 39,
      "date": "2026-12-25",
-     "per_hour": 1667
+     "per_hour": 1499
     },
     {
      "id": "9FAPwwHVIm4",
      "title": "90 Degree Hook vs 135 Degree Hook: Which Column Survives?",
-     "views": 323000,
+     "views": 326000,
      "seconds": 34,
      "date": "2026-12-24",
-     "per_hour": 4335
+     "per_hour": 1499
     },
     {
      "id": "sUBX1XXQ23I",
      "title": "Why Cover Block Is Used? Your House Can Rust Without It 😱",
      "views": 7500,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "Qx5aujipFxI",
@@ -1448,7 +1448,7 @@
      "id": "xUVc8CvXwzE",
      "title": "Stress Concentration: Why Walls Crack at Window Corners #shorts",
      "views": 3100,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "yp-cBSksAnw",
@@ -1470,19 +1470,19 @@
     }
    ],
    "median": 4850,
-   "read": "2026-12-29T00:31:27.183514+00:00",
+   "read": "2026-12-29T02:31:33.230003+00:00",
    "fails": 0
   },
   "@GeoAnd_More": {
    "status": "watch",
    "found_by": "these are the BIGGEST seas on earth! #history #geography",
-   "tried": "2026-12-29T00:31:32.269024+00:00",
+   "tried": "2026-12-29T02:31:38.619691+00:00",
    "videos": [
     {
      "id": "F7LqXKTO114",
      "title": "US states at their greatest extent! #geography #history",
      "views": 34000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "V_m1TXSrfj4",
@@ -1494,7 +1494,7 @@
      "id": "x3_DHjrCk_8",
      "title": "what if countries only kept territories outside their capital's continent? #history #geography",
      "views": 185000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "HqTYk7VSX4Q",
@@ -1506,7 +1506,7 @@
      "id": "I3QbAglxqLA",
      "title": "What if every country with only ONE land neighbor had to merge with it? #history #geography",
      "views": 261000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "XIkPmai8PJI",
@@ -1562,7 +1562,7 @@
      "id": "QJK2aPvsa88",
      "title": "how many continents are ACTUALLY there? #history #geography",
      "views": 605000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "78BE5nX-thY",
@@ -1592,7 +1592,7 @@
      "id": "SSaMxxxX2Fs",
      "title": "what are the biggest lakes in the world? #history #geography",
      "views": 379000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "qZ0KnclHxhI",
@@ -1655,8 +1655,8 @@
     {
      "id": "aBRLw7OlA1A",
      "title": "If the Roman empire was a modern country #history #whatif",
-     "views": 370000,
-     "per_hour": 0
+     "views": 371000,
+     "per_hour": 500
     },
     {
      "id": "TXf0Wsy-LeY",
@@ -1776,73 +1776,97 @@
     }
    ],
    "median": 193000,
-   "read": "2026-12-29T00:31:32.269024+00:00",
+   "read": "2026-12-29T02:31:38.619691+00:00",
    "fails": 0
   },
   "@homie.engineer": {
    "status": "watch",
    "found_by": "How a car with no gearbox works explained in a simple way",
-   "tried": "2026-12-29T00:31:24.317355+00:00",
+   "tried": "2026-12-29T02:31:30.727350+00:00",
    "videos": [
+    {
+     "id": "SovnooznCwc",
+     "title": "How a Sheet of Plywood Turns Your Kei Truck Into a Bosozoku",
+     "views": 337,
+     "per_hour": null
+    },
+    {
+     "id": "2TBA8E_WmNI",
+     "title": "Your dream car if you were born in 2012",
+     "views": 326,
+     "per_hour": null
+    },
+    {
+     "id": "N935oA4bsDk",
+     "title": "Bosozoku van explained in a simple way",
+     "views": 1000,
+     "per_hour": null
+    },
+    {
+     "id": "6lsKa1QeaFk",
+     "title": "What if every car was a bouncing Maybach?",
+     "views": 79,
+     "per_hour": null
+    },
     {
      "id": "zRdnjGX_CGM",
      "title": "Airplane car explained in a simple way",
-     "views": 14000,
-     "per_hour": 1467
+     "views": 18000,
+     "per_hour": 1998
     },
     {
      "id": "ScqJPAHBcUM",
      "title": "See-through truck explained in a simple way",
-     "views": 23000,
-     "per_hour": 1334
+     "views": 24000,
+     "per_hour": 500
     },
     {
      "id": "vLsWHRIg8Xg",
      "title": "The best cars from 2011 explained in a simple way",
-     "views": 6300,
-     "per_hour": 434
+     "views": 6900,
+     "per_hour": 300
     },
     {
      "id": "btJ1ZRcMNdI",
      "title": "Spaghetti Junction explained in a simple way",
-     "views": 4400,
-     "per_hour": 167
+     "views": 4600,
+     "per_hour": 100
     },
     {
      "id": "AWs8wTP31fw",
      "title": "How a Pile of Gravel Stops a 40-Ton Truck",
      "views": 18000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "Sb-ZLzMcQYc",
      "title": "Your dream car if you were born in 2011 explained in a simple way",
-     "views": 20000,
-     "per_hour": 333
+     "views": 21000,
+     "per_hour": 500
     },
     {
      "id": "KUGAIwy9OU0",
      "title": "Ladies bosozoku explained in a simple way",
-     "views": 54000,
-     "per_hour": 1000
+     "views": 57000,
+     "per_hour": 1499
     },
     {
      "id": "teKicyUYUEM",
      "title": "The Magic Roundabout explained in a simple way",
      "views": 18000,
-     "per_hour": 1667
+     "per_hour": 0
     },
     {
      "id": "23xdftCIdwI",
      "title": "The best cars from 2010 explained in a simple way",
-     "views": 4800,
-     "per_hour": 67
+     "views": 5000,
+     "per_hour": 100
     },
     {
      "id": "0_eLp6qJW0E",
      "title": "How a NASCAR car is built explained in a simple way",
-     "views": 13000,
-     "per_hour": 333
+     "views": 15000,
+     "per_hour": 999
     },
     {
      "id": "0x_KmpUQ6bc",
@@ -1850,45 +1874,45 @@
      "views": 2100000,
      "seconds": 77,
      "date": "2026-12-27",
-     "per_hour": 33350
+     "per_hour": 0
     },
     {
      "id": "153HGLboTjk",
      "title": "Self-healing car paint explained in a simple way",
-     "views": 79000,
-     "per_hour": 1000
+     "views": 82000,
+     "per_hour": 1499
     },
     {
      "id": "FGbcCdhpQ8o",
      "title": "Glow in the dark car paint explained in a simple way",
      "views": 5800,
-     "per_hour": 67
+     "per_hour": 0
     },
     {
      "id": "tZPMJ4UKb6I",
      "title": "What If Every Bike on Earth Became a Sur Ron?",
-     "views": 41000,
-     "per_hour": 333
+     "views": 42000,
+     "per_hour": 500
     },
     {
      "id": "l30t41VwXTA",
      "title": "Your dream car if you were born in 2010 explained in a simple way",
-     "views": 23000,
-     "per_hour": 0
+     "views": 24000,
+     "per_hour": 500
     },
     {
      "id": "nPvhuX1pz-8",
      "title": "Self-healing road explained in a simple way",
-     "views": 1100000,
+     "views": 1200000,
      "seconds": 74,
      "date": "2026-12-26",
-     "per_hour": 33350
+     "per_hour": 49956
     },
     {
      "id": "jbpy34JFbY0",
      "title": "Punishing traffic signal explained in a simple way",
-     "views": 75000,
-     "per_hour": 1334
+     "views": 77000,
+     "per_hour": 999
     },
     {
      "id": "9EksDgmGL08",
@@ -1899,8 +1923,8 @@
     {
      "id": "fgIrP4h-FkU",
      "title": "The best cars from 2009 explained in a simple way",
-     "views": 8000,
-     "per_hour": 67
+     "views": 8100,
+     "per_hour": 50
     },
     {
      "id": "fRJeXWhP3lw",
@@ -1912,13 +1936,13 @@
      "id": "BpV89lop6_Y",
      "title": "Your dream car if you were born in 2008 explained in a simple way",
      "views": 7700,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "Evpvo5APgVQ",
      "title": "How a dyno measures horsepower explained in a simple way",
-     "views": 57000,
-     "per_hour": 333
+     "views": 58000,
+     "per_hour": 500
     },
     {
      "id": "rL8AuVkCGDE",
@@ -1930,7 +1954,7 @@
      "id": "IbcFTl_fWxc",
      "title": "How a Tesla becomes a muscle car explained in a simple way",
      "views": 50000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "TERfyKDmfXI",
@@ -1941,8 +1965,8 @@
     {
      "id": "BGn4QKAZBFE",
      "title": "How a car with no gearbox works explained in a simple way",
-     "views": 280000,
-     "per_hour": 3001
+     "views": 286000,
+     "per_hour": 2997
     },
     {
      "id": "iz9LCZ2yiNg",
@@ -1960,7 +1984,7 @@
      "id": "n9QD0mrIZ1M",
      "title": "How a drivable LEGO Bugatti works explained in a simple way",
      "views": 128000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "AUxC-nRjDIk",
@@ -1971,18 +1995,18 @@
     {
      "id": "yrV2q4IeFBw",
      "title": "Hill climber bike explained in a simple way",
-     "views": 3400000,
+     "views": 3500000,
      "seconds": 76,
      "date": "2026-12-24",
-     "per_hour": 33350
+     "per_hour": 49956
     },
     {
      "id": "s8aduN9AFBY",
      "title": "Bosozoku bike explained in a simple way",
-     "views": 721000,
+     "views": 728000,
      "seconds": 77,
      "date": "2026-12-24",
-     "per_hour": 3001
+     "per_hour": 3497
     },
     {
      "id": "a7LpklUh7Dk",
@@ -2005,22 +2029,22 @@
     {
      "id": "ZGFpkwft2I8",
      "title": "Luxury drift car explained in a simple way",
-     "views": 162000,
-     "per_hour": 667
+     "views": 163000,
+     "per_hour": 500
     },
     {
      "id": "D_wCN7vOEzw",
      "title": "Average speed cameras explained in a simple way",
      "views": 46000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "2CymiL6KQAQ",
      "title": "What if every car on Earth was a BMW?",
-     "views": 815000,
+     "views": 827000,
      "seconds": 75,
      "date": "2026-12-24",
-     "per_hour": 8337
+     "per_hour": 5995
     },
     {
      "id": "fvR2hWEvhls",
@@ -2037,58 +2061,32 @@
     {
      "id": "D577RiAOYdY",
      "title": "How a \"stock\" Sur-Ron hits 70 mph explained in a simple way",
-     "views": 356000,
+     "views": 363000,
      "seconds": 76,
      "date": "2026-12-23",
-     "per_hour": 3335
+     "per_hour": 3497
     },
     {
      "id": "J1r6K72pKuM",
      "title": "Your dream car if you were born in 2006 explained in a simple way",
-     "views": 6300,
-     "per_hour": 0
+     "views": 6400,
+     "per_hour": 50
     },
     {
      "id": "OE9HU5EVT5o",
      "title": "Ram TRX vs Ford Raptor R explained in a simple way",
      "views": 80000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "y7U75uw1qfI",
      "title": "Solar car explained in a simple way",
      "views": 20000,
      "per_hour": 0
-    },
-    {
-     "id": "D_1pwhz2ftQ",
-     "title": "How to build a rally car with your grandma",
-     "views": 8600,
-     "per_hour": 33
-    },
-    {
-     "id": "gy0kt3UBuUQ",
-     "title": "Why do sports cars have a floor gas pedal?",
-     "views": 49000,
-     "per_hour": 333
-    },
-    {
-     "id": "m6FCbgdCDQc",
-     "title": "Your dream car if you were born in 2008",
-     "views": 21000,
-     "per_hour": 0
-    },
-    {
-     "id": "WQDKtAXALAk",
-     "title": "Second generation bosozoku explained in a simple way",
-     "views": 485000,
-     "seconds": 68,
-     "date": "2026-12-22",
-     "per_hour": 667
     }
    ],
-   "median": 26500,
-   "read": "2026-12-29T00:31:24.317355+00:00",
+   "median": 23500,
+   "read": "2026-12-29T02:31:30.727350+00:00",
    "fails": 0
   },
   "@TheSingularityMind": {
@@ -3496,49 +3494,49 @@
   "@Engineeringforall26": {
    "status": "watch",
    "found_by": "How a Car Engine Works Inside | Complete Engine System Explained in 3D | Engine ",
-   "tried": "2026-12-28T23:31:44.649145+00:00",
+   "tried": "2026-12-29T02:31:25.865885+00:00",
    "videos": [
     {
      "id": "JdRwYGdOG-g",
      "title": "Why Do Stronger Beams Deflect Less? | Beam Deflection Explained | Civil & Mechanical Engineering",
-     "views": 6400,
-     "per_hour": 848
+     "views": 8500,
+     "per_hour": 701
     },
     {
      "id": "hjDqCtm9Qd8",
      "title": "How a Disc Brake System Works! 🚗⚙️",
-     "views": 3600,
-     "per_hour": 249
+     "views": 4200,
+     "per_hour": 200
     },
     {
      "id": "HPa7ORoefNI",
      "title": "Direct & High-CTR): Wrong Chimney vs. Correct Chimney! 🧱💨",
      "views": 238,
-     "per_hour": 11
+     "per_hour": 0
     },
     {
      "id": "aftG6ovvxRo",
      "title": "Types of Headlights Explained 🔥 | Halogen vs Xenon vs LED vs Laser Headlights |",
-     "views": 837,
-     "per_hour": 41
+     "views": 1000,
+     "per_hour": 54
     },
     {
      "id": "0Y2zkKepNzY",
      "title": "How Can One Hand Lift a Heavy Car? 😱 Hydraulic Jack Working Explained #Shorts",
-     "views": 579,
-     "per_hour": 0
+     "views": 592,
+     "per_hour": 4
     },
     {
      "id": "bcixmD60gyA",
      "title": "NA vs Turbo vs Supercharger 🔥 | How Car Engines Work #Shorts",
-     "views": 5000,
-     "per_hour": 150
+     "views": 5200,
+     "per_hour": 67
     },
     {
      "id": "HCOqKwg8QEs",
      "title": "6 Types of Valves and How They Work | Gate, Ball, Butterfly, Globe & Check Valve #shorts",
      "views": 2700,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "LVdMV3pR158",
@@ -3549,14 +3547,14 @@
     {
      "id": "QjkF0ZVnIYo",
      "title": "Car Fog Light Wiring Diagram Explained in 10 Seconds | 4 Pin Relay & Fuse #Shorts",
-     "views": 872,
-     "per_hour": 0
+     "views": 899,
+     "per_hour": 9
     },
     {
      "id": "lCGWCIlDKjw",
      "title": "4 Types of Welding Explained in 10 Seconds 🔥 TIG vs MIG vs ARC vs FCAW #Shorts",
-     "views": 3600,
-     "per_hour": 100
+     "views": 3700,
+     "per_hour": 33
     },
     {
      "id": "tR1svYyrP9A",
@@ -3567,8 +3565,8 @@
     {
      "id": "xQ1lHFS4gxk",
      "title": "How Car Starter Motor Wiring Works ⚡ | Starter Relay & Ignition Circuit Explained #Shorts",
-     "views": 56000,
-     "per_hour": 499
+     "views": 57000,
+     "per_hour": 334
     },
     {
      "id": "Xf9JjTCYu_g",
@@ -3580,21 +3578,21 @@
      "id": "IDkgEGp7WAc",
      "title": "Exhaust Smoke Colors and Their Causes 🚗💨 | Black, Blue, White & Grey Smoke Explained",
      "views": 8300,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "B9COGgu9vgM",
      "title": "Earthquake Resistant Buildings 🏢 Shallow vs Deep Foundation Explained! #shorts",
-     "views": 575,
-     "per_hour": 4
+     "views": 581,
+     "per_hour": 2
     },
     {
      "id": "BaM_U49KKrs",
      "title": "Staircase Design with Dimensions Explained | RCC Staircase Construction 🏗️ #Shorts",
-     "views": 218000,
+     "views": 220000,
      "seconds": 7,
      "date": "2026-12-23",
-     "per_hour": 997
+     "per_hour": 668
     },
     {
      "id": "V8w2H2WwQSg",
@@ -3623,10 +3621,10 @@
     {
      "id": "Udk7dil3KgA",
      "title": "Staircase Dimensions Explained | Standard Stair Height & Width | Civil Engineering #engineering",
-     "views": 347000,
+     "views": 350000,
      "seconds": 7,
      "date": "2026-12-22",
-     "per_hour": 1496
+     "per_hour": 1002
     },
     {
      "id": "h_TTN0ncCYI",
@@ -3640,7 +3638,7 @@
      "views": 223000,
      "seconds": 8,
      "date": "2026-12-21",
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "RkEnQR3mcbw",
@@ -3658,7 +3656,7 @@
      "id": "u32EtP4eg14",
      "title": "Electric Hoist Remote Control Wiring & Working Principle Explained ⚙️",
      "views": 4500,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "b9ELbRoPqIk",
@@ -3675,14 +3673,14 @@
     {
      "id": "VBk2c5F-e0k",
      "title": "How a Car Handbrake Works 🔧 | 3D Brake Mechanism Animation #shorts",
-     "views": 697,
-     "per_hour": 0
+     "views": 703,
+     "per_hour": 2
     },
     {
      "id": "Gdv94ZAUAV8",
      "title": "When Should You Replace Your Car Tyres? Tread Depth Guide (8 mm to 1 mm)",
-     "views": 762,
-     "per_hour": 2
+     "views": 765,
+     "per_hour": 1
     },
     {
      "id": "Xal-mdOHG-s",
@@ -3767,10 +3765,10 @@
     {
      "id": "5xwOfviPZys",
      "title": "Shallow Foundation vs Deep Foundation – What's the Difference? Explained Simply",
-     "views": 534000,
+     "views": 536000,
      "seconds": 8,
      "date": "2026-12-12",
-     "per_hour": 997
+     "per_hour": 668
     },
     {
      "id": "NYqhEF9Q7C0",
@@ -3797,56 +3795,58 @@
      "per_hour": 0
     }
    ],
-   "median": 7950,
-   "read": "2026-12-28T23:31:44.649145+00:00",
+   "median": 8400,
+   "read": "2026-12-29T02:31:25.865885+00:00",
    "fails": 0
   },
   "@wonky3d": {
    "status": "watch",
    "found_by": "What Happens When You Shift Gears? ⚙️",
-   "tried": "2026-12-28T23:31:39.513283+00:00",
+   "tried": "2026-12-29T02:31:21.090683+00:00",
    "videos": [
     {
      "id": "OFjNfBcB6ho",
      "title": "V-Twin vs Inline-4: Hear the Difference 🏍️",
-     "views": 893,
-     "per_hour": null
+     "views": 12000,
+     "per_hour": 3709
     },
     {
      "id": "D6sZu5a3wDM",
      "title": "Which Engine Drops the Coin? 🪙",
      "views": 17000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "8avw_PpBquE",
      "title": "Where Is the Motor in an E-Scooter? ⚡",
-     "views": 54000,
-     "per_hour": 0
+     "views": 55000,
+     "per_hour": 334
     },
     {
      "id": "wyxbfa_RI-c",
      "title": "Electric vs Piston: Hear the Difference ⚡",
-     "views": 651000,
-     "per_hour": 499
+     "views": 653000,
+     "per_hour": 668
     },
     {
      "id": "fOSGMJUds2I",
      "title": "Diesel vs Petrol: Hear the Difference ⛽",
-     "views": 384000,
-     "per_hour": 499
+     "views": 388000,
+     "per_hour": 1336
     },
     {
      "id": "Y1jVFXrLNuE",
      "title": "Muscle Car V8 vs Supercar V8: Hear the Difference 🔥",
-     "views": 89000,
-     "per_hour": 0
+     "views": 90000,
+     "per_hour": 334
     },
     {
      "id": "FAuvXbyq63M",
      "title": "Rotary vs Piston: Hear the Difference 🔺",
      "views": 5300000,
-     "per_hour": 0
+     "per_hour": 0,
+     "seconds": 14,
+     "date": "2026-12-25"
     },
     {
      "id": "HXkRSZBpTqI",
@@ -3858,19 +3858,21 @@
      "id": "mgdHsqt0mYQ",
      "title": "2-Stroke vs 4-Stroke: Hear the Difference 🏍️",
      "views": 3900000,
-     "per_hour": 0
+     "per_hour": 0,
+     "seconds": 14,
+     "date": "2026-12-24"
     },
     {
      "id": "Gh_3Lbc1L6g",
      "title": "1 to 12 Cylinders: Hear the Difference 🔊",
-     "views": 854000,
-     "per_hour": 2493
+     "views": 865000,
+     "per_hour": 3673
     },
     {
      "id": "grUNjAPnAEY",
      "title": "What Happens When You Shift Gears? ⚙️",
-     "views": 230000,
-     "per_hour": 997
+     "views": 231000,
+     "per_hour": 334
     },
     {
      "id": "AQxn8OJSqOc",
@@ -3879,32 +3881,34 @@
      "per_hour": 0
     }
    ],
-   "median": 307000,
-   "read": "2026-12-28T23:31:39.513283+00:00",
+   "median": 309500,
+   "read": "2026-12-29T02:31:21.090683+00:00",
    "fails": 0
   },
   "@Sometip": {
    "status": "watch",
    "found_by": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
-   "tried": "2026-12-28T23:31:41.969847+00:00",
+   "tried": "2026-12-29T02:31:23.386868+00:00",
    "videos": [
     {
      "id": "VcZIuWg2E5E",
      "title": "How Does a Ship Move? 🚢 | Ship Propulsion System | 3D Animation",
-     "views": 2100,
-     "per_hour": 150
+     "views": 2300,
+     "per_hour": 67
     },
     {
      "id": "GFMnQbQMyw8",
      "title": "Water Cement Ratio in Concrete 🏗️ | Less vs Proper vs Excess Water | 3D Animation",
      "views": 1400000,
-     "per_hour": 0
+     "per_hour": 0,
+     "seconds": 8,
+     "date": "2026-12-27"
     },
     {
      "id": "oanRSnp41AU",
      "title": "Car Headlight Types 🚗 | Halogen vs Xenon vs LED vs Laser | Range Comparison",
      "views": 7300,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "ku1DyDUzFSg",
@@ -3922,19 +3926,21 @@
      "id": "QpG58EpzVsg",
      "title": "Concrete Vibration Explained 🏗️ | No vs Proper vs Over Vibration | 3D Animation",
      "views": 1400000,
-     "per_hour": 0
+     "per_hour": 0,
+     "seconds": 9,
+     "date": "2026-12-25"
     },
     {
      "id": "TXOHUtVb-gE",
      "title": "How Does a Handbrake Work? 🚗 | 3D Animation",
-     "views": 70000,
-     "per_hour": 0
+     "views": 71000,
+     "per_hour": 334
     },
     {
      "id": "0THHFSRiJzM",
      "title": "Why Are Cover Blocks Important in RCC Beams? 🏗️ | 3D Animation",
-     "views": 129000,
-     "per_hour": 0
+     "views": 130000,
+     "per_hour": 334
     },
     {
      "id": "Jy3s6GaIUEY",
@@ -3970,7 +3976,7 @@
      "id": "Ne4ijFfVca8",
      "title": "How Does a PIR Motion Sensor Work? 💡 | Automatic Staircase Light | 3D Animation",
      "views": 6300,
-     "per_hour": 50
+     "per_hour": 0
     },
     {
      "id": "HSNWcKUANLw",
@@ -3982,7 +3988,7 @@
      "id": "FSk3KLO10a0",
      "title": "Why Are Cover Blocks Used in Footings? 🏗️ | 3D Animation",
      "views": 550000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "Aoi6XoTWp3Y",
@@ -3999,8 +4005,8 @@
     {
      "id": "hyk7OYwfVEE",
      "title": "How Does a Motorcycle Engine Work? ⚙️ | 3D Animation",
-     "views": 967000,
-     "per_hour": 499
+     "views": 968000,
+     "per_hour": 334
     },
     {
      "id": "COVV5BwT8W0",
@@ -4036,7 +4042,9 @@
      "id": "R4nkrW95lsM",
      "title": "Exhaust Smoke Colors Explained 💨 | What Do They Mean? | 3D Animation",
      "views": 1400000,
-     "per_hour": 0
+     "per_hour": 0,
+     "seconds": 9,
+     "date": "2026-12-16"
     },
     {
      "id": "L-bf7un2A5U",
@@ -4108,7 +4116,7 @@
      "id": "tQrJqnp7plo",
      "title": "Why Is PCC Used Under Footings? 🏗️ | 3D Animation",
      "views": 402000,
-     "per_hour": 499
+     "per_hour": 0
     },
     {
      "id": "k-Hc1ekN7h0",
@@ -4177,20 +4185,20 @@
      "per_hour": 0
     }
    ],
-   "median": 77000,
-   "read": "2026-12-28T23:31:41.969847+00:00",
+   "median": 77500,
+   "read": "2026-12-29T02:31:23.386868+00:00",
    "fails": 0
   },
   "@curiosity.explained.4u": {
    "status": "watch",
    "found_by": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howi",
-   "tried": "2026-12-29T00:31:29.690295+00:00",
+   "tried": "2026-12-29T02:31:35.904249+00:00",
    "videos": [
     {
      "id": "JooQso_UcuY",
      "title": "How does a nail gun work⁉️ #nailgun #carpentry #buildingconstruction #tools",
-     "views": 2200,
-     "per_hour": 0
+     "views": 2300,
+     "per_hour": 50
     },
     {
      "id": "PVx-XeeH2cg",
@@ -4350,7 +4358,7 @@
     }
    ],
    "median": 20000,
-   "read": "2026-12-29T00:31:29.690295+00:00",
+   "read": "2026-12-29T02:31:35.904249+00:00",
    "fails": 0
   },
   "@Innerkraft": {
