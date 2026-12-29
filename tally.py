@@ -108,6 +108,21 @@ def read_youtube(h, t):
             time.sleep(1)
 
 
+def read_katha(t):
+    """The second channel's public numbers. They stay in each video's own record, so they never mix with the first channel's totals."""
+    import watcher
+    for d in base.episodes(20, katha=True):
+        done = base.read(d / "published.json", {})
+        for r in done.values():
+            m = re.search(r"(?:v=|shorts/|youtu\.be/)([\w-]{11})", r.get("link") or "")
+            if r["service"] != "youtube" or not m or not r.get("at") or dt.datetime.fromisoformat(r["at"]) > t:
+                continue
+            got = {k: v for k, v in parse_youtube(watcher.get(f"https://www.youtube.com/watch?v={m[1]}&hl=en&gl=US")).items() if v is not None}
+            if "views" in got:
+                r["status"], r["numbers"] = "sent", {**(r.get("numbers") or {}), **got}
+                base.write(d / "published.json", done)
+
+
 def read_pages(h, t, problems):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -162,6 +177,10 @@ def collect():
         read_youtube(h, t)
     except Exception as e:
         problems.append(f"YouTube: {str(e)[:100]}")
+    try:
+        read_katha(t)
+    except Exception as e:
+        problems.append(f"Katha Unheard: {str(e)[:100]}")
     read_pages(h, t, problems)
     for p in SITES:
         now_ = [latest(h, p, d.name) for d, _ in posts(p)]
@@ -246,6 +265,20 @@ def alerts(h, vids):
     return out
 
 
+def katha():
+    """Katha Unheard's videos, newest first. `soon` ones have a time but are not out yet."""
+    out = []
+    for d in reversed(base.episodes(katha=True)):
+        r = next((x for x in base.read(d / "published.json", {}).values() if x["service"] == "youtube"), None)
+        if not r:
+            continue
+        sent, n = r["status"] == "sent", r.get("numbers") or {}
+        out.append({"id": d.name, "date": base.track(d)[1], "track": "katha", "title": base.read(d / "post.json", {}).get("title") or d.name, "soon": r["status"] == "scheduled", "state": "ready", "platforms": ["youtube"], "at": base.post_time(d),
+                    "stats": {"youtube": {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), "views": n.get("views") if sent else None, "likes": n.get("likes", n.get("reactions")) if sent else None, "comments": n.get("comments") if sent else None, "shares": None, "history": [], "times": None}},
+                    "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
+    return out
+
+
 def view():
     h = base.read(FILE, {}) or {}
     for k in ("posts", "followers", "totals"):
@@ -281,5 +314,5 @@ def view():
         d = growth.decide(base.STATE, p)
         grow[p] = {"mode": d["mode"], "text": f"Next: a video like \"{d['hit']['title']}\", which reached {d['hit']['views']:,} views." if d["mode"] == "follow" else "Trying different kinds of video until one clearly takes off."}
     learn = lambda f: [x["lesson"] for x in (base.read(base.STATE / f, {}) or {}).get("learned", {}).get("lessons", [])]
-    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "earning": earning, "growth": grow,
+    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "katha": {"url": f"https://www.youtube.com/channel/{base.CFG['katha']['channel']}", "videos": katha()}, "earning": earning, "growth": grow,
             "lessons": {"youtube": learn("channels_watch.json") + [f"From strategy videos: {x['strategy']}" for x in (base.read(base.STATE / "coach.json", {}) or {}).get("strategies", [])[:6]]}, "alerts": alerts(h, vids)}

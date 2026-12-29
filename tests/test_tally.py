@@ -55,6 +55,15 @@ class Tally(unittest.TestCase):
                 self.assertEqual(v["earning"][1]["have"], 90)
                 json.dumps(v)
 
+    def test_katha_has_its_own_list_and_numbers(self):
+        import watcher
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(watcher, "get", return_value='"viewCount":"92" "likeCount":"8"') as get:
+            for name, at in (("2026-12-26-katha2", "2026-12-26T21:30:00-05:00"), ("2999-01-01-katha2", "2999-01-01T21:30:00-05:00"), ("2026-12-26", "2026-12-26T18:00:00-05:00")):
+                shorts.write(Path(tmp) / name / "published.json", {"1": {"service": "youtube", "status": "scheduled", "at": at, "link": "https://youtube.com/shorts/abcdefghijk"}})
+            tally.read_katha(T)
+            self.assertEqual(get.call_count, 1)
+            self.assertEqual([(v["id"], v["soon"], v["stats"]["youtube"]["views"]) for v in tally.katha()], [("2999-01-01-katha2", True, None), ("2026-12-26-katha2", False, 92)])
+
     def test_a_scheduled_post_counts_once_its_page_shows_views(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)):
             d = Path(tmp) / "2026-12-27"

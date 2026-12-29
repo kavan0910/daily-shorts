@@ -333,6 +333,7 @@ dialog[open]{place-items:end stretch}
       </div>
     </div>
     <section aria-labelledby="lth"><div class="head"><h2 id="lth">Latest videos</h2><a class="textlink" href="#videos">See all</a></div><ul class="shelf" id="latest"></ul></section>
+    <section aria-labelledby="kth"><div class="head"><h2 id="kth">Katha Unheard</h2><a class="textlink" id="kurl" target="_blank" rel="noopener">Open channel</a></div><ul class="shelf" id="katha"></ul></section>
   </div>
   <div class="view" id="review" hidden>
     <div id="rv-problem" role="status"></div><div id="rv-days"></div><div id="rv-making"></div>
@@ -787,6 +788,16 @@ function latest() {
   const list = [...(data.videos || [])].sort((a,b) => a.date < b.date ? 1 : -1).slice(0, 6);
   $("latest").replaceChildren(...(list.length ? list.map(posterCard) : [el("li","empty","No videos yet")]));
 }
+function kathaCard(v) {   // one not out yet shows its time instead of views
+  if (!v.soon) return posterCard(v);
+  const s = slot(v);
+  return add(el("li","pc press"), poster(v), add(el("p","sum"), stateChip(v)), add(el("h3"), opener(v)), el("p","muted small", s ? s.text : "Date not set"));
+}
+function katha() {
+  const k = data.katha || {}, list = k.videos || [];
+  $("kurl").hidden = !k.url; if (k.url) $("kurl").href = k.url;
+  $("katha").replaceChildren(...(list.length ? list.map(kathaCard) : [el("li","empty","No videos yet")]));
+}
 function wall(list) {
   const box = $("vids"), more = $("more"), view = state.view;
   segmented("f-platform", [["all", el("span","","All"), "All platforms"], ...ORDER.map(p => [p, [logo(p), el("span","t",NAMES[p])], NAMES[p]])], () => state.platform, v => { state.platform = v; state.show = PAGE_SIZE; render("view"); });
@@ -1201,7 +1212,7 @@ function draw(reason) {
   $("content").hidden = false; $("skeleton").hidden = true;
   if (!screen) nav();
   $("agenote").textContent = data.account_age_note || "";
-  alerts(); hero(reason); cards(); upcoming(); latest(); wall(videos()); earning(reason); learning();
+  alerts(); hero(reason); cards(); upcoming(); latest(); katha(); wall(videos()); earning(reason); learning();
   if (reason === "data" && box.open && !closing) {   // keep an open detail view up to date without moving it
     const v = (data.videos || []).find(q => "vid" + keyOf(q) === openId); if (v) { const y = $("body").scrollTop; $("body").replaceChildren(...videoBody(v)); $("body").scrollTop = y; if (!box.contains(document.activeElement)) $("dt").focus({preventScroll:true}); }
   }
