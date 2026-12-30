@@ -25,4 +25,6 @@ Looked at as frames, captions and numbers; the narration was not heard. Likes as
 
 **Still open from step 6 of "How to analyse":** at least 4 power-up scenes, and for each idea its feelings in order and whether it is popular or little known.
 
-**Suggested order (Claude's view):** 9, 3, 5. Each has one clear moment where everything stops, which suits our short painted style best. 1 has the biggest audience but needs 2 minutes or a series.
+**In work (2026-12-30):** 5, Mahakal: a 41-second film, waiting for Kavan's yes. Checked in Shiva Purana, Kotirudra Samhita 16.31-48.
+
+**Suggested order (Claude's view):** 9, 3. Each has one clear moment where everything stops, which suits our short painted style best. 1 has the biggest audience but needs 2 minutes or a series.
