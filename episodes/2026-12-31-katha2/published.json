@@ -4,6 +4,10 @@
   "status": "scheduled",
   "via": "browser",
   "at": "2026-12-31T21:30:00-05:00",
-  "link": "https://youtube.com/shorts/H9Du7_pUjSc"
+  "link": "https://youtube.com/shorts/H9Du7_pUjSc",
+  "numbers": {
+   "views": 6,
+   "comments": 0
+  }
  }
 }

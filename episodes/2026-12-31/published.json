@@ -10,6 +10,10 @@
   "status": "scheduled",
   "via": "browser",
   "at": "2026-12-31T18:00:00-05:00",
-  "link": "https://youtube.com/shorts/vyxp6cd6EeM"
+  "link": "https://youtube.com/shorts/vyxp6cd6EeM",
+  "numbers": {
+   "views": 0,
+   "comments": 0
+  }
  }
 }

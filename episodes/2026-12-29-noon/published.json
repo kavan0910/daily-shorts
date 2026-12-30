@@ -4,13 +4,20 @@
   "status": "sent",
   "post": "6b33e601131484acae0fcb89",
   "at": "2026-12-29T11:55:29.793294-05:00",
-  "link": "https://www.instagram.com/reel/Dhijj1KKXoz/"
+  "link": "https://www.instagram.com/reel/Dhijj1KKXoz/",
+  "numbers": {
+   "views": 160
+  }
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
   "status": "sent",
   "via": "browser",
   "at": "2026-12-29T11:59:24.047939-05:00",
-  "link": "https://youtube.com/shorts/zJoWsTboSCE"
+  "link": "https://youtube.com/shorts/zJoWsTboSCE",
+  "numbers": {
+   "views": 1087,
+   "comments": 0
+  }
  }
 }
