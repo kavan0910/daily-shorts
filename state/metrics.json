@@ -71,6 +71,13 @@
     "comments": 0,
     "engagementRate": 7.41,
     "views": 27
+   },
+   {
+    "age_h": 114.2,
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 7.41,
+    "views": 27
    }
   ]
  },
@@ -147,6 +154,18 @@
    },
    {
     "age_h": 110.2,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 8.67,
+    "views": 202,
+    "shares": 5,
+    "saves": 0,
+    "totalTimeWatched": 57.89,
+    "averageTimeWatched": 21.98,
+    "reach": 150
+   },
+   {
+    "age_h": 114.2,
     "reactions": 6,
     "comments": 0,
     "engagementRate": 8.67,
@@ -241,6 +260,18 @@
     "totalTimeWatched": 47.95,
     "averageTimeWatched": 21.31,
     "reach": 130
+   },
+   {
+    "age_h": 95.9,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "views": 174,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 47.95,
+    "averageTimeWatched": 21.31,
+    "reach": 130
    }
   ]
  },
@@ -292,6 +323,11 @@
    },
    {
     "age_h": 90.0,
+    "views": 1228,
+    "comments": 0
+   },
+   {
+    "age_h": 94.0,
     "views": 1228,
     "comments": 0
    }
@@ -368,6 +404,18 @@
     "totalTimeWatched": 84.35,
     "averageTimeWatched": 34.66,
     "reach": 144
+   },
+   {
+    "age_h": 72.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 6.25,
+    "views": 208,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 84.35,
+    "averageTimeWatched": 34.66,
+    "reach": 144
    }
   ]
  },
@@ -405,6 +453,11 @@
    },
    {
     "age_h": 68.0,
+    "views": 300,
+    "comments": 0
+   },
+   {
+    "age_h": 72.0,
     "views": 300,
     "comments": 0
    }
@@ -469,6 +522,18 @@
     "totalTimeWatched": 46.54,
     "averageTimeWatched": 18.49,
     "reach": 149
+   },
+   {
+    "age_h": 48.0,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 8.72,
+    "views": 180,
+    "shares": 7,
+    "saves": 0,
+    "totalTimeWatched": 46.54,
+    "averageTimeWatched": 18.49,
+    "reach": 149
    }
   ]
  },
@@ -501,6 +566,11 @@
    },
    {
     "age_h": 44.0,
+    "views": 68,
+    "comments": 0
+   },
+   {
+    "age_h": 48.0,
     "views": 68,
     "comments": 0
    }
@@ -553,6 +623,18 @@
     "totalTimeWatched": 57.15,
     "averageTimeWatched": 26.18,
     "reach": 128
+   },
+   {
+    "age_h": 23.9,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 5.47,
+    "views": 149,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 57.15,
+    "averageTimeWatched": 26.18,
+    "reach": 128
    }
   ]
  },
@@ -580,6 +662,11 @@
    },
    {
     "age_h": 20.0,
+    "views": 15,
+    "comments": 0
+   },
+   {
+    "age_h": 24.0,
     "views": 15,
     "comments": 0
    }
@@ -632,6 +719,18 @@
     "totalTimeWatched": 43.22,
     "averageTimeWatched": 20.1,
     "reach": 127
+   },
+   {
+    "age_h": 30.0,
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 3.94,
+    "views": 160,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 43.22,
+    "averageTimeWatched": 20.1,
+    "reach": 127
    }
   ]
  },
@@ -659,6 +758,11 @@
    },
    {
     "age_h": 26.0,
+    "views": 1087,
+    "comments": 0
+   },
+   {
+    "age_h": 30.0,
     "views": 1087,
     "comments": 0
    }
