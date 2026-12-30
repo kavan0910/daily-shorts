@@ -15,12 +15,14 @@ Looked at as frames, captions and numbers; the narration was not heard. Likes as
 | 7 | The journey before birth (84 lakh forms) | [mahadi_vision2](https://www.instagram.com/reel/DRm1XBTkVEa/) | 613K, 3.4K | 122 s | One small light passing through water, leaf, bird and beast to a human hand. The least like our channel: no god in it | Padma or Garuda Purana; a viewer disputes the number in the comments |
 | 8 | Parashurama, the priest who fought kings | [almost.relevant7](https://www.instagram.com/reel/DhRhZ9_OMs3/) | 376K, 2.3K | 177 s | Keep to father and son, the stolen cow, grief, and laying the axe down. **Care: it touches castes. Never set one community against another, no gore** | Mahabharata, Vana Parva 115-117; Bhagavata Purana 9.15-16 |
 
-**What the eight share:** each is a story told by a voice, 84 to 177 seconds, vertical, with its own soundtrack, no famous song. Six show their hero within the first second; the other two open on the whole universe. Three captions ask "why". Five of the eight are by one maker, so part of this is that account's reach.
+**What the eight share:** each is a long story, 84 to 177 seconds, vertical, with "original audio" instead of a known song (not listened to; the on-screen words suggest a narrator). Six show their hero within the first second; the other two open on the whole universe. Three captions ask "why". Five of the eight are by one maker, so part of this is that account's reach.
 
 ## Two more, from the patterns in the numbers
 | # | Story | Pattern it uses | Check in |
 |---|---|---|---|
 | 9 | Gajendra: the elephant king held by the crocodile lets go of his own strength and offers one lotus | Draupadi's reel (57.6M): struggle, she lets go, near silence, then the answer | Bhagavata Purana 8.2-4 |
 | 10 | Markandeya: a boy holds on to the linga when Death comes, and Shiva steps out | "My god protects me" (51.1M and 24.8M) | Shiva Purana; other Puranas tell it differently |
+
+**Still open from step 6 of "How to analyse":** at least 4 power-up scenes, and for each idea its feelings in order and whether it is popular or little known.
 
 **Suggested order (Claude's view):** 9, 3, 5. Each has one clear moment where everything stops, which suits our short painted style best. 1 has the biggest audience but needs 2 minutes or a series.

@@ -49,7 +49,7 @@ Public pages, not logged in: the newest 19 to 44 reels of each. Views as shown. 
 5. **Cuts do not sit on the beat.** In the seven hits with enough cuts to test, 23% of cuts fell on a strong hit; chance alone gives 23 to 24%. Do not cut on every drum.
 6. **The story's turn sits on the sound's turn.** Draupadi: nearly silent from 18.4 to 20 s as she lets go and lifts her hands; the biggest hits at 22.2 to 22.7 s as her tear becomes Krishna's world, and at 30 s as the puller loses the cloth. Hanuman: a quiet stretch at 15.5 s, the hit at 17.9 s as his mace meets the shadow. Karna: almost total silence at 58.6 s, and out of it he stands before the sun.
 7. **Silence alone is not the secret:** 5 of 12 hits and 5 of 7 weak ones have a quiet drop. In three of the weak ones it is only the ending fading out. It must be the moment the story turns.
-8. **Or no song at all:** fabulo.studios, and all eight reels in `KATHA_IDEAS.md`, use a voice and their own sound. A telling voice carries the long ones.
+8. **Or no song at all:** fabulo.studios, and all eight reels in `KATHA_IDEAS.md`, carry "original audio", not a known song. Spoken words on screen suggest dialogue or a narrator; not listened to.
 
 **So, for each video:** (a) write the turn in one line; (b) find a track about that god or story with a quiet part followed by a hit, and mark both; (c) put the turn there first, then build the rest outwards; (d) cut on looks and movement, not on beats; (e) in the quiet, one still picture and nothing else; (f) if a voice tells the story, keep the music under it until the turn.
 Most songs above belong to somebody: never bake them in. Free tracks or YouTube's own Shorts library only.

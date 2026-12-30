@@ -73,6 +73,7 @@ Never write only "sad" or "angry". Name brows, eyelids, gaze, mouth, breath and 
 - After posting, read three numbers in YouTube Studio: stayed or swiped away, the watching curve, and where it drops. A drop at the start means the opening is weak; in the middle, too much explaining; at the end, too long a finish. Fix that part in the next video.
 
 ## Music leads (Kavan, 2026-12-29: "one of the main reasons for the views")
+- **Learned 2026-12-30 (measured, see "Music as the backbone" in `KATHA_PROFILES.md`):** pick a track about this god or story, and put the story's turn on its quiet part and the hit after it, before anything else. In the hits, ordinary cuts fell on strong beats no more often than chance. This questions "one picture beside each big hit" below: Kavan has not decided yet.
 - Choose the music before the final cut, then cut to it: the reveal lands on the biggest drum hit, quiet pictures sit on quiet music.
 - **The drop:** the sound nearly stops for 2 to 6 seconds before the greatest moment. The picture goes dark and still with it (a kneeling figure, closed eyes). Then the hardest hit and the greatest picture arrive on the same frame, most often **eyes opening**. Keep the very loudest hit for the last blow.
 - Before any shot is animated, mark the hits in the track (`numpy` on the bass) and write one picture beside each big one.
