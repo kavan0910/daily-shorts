@@ -1,13 +1,13 @@
 # Profiles to study for Katha Unheard
-Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 January 2027, 6 PM Toronto.** Any Mac with this repo can do it. Add a profile: one more row.
+Kavan's list. **Analysed on 2026-12-30: see Findings.** Story ideas: `KATHA_IDEAS.md`. Add a profile: one more row.
 
 | Profile | Why it is here | Analysed |
 |---|---|---|
-| https://www.instagram.com/theblisstoon | sent by Kavan, 2026-12-29 | not yet |
-| https://www.instagram.com/ray.creativee | made two of Kavan's style references: Draupadi's Prayer (DhQgdkiS6KC), Hanuman vs Garuda (DhDljQRI5rr) | not yet |
-| https://www.instagram.com/fabulo.studios | made the closest style reference: Karna, vertical (DhSCYRrBs56) | not yet |
-| https://www.instagram.com/glitchtoreality | reel sent by Kavan, 2026-12-29 (Df4ggc7sFYc) | first look at one reel, below |
-| https://www.instagram.com/divine_visions_ai | sent by Kavan, 2026-12-29, with Shiva's cosmic dance (DgKt57FtnxG) | first look at one reel, below |
+| https://www.instagram.com/theblisstoon | sent by Kavan, 2026-12-29 | 2026-12-30 |
+| https://www.instagram.com/ray.creativee | made two of Kavan's style references: Draupadi's Prayer (DhQgdkiS6KC), Hanuman vs Garuda (DhDljQRI5rr) | 2026-12-30 |
+| https://www.instagram.com/fabulo.studios | made the closest style reference: Karna, vertical (DhSCYRrBs56) | 2026-12-30 |
+| https://www.instagram.com/glitchtoreality | reel sent by Kavan, 2026-12-29 (Df4ggc7sFYc) | 2026-12-30 |
+| https://www.instagram.com/divine_visions_ai | sent by Kavan, 2026-12-29, with Shiva's cosmic dance (DgKt57FtnxG) | 2026-12-30 |
 
 ## How to analyse (say to Claude: "analyse the profiles in KATHA_PROFILES.md")
 1. Open each profile in the logged-in browser. Look only: never like, follow or comment.
@@ -20,7 +20,42 @@ Kavan's list. **Do the analysis after the Claude weekly limit resets: Friday 1 J
 8. Kavan picks from the list. Make no video before that.
 
 ## Findings
-The full analysis is still to do. First looks at single reels (frames only, sound not heard; numbers as shown on 2026-12-29):
+### Five channels, 180 reels (2026-12-30)
+Public pages, not logged in: the newest 19 to 44 reels of each. Views as shown. The captions and songs of 123 reels were read (fewest for fabulo.studios and glitchtoreality); 39 reels were looked at as frames; the sound of 19 was measured, not heard. Subjects were sorted by hand. These are patterns, not proof.
+| Channel | Followers | Usual (median) views | Best | Share of all views from its best 3 |
+|---|---|---|---|---|
+| theblisstoon | 162K | 830K | 74M, Parvati | 69% |
+| fabulo.studios | 77K | 72K | 32.2M, Karna | 94% |
+| ray.creativee | 63K | 54K | 57.6M, Draupadi | 88% |
+| divine_visions_ai | 48K | 21K | 3.3M, Shiva's dance | 63% |
+| glitchtoreality | 3K | 7K | 10.9M, Krishna | 99% |
+
+**How they get views**
+1. **A few hits carry everything.** One reel took a 3K channel to 10.9M. Followers did not decide it. Plan for many tries, not one perfect video.
+2. **The subject matters most.** Same maker, same weeks (ray): Hindu stories, median 342K (20 reels); Santa, Avengers, adverts and the rest, 27K (22 reels).
+3. **A feeling between a person and a god beats fighting.** theblisstoon: a person with their god, median 3.7M (6 reels); reels with no god in them, 30K (7). divine_visions_ai: battle films, 15K (9); Narasimha, 274K (3). The biggest reels are a prayer answered (Draupadi), a sleeper protected (Hanuman), a love explained (Parvati), an enemy honoured (Karna).
+4. **One object carries the story:** the red cloth, the unmoving foot, the wheel, the suitcase Ganesha leaves with. Often it is there in the first second and again at the end.
+5. **The first second is a close, odd detail that asks something:** a fist pulling cloth, a black hand at a sleeper's bed, a foot nobody can lift. Weak ones open on a title card, a far view, or a figure that just stands.
+6. **Fill the screen.** Two wide films posted again as a small strip between black bars got 2,048 and 3,474 views; the wide originals 11.9M and 120K. The song changed and it was a repost too, so the bars are not the only suspect.
+7. **Posting hour and length did not matter here.** Every time of day sits near each channel's usual views. Hits run from 9 to 102 seconds.
+8. **Hits do not lift the next reel much:** on ray, fabulo and divine_visions_ai the reel after a hit got about the usual views.
+9. **Comments come from a side to take:** Karna or Arjuna (6.5K), "whom do you share everything with?" (6.9K).
+
+**Music as the backbone**
+1. **The song is about the story, not only the mood.** Draupadi rides on the Mahabharat title song; Angad on a song called "Angad"; Parvati on "Parvati", drawn line by line with its words on screen; the Hanuman guardian on the song of the 2005 Hanuman cartoon, which people know from childhood.
+2. **Same story, same maker, an hour apart:** Angad with the song about Angad 8.4M; Angad with a film score 1.4M. (One is wide, one vertical.)
+3. **A strong song does not save a video.** "Ravana Tandava": 3.3M, then 14K five days later. "Rudhira Magadha", a general battle track: 630K, 4.8K, 3.5K, 2K.
+4. **How popular a song is told us nothing:** hits used songs with 4 thousand to 2 million reels, weak ones 1 thousand to 372 thousand.
+5. **Cuts do not sit on the beat.** In the seven hits with enough cuts to test, 23% of cuts fell on a strong hit; chance alone gives 23 to 24%. Do not cut on every drum.
+6. **The story's turn sits on the sound's turn.** Draupadi: nearly silent from 18.4 to 20 s as she lets go and lifts her hands; the biggest hits at 22.2 to 22.7 s as her tear becomes Krishna's world, and at 30 s as the puller loses the cloth. Hanuman: a quiet stretch at 15.5 s, the hit at 17.9 s as his mace meets the shadow. Karna: almost total silence at 58.6 s, and out of it he stands before the sun.
+7. **Silence alone is not the secret:** 5 of 12 hits and 5 of 7 weak ones have a quiet drop. In three of the weak ones it is only the ending fading out. It must be the moment the story turns.
+8. **Or no song at all:** fabulo.studios, and all eight reels in `KATHA_IDEAS.md`, use a voice and their own sound. A telling voice carries the long ones.
+
+**So, for each video:** (a) write the turn in one line; (b) find a track about that god or story with a quiet part followed by a hit, and mark both; (c) put the turn there first, then build the rest outwards; (d) cut on looks and movement, not on beats; (e) in the quiet, one still picture and nothing else; (f) if a voice tells the story, keep the music under it until the turn.
+Most songs above belong to somebody: never bake them in. Free tracks or YouTube's own Shorts library only.
+
+### First looks at single reels, 2026-12-29
+Looks at single reels (frames only, sound not heard; numbers as shown on 2026-12-29):
 - **glitchtoreality, Df4ggc7sFYc** (18 Nov 2026, 15 seconds, wide; 1.3M likes, 125K shares or reposts): Krishna telling Arjuna to rise and fight, as in Bhagavad Gita 2.3 (check the wording). Black screen, a slit opens on two huge eyes, a small full figure of Krishna rises in front and stays centred. The spoken words appear one by one in red, then orange. The last 3 seconds are a burst of 7 different Krishna pictures behind the same figure. Pattern: one line of scripture, one unforgettable picture, a held calm, then a burst.
 - **ray.creativee, DhQgdkiS6KC** (22 Dec 2026, 45 seconds; 5.5M likes): grey court against golden memory, the red cloth ties every shot together, faces and hands close up.
 - **ray.creativee, DhDljQRI5rr** (17 Dec 2026, 45 seconds; 1.3M likes): giant against small, eyes before every clash, gold and sky blue.

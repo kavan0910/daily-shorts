@@ -23,7 +23,7 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - English voice (the same one as the first channel), 3D lacquered figures on a carved stage (`katha3d.js`), for viewers in India and anyone drawn to Hindu stories. Popular gods, little-known episodes.
 - As finely made and lively as the machine videos: figures act, something big changes in every scene, a new view at least every 5 seconds.
 - Respectful and true to a named scripture. No politics, no comparing religions, no invented verses.
-- **To do from Friday 2027-01-01, 6 PM Toronto (weekly limit resets):** analyse the creators in `KATHA_PROFILES.md`, on either Mac, and write 10 ideas there. Remind Kavan if the table still says "not yet".
+- **Creators analysed on 2026-12-30:** what gets views and how music leads is under "Findings" in `KATHA_PROFILES.md`. Story ideas, with Kavan's eight reels, are in `KATHA_IDEAS.md`: Kavan picks, then check the scripture.
 - **Next Katha video (Kavan, 2026-12-29): the 12 Jyotirlingas. Script and post details are in `KATHA_NEXT.md`; carry on there from Friday 2027-01-01, 6 PM Toronto, not before.**
 - **Before making any Katha video, read "The recipe" in `KATHA_STYLE.md` and check the finished video against all ten points.** Claude chooses the song. Then tell Kavan which points are weak.
 - First video: Ganpati ji. Hindi is welcome for dialogue, and strong Indian music (never a film song baked into the file). See "Kavan's decisions" in `KATHA_PROFILES.md`.
