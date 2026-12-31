@@ -28,3 +28,17 @@ Looked at as frames, captions and numbers; the narration was not heard. Likes as
 **In work (2026-12-30):** 5, Mahakal: a 41-second film, waiting for Kavan's yes. Checked in Shiva Purana, Kotirudra Samhita 16.31-48.
 
 **Suggested order (Claude's view):** 9, 3. Each has one clear moment where everything stops, which suits our short painted style best. 1 has the biggest audience but needs 2 minutes or a series.
+
+## Next after Mahakal: a war film with no words (Kavan, 2026-12-30)
+Reference: [mythic4rames, Abhimanyu](https://www.instagram.com/reel/DhXBY43qaKC/) (24 Dec 2026, 68 s, wide, 609K likes, 1.3K comments in five days). Kavan wants the same power, much better, several versions in different styles. Music only, no speech.
+**Why it works** (50 frames looked at, sound measured, not heard):
+- The first picture explains everything: rings of soldiers from above, one boy.
+- He loses things one at a time: bow, chariot, sword. Then he fights with a wheel. No word is needed.
+- One teal scarf is the only cool colour. You always find him, and at the end his father holds it.
+- The sky tells the time and the mood: gold, then red, then a white flash, then dusk.
+- His death is not shown: a flash, a standing wheel, the scarf in the wind, the father.
+- The song is "Veera Raja Veera" (A.R. Rahman, 36K reels), one steady level for 68 s, no quiet part. A quiet moment before the wheel would make ours stronger.
+- The caption ends on a side to take: Abhimanyu or Karna?
+**Our story, Claude's suggestion:** Ghatotkacha, Bhima's giant son. Dying, he grows as big as a mountain and falls on the enemy army, to save his father's side. One picture nobody has seen, clear without words, and a father at the end. Check in: Mahabharata, Drona Parva, the night battle (Ghatotkacha-vadha). Not our own Abhimanyu: that would stand beside theirs.
+**Versions to make:** painted epic; 3D; black ink with one red; a 15 to 20 second loop of the fall alone.
+**Music:** a famous song may not be baked into the file. Cut the film to the song's beats, keep a copy with effects only, and add the song in the YouTube app from its Shorts library (under one minute). A second copy carries a free track.

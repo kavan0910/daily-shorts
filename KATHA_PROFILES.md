@@ -54,6 +54,20 @@ Public pages, not logged in: the newest 19 to 44 reels of each. Views as shown. 
 **So, for each video:** (a) write the turn in one line; (b) find a track about that god or story with a quiet part followed by a hit, and mark both; (c) put the turn there first, then build the rest outwards; (d) cut on looks and movement, not on beats; (e) in the quiet, one still picture and nothing else; (f) if a voice tells the story, keep the music under it until the turn.
 Most songs above belong to somebody: never bake them in. Free tracks or YouTube's own Shorts library only.
 
+### YouTube Shorts in India, by the trend scout (2026-12-30)
+28 Hindu story searches with the scout's own reader, India, logged out: 716 Shorts. The 45 most viewed of the last 62 days were opened; frames of nine were looked at. Titles of 73 hits over 500K were compared with only 19 weak ones, so those shares are hints, not proof.
+1. **Small channels win now.** 23K subscribers: 12M views in 6 days (Krishna's vow). 25K: 20M in 8 days (the squirrel of Rama's bridge). 362: 1.1M in 5 days.
+2. **Rama, Hanuman and Ravana lead:** Rama's world is in 30% of the hits and 5% of the weak titles, Hanuman 18% and 0%. The 2026 Ramayana film probably helps. Shiva is common in both (22% and 21%): there the idea decides, not the name.
+3. **Two shapes work:** 15 to 47 seconds with one moment, or close to 3 minutes with a full story (Ravana's lessons 19M, Ahiravan 17M). Half of the hits are under 47 seconds.
+4. **The idea is a surprise about somebody known:** a vow broken, the villain's other side, a secret son, why the squirrel has stripes. 27% of the hits ask a question, 16% of the weak ones.
+5. **Someone small beside someone mighty:** a squirrel, a child, baby Hanuman, a boy praying.
+6. **Titles are mostly in Latin letters** (Hinglish or English): only 10% of the hits have a Devanagari title. The voice is mostly Hindi.
+7. **Boxed wide films can win here:** the squirrel and Krishna's vow both sit between black bars. The Instagram finding above does not carry over to YouTube.
+8. **Every look wins:** paper cut-out, painted, 3D baby Hanuman, realistic. Strong colour and one clear picture are common to them.
+9. **Our direct rival:** the Mahakaleshwar story, 1.9M in 28 days (KCM-SMFQ8T0, 178 s): real temple pictures with a praying boy. Ours is shorter and has a real scene.
+**For us:** put the Hinglish words first in the title, keep one-moment films under 47 seconds, and try Hanuman or Ravana's other side soon.
+Scout note: with India's language setting YouTube writes the numbers in a way the reader misses above 1,000 views; `scout.py` itself uses the US setting and is not affected.
+
 ### First looks at single reels, 2026-12-29
 Looks at single reels (frames only, sound not heard; numbers as shown on 2026-12-29):
 - **glitchtoreality, Df4ggc7sFYc** (18 Nov 2026, 15 seconds, wide; 1.3M likes, 125K shares or reposts): Krishna telling Arjuna to rise and fight, as in Bhagavad Gita 2.3 (check the wording). Black screen, a slit opens on two huge eyes, a small full figure of Krishna rises in front and stays centred. The spoken words appear one by one in red, then orange. The last 3 seconds are a burst of 7 different Krishna pictures behind the same figure. Pattern: one line of scripture, one unforgettable picture, a held calm, then a burst.
