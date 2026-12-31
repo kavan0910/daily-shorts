@@ -1,13 +1,15 @@
 {
  "6b2f465801be4a856c013545": {
   "service": "instagram",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b331c6287798c4a5e723ddb",
-  "at": "2026-12-30T18:00:00-05:00"
+  "at": "2026-12-30T23:05:40.655+00:00",
+  "link": "https://www.instagram.com/reel/Dhlyj3zh0sV/",
+  "error": null
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
-  "status": "scheduled",
+  "status": "sent",
   "via": "browser",
   "at": "2026-12-30T18:00:00-05:00",
   "link": "https://youtube.com/shorts/Uzh9hoRpT9o",
