@@ -1,9 +1,11 @@
 {
  "6b2f465801be4a856c013545": {
   "service": "instagram",
-  "status": "scheduled",
+  "status": "sent",
   "post": "6b33d358131484acae076b02",
-  "at": "2026-12-31T18:00:00-05:00"
+  "at": "2026-12-31T23:08:42.711+00:00",
+  "link": "https://www.instagram.com/reel/DhoXjcLR9yd/",
+  "error": null
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
