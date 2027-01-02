@@ -616,41 +616,41 @@
   },
   "@DenisShmalts": {
    "status": "watch",
-   "tried": "2027-01-02T02:31:17.576004+00:00",
+   "tried": "2027-01-02T06:31:12.497608+00:00",
    "videos": [
     {
      "id": "r0NX2k-Gg3Q",
      "title": "The Evolution of Rifles 🔫🎯",
-     "views": 10000,
-     "per_hour": null
+     "views": 42000,
+     "per_hour": 8003
     },
     {
      "id": "DRnT1zxNCdU",
      "title": "The Car That Photographed the Whole World 🚗🌍",
-     "views": 440000,
-     "per_hour": 2250
+     "views": 447000,
+     "per_hour": 1751
     },
     {
      "id": "STbfYCyfzRc",
      "title": "The Evolution of Handguns 🔫",
-     "views": 21000000,
+     "views": 22000000,
      "seconds": 87,
      "date": "2026-12-30",
-     "per_hour": 0
+     "per_hour": 250088
     },
     {
      "id": "NrcapBAAzUw",
      "title": "The Evolution of the Bicycle 🚲",
-     "views": 15000000,
+     "views": 16000000,
      "seconds": 86,
      "date": "2026-12-29",
-     "per_hour": 0
+     "per_hour": 250088
     },
     {
      "id": "wKNcyVADkXQ",
      "title": "The Evolution of the Burger 🍔",
      "views": 3700000,
-     "per_hour": 25002
+     "per_hour": 0
     },
     {
      "id": "TAJyyqzfIEI",
@@ -685,8 +685,8 @@
     {
      "id": "vX-qyAJj4WU",
      "title": "The Evolution of the Crane 🏗️",
-     "views": 3000000,
-     "per_hour": 0
+     "views": 3100000,
+     "per_hour": 25009
     },
     {
      "id": "_YMloiLaO-4",
@@ -717,14 +717,14 @@
     {
      "id": "CbRu1hd38qQ",
      "title": "Car Evolution 🚗 #CarEvolution #CarHistory #Cars #3DAnimation",
-     "views": 93000,
-     "per_hour": 0
+     "views": 94000,
+     "per_hour": 250
     },
     {
      "id": "IKvuGg9oeu0",
      "title": "How to Survive on a Deserted Island 🏝️ (Real Story)",
-     "views": 629000,
-     "per_hour": 1000
+     "views": 631000,
+     "per_hour": 500
     },
     {
      "id": "FLWslUwiSG0",
@@ -748,7 +748,7 @@
      "id": "4cwyrQotL3c",
      "title": "POV: You Survived 9/11 From the 81st Floor",
      "views": 105000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "MJgii3hPI5k",
@@ -765,8 +765,8 @@
     {
      "id": "_rqvAMUI7Xc",
      "title": "Pablo Escobar Built His Own Prison",
-     "views": 708000,
-     "per_hour": 500
+     "views": 709000,
+     "per_hour": 250
     },
     {
      "id": "Mt13VHYqzEw",
@@ -777,20 +777,20 @@
     {
      "id": "2zd5cRXrby8",
      "title": "Why Have These Ants Been at War for Decades? 🐜⚔️",
-     "views": 764000,
+     "views": 768000,
      "per_hour": 1000
     },
     {
      "id": "cUBoCz2tNTY",
      "title": "Why Won't a Monkey Save His Brother? 🐒🧬",
-     "views": 56000,
-     "per_hour": 0
+     "views": 57000,
+     "per_hour": 250
     },
     {
      "id": "stLaFpXyQLA",
      "title": "Why Is This Billionaire Building Bunkers Around the World?",
      "views": 53000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "S2_0UArWQwk",
@@ -801,8 +801,8 @@
     {
      "id": "yDjg4HraX8s",
      "title": "Why Can't We Just Stop the Sahara Desert?",
-     "views": 5500000,
-     "per_hour": 0
+     "views": 5600000,
+     "per_hour": 25009
     },
     {
      "id": "8GSCHzpkpXk",
@@ -814,13 +814,13 @@
      "id": "Kwtwo5XU3xs",
      "title": "What If We Dug a Straight Tunnel Through the Earth?",
      "views": 2300000,
-     "per_hour": 25002
+     "per_hour": 0
     },
     {
      "id": "oeOOc0JJNYo",
      "title": "There's a Secret Apartment at the Top of the Eiffel Tower",
-     "views": 302000,
-     "per_hour": 0
+     "views": 303000,
+     "per_hour": 250
     },
     {
      "id": "-plm8uQAtBY",
@@ -839,7 +839,7 @@
     {
      "id": "Htz-adQsv8w",
      "title": "What's Inside the Great Pyramid?",
-     "views": 649000,
+     "views": 650000,
      "per_hour": 250
     },
     {
@@ -851,13 +851,13 @@
     {
      "id": "qxeuxCD7veE",
      "title": "Inside the Doomsday Plane: Where the President Survives a Nuclear War",
-     "views": 999000,
-     "per_hour": 500
+     "views": 1000000,
+     "per_hour": 250
     },
     {
      "id": "otMIyctonXs",
      "title": "The president's nuclear briefcase has no button inside 👀",
-     "views": 941000,
+     "views": 942000,
      "per_hour": 250
     },
     {
@@ -870,7 +870,7 @@
      "id": "5bG25ja8HKI",
      "title": "What's Inside Alcatraz? The Prison Built on an Island 🔒",
      "views": 1200000,
-     "per_hour": 25002
+     "per_hour": 0
     },
     {
      "id": "5A0cVxNvkQY",
@@ -902,7 +902,7 @@
      "id": "27saclH5XQE",
      "title": "The \"Winter White House\" Tour 🏛️🏝️",
      "views": 250000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "xJgO_QeChp4",
@@ -928,37 +928,49 @@
     }
    ],
    "median": 1250000,
-   "read": "2027-01-02T02:31:17.576004+00:00",
+   "read": "2027-01-02T06:31:12.497608+00:00",
    "fails": 0
   },
   "@BuiltDifAnimation": {
    "status": "watch",
    "found_by": "They Built This Giant Dome With Nothing Holding It Up",
-   "tried": "2027-01-02T02:31:22.451532+00:00",
+   "tried": "2027-01-02T06:31:17.488015+00:00",
    "videos": [
+    {
+     "id": "uWkpKOHk300",
+     "title": "How Do You Build the Taj Mahal on Sand? 🤯 #shorts",
+     "views": 275,
+     "per_hour": null
+    },
+    {
+     "id": "6DBAJ5yQ_eM",
+     "title": "The City Hidden 85 Meters Underground 😳 #shorts",
+     "views": 524,
+     "per_hour": null
+    },
     {
      "id": "z7psQcTO53w",
      "title": "They Built a Palace That Goes Down, Not Up",
-     "views": 3700,
-     "per_hour": 275
+     "views": 5800,
+     "per_hour": 525
     },
     {
      "id": "PXkqH4_NDe4",
      "title": "How China Built a Stone Bridge That Lasted 1,400 Years",
-     "views": 7000,
-     "per_hour": 400
+     "views": 8400,
+     "per_hour": 350
     },
     {
      "id": "B118dGbFn3E",
      "title": "How the Dutch Turned an Entire Lake Into Farmland",
-     "views": 5300,
-     "per_hour": 175
+     "views": 5800,
+     "per_hour": 125
     },
     {
      "id": "KF0XP9qfgM4",
      "title": "How to Build a Squirrel-Powered Phone Charger 🐿️⚡",
-     "views": 696,
-     "per_hour": 12
+     "views": 739,
+     "per_hour": 11
     },
     {
      "id": "FlGa-doOGO4",
@@ -969,60 +981,60 @@
     {
      "id": "RdXCmyJBB8g",
      "title": "This Bridge Goes THROUGH the Water, Not Over It",
-     "views": 2400,
+     "views": 2500,
      "per_hour": 25
     },
     {
      "id": "yl_J5EbJXig",
      "title": "How Do You Grow a Bridge? 🌳",
-     "views": 4200,
+     "views": 4300,
      "per_hour": 25
     },
     {
      "id": "VKJ6VYhE3Pc",
      "title": "Why This Palace Has 953 Windows 🏰 #shorts",
-     "views": 517000,
+     "views": 587000,
      "seconds": 82,
      "date": "2026-12-31",
-     "per_hour": 11501
+     "per_hour": 17506
     },
     {
      "id": "5wwQc8k3-ps",
      "title": "How Did They Make Ice in a Desert? 🧊🔥 #Shorts",
-     "views": 1700,
-     "per_hour": 0
+     "views": 1800,
+     "per_hour": 25
     },
     {
      "id": "zL0vnIBSUKA",
      "title": "Earthquakes Can't Topple This 1,300-Year-Old Tower. Why?",
-     "views": 2200,
+     "views": 2300,
      "per_hour": 25
     },
     {
      "id": "BbaSwq-_jog",
      "title": "Why This Highway Turns Into a River 🌊",
      "views": 1900,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "XI3Wql45uaI",
      "title": "How Persians Built Air Conditioning Without Electricity 🌬️",
-     "views": 4600,
+     "views": 4700,
      "per_hour": 25
     },
     {
      "id": "tYVaiy2YOvI",
      "title": "This 660-Ton Steel Ball Helps Keep a Skyscraper Steady",
      "views": 2600,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "P_xYuYgRzoo",
      "title": "How Ancient Engineers Tamed a River Without a Dam",
-     "views": 288000,
+     "views": 307000,
      "seconds": 90,
      "date": "2026-12-29",
-     "per_hour": 1250
+     "per_hour": 4752
     },
     {
      "id": "XAPm9Eu3AQA",
@@ -1082,7 +1094,7 @@
      "id": "VQfRrDBe5ug",
      "title": "How Do You Build 80 Homes on Top of a Parking Garage? 🏔️",
      "views": 32000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "d4A_574xXE8",
@@ -1161,8 +1173,8 @@
     {
      "id": "YEcM9tIptrk",
      "title": "How Do You Lift an Entire House Without Breaking It? 🏠",
-     "views": 2800,
-     "per_hour": 0
+     "views": 2900,
+     "per_hour": 25
     },
     {
      "id": "slC4OEXMlv8",
@@ -1191,25 +1203,25 @@
     {
      "id": "HuT8wDdMtxA",
      "title": "How to Build a Survival Bunker Beneath the Desert",
-     "views": 1700,
-     "per_hour": 0
+     "views": 1800,
+     "per_hour": 25
     }
    ],
-   "median": 4100,
-   "read": "2027-01-02T02:31:22.451532+00:00",
+   "median": 4150,
+   "read": "2027-01-02T06:31:17.488015+00:00",
    "fails": 0
   },
   "@why_does_that_work": {
    "status": "watch",
    "found_by": "How the Solar System Really Moves 🪐",
-   "tried": "2027-01-02T02:31:24.845046+00:00",
+   "tried": "2027-01-02T06:31:20.014920+00:00",
    "fails": 0,
    "videos": [
     {
      "id": "dMdQbHsAnzY",
      "title": "Why Doesn't the Milky Way's Black Hole Swallow Us?",
-     "views": 926,
-     "per_hour": 109
+     "views": 1200,
+     "per_hour": 69
     },
     {
      "id": "WZUelRWqKJ0",
@@ -1220,16 +1232,16 @@
     {
      "id": "KrTFaWdya3I",
      "title": "How the Solar System Really Moves 🪐",
-     "views": 502000,
+     "views": 504000,
      "seconds": 70,
      "date": "2026-12-25",
-     "per_hour": 750
+     "per_hour": 500
     },
     {
      "id": "ZbgtsYmmnOo",
      "title": "Missing Square Puzzle Same Pieces, New Hole",
-     "views": 409,
-     "per_hour": 1
+     "views": 418,
+     "per_hour": 2
     },
     {
      "id": "PYBRGbHTlxk",
@@ -1246,8 +1258,8 @@
     {
      "id": "n9T7xASYJnw",
      "title": "Why Microwave Plates Spin Both Ways 🔄",
-     "views": 699,
-     "per_hour": 1
+     "views": 710,
+     "per_hour": 3
     },
     {
      "id": "aSEiMpo0DS4",
@@ -1270,8 +1282,8 @@
     {
      "id": "O_fKxaeeVG0",
      "title": "Why the Younger Twin Is Older: Daylight Saving ⏰",
-     "views": 622,
-     "per_hour": 0
+     "views": 626,
+     "per_hour": 1
     },
     {
      "id": "dgl2CmF0p-c",
@@ -1282,14 +1294,14 @@
     {
      "id": "598xofmFAVg",
      "title": "Why a Circle's Area Is Secretly a Rectangle 🍕",
-     "views": 265,
-     "per_hour": 1
+     "views": 266,
+     "per_hour": 0
     },
     {
      "id": "9dZw9F_2RuM",
      "title": "GPS Satellites Don’t Actually Track You 🛰️",
-     "views": 226,
-     "per_hour": 1
+     "views": 227,
+     "per_hour": 0
     },
     {
      "id": "nwPxzoCZsZA",
@@ -1312,7 +1324,7 @@
     {
      "id": "ZzatvFb_MY4",
      "title": "Zombie Apocalypse Math: How Fast Could Zombies Take Over? 🧟",
-     "views": 692,
+     "views": 693,
      "per_hour": 0
     },
     {
@@ -1497,12 +1509,12 @@
     }
    ],
    "median": 1400,
-   "read": "2027-01-02T02:31:24.845046+00:00"
+   "read": "2027-01-02T06:31:20.014920+00:00"
   },
   "@androkidstv": {
    "status": "new",
    "found_by": "How Engineers Build Bridges UNDERWATER #3danimation",
-   "tried": "2027-01-02T03:31:25.670078+00:00",
+   "tried": "2027-01-02T07:31:21.117646+00:00",
    "videos": [
     {
      "id": "6JNn6P9vobs",
@@ -1524,7 +1536,7 @@
     }
    ],
    "median": 3900,
-   "read": "2027-01-02T03:31:25.670078+00:00",
+   "read": "2027-01-02T07:31:21.117646+00:00",
    "fails": 0
   },
   "@How.BuildingsWork": {
@@ -1936,107 +1948,107 @@
   "@homie.engineer": {
    "status": "watch",
    "found_by": "How a car with no gearbox works explained in a simple way",
-   "tried": "2027-01-02T03:31:27.977702+00:00",
+   "tried": "2027-01-02T07:31:23.506994+00:00",
    "videos": [
     {
      "id": "i_n-ZNVx-ow",
      "title": "How a Dad Printed His Own Lamborghini",
-     "views": 941,
-     "per_hour": null
+     "views": 9600,
+     "per_hour": 2165
     },
     {
      "id": "GpcM3a-DOIk",
      "title": "New Year dekotora truck explained in a simple way",
-     "views": 717,
-     "per_hour": null
+     "views": 4100,
+     "per_hour": 846
     },
     {
      "id": "sNYkEz1QYXQ",
      "title": "Your dream car if you were born in 2015",
-     "views": 664,
-     "per_hour": null
+     "views": 7100,
+     "per_hour": 1609
     },
     {
      "id": "rPzy5lN4ob4",
      "title": "The best cars from 2014 explained in a simple way",
-     "views": 584,
-     "per_hour": null
+     "views": 2200,
+     "per_hour": 404
     },
     {
      "id": "_rf5hfCr-40",
      "title": "Porschla: a Porsche body on a Tesla explained in a simple way",
-     "views": 43000,
-     "per_hour": 998
+     "views": 48000,
+     "per_hour": 1250
     },
     {
      "id": "k_YtPYkL-Mo",
      "title": "The 3D crosswalk explained in a simple way",
-     "views": 15000,
-     "per_hour": 998
+     "views": 19000,
+     "per_hour": 1000
     },
     {
      "id": "eQdIm_JB8L4",
      "title": "Front wheel drive motorcycle explained in a simple way",
-     "views": 369000,
+     "views": 458000,
      "seconds": 75,
      "date": "2026-12-31",
-     "per_hour": 19631
+     "per_hour": 22257
     },
     {
      "id": "ADFXzZuUDYc",
      "title": "How a Highway Gets Built Under the Sea",
-     "views": 9300,
-     "per_hour": 200
+     "views": 10000,
+     "per_hour": 175
     },
     {
      "id": "HbeTE6kT4Bc",
      "title": "The house in the middle of a highway explained in a simple way",
-     "views": 29000,
-     "per_hour": 1331
+     "views": 41000,
+     "per_hour": 3001
     },
     {
      "id": "ZO9CxnQY41I",
      "title": "The Beast presidential limousine explained in a simple way",
-     "views": 7800,
+     "views": 8200,
      "per_hour": 100
     },
     {
      "id": "Uhmql35Abbc",
      "title": "Golf ball car explained in a simple way",
-     "views": 42000,
-     "per_hour": 333
+     "views": 43000,
+     "per_hour": 250
     },
     {
      "id": "NoWbgVea9Mk",
      "title": "How a small Honda becomes a bosozoku bike explained in a simple way",
-     "views": 18000,
-     "per_hour": 0
+     "views": 19000,
+     "per_hour": 250
     },
     {
      "id": "j2cjoXnTedo",
      "title": "Your dream car if you were born in 2013",
-     "views": 4400,
-     "per_hour": 33
+     "views": 4600,
+     "per_hour": 50
     },
     {
      "id": "w1wCdUFJQiU",
      "title": "Helicopter engine superbike explained in a simple way",
      "views": 24000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "k2vnGZtrwFA",
      "title": "How the Blackest Paint Turns Your Car Into a Shadow",
-     "views": 47000,
-     "per_hour": 0
+     "views": 48000,
+     "per_hour": 250
     },
     {
      "id": "c-QZ9lOtaXU",
      "title": "Duct tape Porsche explained in a simple way",
-     "views": 195000,
+     "views": 197000,
      "seconds": 76,
      "date": "2026-12-30",
-     "per_hour": 665
+     "per_hour": 500
     },
     {
      "id": "iFMZYj3_Qqw",
@@ -2047,20 +2059,20 @@
     {
      "id": "s2oS8gWpg9I",
      "title": "What if every car was a Toyota Prius?",
-     "views": 188000,
-     "per_hour": 333
+     "views": 190000,
+     "per_hour": 500
     },
     {
      "id": "9wyftB5H2rc",
      "title": "The car that races on ice explained in a simple way",
      "views": 14000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "nyalSWTYwP0",
      "title": "Every BMW M car explained in a simple way",
-     "views": 57000,
-     "per_hour": 0
+     "views": 58000,
+     "per_hour": 250
     },
     {
      "id": "yyO6kR6tLWA",
@@ -2071,34 +2083,34 @@
     {
      "id": "MxZ_gcDe6EE",
      "title": "The best cars from 2012 explained in a simple way",
-     "views": 9500,
-     "per_hour": 33
+     "views": 9700,
+     "per_hour": 50
     },
     {
      "id": "ncHvgDrxNAY",
      "title": "The Hovenring explained in a simple way",
-     "views": 162000,
-     "per_hour": 998
+     "views": 165000,
+     "per_hour": 750
     },
     {
      "id": "ohAwHemXMrY",
      "title": "The best cars from 2013 explained in a simple way",
-     "views": 13000,
-     "per_hour": 0
+     "views": 14000,
+     "per_hour": 250
     },
     {
      "id": "d7d0Vo3dnFY",
      "title": "How Route 66 Lost Its Voice",
      "views": 43000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "zTseWuayn6I",
      "title": "Ice racer explained in a simple way",
-     "views": 420000,
+     "views": 429000,
      "seconds": 74,
      "date": "2026-12-29",
-     "per_hour": 3993
+     "per_hour": 2251
     },
     {
      "id": "hhjyS8v7ZUg",
@@ -2115,10 +2127,10 @@
     {
      "id": "i0JZGcl0PHM",
      "title": "Why you never dyno a car in first gear explained in a simple way",
-     "views": 893000,
+     "views": 914000,
      "seconds": 76,
      "date": "2026-12-29",
-     "per_hour": 5989
+     "per_hour": 5252
     },
     {
      "id": "ExT35yqpgnA",
@@ -2129,10 +2141,10 @@
     {
      "id": "_OKSD__bvvM",
      "title": "Dekochari explained in a simple way",
-     "views": 652000,
+     "views": 661000,
      "seconds": 78,
      "date": "2026-12-29",
-     "per_hour": 1331
+     "per_hour": 2251
     },
     {
      "id": "0W9Sfm8qP1w",
@@ -2149,10 +2161,10 @@
     {
      "id": "SovnooznCwc",
      "title": "How a Sheet of Plywood Turns Your Kei Truck Into a Bosozoku",
-     "views": 2600000,
+     "views": 2700000,
      "seconds": 66,
      "date": "2026-12-28",
-     "per_hour": 0
+     "per_hour": 25008
     },
     {
      "id": "2TBA8E_WmNI",
@@ -2163,8 +2175,8 @@
     {
      "id": "N935oA4bsDk",
      "title": "Bosozoku van explained in a simple way",
-     "views": 148000,
-     "per_hour": 0
+     "views": 149000,
+     "per_hour": 250
     },
     {
      "id": "6lsKa1QeaFk",
@@ -2211,8 +2223,8 @@
     {
      "id": "KUGAIwy9OU0",
      "title": "Ladies bosozoku explained in a simple way",
-     "views": 102000,
-     "per_hour": 333
+     "views": 104000,
+     "per_hour": 500
     },
     {
      "id": "teKicyUYUEM",
@@ -2235,14 +2247,14 @@
     {
      "id": "0x_KmpUQ6bc",
      "title": "3D printed Lamborghini explained in a simple way",
-     "views": 6300000,
+     "views": 6400000,
      "seconds": 77,
      "date": "2026-12-27",
-     "per_hour": 33272
+     "per_hour": 25008
     }
    ],
-   "median": 30000,
-   "read": "2027-01-02T03:31:27.977702+00:00",
+   "median": 31000,
+   "read": "2027-01-02T07:31:23.506994+00:00",
    "fails": 0
   },
   "@TheSingularityMind": {
@@ -3138,51 +3150,63 @@
   "@Engineering_adda_11": {
    "status": "watch",
    "found_by": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
-   "tried": "2027-01-02T02:31:12.332666+00:00",
+   "tried": "2027-01-02T06:31:07.622982+00:00",
    "videos": [
+    {
+     "id": "GXGbKcCRaCY",
+     "title": "How Does an Automatic Transmission Work? ⚙️ | AT Gearbox Main Components Explained",
+     "views": 323,
+     "per_hour": null
+    },
+    {
+     "id": "G9f2j1pgpiE",
+     "title": "How Does a 9-Cylinder Radial Aircraft Engine Work? ✈️ | Complete Working Explained",
+     "views": 3100,
+     "per_hour": null
+    },
     {
      "id": "-FMZewuKfSk",
      "title": "How Does the VC-Turbo Engine Work? 🔥 | Variable Compression Technology Explained",
-     "views": 33000,
-     "per_hour": 2250
+     "views": 44000,
+     "per_hour": 2751
     },
     {
      "id": "WFFFDzIUVEQ",
      "title": "How Does an 11kV/415V Distribution Transformer Work? ⚡ | Complete Working Explained",
-     "views": 11000,
-     "per_hour": 350
+     "views": 12000,
+     "per_hour": 250
     },
     {
      "id": "_gQbfZmSkLI",
      "title": "How Does a Carburetor Work? ⚙️ | Main Components & Working Principle Explained",
-     "views": 67000,
-     "per_hour": 2000
+     "views": 71000,
+     "per_hour": 1000
     },
     {
      "id": "ylLmv1rU-8w",
      "title": "How Does a Plate Compactor Work? 🚧 | Main Components & Working Principle",
      "views": 58000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "HscJ-MqGCf8",
      "title": "How Does a Hydraulic Excavator Work? 🚜 | Main Components & Working Explained",
      "views": 40000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "TATBreLchF8",
      "title": "How Does a Motorcycle Engine Work? 🏍️ | Complete Working & Parts Explained",
-     "views": 253000,
+     "views": 255000,
      "per_hour": 500
     },
     {
      "id": "jrfHI3RdNCA",
      "title": "How Does a Tractor Rear Axle Work? 🚜 | Differential & Final Drive Explained",
-     "views": 361000,
+     "views": 381000,
      "seconds": 8,
      "date": "2026-12-29",
-     "per_hour": 2000
+     "per_hour": 5002
     },
     {
      "id": "c9y4Yas63ts",
@@ -3193,10 +3217,10 @@
     {
      "id": "wxSdAJ7ZFKk",
      "title": "How Does a Single Cylinder Engine Work? ⚙️ | Main Parts & Working Explained",
-     "views": 386000,
+     "views": 397000,
      "seconds": 10,
      "date": "2026-12-29",
-     "per_hour": 1000
+     "per_hour": 2751
     },
     {
      "id": "Zdjy9hND1bw",
@@ -3207,10 +3231,10 @@
     {
      "id": "47ipIyObtWA",
      "title": "How Does a Marine Azimuth Thruster Work? 🚢 | All Components Explained",
-     "views": 496000,
+     "views": 519000,
      "seconds": 8,
      "date": "2026-12-28",
-     "per_hour": 5500
+     "per_hour": 5752
     },
     {
      "id": "zXbx2y9rX-M",
@@ -3221,14 +3245,14 @@
     {
      "id": "PsdJEsrH6AE",
      "title": "How a Car Front Suspension System Works 🚗 | All Parts Explained",
-     "views": 106000,
-     "per_hour": 1000
+     "views": 109000,
+     "per_hour": 750
     },
     {
      "id": "wNJw5H5jkm4",
      "title": "How a Scooter Engine Works 🛵 | Parts & Working Explained",
-     "views": 71000,
-     "per_hour": 0
+     "views": 72000,
+     "per_hour": 250
     },
     {
      "id": "oln67_guZyU",
@@ -3239,10 +3263,10 @@
     {
      "id": "CXieWPWmHDI",
      "title": "How Does a Manual Transmission & Clutch System Work? ⚙️🚗 #Shorts",
-     "views": 566000,
+     "views": 569000,
      "seconds": 8,
      "date": "2026-12-27",
-     "per_hour": 250
+     "per_hour": 750
     },
     {
      "id": "YYmuPutWW9I",
@@ -3274,13 +3298,13 @@
      "views": 518000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "2hJqG3aQieM",
      "title": "How Does a Transit Mixer Work? 🚛 | Concrete Mixer Truck Explained",
      "views": 24000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "unWPah2kYrc",
@@ -3311,16 +3335,16 @@
     {
      "id": "fFjlbn7bJuM",
      "title": "Your Car's Alternator Does More Than You Think! ⚡🚗",
-     "views": 290000,
+     "views": 291000,
      "seconds": 10,
      "date": "2026-12-24",
-     "per_hour": 0
+     "per_hour": 250
     },
     {
      "id": "gG89GG9YhFc",
      "title": "Air Suspension vs Coil Suspension 🚗 Which One Gives a Better Ride?",
-     "views": 102000,
-     "per_hour": 0
+     "views": 103000,
+     "per_hour": 250
     },
     {
      "id": "VrC8QX36sFs",
@@ -3429,34 +3453,22 @@
      "title": "This Engine Runs on Heat, Not Fuel! 🔥 | Stirling Engine Working Explained",
      "views": 20000,
      "per_hour": 0
-    },
-    {
-     "id": "oKrxU6-Aimo",
-     "title": "Turbocharger Explained ⚙️ | How It Increases Engine Power",
-     "views": 21000,
-     "per_hour": 0
-    },
-    {
-     "id": "jgnCj-tQqEU",
-     "title": "Disc Brake with ABS ⚙️ | How Anti-Lock Braking System Works",
-     "views": 60000,
-     "per_hour": 0
     }
    ],
-   "median": 51500,
-   "read": "2027-01-02T02:31:12.332666+00:00",
+   "median": 50500,
+   "read": "2027-01-02T06:31:07.622982+00:00",
    "fails": 0
   },
   "@RamanScinX": {
    "status": "watch",
    "found_by": "Bike Carburetor Working Explained 🔥 | How Air & Fuel Mix in a Carburetor | 3D An",
-   "tried": "2027-01-02T02:31:14.829520+00:00",
+   "tried": "2027-01-02T06:31:10.125576+00:00",
    "videos": [
     {
      "id": "1HIrcN7ilWs",
      "title": "How Thermal Power Plant Works ⚡ | Electricity Generation Explained in 3D Animation | Science#shorts",
-     "views": 401,
-     "per_hour": 16
+     "views": 423,
+     "per_hour": 6
     },
     {
      "id": "KArCk2AsfoY",
@@ -3467,14 +3479,14 @@
     {
      "id": "JspY_U-Xt3g",
      "title": "How Car Suspension System Works? 🚗 | Shock Absorber & Coil Spring Explained in 3D#shorts",
-     "views": 1300,
-     "per_hour": 0
+     "views": 1400,
+     "per_hour": 25
     },
     {
      "id": "JLQx_NVqg80",
      "title": "Radial Engine Explained! ⚙️ How Does a Radial Aircraft Engine Work? | 3D Animation#shorts",
-     "views": 3300,
-     "per_hour": 0
+     "views": 3400,
+     "per_hour": 25
     },
     {
      "id": "GsHjJCUl7Lg",
@@ -3486,7 +3498,7 @@
      "id": "Jj2c9hBXyFc",
      "title": "Types of Car Smoke Explained! 🚗💨 What Your Exhaust Smoke Reveals About Your Engine#shorts",
      "views": 4500,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "OX68205jUDo",
@@ -3533,8 +3545,8 @@
     {
      "id": "HWtRfTOzpcQ",
      "title": "Title: How Does a Car Handbrake Work? | Complete Handbrake Mechanism Explained#shorts 🔥😱",
-     "views": 686,
-     "per_hour": 0
+     "views": 688,
+     "per_hour": 1
     },
     {
      "id": "X5rmJePXzfM",
@@ -3569,7 +3581,7 @@
     {
      "id": "eideWCQTScc",
      "title": "Does an Escalator Work? ⚙️ | Escalator Working Mechanism Explained#shorts 😱🔥",
-     "views": 999,
+     "views": 1000,
      "per_hour": 0
     },
     {
@@ -3602,7 +3614,7 @@
      "views": 265000,
      "seconds": 10,
      "date": "2026-12-08",
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "XgWwFtuHQrY",
@@ -3746,61 +3758,73 @@
     }
    ],
    "median": 2250,
-   "read": "2027-01-02T02:31:14.829520+00:00",
+   "read": "2027-01-02T06:31:10.125576+00:00",
    "fails": 0
   },
   "@Engineeringforall26": {
    "status": "watch",
    "found_by": "How a Car Engine Works Inside | Complete Engine System Explained in 3D | Engine ",
-   "tried": "2027-01-02T03:31:22.901135+00:00",
+   "tried": "2027-01-02T07:31:18.600703+00:00",
    "videos": [
+    {
+     "id": "9MuA4x9OrCY",
+     "title": "150cc vs 250cc vs 600cc vs 1000cc Engine: What's Inside? #shorts",
+     "views": 756,
+     "per_hour": null
+    },
+    {
+     "id": "ay0diaRzL9s",
+     "title": "How a 4-Stroke Engine Works | 3D Animation #shorts",
+     "views": 161,
+     "per_hour": null
+    },
     {
      "id": "6wXgjkpHPhQ",
      "title": "How a Scooter Engine Works | CVT Transmission 3D Animation #shorts",
-     "views": 1000,
-     "per_hour": 0
+     "views": 1100,
+     "per_hour": 25
     },
     {
      "id": "aQKwrCx5Rp8",
      "title": "How a Car Engine Works in 10 Seconds 🔥 3D Animation #shorts",
-     "views": 790,
-     "per_hour": 14
+     "views": 948,
+     "per_hour": 40
     },
     {
      "id": "egmlzZoqqsM",
      "title": "How Camshaft Lobe Works | Valve Lift Mechanism Explained in 3D Animation | IC Engine",
-     "views": 31000,
-     "per_hour": 0
+     "views": 32000,
+     "per_hour": 250
     },
     {
      "id": "chu58b1uqCA",
      "title": "Planetary Gear System Explained | 5:1 Gear Ratio, 5X Torque & Speed Reduction #shorts",
      "views": 20000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "DOhBwtUL-WY",
      "title": "USB Pinout Diagram Explained 🔌 | Micro USB, Type-C & USB-A Pin Configuration | Engineering",
-     "views": 4500,
+     "views": 4600,
      "per_hour": 25
     },
     {
      "id": "GuSj5qnKXcA",
      "title": "How a Concrete Mixer Truck Works 🏗️ | Internal Drum Engineering #Shorts",
-     "views": 8000,
-     "per_hour": 50
+     "views": 8100,
+     "per_hour": 25
     },
     {
      "id": "QqNOHB___hM",
      "title": "Engine Oil Color Meaning Explained 🔥 | How to Check Engine Oil Condition #shorts horts",
      "views": 7500,
-     "per_hour": 100
+     "per_hour": 0
     },
     {
      "id": "IGMYi8xmkWg",
      "title": "Earth Air Tunnel Working Principle | Natural Cooling & Heating System Explained | HVAC Engineering",
-     "views": 809,
-     "per_hour": 2
+     "views": 811,
+     "per_hour": 1
     },
     {
      "id": "JdRwYGdOG-g",
@@ -3871,10 +3895,10 @@
     {
      "id": "xQ1lHFS4gxk",
      "title": "How Car Starter Motor Wiring Works ⚡ | Starter Relay & Ignition Circuit Explained #Shorts",
-     "views": 100000,
-     "per_hour": 500,
+     "views": 101000,
      "seconds": 7,
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "per_hour": 250
     },
     {
      "id": "Xf9JjTCYu_g",
@@ -3987,8 +4011,8 @@
     {
      "id": "Gdv94ZAUAV8",
      "title": "When Should You Replace Your Car Tyres? Tread Depth Guide (8 mm to 1 mm)",
-     "views": 832,
-     "per_hour": 0
+     "views": 837,
+     "per_hour": 1
     },
     {
      "id": "Xal-mdOHG-s",
@@ -4039,114 +4063,102 @@
      "title": "How Engine Coolant Temperature Sensor Works ⚙️ | Car Temperature Gauge Explained in 3D",
      "views": 7100,
      "per_hour": 0
-    },
-    {
-     "id": "BS9IRJ8ux_o",
-     "title": "8 Types of Gears Explained | Spur, Helical, Bevel, Worm, Planetary, Hypoid, Rack & Pinion",
-     "views": 88000,
-     "per_hour": 0
-    },
-    {
-     "id": "wx9475G5c8U",
-     "title": "Why Does Pipe Slope Matter? Drainage Pipe Slope Explained (0%, 1%, 1.5%)",
-     "views": 1500,
-     "per_hour": 0
     }
    ],
-   "median": 7550,
-   "read": "2027-01-02T03:31:22.901135+00:00",
+   "median": 7350,
+   "read": "2027-01-02T07:31:18.600703+00:00",
    "fails": 0
   },
   "@wonky3d": {
    "status": "watch",
    "found_by": "What Happens When You Shift Gears? ⚙️",
-   "tried": "2027-01-02T03:31:10.851754+00:00",
+   "tried": "2027-01-02T06:31:25.149709+00:00",
    "videos": [
     {
      "id": "k-NoWLzYAnM",
      "title": "2-Stroke vs Rotary: Which One Screams Louder? 🔥",
-     "views": 33000,
-     "per_hour": 7953
+     "views": 103000,
+     "per_hour": 23302
     },
     {
      "id": "HbFQdhMQ8fU",
      "title": "Straight Pipe vs Muffler: Hear the Difference 🔊",
-     "views": 84000,
-     "per_hour": 2001
+     "views": 91000,
+     "per_hour": 2330
     },
     {
      "id": "-Cs8kgOv9c0",
      "title": "Supercharger vs Turbo: Hear the Difference 💨",
-     "views": 181000,
-     "per_hour": 3501
+     "views": 185000,
+     "per_hour": 1332
     },
     {
      "id": "U8tEVkQHp4k",
      "title": "This Engine Spins Itself ✈️",
-     "views": 57000,
-     "per_hour": 250
+     "views": 58000,
+     "per_hour": 333
     },
     {
      "id": "OmzSpkGS1MY",
      "title": "Steam vs Petrol: Hear the Difference 🚂",
-     "views": 216000,
-     "per_hour": 750
+     "views": 218000,
+     "per_hour": 666
     },
     {
      "id": "KaUCex8pu3g",
      "title": "What Do 1, 2, 3 and 4 Rotors Sound Like? 🔊",
-     "views": 441000,
-     "per_hour": 4002
+     "views": 462000,
+     "per_hour": 6991
     },
     {
      "id": "CmsdO0G0Y6Y",
      "title": "This Engine Is a Triangle 😳",
-     "views": 57000,
-     "per_hour": 0
+     "views": 58000,
+     "per_hour": 333
     },
     {
      "id": "aZCZmAsodYg",
      "title": "Jet vs Piston: Hear the Difference ✈️",
-     "views": 165000,
-     "per_hour": 0
+     "views": 166000,
+     "per_hour": 333
     },
     {
      "id": "OFjNfBcB6ho",
      "title": "V-Twin vs Inline-4: Hear the Difference 🏍️",
-     "views": 53000,
-     "per_hour": 0
+     "views": 54000,
+     "per_hour": 333
     },
     {
      "id": "D6sZu5a3wDM",
      "title": "Which Engine Drops the Coin? 🪙",
-     "views": 27000,
-     "per_hour": 0
+     "views": 28000,
+     "per_hour": 333
     },
     {
      "id": "8avw_PpBquE",
      "title": "Where Is the Motor in an E-Scooter? ⚡",
      "views": 65000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "wyxbfa_RI-c",
      "title": "Electric vs Piston: Hear the Difference ⚡",
-     "views": 727000,
+     "views": 730000,
      "seconds": 14,
      "date": "2026-12-27",
-     "per_hour": 250
+     "per_hour": 999
     },
     {
      "id": "fOSGMJUds2I",
      "title": "Diesel vs Petrol: Hear the Difference ⛽",
-     "views": 473000,
-     "per_hour": 250
+     "views": 474000,
+     "per_hour": 333
     },
     {
      "id": "Y1jVFXrLNuE",
      "title": "Muscle Car V8 vs Supercar V8: Hear the Difference 🔥",
      "views": 102000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "FAuvXbyq63M",
@@ -4159,8 +4171,8 @@
     {
      "id": "HXkRSZBpTqI",
      "title": "Inside a Turbo at 200,000 RPM 🌪️",
-     "views": 58000,
-     "per_hour": 0
+     "views": 59000,
+     "per_hour": 333
     },
     {
      "id": "mgdHsqt0mYQ",
@@ -4182,7 +4194,7 @@
      "id": "grUNjAPnAEY",
      "title": "What Happens When You Shift Gears? ⚙️",
      "views": 251000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "AQxn8OJSqOc",
@@ -4193,31 +4205,37 @@
      "per_hour": 0
     }
    ],
-   "median": 173000,
-   "read": "2027-01-02T03:31:10.851754+00:00",
+   "median": 175500,
+   "read": "2027-01-02T06:31:25.149709+00:00",
    "fails": 0
   },
   "@Sometip": {
    "status": "watch",
    "found_by": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
-   "tried": "2027-01-02T03:31:20.424238+00:00",
+   "tried": "2027-01-02T07:31:16.108230+00:00",
    "videos": [
+    {
+     "id": "dyLBSuldI6k",
+     "title": "Floating Column vs Aligned Column | 3D Animation",
+     "views": 1100,
+     "per_hour": null
+    },
     {
      "id": "5cVzqT3feYE",
      "title": "Earthquake Test: Shallow Foundation vs Pile Foundation 🤯 | Which Is Stronger? #Shorts",
-     "views": 20000,
-     "per_hour": 250
+     "views": 23000,
+     "per_hour": 750
     },
     {
      "id": "zxm2mhsZRR4",
      "title": "RCC Chajja Design & Reinforcement Details ⚙️ | Wrong vs Correct Anchorage #Shorts",
-     "views": 251000,
-     "per_hour": 0
+     "views": 252000,
+     "per_hour": 250
     },
     {
      "id": "HirEYFAmkMQ",
      "title": "Power Steering System Working Explained 🔧 | How Hydraulic Power Steering Works | Rack & Pinion",
-     "views": 76000,
+     "views": 77000,
      "per_hour": 250
     },
     {
@@ -4243,14 +4261,14 @@
     {
      "id": "zNMVPGqsrBA",
      "title": "Chainsaw Working Principle ⚙️ | How Does a Chainsaw Work? | 3D Animation",
-     "views": 106000,
-     "per_hour": 0
+     "views": 107000,
+     "per_hour": 250
     },
     {
      "id": "VcZIuWg2E5E",
      "title": "How Does a Ship Move? 🚢 | Ship Propulsion System | 3D Animation",
-     "views": 5600,
-     "per_hour": 0
+     "views": 5700,
+     "per_hour": 25
     },
     {
      "id": "GFMnQbQMyw8",
@@ -4269,10 +4287,10 @@
     {
      "id": "ku1DyDUzFSg",
      "title": "Goodbye 2026, Welcome 2027 ❤️ | Happy New Year 2027 | Emotional 3D Animation",
-     "views": 948000,
+     "views": 955000,
      "seconds": 11,
      "date": "2026-12-26",
-     "per_hour": 1000
+     "per_hour": 1751
     },
     {
      "id": "UWoKkYijkOY",
@@ -4309,8 +4327,8 @@
     {
      "id": "1Pvuwzvc8Hg",
      "title": "How Does a Biogas Plant Work? 🔥 | Biogas Plant Working | 3D Animation",
-     "views": 22000,
-     "per_hour": 0
+     "views": 23000,
+     "per_hour": 250
     },
     {
      "id": "W-_TDe2DAvI",
@@ -4321,8 +4339,8 @@
     {
      "id": "WWQdlBDO1Q8",
      "title": "Types of Drill Bits Explained 🛠️ | Which Drill Bit to Use? | 3D Animation",
-     "views": 88000,
-     "per_hour": 0
+     "views": 89000,
+     "per_hour": 250
     },
     {
      "id": "-5FKO9Zxqgo",
@@ -4334,7 +4352,7 @@
      "id": "Ne4ijFfVca8",
      "title": "How Does a PIR Motion Sensor Work? 💡 | Automatic Staircase Light | 3D Animation",
      "views": 8400,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "HSNWcKUANLw",
@@ -4345,8 +4363,8 @@
     {
      "id": "FSk3KLO10a0",
      "title": "Why Are Cover Blocks Used in Footings? 🏗️ | 3D Animation",
-     "views": 590000,
-     "per_hour": 0
+     "views": 591000,
+     "per_hour": 250
     },
     {
      "id": "Aoi6XoTWp3Y",
@@ -4372,7 +4390,7 @@
      "id": "COVV5BwT8W0",
      "title": "Staircase Wiring Connection 💡 | Two Way Switch | 3D Animation",
      "views": 358000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "KBWAoV_bIyc",
@@ -4478,7 +4496,7 @@
      "id": "tQrJqnp7plo",
      "title": "Why Is PCC Used Under Footings? 🏗️ | 3D Animation",
      "views": 405000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "k-Hc1ekN7h0",
@@ -4497,16 +4515,10 @@
      "title": "How Does a Car Engine Start? 🚗⚙️ | 3D Animation",
      "views": 181000,
      "per_hour": 0
-    },
-    {
-     "id": "PRS5qnQoLxc",
-     "title": "Why Are Steel Bars Bent at 90° in Concrete? 🤔 | Pull-Out Test",
-     "views": 101000,
-     "per_hour": 0
     }
    ],
-   "median": 74500,
-   "read": "2027-01-02T03:31:20.424238+00:00",
+   "median": 69000,
+   "read": "2027-01-02T07:31:16.108230+00:00",
    "fails": 0
   },
   "@curiosity.explained.4u": {
@@ -4690,13 +4702,13 @@
   "@Innerkraft": {
    "status": "watch",
    "found_by": "What If a Car Had No Differential? Built Piece by Piece #shorts",
-   "tried": "2027-01-02T02:31:20.094609+00:00",
+   "tried": "2027-01-02T06:31:14.989265+00:00",
    "videos": [
     {
      "id": "WXGMsPvLD3o",
      "title": "Why Does a Can Opener Need Two Wheels? #Shorts",
      "views": 1400,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "vrjD0eQo8mk",
@@ -4768,7 +4780,7 @@
     }
    ],
    "median": 1400,
-   "read": "2027-01-02T02:31:20.094609+00:00",
+   "read": "2027-01-02T06:31:14.989265+00:00",
    "fails": 0
   },
   "@whatsinside3dlab": {
@@ -4826,13 +4838,13 @@
   "@getlayerwise": {
    "status": "watch",
    "found_by": "Why this engine design is impossible to build #mechanic #technology #shorts",
-   "tried": "2027-01-02T03:31:13.193231+00:00",
+   "tried": "2027-01-02T07:31:08.589620+00:00",
    "videos": [
     {
      "id": "wjMqcwB9i0U",
      "title": "Is This the End of Human Sports? Tesla Optimus Plays Soccer 🤖⚽ #tesla #ai #robotics",
      "views": 1000,
-     "per_hour": 86
+     "per_hour": 0
     },
     {
      "id": "izPGF0GocbU",
@@ -4844,7 +4856,7 @@
      "id": "TWDM-dRZEAc",
      "title": "What happens when you put a Cybertruck in water? 🚛💦 #cybertruck #tesla #shorts",
      "views": 2300,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "M0TB8Slvbsg",
@@ -4867,10 +4879,10 @@
     {
      "id": "Gd3SfR2AjTM",
      "title": "Why this engine design is impossible to build #mechanic #technology #shorts",
-     "views": 310000,
+     "views": 315000,
      "seconds": 61,
      "date": "2026-12-27",
-     "per_hour": 1251
+     "per_hour": 1250
     },
     {
      "id": "hIRoVks3Qo4",
@@ -5124,37 +5136,37 @@
     }
    ],
    "median": 1800,
-   "read": "2027-01-02T03:31:13.193231+00:00",
+   "read": "2027-01-02T07:31:08.589620+00:00",
    "fails": 0
   },
   "@MechaPulseFX": {
    "status": "watch",
    "found_by": "How Does This Triangle Engine Run? | Mecha Pulse",
-   "tried": "2027-01-02T03:31:17.968653+00:00",
+   "tried": "2027-01-02T07:31:13.603400+00:00",
    "videos": [
     {
      "id": "TotqSBJAVds",
      "title": "No Valves. How Does the Triangle Engine Breathe? | Mecha Pulse",
-     "views": 18000,
-     "per_hour": 2501
+     "views": 37000,
+     "per_hour": 4751
     },
     {
      "id": "n3rCRY1fGtc",
      "title": "How Do These Shafts Turn Together With No Gears? | Mecha Pulse",
-     "views": 998,
-     "per_hour": 0
+     "views": 1000,
+     "per_hour": 1
     },
     {
      "id": "5iPqCs5VHWs",
      "title": "How Can This Hole Shrink Without Shrinking the Blades? | Mecha Pulse",
-     "views": 969,
-     "per_hour": 0
+     "views": 982,
+     "per_hour": 3
     },
     {
      "id": "S9qZ58XsI1A",
      "title": "Cycloidal Drive: Why Does the Disc Turn Backward So Slowly? | Mecha Pulse",
-     "views": 947,
-     "per_hour": 0
+     "views": 957,
+     "per_hour": 3
     },
     {
      "id": "ZV9MUeFXDiM",
@@ -5171,28 +5183,28 @@
     {
      "id": "UFfVJn9gFQE",
      "title": "Ellipse Drawing Mechanism Explained | Mecha Pulse",
-     "views": 1100,
-     "per_hour": 0
+     "views": 1200,
+     "per_hour": 25
     },
     {
      "id": "Zpo0wjGwbZ0",
      "title": "Why Do You Push a Memory Card In to Get It Out? | Mecha Pulse",
-     "views": 452,
-     "per_hour": 0
+     "views": 458,
+     "per_hour": 2
     },
     {
      "id": "BF8tHIj-5pI",
      "title": "How Does This Triangle Engine Run? | Mecha Pulse",
-     "views": 267000,
+     "views": 270000,
      "seconds": 26,
      "date": "2026-12-26",
-     "per_hour": 500
+     "per_hour": 750
     },
     {
      "id": "aHMI4v6_eYY",
      "title": "Why Does Pushing Down Send Soap Up? | Mecha Pulse",
-     "views": 592,
-     "per_hour": 1
+     "views": 601,
+     "per_hour": 2
     },
     {
      "id": "LnwmSf5B2a8",
@@ -5203,20 +5215,20 @@
     {
      "id": "9HduE5ynOZo",
      "title": "Peristaltic Pump: How Rollers Move Liquid | Mecha Pulse",
-     "views": 236,
-     "per_hour": 1
+     "views": 244,
+     "per_hour": 2
     },
     {
      "id": "OTK1MRgWaOA",
      "title": "How Does a Toilet Know When to Stop Filling? | Mecha Pulse",
-     "views": 217,
+     "views": 221,
      "per_hour": 1
     },
     {
      "id": "62ixY33lMvk",
      "title": "Why Does This Tiny Hole Stop the Fuel? | Mecha Pulse",
-     "views": 192,
-     "per_hour": 0
+     "views": 197,
+     "per_hour": 1
     },
     {
      "id": "tWbFRQGcC9A",
@@ -5227,19 +5239,19 @@
     {
      "id": "RqxOqWfgrvM",
      "title": "Why Is This Pressure Cooker Plug Designed to Pop Out? | Mecha Pulse",
-     "views": 178,
-     "per_hour": 0
+     "views": 182,
+     "per_hour": 1
     },
     {
      "id": "u9bXhc_QR9Q",
      "title": "Jake Brake: How Can an Engine Turn Into a Brake? | Mecha Pulse",
-     "views": 643,
-     "per_hour": 0
+     "views": 647,
+     "per_hour": 1
     },
     {
      "id": "0izP1Pn83iI",
      "title": "Vacuum Ejector: How Can Blowing Air Create Suction? | Mecha Pulse",
-     "views": 352,
+     "views": 355,
      "per_hour": 1
     },
     {
@@ -5251,44 +5263,44 @@
     {
      "id": "3fjogH4YGac",
      "title": "What Makes Your Toast Pop Up? | Mecha Pulse",
-     "views": 512,
-     "per_hour": 0
+     "views": 514,
+     "per_hour": 1
     },
     {
      "id": "JnzcrL5mxkQ",
      "title": "How Does Heat Lock a Washing Machine Door? | Mecha Pulse",
-     "views": 203,
-     "per_hour": 0
+     "views": 206,
+     "per_hour": 1
     },
     {
      "id": "ASpmBEfBP28",
      "title": "Why Don't These Balls Fall Out of the Nut? | Mecha Pulse",
-     "views": 968,
-     "per_hour": 0
+     "views": 971,
+     "per_hour": 1
     },
     {
      "id": "eHlLl6rX2PE",
      "title": "Which Way Does Liquid Travel Inside a Gear Pump? | Mecha Pulse",
-     "views": 571,
-     "per_hour": 0
+     "views": 575,
+     "per_hour": 1
     },
     {
      "id": "sPPpg4UmBRk",
      "title": "How Does a Kettle Know When to Stop? | Mecha Pulse",
-     "views": 253,
+     "views": 256,
      "per_hour": 1
     },
     {
      "id": "4t9zB5gMQ90",
      "title": "Why Must This Fire Sprinkler Break? | Mecha Pulse",
-     "views": 233,
-     "per_hour": 0
+     "views": 236,
+     "per_hour": 1
     },
     {
      "id": "9e3AWb01yRM",
      "title": "Why Does This Valve Close When the Machine Speeds Up? | Mecha Pulse",
-     "views": 340,
-     "per_hour": 0
+     "views": 342,
+     "per_hour": 1
     },
     {
      "id": "BwrsbyH2vdg",
@@ -5299,62 +5311,62 @@
     {
      "id": "_UWgeHWNc5c",
      "title": "How Does a Circuit Breaker Stop a Short Circuit? | Mecha Pulse",
-     "views": 165,
+     "views": 168,
      "per_hour": 1
     },
     {
      "id": "aKuCHKqQOVY",
      "title": "What's Inside a Wind Turbine? | Mecha Pulse",
-     "views": 671,
-     "per_hour": 0
+     "views": 676,
+     "per_hour": 1
     },
     {
      "id": "2BGevR0Dq44",
      "title": "How Does a GFCI Detect Escaping Current? | Mecha Pulse",
-     "views": 250,
-     "per_hour": 0
+     "views": 252,
+     "per_hour": 1
     },
     {
      "id": "tEf_E5C4clk",
      "title": "Why Does One Wheel on Ice Get You Stuck? | Mecha Pulse",
-     "views": 664,
+     "views": 667,
      "per_hour": 1
     },
     {
      "id": "zwmt0iwtjSk",
      "title": "How Does an Airbag Inflate So Fast? | Mecha Pulse",
-     "views": 485,
-     "per_hour": 0
+     "views": 488,
+     "per_hour": 1
     },
     {
      "id": "7zySI8wDW1A",
      "title": "Why Can't Both Wheels Turn at the Same Speed? | Mecha Pulse",
-     "views": 322,
-     "per_hour": 0
+     "views": 326,
+     "per_hour": 1
     },
     {
      "id": "xGxknpJEpLY",
      "title": "How Does a Seatbelt Know When to Lock? | Mecha Pulse",
-     "views": 539,
-     "per_hour": 0
+     "views": 543,
+     "per_hour": 1
     },
     {
      "id": "C1az5BAT_ts",
      "title": "Why Is BMW's Inline-Six So Smooth? | Mecha Pulse",
-     "views": 684,
-     "per_hour": 0
+     "views": 686,
+     "per_hour": 1
     },
     {
      "id": "HMqynPvYsrw",
      "title": "Why Doesn't an Elevator Fall When the Cable Snaps? | Mecha Pulse",
-     "views": 198,
-     "per_hour": 0
+     "views": 201,
+     "per_hour": 1
     },
     {
      "id": "cXWjKowYSus",
      "title": "Why Won't This Clamp Open? | Mecha Pulse",
-     "views": 152,
-     "per_hour": 0
+     "views": 155,
+     "per_hour": 1
     },
     {
      "id": "KtlJa6qc4XQ",
@@ -5365,7 +5377,7 @@
     {
      "id": "GDhMQVOcgbs",
      "title": "How Can a Small Piston Lift a Huge Load? | Mecha Pulse",
-     "views": 554,
+     "views": 558,
      "per_hour": 1
     },
     {
@@ -5401,8 +5413,8 @@
     {
      "id": "deRivfqBpoM",
      "title": "Boxer Engine Explained: Why It Shakes So Little | Mecha Pulse",
-     "views": 827,
-     "per_hour": 0
+     "views": 836,
+     "per_hour": 2
     },
     {
      "id": "MsCxuuYAgFA",
@@ -5417,28 +5429,28 @@
      "per_hour": 0
     }
    ],
-   "median": 671,
-   "read": "2027-01-02T03:31:17.968653+00:00",
+   "median": 676,
+   "read": "2027-01-02T07:31:13.603400+00:00",
    "fails": 0
   },
   "@ThatBritishGuy008": {
    "status": "watch",
    "found_by": "How do car engines work?",
-   "tried": "2027-01-02T03:31:15.547445+00:00",
+   "tried": "2027-01-02T07:31:11.116161+00:00",
    "videos": [
     {
      "id": "ap7b9iCnVO0",
      "title": "How did Apple build your iPhone?",
-     "views": 127000,
-     "per_hour": 0
+     "views": 128000,
+     "per_hour": 250
     },
     {
      "id": "JJ90aA_VrfE",
      "title": "How was the tallest building built?",
-     "views": 4400000,
+     "views": 4500000,
      "seconds": 159,
      "date": "2026-12-28",
-     "per_hour": 0
+     "per_hour": 25008
     },
     {
      "id": "tcpT2YZI9Vw",
@@ -5451,16 +5463,16 @@
     {
      "id": "XjRJi1rlemk",
      "title": "Where do pilots sleep on long flights?",
-     "views": 32000000,
+     "views": 33000000,
      "seconds": 134,
      "date": "2026-12-27",
-     "per_hour": 0
+     "per_hour": 250077
     },
     {
      "id": "olMS42PQd0c",
      "title": "How does a commercial airliner actually fly?",
-     "views": 349000,
-     "per_hour": 500
+     "views": 350000,
+     "per_hour": 250
     },
     {
      "id": "XSYLAWg56ss",
@@ -5471,18 +5483,18 @@
     {
      "id": "IVx4lAEA54Y",
      "title": "How do car engines work?",
-     "views": 3000000,
+     "views": 3100000,
      "seconds": 165,
      "date": "2026-12-26",
-     "per_hour": 0
+     "per_hour": 25008
     },
     {
      "id": "MTABxSjUZ8k",
      "title": "Where does the Middle East get its water from?",
-     "views": 432000,
+     "views": 435000,
      "seconds": 168,
      "date": "2026-12-26",
-     "per_hour": 1000
+     "per_hour": 750
     },
     {
      "id": "q2BCTVIFoyU",
@@ -5505,8 +5517,8 @@
     {
      "id": "8NJh-c8gIbs",
      "title": "You could once buy one plane ticket and get unlimited first class flights for life",
-     "views": 167000,
-     "per_hour": 0
+     "views": 168000,
+     "per_hour": 250
     },
     {
      "id": "7YiwxcDiER0",
@@ -5542,13 +5554,13 @@
      "id": "zcZRn9hYNc8",
      "title": "Why a farmer painted his cows like zebras",
      "views": 123000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "wWg8WNM_xGw",
      "title": "Why do plane windows have this tiny hole?",
      "views": 47000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "sphrFBO3E8I",
@@ -5577,8 +5589,8 @@
     {
      "id": "FqBAjxMWpj0",
      "title": "Why do women shave their armpits?",
-     "views": 26000,
-     "per_hour": 0
+     "views": 27000,
+     "per_hour": 250
     },
     {
      "id": "hPvpUxjqn1A",
@@ -5602,7 +5614,7 @@
      "id": "FbQChJzbl8w",
      "title": "America Put a Ring of Needles Around the Earth",
      "views": 13000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "II_sz_JUaIA",
@@ -5619,16 +5631,16 @@
     {
      "id": "Fit9DKL8vuc",
      "title": "Japan Never Invented Salmon Sushi",
-     "views": 685000,
+     "views": 686000,
      "seconds": 38,
      "date": "2026-12-02",
-     "per_hour": 0
+     "per_hour": 250
     },
     {
      "id": "_StS31zdpYQ",
      "title": "The Student Who Stole the King's Stone",
      "views": 48000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "Wm4BHNTur2k",
@@ -5651,8 +5663,8 @@
     {
      "id": "wCmxzuv4Py4",
      "title": "Was Henry VIII actually fat?",
-     "views": 5900,
-     "per_hour": 0
+     "views": 6000,
+     "per_hour": 25
     },
     {
      "id": "hrrMk89kprQ",
@@ -5728,55 +5740,55 @@
     }
    ],
    "median": 39500,
-   "read": "2027-01-02T03:31:15.547445+00:00",
+   "read": "2027-01-02T07:31:11.116161+00:00",
    "fails": 0
   },
   "@ReelsByMotion": {
    "status": "watch",
    "found_by": "How A Plane Actually Flies: Step By Step",
-   "tried": "2027-01-02T04:31:07.636327+00:00",
+   "tried": "2027-01-02T07:31:26.109664+00:00",
    "videos": [
     {
      "id": "0lxZ0QT_y4M",
      "title": "How A Bicycle Dynamo Actually Works!🚲⚡#shorts",
-     "views": 2300,
-     "per_hour": null
+     "views": 21000,
+     "per_hour": 6223
     },
     {
      "id": "OqXipnHfbbA",
      "title": "Why Transformers Use Oil Instead of Water! #shorts #oil #water",
-     "views": 42000,
-     "per_hour": 5751
+     "views": 64000,
+     "per_hour": 7321
     },
     {
      "id": "GBr1QE4sZgw",
      "title": "How Does a Remote Control Boat Work🚤? Science Behind RC Boats #shorts #3danimation",
-     "views": 213000,
+     "views": 216000,
      "seconds": 91,
      "date": "2026-12-31",
-     "per_hour": 1250
+     "per_hour": 998
     },
     {
      "id": "saX1SS5JXkw",
      "title": "How Does an F1 Car Actually Work?",
      "views": 55000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "BKSaddZFoQM",
      "title": "Bina Battery, Bina Motor- 3Straw Se Asli Fountain(2,000Saal Purani Trick)How Fountain Works #shorts",
-     "views": 167000,
+     "views": 180000,
      "seconds": 61,
      "date": "2026-12-31",
-     "per_hour": 2501
+     "per_hour": 4326
     },
     {
      "id": "YRIERUXznAc",
      "title": "How Does a Tower Crane Build Itself?",
-     "views": 439000,
+     "views": 441000,
      "seconds": 102,
      "date": "2026-12-30",
-     "per_hour": 750
+     "per_hour": 666
     },
     {
      "id": "h6gp3NVgjLY",
@@ -5787,24 +5799,24 @@
     {
      "id": "88UglWWCdi0",
      "title": "How A Plane Actually Flies: Step By Step",
-     "views": 392000,
+     "views": 395000,
      "seconds": 110,
      "date": "2026-12-28",
-     "per_hour": 500
+     "per_hour": 998
     },
     {
      "id": "Amz2teXl_4s",
      "title": "How An Escalator Actually Works Inside",
-     "views": 684000,
+     "views": 690000,
      "seconds": 104,
      "date": "2026-12-27",
-     "per_hour": 250
+     "per_hour": 1997
     },
     {
      "id": "NSHF13Lhzmc",
      "title": "How A Drone Works: Frame To Flight",
-     "views": 82000,
-     "per_hour": 250
+     "views": 83000,
+     "per_hour": 333
     },
     {
      "id": "ywupg5beO8Q",
@@ -5853,14 +5865,14 @@
     {
      "id": "svOPArwJHAc",
      "title": "How Does a Turbocharger Work?",
-     "views": 2200,
-     "per_hour": 0
+     "views": 2300,
+     "per_hour": 33
     },
     {
      "id": "oPLDDCZewU8",
      "title": "How Does a Drill Work?",
-     "views": 2000,
-     "per_hour": 0
+     "views": 2100,
+     "per_hour": 33
     },
     {
      "id": "qYIGeWUesKM",
@@ -5893,8 +5905,8 @@
      "per_hour": 0
     }
    ],
-   "median": 3400,
-   "read": "2027-01-02T04:31:07.636327+00:00",
+   "median": 12250,
+   "read": "2027-01-02T07:31:26.109664+00:00",
    "fails": 0
   },
   "@frames.decode": {
@@ -6840,37 +6852,43 @@
   "@tech_evolution01-m4u": {
    "status": "watch",
    "found_by": "Why a clock goes tick tock · How a Watch Escapement Works",
-   "tried": "2027-01-02T02:31:27.263841+00:00",
+   "tried": "2027-01-02T06:31:22.534598+00:00",
    "videos": [
+    {
+     "id": "OmuzyT9x1dw",
+     "title": "How car doors open when space is tight · How a Car Door Hinge Works",
+     "views": 40,
+     "per_hour": null
+    },
     {
      "id": "x8xgvug3q5c",
      "title": "What stops a falling elevator · How an Elevator Safety Brake Works",
-     "views": 412,
-     "per_hour": null
+     "views": 493,
+     "per_hour": 20
     },
     {
      "id": "8mBUDWpguJ4",
      "title": "How do you lift a car · How a Car Jack Works",
-     "views": 9000,
+     "views": 9800,
      "per_hour": 200
     },
     {
      "id": "0PR1ZZ7dLmQ",
      "title": "From two hands to three folding panels · How a Convertible Roof Works",
-     "views": 13000,
-     "per_hour": 333
+     "views": 15000,
+     "per_hour": 500
     },
     {
      "id": "iIOnWcZWnOQ",
      "title": "How a watch survives a fall · How Watch Shock Protection Works",
-     "views": 945,
-     "per_hour": 36
+     "views": 992,
+     "per_hour": 12
     },
     {
      "id": "g-ZxueGYzfA",
      "title": "What lifts a car back up under a load · How Air Suspension Works",
-     "views": 9300,
-     "per_hour": 67
+     "views": 9400,
+     "per_hour": 25
     },
     {
      "id": "UR0R2N3cQOM",
@@ -6882,7 +6900,7 @@
      "id": "9zLD2Q2skow",
      "title": "How a watch knows February is short · How a Watch Calendar Works",
      "views": 1400,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "r2QlGfDOEFc",
@@ -6894,27 +6912,27 @@
      "id": "06cR4jhiqoM",
      "title": "How a car window goes up and down · How a Car Window Works",
      "views": 4300,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "JFjul3CPg1o",
      "title": "How a stopwatch hand jumps back to zero · How a Chronograph Works",
      "views": 2000,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "5DglD_c9Hqg",
      "title": "How car wipers clear the rain · Evolution of Windshield Wipers",
-     "views": 120000,
-     "per_hour": 999,
+     "views": 122000,
      "seconds": 46,
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "per_hour": 500
     },
     {
      "id": "84gkzYa5COw",
      "title": "How a car turns wheels that bounce and steer · How a Drive Shaft Works",
-     "views": 7000,
-     "per_hour": 33
+     "views": 7100,
+     "per_hour": 25
     },
     {
      "id": "4DGeqFTWQSY",
@@ -6949,10 +6967,10 @@
     {
      "id": "vTAtRLeQxEI",
      "title": "How cars steer with all four wheels · How Four-Wheel Steering Works",
-     "views": 497000,
-     "per_hour": 2996,
+     "views": 507000,
      "seconds": 45,
-     "date": "2026-12-27"
+     "date": "2026-12-27",
+     "per_hour": 2501
     },
     {
      "id": "MYB5-7MHs_o",
@@ -6963,10 +6981,10 @@
     {
      "id": "MO2ux9wBT6c",
      "title": "Why a clock goes tick tock · How a Watch Escapement Works",
-     "views": 133000,
-     "per_hour": 333,
+     "views": 134000,
      "seconds": 44,
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "per_hour": 250
     },
     {
      "id": "qlHwSyexe64",
@@ -6990,27 +7008,27 @@
      "id": "f2L19seTReA",
      "title": "How a clutch joins engine and gearbox · How a Clutch Works",
      "views": 8800,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "U0zXsENOpjE",
      "title": "How a car turns its front wheels · Evolution of Car Steering",
-     "views": 93000,
-     "per_hour": 0
+     "views": 94000,
+     "per_hour": 250
     },
     {
      "id": "gTOEHIg-jAg",
      "title": "How a car turbo pushes more air in · How a Turbo Works",
-     "views": 4800,
-     "per_hour": 0
+     "views": 4900,
+     "per_hour": 25
     },
     {
      "id": "ELK5DjnQtxc",
      "title": "How a car horn makes its sound · Evolution of Car Horns",
-     "views": 267000,
-     "per_hour": 333,
+     "views": 271000,
      "seconds": 36,
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "per_hour": 1000
     },
     {
      "id": "eGt_hw9RiHE",
@@ -7022,29 +7040,29 @@
      "id": "_i4umVj2TVA",
      "title": "How car engines were laid out · Evolution of Car Engines",
      "views": 4400,
-     "per_hour": 33
+     "per_hour": 0
     },
     {
      "id": "As1jVsbl_cQ",
      "title": "How cars learned to stop · Evolution of Car Brakes",
-     "views": 824000,
-     "per_hour": 666,
+     "views": 827000,
      "seconds": 33,
-     "date": "2026-12-24"
+     "date": "2026-12-24",
+     "per_hour": 750
     },
     {
      "id": "jHuXBn3zebM",
      "title": "How cars ride over bumps · Evolution of Car Suspension",
      "views": 3100000,
-     "per_hour": 0,
      "seconds": 36,
-     "date": "2026-12-23"
+     "date": "2026-12-23",
+     "per_hour": 0
     },
     {
      "id": "4ILvKGbfuso",
      "title": "How cars change gears · Evolution of Car Transmissions",
-     "views": 25000,
-     "per_hour": 0
+     "views": 26000,
+     "per_hour": 250
     },
     {
      "id": "xLCkIJGDxO8",
@@ -7061,90 +7079,84 @@
     {
      "id": "BIRraGoB7Q4",
      "title": "How we roofed our homes · Evolution of Roofs",
-     "views": 938,
-     "per_hour": 2
+     "views": 943,
+     "per_hour": 1
     },
     {
      "id": "RH44VBYonsw",
      "title": "The water bend under your sink · How Sink Traps Work",
      "views": 954,
-     "per_hour": 1
+     "per_hour": 0
     },
     {
      "id": "m0jlZQOnCiE",
      "title": "How we learned to breathe underwater · Evolution of Diving Gear",
-     "views": 919,
+     "views": 923,
      "per_hour": 1
     },
     {
      "id": "ZoJfITRPyKg",
      "title": "What the sewing machine gave us · History of Sewing Machines",
-     "views": 742,
+     "views": 744,
      "per_hour": 1
     },
     {
      "id": "ZJabY-3-4x0",
      "title": "How escalator steps stay flat · How Escalators Work",
-     "views": 689,
+     "views": 692,
      "per_hour": 1
     },
     {
      "id": "REpNvlIduJQ",
      "title": "How we landed on Mars · Evolution of Mars Landers",
-     "views": 660,
+     "views": 661,
      "per_hour": 0
     },
     {
      "id": "Igi3pjBXFLU",
      "title": "How life jackets keep us afloat · Evolution of Life Jackets",
-     "views": 664,
+     "views": 667,
      "per_hour": 1
     },
     {
      "id": "SWSK8iFQi-w",
      "title": "The tiny hooks that hold your shoes · How Hook and Loop Works",
-     "views": 436,
+     "views": 437,
      "per_hour": 0
     },
     {
      "id": "TSjpGhCWjgs",
      "title": "The bending strip inside your toaster · How Toasters Work",
-     "views": 410,
+     "views": 411,
      "per_hour": 0
     },
     {
      "id": "j8HVmqR3P4g",
      "title": "From mud to fired bricks · Evolution of Bricks",
-     "views": 418,
+     "views": 421,
      "per_hour": 1
     },
     {
      "id": "Slq5J5nSfzg",
      "title": "How we learned to glide · Evolution of Gliders",
-     "views": 545,
+     "views": 547,
      "per_hour": 1
     },
     {
      "id": "AXiSXIEJx24",
      "title": "How we lift heavy things · Evolution of Cranes",
-     "views": 378,
+     "views": 381,
      "per_hour": 1
     },
     {
      "id": "I3vJDHCnMy0",
      "title": "How the door knows you are coming · How Automatic Doors Work",
-     "views": 770,
-     "per_hour": 1
-    },
-    {
-     "id": "SwXP2Hs4pWE",
-     "title": "The black stripes on every box · How Barcodes Work",
-     "views": 339,
+     "views": 773,
      "per_hour": 1
     }
    ],
    "median": 5450,
-   "read": "2027-01-02T02:31:27.263841+00:00",
+   "read": "2027-01-02T06:31:22.534598+00:00",
    "fails": 0
   },
   "@starkexplains3d": {
