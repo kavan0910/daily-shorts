@@ -3,10 +3,12 @@
 **Reference:** instagram.com/reel/DhaoPyUMDUL (glass marble, Pentagon, cola bottles). Its growth numbers are the maker's own claims, and it sells a tool: do not buy it.
 **Searched on YouTube the same day:** nearly every question already has small copies. So the picture and the telling must win, not only the idea.
 
-## First three to offer Kavan, one of each kind (Kavan chose 1, facts checked; 2 and 3 not yet)
+## First three to offer Kavan, one of each kind (1 was tried and dropped)
 1. Famous thing with a secret: why are there old pennies on Big Ben's pendulum? (best existing Short found: about 2,000 views; follows our best video)
 2. Odd shape: why is a grand piano shaped like that? (322,000)
 3. How did it get in there: how does the lead get inside a pencil? (238,000)
+
+**2027-01-02:** Kavan saw ten seconds of Big Ben's pennies: "the animation is great but the idea is not at all good". Dropped. Lesson: a clever fact is not enough; the question must be one people already carry (did that machine cheat me? would I fall?). Chosen instead, same look: 1 claw machine lets go on purpose, 2 elevator cable snaps, 4 the golden ball inside Taipei 101. Built overnight on the Pro, shown in Review here.
 
 ## Judging
 Read after 3 days: views, stayed to watch, average watched. Suggested: over 1,000 views, make another of that kind; under 300, one more try, then drop the kind.

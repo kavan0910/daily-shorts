@@ -1,12 +1,12 @@
 # What comes next
 
-Written by the program, 2027-01-02 00:34. `./shorts make` does the next one.
+Written by the program, 2027-01-02 00:56. `./shorts make` does the next one.
 
 **Build next:** 2027-01-02, a new script
 
 - **2027-01-02**: (no title): nothing yet, needs a new script
 - **2027-01-03**: Why Is the Pipe Under Your Sink Bent?: posted or scheduled
-- **2027-01-04**: (no title): nothing yet, needs a new script
+- **2027-01-04**: Why Are There Old Pennies Inside Big Ben's Clock? (first 10 seconds): script ready, not drawn
 
 ## What our viewers taught us
 The grandfather clock held best: 68.4% did not swipe away and 89.9% were still there at 0:30, against 59.7% and 68.1% for the lighthouse, the weakest video over 100 views whose script we have. The likeliest reason is that the clock asks about an odd feature everyone has seen, then has its first build crash at once ("Faster, faster, thud"), while the lighthouse opens with a setup and has its light working by the second beat. The jeans zip was lower still at 0:30 (46.8%), but we have no script to explain it, so treat all this as an early sign, not a law.

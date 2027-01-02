@@ -2,7 +2,7 @@
 Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts make` does the whole job by itself; prefer it to building by hand.
 
 ## Kavan's standing decisions
-- **New direction (Kavan, 2027-01-01): small tests, not stock.** Known object, surprising question few can answer, told through how it works. Post what is ready, watch the reaction, drop weak kinds early. Automatic making stays paused (`pause_making` in `config.json`). First test: Big Ben's pennies. Evidence and ideas: `TESTS.md`.
+- **New direction (Kavan, 2027-01-01): small tests, not stock.** Known object, surprising question few can answer, told through how it works. Post what is ready, watch the reaction, drop weak kinds early. Automatic making stays paused (`pause_making` in `config.json`). Big Ben's pennies were dropped (weak idea, loved animation); claw machine, elevator cable and Taipei 101's ball are being made. Evidence and ideas: `TESTS.md`.
 - **Planned here, built on the MacBook Pro (Kavan, 2027-01-01):** new test films for this channel are planned on the main Mac with the director agent and built on the Pro. Do not build them with `./shorts make`. Posting stays on the main Mac.
 - **Kavan talks to one Claude, on this Mac, and reviews every video of this channel in the dashboard's Review (2027-01-02).** Clips from the Pro go in with `approve.arrive(day, clip, title, test=True)`: it mails Kavan, and a yes to a test posts nothing. Never ask Kavan to type on the Pro or to look elsewhere.
 - Every video: a cutaway engineering video of a machine or object everybody on Earth knows, built up part by part. No people, in English, fine for all ages. Reference for the level of animation: "Qurious Elephant" on Instagram.
