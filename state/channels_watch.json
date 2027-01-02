@@ -311,71 +311,77 @@
   },
   "@TheUniverseDisagrees": {
    "status": "watch",
-   "tried": "2027-01-02T05:31:11.209640+00:00",
+   "tried": "2027-01-02T09:31:12.681107+00:00",
    "videos": [
+    {
+     "id": "uI1kWkGQZcE",
+     "title": "How Does an Igloo Keep You Warm at 50 Below Zero?",
+     "views": 2500,
+     "per_hour": null
+    },
     {
      "id": "FmNaxh92_6A",
      "title": "Why Don’t Jet Engine Blades Melt?",
-     "views": 34000,
-     "per_hour": 4251
+     "views": 68000,
+     "per_hour": 8499
     },
     {
      "id": "kwloEoy0cEw",
      "title": "How Do You Cool a House Without AC?",
-     "views": 528000,
-     "per_hour": 11252
+     "views": 593000,
+     "per_hour": 16248
     },
     {
      "id": "EQiX_NvfM8Y",
      "title": "Why Would You Drain a Pond Full of Fish?",
-     "views": 802000,
+     "views": 825000,
      "seconds": 179,
      "date": "2026-12-31",
-     "per_hour": 5251
+     "per_hour": 5749
     },
     {
      "id": "GphQFGLTxiI",
      "title": "How Can a Water Turbine Power a House but Not a Kettle?",
-     "views": 57000,
+     "views": 58000,
      "per_hour": 250
     },
     {
      "id": "Ro68sH1FIJQ",
      "title": "How You’d Build a Mud House That Survives the Rain",
-     "views": 693000,
-     "per_hour": 3501
+     "views": 713000,
+     "per_hour": 4999
     },
     {
      "id": "pzm_Cq3KT3U",
      "title": "How a Spiral Pump Moves Water Uphill Without Electricity",
-     "views": 135000,
-     "per_hour": 750
+     "views": 137000,
+     "per_hour": 500
     },
     {
      "id": "Q71a5Z2xiAU",
      "title": "Why NASA Held Its Mars Probe Down With a Shovel",
-     "views": 590000,
-     "per_hour": 2250
+     "views": 602000,
+     "per_hour": 3000
     },
     {
      "id": "_ZTt6SujdGE",
      "title": "How Do You Get Hot Water Without Electricity or Gas?",
-     "views": 339000,
-     "per_hour": 250
+     "views": 342000,
+     "per_hour": 750
     },
     {
      "id": "2bsEk2f1TyU",
      "title": "How Do You Grow Winter Potatoes in Straw Bale?",
      "views": 56000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "m-hEWBXvQX4",
      "title": "How Would Elon Musk’s Hyperloop Actually Work?",
-     "views": 1700000,
+     "views": 1800000,
      "seconds": 180,
      "date": "2026-12-25",
-     "per_hour": 0
+     "per_hour": 24997
     },
     {
      "id": "2Cf4PMQXYXQ",
@@ -386,10 +392,10 @@
     {
      "id": "RETLDEI6YOM",
      "title": "How Do You Pump Water Automatically Without Electricity?",
-     "views": 21000000,
+     "views": 22000000,
      "seconds": 179,
      "date": "2026-12-22",
-     "per_hour": 0
+     "per_hour": 249974
     },
     {
      "id": "0XqKoL9-tu0",
@@ -438,8 +444,8 @@
     {
      "id": "yRyPS3Ba5So",
      "title": "Why You Shouldn’t Run From a Fallen Power Line",
-     "views": 47000,
-     "per_hour": 0
+     "views": 48000,
+     "per_hour": 250
     },
     {
      "id": "tWOh4QDXrRA",
@@ -457,7 +463,7 @@
      "id": "0rxjzLA4GIA",
      "title": "How Do Stone Circles in the Ocean Catch Fish?",
      "views": 392000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "C8kgF8pZY88",
@@ -500,14 +506,14 @@
     {
      "id": "Kx-3CzOfetA",
      "title": "The Invisible Line That Destroys Moons #space #science #mars",
-     "views": 9700,
-     "per_hour": 0
+     "views": 9800,
+     "per_hour": 25
     },
     {
      "id": "BiUvNYRs7MQ",
      "title": "What If Earth Ripped the Moon Apart?",
      "views": 9700,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "nAeWlcBXmTs",
@@ -518,8 +524,8 @@
     {
      "id": "-I46a3lc7eU",
      "title": "Why Spacecrafts Slow Down to Go Faster in Orbit",
-     "views": 9400,
-     "per_hour": 0
+     "views": 9500,
+     "per_hour": 25
     },
     {
      "id": "t_qWkrenJd0",
@@ -610,8 +616,8 @@
      "per_hour": 0
     }
    ],
-   "median": 70000,
-   "read": "2027-01-02T05:31:11.209640+00:00",
+   "median": 69500,
+   "read": "2027-01-02T09:31:12.681107+00:00",
    "fails": 0
   },
   "@DenisShmalts": {
@@ -2260,13 +2266,13 @@
   "@TheSingularityMind": {
    "status": "watch",
    "found_by": "How Many Things Exist in the Universe? 🌌 #Space",
-   "tried": "2027-01-02T05:31:13.590579+00:00",
+   "tried": "2027-01-02T09:31:15.259658+00:00",
    "videos": [
     {
      "id": "HVON83Q-jZ4",
      "title": "🌪️ Jupiter's Giant Storm! #Space",
-     "views": 2800,
-     "per_hour": 498
+     "views": 9300,
+     "per_hour": 1625
     },
     {
      "id": "YIhB2PGU-og",
@@ -2279,7 +2285,7 @@
     {
      "id": "dUirt0YUx0U",
      "title": "Mars: I Once Had Rivers 🌊🔴 #Space",
-     "views": 163000,
+     "views": 166000,
      "per_hour": 750
     },
     {
@@ -2534,67 +2540,79 @@
     }
    ],
    "median": 71000,
-   "read": "2027-01-02T05:31:13.590579+00:00",
+   "read": "2027-01-02T09:31:15.259658+00:00",
    "fails": 0
   },
   "@Engineering-group15": {
    "status": "watch",
    "found_by": "🚗 VEHICLE DRIVETRAIN SYSTEM EXPLAINED | Complete Automotive Engineering",
-   "tried": "2027-01-02T05:31:16.532211+00:00",
+   "tried": "2027-01-02T09:31:17.753975+00:00",
    "videos": [
+    {
+     "id": "aIbj2QD6cCM",
+     "title": "🔥 BAJAJ DISCOVER 125 3D WIRING HARNESS | 2018 MODEL | COMPLETE BIKE WIRING DIAGRAM ⚡",
+     "views": 251,
+     "per_hour": null
+    },
+    {
+     "id": "h5Vy_9utlkM",
+     "title": "⛽ How Does a Fuel Tank Work? | Engineering Animation",
+     "views": 65,
+     "per_hour": null
+    },
     {
      "id": "WQXSSwTiKGg",
      "title": "🔧 Diesel Engine All Parts Name & Diagram | Complete Diesel Engine Components",
-     "views": 247,
-     "per_hour": null
+     "views": 653,
+     "per_hour": 101
     },
     {
      "id": "y3ZthtY4vFA",
      "title": "🚁 HELICOPTER TURBOSHAFT ENGINE – COMPLETE SYSTEM EXPLAINED | ENGINEERING GROUP",
-     "views": 1100,
+     "views": 1200,
      "per_hour": 25
     },
     {
      "id": "JLYs5gKl5AI",
      "title": "📷 CCTV Camera Setup | Exploded View | Complete Connection Diagram",
-     "views": 39,
+     "views": 43,
      "per_hour": 1
     },
     {
      "id": "sASrdOt-v-w",
      "title": "🏍️ Motorcycle Engine Working Animation | How a Bike Engine Works",
-     "views": 4200,
-     "per_hour": 525
+     "views": 7000,
+     "per_hour": 700
     },
     {
      "id": "hDp9f5Jyerw",
      "title": "🏍️ How Does a Bike Engine Work? | Motorcycle Engine Explained 🔥 #mechanicalengineering",
-     "views": 329,
+     "views": 331,
      "per_hour": 0
     },
     {
      "id": "9tbPWI1BIno",
      "title": "How a Self-Leveling Air Suspension System works—visualized in a clean, easy-to-follow breakdown",
-     "views": 107,
+     "views": 114,
      "per_hour": 2
     },
     {
      "id": "Z1XANfEj9is",
      "title": "⚙️ VALVE MECHANISM COMPONENTS | ENGINEERING EDUCATION",
-     "views": 380,
-     "per_hour": 6
+     "views": 397,
+     "per_hour": 4
     },
     {
      "id": "dlNP3Hr3kH8",
      "title": "🏗️ PCC BED IN FOUNDATION | WRONG vs RIGHT METHOD ❌✅",
-     "views": 160,
-     "per_hour": 0
+     "views": 168,
+     "per_hour": 2
     },
     {
      "id": "5Sl-rpmqMrM",
      "title": "🚗 How Does a Differential Work? | Automotive Engineering Explained",
      "views": 1000,
-     "per_hour": 9
+     "per_hour": 0
     },
     {
      "id": "FIeKji9qCus",
@@ -2605,8 +2623,8 @@
     {
      "id": "-IGM2AAL6eU",
      "title": "Semi-Automatic Washing Machine Wiring Diagram explained clearly for electrical technicians",
-     "views": 3700,
-     "per_hour": 0
+     "views": 3800,
+     "per_hour": 25
     },
     {
      "id": "6LXT5NLdNVk",
@@ -2623,8 +2641,8 @@
     {
      "id": "BdMNs5BLgSI",
      "title": "🚗 12V DUAL HEADLIGHT WIRING | LOW & HIGH BEAM | COMPLETE WIRING DIAGRAM @rajsthani-engineering",
-     "views": 693,
-     "per_hour": 2
+     "views": 706,
+     "per_hour": 3
     },
     {
      "id": "ry3YYm7jl0o",
@@ -2671,10 +2689,10 @@
     {
      "id": "2Y9U9CNd_ag",
      "title": "🚜 Excavator Hydraulic Hammer System | Rock Breaker Working Mechanism | Engineering Explained",
-     "views": 346000,
+     "views": 347000,
      "seconds": 10,
      "date": "2026-12-27",
-     "per_hour": 0
+     "per_hour": 250
     },
     {
      "id": "aT-db4hhm0I",
@@ -2704,7 +2722,9 @@
      "id": "9QxdRBmRm7w",
      "title": "🚗 Instrument Cluster Wiring Overview | Automotive Electrical System #engineeringgroup",
      "views": 177000,
-     "per_hour": 250
+     "per_hour": 0,
+     "seconds": 10,
+     "date": "2026-12-27"
     },
     {
      "id": "oKW8MRuYQoo",
@@ -2715,8 +2735,8 @@
     {
      "id": "oo99AEonH2A",
      "title": "☀️ Solar Power System Wiring Diagram | Solar Panel Connection Explained #engineeringgroup",
-     "views": 34000,
-     "per_hour": 0
+     "views": 35000,
+     "per_hour": 250
     },
     {
      "id": "kwU81MpYecY",
@@ -2742,15 +2762,15 @@
      "views": 327000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "ot2eDEnUExg",
      "title": "🏍️ MOTORCYCLE WIRING HARNESS EXPLAINED | Complete Electrical System #engineeringgroup",
-     "views": 465000,
+     "views": 469000,
      "seconds": 10,
      "date": "2026-12-26",
-     "per_hour": 250
+     "per_hour": 1000
     },
     {
      "id": "MKehqveZbKM",
@@ -2761,26 +2781,26 @@
     {
      "id": "7Wwge_rwoN4",
      "title": "🔧 Hydraulic Cylinder | Parts & Working Principle | Engineering Explained #engineeringgroup",
-     "views": 61000,
-     "per_hour": 0
+     "views": 62000,
+     "per_hour": 250
     },
     {
      "id": "vW67Y3nEdB0",
      "title": "🚗 INSTRUMENT CLUSTER WIRING OVERVIEW | AUTOMOTIVE ELECTRICAL GUIDE | ENGINEERING GROUP",
      "views": 47000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "YgH-kC1H0F0",
      "title": "🔧 MINI DRILL PRESS – PARTS & DRILLING MACHINE SETUP | Working Principle Explained",
-     "views": 20000,
-     "per_hour": 0
+     "views": 21000,
+     "per_hour": 250
     },
     {
      "id": "5zpyG2Fg8s0",
      "title": "🚗⚡ Alternator Charging Electrical System Explained | Automotive Electrical System",
      "views": 35000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "6HwK2mAcp9I",
@@ -2827,60 +2847,46 @@
      "seconds": 10,
      "date": "2026-12-23",
      "per_hour": 0
-    },
-    {
-     "id": "QGS1NPTyGlc",
-     "title": "🚗 ENGINE COOLING SYSTEM | Working Principle, Components & Functions | Automobile Engineering",
-     "views": 2100,
-     "per_hour": 0
-    },
-    {
-     "id": "Gib_sFJVFmE",
-     "title": "How a Manual Transmission & Clutch System Works #engineering #automechanics @Engineering-group15",
-     "views": 777000,
-     "seconds": 10,
-     "date": "2026-12-22",
-     "per_hour": 0
     }
    ],
-   "median": 9300,
-   "read": "2027-01-02T05:31:16.532211+00:00",
+   "median": 7300,
+   "read": "2027-01-02T09:31:17.753975+00:00",
    "fails": 0
   },
   "@AutoMechanicWorld-w2s": {
    "status": "watch",
    "found_by": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D",
-   "tried": "2027-01-02T05:31:23.848665+00:00",
+   "tried": "2027-01-02T09:31:25.272713+00:00",
    "videos": [
     {
      "id": "vLavXahssu4",
      "title": "How Hydraulic Clutch System Works 🚗⚙️ | Complete 3D Animation Explained! #Shorts",
-     "views": 1200,
-     "per_hour": 397
+     "views": 2100,
+     "per_hour": 225
     },
     {
      "id": "D3VL9OqdaOs",
      "title": "Manual Transmission & Clutch System Explained in 3D ⚙️🚗 | How a Manual Gearbox Works! #Shorts",
-     "views": 18000,
-     "per_hour": 999
+     "views": 24000,
+     "per_hour": 1500
     },
     {
      "id": "8G87aEnxjqU",
      "title": "Manual vs Automatic vs CVT Transmission 😱⚙️ How Car Gearboxes Work! 🚗 #Shorts",
      "views": 2000,
-     "per_hour": 67
+     "per_hour": 0
     },
     {
      "id": "eNpP9zNTCdI",
      "title": "How Engine Power Reaches the Wheels ⚙️🔥 | Complete Powertrain Working 3D Animation! 🚗 #Shorts",
-     "views": 2400,
-     "per_hour": 0
+     "views": 2500,
+     "per_hour": 25
     },
     {
      "id": "u_6iNplTLqU",
      "title": "How a Manual Transmission Works ⚙️ | Inside the Gearbox – Clutch & Gear Shifting Explained! 🚗🔥 #Shor",
-     "views": 8800,
-     "per_hour": 67
+     "views": 8900,
+     "per_hour": 25
     },
     {
      "id": "GnjhTylNg0g",
@@ -2891,14 +2897,14 @@
     {
      "id": "cAf4SyRQ2GQ",
      "title": "How ABS Braking System Works ⚡🚗 | Inside ABS ECU, Sensors & Hydraulic Pump Explained! #Shorts",
-     "views": 2000,
-     "per_hour": 33
+     "views": 2100,
+     "per_hour": 25
     },
     {
      "id": "ygpYyr4kKCM",
      "title": "How Does a Car Starter Motor Work? ⚡🚗 | Ignition Key to Engine Start Explained! #Shorts",
-     "views": 6400,
-     "per_hour": 0
+     "views": 6500,
+     "per_hour": 25
     },
     {
      "id": "AxfBt38bbxg",
@@ -2916,7 +2922,7 @@
      "id": "4x0v6ugMOIk",
      "title": "How Does a Brake Booster Work? 🚗 The Secret Behind Easy Braking! 🔥 #Shorts",
      "views": 63000,
-     "per_hour": 333
+     "per_hour": 0
     },
     {
      "id": "CK_Awgv99a8",
@@ -3101,10 +3107,10 @@
     {
      "id": "ccWnhuw3SXk",
      "title": "How Hydraulic Power Steering Works 🚗🔥 | Complete Steering System Explained in 3D Animation | Car",
-     "views": 766000,
+     "views": 767000,
      "seconds": 10,
      "date": "2026-12-10",
-     "per_hour": 333
+     "per_hour": 250
     },
     {
      "id": "HBHiIHdiJXc",
@@ -3144,43 +3150,43 @@
     }
    ],
    "median": 4250,
-   "read": "2027-01-02T05:31:23.848665+00:00",
+   "read": "2027-01-02T09:31:25.272713+00:00",
    "fails": 0
   },
   "@Engineering_adda_11": {
    "status": "watch",
    "found_by": "How an Internal Combustion Engine Works ⚙️ | Parts & Working Explained",
-   "tried": "2027-01-02T06:31:07.622982+00:00",
+   "tried": "2027-01-02T09:31:27.866436+00:00",
    "videos": [
     {
      "id": "GXGbKcCRaCY",
      "title": "How Does an Automatic Transmission Work? ⚙️ | AT Gearbox Main Components Explained",
-     "views": 323,
-     "per_hour": null
+     "views": 2100,
+     "per_hour": 591
     },
     {
      "id": "G9f2j1pgpiE",
      "title": "How Does a 9-Cylinder Radial Aircraft Engine Work? ✈️ | Complete Working Explained",
-     "views": 3100,
-     "per_hour": null
+     "views": 10000,
+     "per_hour": 2296
     },
     {
      "id": "-FMZewuKfSk",
      "title": "How Does the VC-Turbo Engine Work? 🔥 | Variable Compression Technology Explained",
-     "views": 44000,
-     "per_hour": 2751
+     "views": 45000,
+     "per_hour": 333
     },
     {
      "id": "WFFFDzIUVEQ",
      "title": "How Does an 11kV/415V Distribution Transformer Work? ⚡ | Complete Working Explained",
      "views": 12000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "_gQbfZmSkLI",
      "title": "How Does a Carburetor Work? ⚙️ | Main Components & Working Principle Explained",
-     "views": 71000,
-     "per_hour": 1000
+     "views": 72000,
+     "per_hour": 333
     },
     {
      "id": "ylLmv1rU-8w",
@@ -3191,22 +3197,22 @@
     {
      "id": "HscJ-MqGCf8",
      "title": "How Does a Hydraulic Excavator Work? 🚜 | Main Components & Working Explained",
-     "views": 40000,
-     "per_hour": 0
+     "views": 41000,
+     "per_hour": 333
     },
     {
      "id": "TATBreLchF8",
      "title": "How Does a Motorcycle Engine Work? 🏍️ | Complete Working & Parts Explained",
-     "views": 255000,
-     "per_hour": 500
+     "views": 259000,
+     "per_hour": 1331
     },
     {
      "id": "jrfHI3RdNCA",
      "title": "How Does a Tractor Rear Axle Work? 🚜 | Differential & Final Drive Explained",
-     "views": 381000,
+     "views": 396000,
      "seconds": 8,
      "date": "2026-12-29",
-     "per_hour": 5002
+     "per_hour": 4991
     },
     {
      "id": "c9y4Yas63ts",
@@ -3217,10 +3223,10 @@
     {
      "id": "wxSdAJ7ZFKk",
      "title": "How Does a Single Cylinder Engine Work? ⚙️ | Main Parts & Working Explained",
-     "views": 397000,
+     "views": 409000,
      "seconds": 10,
      "date": "2026-12-29",
-     "per_hour": 2751
+     "per_hour": 3993
     },
     {
      "id": "Zdjy9hND1bw",
@@ -3231,10 +3237,10 @@
     {
      "id": "47ipIyObtWA",
      "title": "How Does a Marine Azimuth Thruster Work? 🚢 | All Components Explained",
-     "views": 519000,
+     "views": 530000,
      "seconds": 8,
      "date": "2026-12-28",
-     "per_hour": 5752
+     "per_hour": 3660
     },
     {
      "id": "zXbx2y9rX-M",
@@ -3245,14 +3251,14 @@
     {
      "id": "PsdJEsrH6AE",
      "title": "How a Car Front Suspension System Works 🚗 | All Parts Explained",
-     "views": 109000,
-     "per_hour": 750
+     "views": 112000,
+     "per_hour": 998
     },
     {
      "id": "wNJw5H5jkm4",
      "title": "How a Scooter Engine Works 🛵 | Parts & Working Explained",
      "views": 72000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "oln67_guZyU",
@@ -3263,10 +3269,10 @@
     {
      "id": "CXieWPWmHDI",
      "title": "How Does a Manual Transmission & Clutch System Work? ⚙️🚗 #Shorts",
-     "views": 569000,
+     "views": 571000,
      "seconds": 8,
      "date": "2026-12-27",
-     "per_hour": 750
+     "per_hour": 665
     },
     {
      "id": "YYmuPutWW9I",
@@ -3295,10 +3301,10 @@
     {
      "id": "6SHwxOVLLoM",
      "title": "How Does an Air Suspension System Work? 🚗 | Explained",
-     "views": 518000,
+     "views": 519000,
      "seconds": 8,
      "date": "2026-12-25",
-     "per_hour": 0
+     "per_hour": 333
     },
     {
      "id": "2hJqG3aQieM",
@@ -3338,13 +3344,13 @@
      "views": 291000,
      "seconds": 10,
      "date": "2026-12-24",
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "gG89GG9YhFc",
      "title": "Air Suspension vs Coil Suspension 🚗 Which One Gives a Better Ride?",
      "views": 103000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "VrC8QX36sFs",
@@ -3385,8 +3391,8 @@
     {
      "id": "IQw9QlwTDG0",
      "title": "Why Does Your Car Have a Brake Booster? 🚗 The Science Behind Effortless Braking! #Shorts",
-     "views": 50000,
-     "per_hour": 0
+     "views": 51000,
+     "per_hour": 333
     },
     {
      "id": "XdlR4tXAOG0",
@@ -3455,8 +3461,8 @@
      "per_hour": 0
     }
    ],
-   "median": 50500,
-   "read": "2027-01-02T06:31:07.622982+00:00",
+   "median": 51000,
+   "read": "2027-01-02T09:31:27.866436+00:00",
    "fails": 0
   },
   "@RamanScinX": {
@@ -5958,29 +5964,29 @@
   "@SciMotion1": {
    "status": "watch",
    "found_by": "What If You Built an Airplane From Scratch? ✈️",
-   "tried": "2027-01-02T05:31:08.619699+00:00",
+   "tried": "2027-01-02T09:31:10.215856+00:00",
    "videos": [
     {
      "id": "G98xeCH-m9E",
      "title": "How to Turn a Normal Bicycle Into a Powerful Motorbike! 🚲🏍️",
-     "views": 4500,
-     "per_hour": null
+     "views": 14000,
+     "per_hour": 2375
     },
     {
      "id": "XhqZjf3bjC8",
      "title": "How to Turn an Ordinary Bicycle Into an Amazing Boat! 🚲🌊",
-     "views": 161000,
+     "views": 200000,
      "seconds": 93,
      "date": "2026-12-31",
-     "per_hour": 6001
+     "per_hour": 9749
     },
     {
      "id": "AMNpwaQV4WE",
      "title": "What If You Built an Airplane From Scratch? ✈️",
-     "views": 797000,
+     "views": 809000,
      "seconds": 86,
      "date": "2026-12-29",
-     "per_hour": 3001
+     "per_hour": 3000
     },
     {
      "id": "5jB1JJJz6JA",
@@ -5994,7 +6000,7 @@
      "id": "eMKxd-fJJqM",
      "title": "How to Build Your Own Submarine? 🤯 From a Bucket to a Real Submarine!",
      "views": 65000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "iNR-iT3VgY4",
@@ -6005,14 +6011,14 @@
     {
      "id": "scf7fJDXvXE",
      "title": "The Deadliest Train Crash Stunt? 😱",
-     "views": 7500,
-     "per_hour": 0
+     "views": 7600,
+     "per_hour": 25
     },
     {
      "id": "bAwNBA9me_k",
      "title": "৫ লাখে ব্যর্থ বড় ভাই, মাত্র ১০ মৌবাক্সে সরিষা ক্ষেত থেকে আয় ছোট ভাইয়ের! 🐝",
      "views": 4700,
-     "per_hour": 25
+     "per_hour": 0
     },
     {
      "id": "adDOAUaNz_o",
@@ -6023,8 +6029,8 @@
     {
      "id": "oa4G8Jy0LoU",
      "title": "Why Is It Called Sixty Dome Mosque? It Has 81 Domes! 😲 #shorts #fact #animation",
-     "views": 7100,
-     "per_hour": 0
+     "views": 7200,
+     "per_hour": 25
     },
     {
      "id": "xD0KRn3XQso",
@@ -6034,7 +6040,7 @@
     }
    ],
    "median": 13000,
-   "read": "2027-01-02T05:31:08.619699+00:00",
+   "read": "2027-01-02T09:31:10.215856+00:00",
    "fails": 0
   },
   "@b3yondUs": {
@@ -6542,31 +6548,37 @@
   "@Mech_Marvels": {
    "status": "watch",
    "found_by": "Pendulum Clock - Working Mechanism #3d #engineering",
-   "tried": "2027-01-02T05:31:18.974684+00:00",
+   "tried": "2027-01-02T09:31:20.289154+00:00",
    "videos": [
+    {
+     "id": "3p6kgtwyLw0",
+     "title": "Why It Can't Drill Around the Corner",
+     "views": 3000,
+     "per_hour": null
+    },
     {
      "id": "_XB3Lw3K9Fg",
      "title": "New Bicycle - Scooter Without Pedals",
-     "views": 40000,
-     "per_hour": 1750
+     "views": 64000,
+     "per_hour": 5999
     },
     {
      "id": "P4HKjx66o6w",
      "title": "Mechanical Mechanism #3ddesign",
-     "views": 39000,
+     "views": 40000,
      "per_hour": 250
     },
     {
      "id": "ZMUEY3i0ZDQ",
      "title": "One photo. One click. And suddenly, your 3D creation is living in a winter wonderland! @MeshyAI",
-     "views": 476,
-     "per_hour": 0
+     "views": 521,
+     "per_hour": 11
     },
     {
      "id": "sG2fxZ7IgGw",
      "title": "How a Soap Dispenser Pump Works 🧴 Two One-Way Valves",
-     "views": 27000,
-     "per_hour": 0
+     "views": 28000,
+     "per_hour": 250
     },
     {
      "id": "gNwfBQnKsME",
@@ -6577,28 +6589,28 @@
     {
      "id": "Pivqiq1kfC4",
      "title": "New Gear Mechanism #rotary #gear",
-     "views": 5900,
-     "per_hour": 0
+     "views": 6000,
+     "per_hour": 25
     },
     {
      "id": "WXNG2edAA74",
      "title": "Pendulum Clock - Working Mechanism #3d #engineering",
-     "views": 831000,
+     "views": 864000,
      "seconds": 8,
      "date": "2026-12-30",
-     "per_hour": 4501
+     "per_hour": 8249
     },
     {
      "id": "yjMpOPqM6J8",
      "title": "Clever Door Stay Made From Metal Scraps 🔩 How the Latch Works",
-     "views": 92000,
-     "per_hour": 500
+     "views": 95000,
+     "per_hour": 750
     },
     {
      "id": "feX-qBZU3kw",
      "title": "How a Drop Arm Barrier Gate Works 🚧 Folding Fence Mechanism",
-     "views": 7500,
-     "per_hour": 0
+     "views": 7600,
+     "per_hour": 25
     },
     {
      "id": "SMLz0KPN0NE",
@@ -6633,10 +6645,10 @@
     {
      "id": "fMyYgQ_HFWI",
      "title": "Best Hook to Mooring Your Boat at the Dock Station 🚢 #cad #3ddesign #engineer #boat #ship #mooring",
-     "views": 311000,
+     "views": 315000,
      "seconds": 8,
      "date": "2026-12-24",
-     "per_hour": 1250
+     "per_hour": 1000
     },
     {
      "id": "dqLwYhyQbYU",
@@ -6835,18 +6847,10 @@
      "title": "From Image to 3D Print Using Meshy 7 🔥 #3dprinting #meshy7 #ai #3ddesign #3dai",
      "views": 4400,
      "per_hour": 0
-    },
-    {
-     "id": "E_4ec586E2M",
-     "title": "No electricity needed ✅️",
-     "views": 139000,
-     "seconds": 8,
-     "date": "2026-10-27",
-     "per_hour": 0
     }
    ],
-   "median": 29500,
-   "read": "2027-01-02T05:31:18.974684+00:00",
+   "median": 28500,
+   "read": "2027-01-02T09:31:20.289154+00:00",
    "fails": 0
   },
   "@tech_evolution01-m4u": {
@@ -7162,45 +7166,45 @@
   "@starkexplains3d": {
    "status": "watch",
    "found_by": "How a Plane Works: Built Step by Step from a Plank ✈️",
-   "tried": "2027-01-02T05:31:21.468796+00:00",
+   "tried": "2027-01-02T09:31:22.801066+00:00",
    "videos": [
     {
      "id": "mof278OTtkI",
      "title": "How a Roller Coaster Works: Built Step by Step from a Cart 🎢",
-     "views": 3300000,
-     "per_hour": 525096,
+     "views": 5600000,
      "seconds": 86,
-     "date": "2027-01-01"
+     "date": "2027-01-01",
+     "per_hour": 574947
     },
     {
      "id": "INETFrpNzOI",
      "title": "How a Plane Works: Built Step by Step from a Plank ✈️",
-     "views": 1900000,
-     "per_hour": 50009
+     "views": 2000000,
+     "per_hour": 24998
     },
     {
      "id": "i6nlUGnj6Io",
-     "title": "CM హెలికాప్టర్ 24 గంటలు ఎలా మాయమైంది? 😱 YSR Helicopter Missing Story in Telugu",
+     "title": "How Did the CM's Helicopter Vanish for 24 Hours? 😱 YSR Helicopter Missing Story",
      "views": 1300000,
      "per_hour": 0
     },
     {
      "id": "dQkPGXMP-Kw",
-     "title": "66 మీటర్ల ఎత్తు… కాంక్రీట్ పిల్లర్ లేదు! 😱 Arunachalam Temple Gopuram History in Telugu",
-     "views": 46000,
-     "per_hour": 0
+     "title": "66 Meters Tall… No Concrete Pillars! 😱 Arunachalam Temple Gopuram History",
+     "views": 47000,
+     "per_hour": 250
     },
     {
      "id": "8c8PLWYpi2E",
-     "title": "ఒక్క బ్రిడ్జ్ దాటితే AP నుంచి Puducherry! ఎలా? 😱 Yanam Puducherry History in Telugu",
+     "title": "Just cross a bridge to get from AP to Puducherry! How? 😱 Yanam Puducherry History in Telugu",
      "views": 2100000,
      "per_hour": 0
     },
     {
      "id": "BezmLDWD03s",
-     "title": "ఇది అసలు పోలవరం డ్యామ్ కాదు! 😱 Polavaram Project Spillway vs Main Dam in Telugu",
-     "views": 27000,
-     "per_hour": 0
+     "title": "This is not the real Polavaram Dam! 😱 Polavaram Project Spillway vs Main Dam",
+     "views": 28000,
+     "per_hour": 250
     },
     {
      "id": "URX6zGUZ1w4",
@@ -7212,7 +7216,7 @@
      "id": "ZkDqvhgwLAM",
      "title": "97 మీటర్ల లోతు కొత్త గోడ! పాతది ఎందుకు పాడైంది? 😱 Polavaram Diaphragm Wall Damage in Telugu",
      "views": 125000,
-     "per_hour": 250
+     "per_hour": 0
     },
     {
      "id": "7RuVPFW5PhM",
@@ -7241,8 +7245,8 @@
     {
      "id": "HjNNZGNc_ks",
      "title": "కాళేశ్వరం ₹4,000 కోట్ల రిపేర్… మేడిగడ్డ వారంటీ ముగిసిందా? 😱 Medigadda Barrage Repair in Telugu",
-     "views": 4100,
-     "per_hour": 50
+     "views": 4200,
+     "per_hour": 25
     },
     {
      "id": "PiEOf8Wfn14",
@@ -7279,8 +7283,8 @@
     {
      "id": "xI1W6HIQkS8",
      "title": "Hudhud తుఫాను Vizag పై Vande Bharat కన్నా వేగం! మధ్యలో ఎందుకు ఆగింది? 😱 Cyclone in Telugu",
-     "views": 24000,
-     "per_hour": 0
+     "views": 25000,
+     "per_hour": 250
     },
     {
      "id": "HR2DUXVJ4xU",
@@ -7304,9 +7308,9 @@
      "id": "ThEgiJsR908",
      "title": "5 Burj Khalifaల పొడవు! ఇసుక మీద ఈ Bridge ఎలా నిలబడింది? 😱 Godavari Bridge in Telugu",
      "views": 2400000,
-     "per_hour": 0,
      "seconds": 107,
-     "date": "2026-11-11"
+     "date": "2026-11-11",
+     "per_hour": 0
     },
     {
      "id": "sGLlsoctIas",
@@ -7347,18 +7351,18 @@
     {
      "id": "6HOgLmd2Vpg",
      "title": "Lift Cable తెగితే కిందకి పడిపోతుందా? 😱 What Happens If Lift Cable Breaks",
-     "views": 6500,
-     "per_hour": 0
+     "views": 6600,
+     "per_hour": 25
     },
     {
      "id": "eGhRnKvZPrU",
      "title": "Fan Room ని చల్లబరచదు! 🤯 మరి మనకి చల్లగా ఎందుకు? Does Ceiling Fan Cool Room",
      "views": 7500,
-     "per_hour": 25
+     "per_hour": 0
     }
    ],
    "median": 568000,
-   "read": "2027-01-02T05:31:21.468796+00:00",
+   "read": "2027-01-02T09:31:22.801066+00:00",
    "fails": 0
   }
  },

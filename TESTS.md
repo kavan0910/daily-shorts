@@ -10,6 +10,8 @@
 
 **2027-01-02:** Kavan saw ten seconds of Big Ben's pennies: "the animation is great but the idea is not at all good". Dropped. Lesson: a clever fact is not enough; the question must be one people already carry (did that machine cheat me? would I fall?). Chosen instead, same look: 1 claw machine lets go on purpose, 2 elevator cable snaps, 4 the golden ball inside Taipei 101. Built overnight on the Pro, shown in Review here.
 
+**All three were built overnight (2027-01-02) and wait for Kavan's yes:** claw (Jan 4), elevator (Jan 5), Taipei 101 (Jan 6), each at 6 PM. What worked: real manuals as sources, a small draft checked before the long render, and the first two seconds showing the thing the first line promises.
+
 ## Judging
 Read after 3 days: views, stayed to watch, average watched. Suggested: over 1,000 views, make another of that kind; under 300, one more try, then drop the kind.
 
