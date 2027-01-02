@@ -903,12 +903,6 @@ def browser_check():
     for p in seen["problems"] + list(filter(None, [seen.get("instagram_problem")])):
         log(p)
         notify(p + (". Run: ./shorts login" if "log in" in p else ""))
-    try:
-        growth.learn(sys.modules[__name__], seen.get("watch", []))
-    except PlanLimit:
-        raise
-    except Exception as e:
-        log(f"Could not learn from our viewers today: {str(e)[:150]}")
     now = dt.datetime.now().astimezone()
     for d in episodes(20):
         done, title = read(d / "published.json", {}), read(d / "post.json", {}).get("title")
@@ -927,6 +921,12 @@ def browser_check():
         if done:
             write(d / "published.json", done)
     katha_check()
+    try:  # last, because it needs Claude and the numbers above must not
+        growth.learn(sys.modules[__name__], seen.get("watch", []))
+    except PlanLimit:
+        raise
+    except Exception as e:
+        log(f"Could not learn from our viewers today: {str(e)[:150]}")
     if not seen["problems"]:
         write(STATE / "studio.json", {"date": str(dt.date.today())})
 

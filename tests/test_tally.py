@@ -86,6 +86,17 @@ class Tally(unittest.TestCase):
         self.assertEqual(tally.parse_went('"publishDate":"2027-01-01T15:00:32-08:00"'), "2027-01-01T15:00:32-08:00")
         self.assertIsNone(tally.parse_went("nothing"))
 
+    def test_a_video_moved_earlier_in_studio_counts(self):
+        import watcher
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(watcher, "get", return_value='"publishDate":"2026-12-31T08:30:00-05:00"'), \
+             mock.patch.object(watcher, "parse_channel", lambda _: [{"id": "ownvideo001", "title": "Own", "views": 1}]):
+            f = Path(tmp) / "2999-01-01/published.json"
+            shorts.write(f, {"1": {"service": "youtube", "status": "scheduled", "at": "2999-01-01T18:00:00-05:00", "link": "https://youtube.com/shorts/ownvideo001"}})
+            h = {"posts": {}, "followers": {}}
+            tally.read_outside(h, T)
+            r = shorts.read(f)["1"]
+            self.assertEqual((r["status"], r["at"], h.get("outside")), ("sent", "2026-12-31T08:30:00-05:00", None))
+
     def test_studio_time(self):
         import webpost
         self.assertTrue(webpost.parse_due("Jan 3, 2027", "8:30\u202fAM").startswith("2027-01-03T08:30:00"))

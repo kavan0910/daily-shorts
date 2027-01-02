@@ -100,7 +100,7 @@ main{--gut:40px}
 
 /* the number, then the shape of it */
 .seg{display:inline-flex;gap:2px}
-#f-channel{margin:0 0 20px -10px}.seg[hidden]{display:none}
+#chan{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin:0 0 20px}#chan[hidden],.seg[hidden]{display:none}#f-channel{margin-left:-10px}#subs{display:inline-flex;align-items:center;gap:8px;font-weight:600}#subs .logo{width:18px;height:18px}
 .seg button{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;min-width:44px;padding:0 13px;border-radius:18px;color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap;transition:color .15s ease}
 .seg button::before{content:"";position:absolute;inset:-4px 0}
 .seg button>*{position:relative}
@@ -317,7 +317,7 @@ dialog[open]{place-items:end stretch}
 <div id="problem" role="status"></div>
 <div class="skeleton" id="skeleton" aria-hidden="true"></div>
 <div id="content" hidden>
-  <div class="seg" id="f-channel" role="group" aria-label="Channel"></div>
+  <div id="chan"><div class="seg" id="f-channel" role="group" aria-label="Channel"></div><p id="subs"></p></div>
   <div class="view" id="home">
     <div id="call"></div>
     <section id="alerts" aria-label="What needs you"></section>
@@ -719,7 +719,7 @@ function cards() {
   $("cards").replaceChildren(...ORDER.map(p => {
     const f = (data.platforms || {})[p] || {}, g = f.day ? f.day[m] : null;
     const b = button("line2 press", "pf" + p, () => show("pf", p, platformBody(p), b, true)); b.setAttribute("aria-haspopup", "dialog");
-    return add(el("li"), add(b, logo(p,"m"), add(el("span"), el("b","",NAMES[p]), el("span","muted small",f.handle || "")),
+    return add(el("li"), add(b, logo(p,"m"), add(el("span"), el("b","",NAMES[p]), el("span","muted small",[f.handle, known(f.followers) ? plural(f.followers, p === "youtube" ? "subscriber" : "follower") : ""].filter(Boolean).join(", "))),
       add(el("span","r"), put(el("span","n"), f[m], true), vh(" " + m), known(g) && g ? add(el("span","small " + (g > 0 ? "up" : "muted"), gainText(g)), vh(" in the last 24 hours")) : null)));
   }));
 }
@@ -1196,7 +1196,7 @@ function go(moved) {
   if (box.open) hideDetail();
   for (const [s] of SCREENS) $(s).hidden = s !== id;
   [...$("tabs").children].forEach((a, i) => { if (SCREENS[i][0] === id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  $("title").textContent = label; document.title = label + ": " + nameNow(); $("f-channel").hidden = id === "review";
+  $("title").textContent = label; document.title = label + ": " + nameNow(); $("chan").hidden = id === "review";
   scrollTo({top:places[id] || 0, behavior:"instant"});
   if (id === "home" && data) hero("resize");
   if (id === "review") loadReview();
@@ -1220,6 +1220,8 @@ function draw(reason) {
   $("content").hidden = false; $("skeleton").hidden = true;
   if (!screen) nav();
   segmented("f-channel", CHANNELS.map(([id, name]) => [id, el("span","",name)]), () => channel, switchTo);
+  const subs = ((data.platforms || {}).youtube || {}).followers;
+  $("subs").replaceChildren(...(known(subs) ? [logo("youtube"), el("span","",plural(subs, "subscriber"))] : []));
   $("agenote").textContent = data.account_age_note || "";
   alerts(); hero(reason); cards(); upcoming(); latest(); wall(videos()); earning(reason); learning();
   if (reason === "data" && box.open && !closing) {   // keep an open detail view up to date without moving it

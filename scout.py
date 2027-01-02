@@ -150,18 +150,22 @@ def run(force=False):
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         return base.log("Scout already running")
+    import coach, growth, tally, watcher
+
+    def each(*jobs):
+        for name, job in jobs:
+            try:  # one source failing never stops the others; each tries again next hour
+                job()
+            except Exception as e:
+                base.log(f"Scout: {name} failed this time: {str(e)[:150]}")
+    each(("our numbers", tally.collect), ("our own videos", lambda: growth.watch_own(base)))  # first, and never with Claude: the dashboard must be right without it
     db = collect()
     if force or (base.read(OUT, {}).get("date") != str(dt.date.today()) and dt.datetime.now().hour >= 5):
         try:
             summarise(db)
         except (base.PlanLimit, RuntimeError) as e:
             base.log(f"Scout: no summary this time, will retry next visit: {e}")
-    import coach, growth, tally, watcher
-    for name, job in (("our numbers", tally.collect), ("our own videos", lambda: growth.watch_own(base)), ("channels", lambda: watcher.visit(db, force)), ("coach", coach.visit)):
-        try:  # one source failing never stops the others; each tries again next hour
-            job()
-        except Exception as e:
-            base.log(f"Scout: {name} failed this time: {str(e)[:150]}")
+    each(("channels", lambda: watcher.visit(db, force)), ("coach", coach.visit))
 
 
 def on():

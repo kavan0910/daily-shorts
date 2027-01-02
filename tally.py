@@ -136,8 +136,10 @@ def read_katha(t):
             m = re.search(r"(?:v=|shorts/|youtu\.be/)([\w-]{11})", r.get("link") or "")
             if r["service"] != "youtube" or not m or not r.get("at") or dt.datetime.fromisoformat(r["at"]) > t:
                 continue
-            got = {k: v for k, v in parse_youtube(watcher.get(f"https://www.youtube.com/watch?v={m[1]}&hl=en&gl=US")).items() if v is not None}
+            page = watcher.get(f"https://www.youtube.com/watch?v={m[1]}&hl=en&gl=US")
+            got = {k: v for k, v in parse_youtube(page).items() if v is not None}
             if "views" in got:
+                r["at"] = parse_went(page) or r["at"]
                 r["status"], r["numbers"] = "sent", {**(r.get("numbers") or {}), **got}
                 base.write(d / "published.json", done)
 
@@ -145,16 +147,20 @@ def read_katha(t):
 def read_outside(h, t):
     """Videos on our channels that this Mac did not post: from the phone, YouTube Studio or another Mac."""
     import watcher
-    links = " ".join(r.get("link") or "" for d in base.EPISODES.glob("*/published.json") for r in base.read(d, {}).values())
+    ours = {r["link"][-11:]: (d.parent, account, r) for d in base.EPISODES.glob("*/published.json") for account, r in base.read(d, {}).items() if r.get("service") == "youtube" and r.get("link")}
     for track, platform, channel in (("main", "youtube", base.CFG["youtube_channel"]), ("katha", "katha", base.CFG["katha"]["channel"])):
         listed = watcher.get(f"https://www.youtube.com/channel/{channel}/shorts?hl=en&gl=US")
         if track == "katha":
             m = re.search(r'"([\d.,]+ ?\w* subscribers?)\b', listed)
             followers(h, "katha", parse_followers(m[1]) if m else None, t)
         for v in watcher.parse_channel(listed):
-            if v["id"] in links:
+            ep, account, rec = ours.get(v["id"], (None, None, {}))
+            if ep and rec.get("status") == "sent":
                 continue
             page = watcher.get(f"https://www.youtube.com/watch?v={v['id']}&hl=en&gl=US")
+            if ep:  # listed, so it is public, even if our plan says later
+                base.confirm(ep, account, status="sent", at=parse_went(page) or t.isoformat())
+                continue
             old = h.setdefault("outside", {}).get(v["id"], {})
             h["outside"][v["id"]] = {"title": v["title"], "track": track, "at": parse_went(page) or old.get("at") or t.isoformat()}
             save(h, platform, f"yt-{v['id']}", parse_youtube(page), t)
@@ -222,13 +228,13 @@ def collect():
     except (Exception, SystemExit) as e:
         problems.append(f"Instagram: {str(e)[:100]}")
     try:
-        read_youtube(h, t)
-    except Exception as e:
-        problems.append(f"YouTube: {str(e)[:100]}")
-    try:
         read_outside(h, t)
     except Exception as e:
         problems.append(f"Other videos on YouTube: {str(e)[:100]}")
+    try:
+        read_youtube(h, t)
+    except Exception as e:
+        problems.append(f"YouTube: {str(e)[:100]}")
     try:
         read_katha(t)
     except Exception as e:
