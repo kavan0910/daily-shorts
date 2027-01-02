@@ -78,6 +78,13 @@
     "comments": 0,
     "engagementRate": 7.41,
     "views": 27
+   },
+   {
+    "age_h": 162.2,
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 10,
+    "views": 30
    }
   ]
  },
@@ -175,6 +182,18 @@
     "totalTimeWatched": 57.89,
     "averageTimeWatched": 21.98,
     "reach": 150
+   },
+   {
+    "age_h": 162.2,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 8.5,
+    "views": 206,
+    "shares": 5,
+    "saves": 0,
+    "totalTimeWatched": 59.31,
+    "averageTimeWatched": 22.1,
+    "reach": 153
    }
   ]
  },
@@ -272,6 +291,18 @@
     "totalTimeWatched": 47.95,
     "averageTimeWatched": 21.31,
     "reach": 130
+   },
+   {
+    "age_h": 143.9,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 7.58,
+    "views": 178,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 48.09,
+    "averageTimeWatched": 20.91,
+    "reach": 132
    }
   ]
  },
@@ -329,6 +360,11 @@
    {
     "age_h": 94.0,
     "views": 1228,
+    "comments": 0
+   },
+   {
+    "age_h": 142.0,
+    "views": 1230,
     "comments": 0
    }
   ]
@@ -416,6 +452,18 @@
     "totalTimeWatched": 84.35,
     "averageTimeWatched": 34.66,
     "reach": 144
+   },
+   {
+    "age_h": 120.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 6.21,
+    "views": 211,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 84.44,
+    "averageTimeWatched": 34.23,
+    "reach": 145
    }
   ]
  },
@@ -459,6 +507,11 @@
    {
     "age_h": 72.0,
     "views": 300,
+    "comments": 0
+   },
+   {
+    "age_h": 120.0,
+    "views": 301,
     "comments": 0
    }
   ]
@@ -534,6 +587,18 @@
     "totalTimeWatched": 46.54,
     "averageTimeWatched": 18.49,
     "reach": 149
+   },
+   {
+    "age_h": 96.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 9.93,
+    "views": 193,
+    "shares": 8,
+    "saves": 0,
+    "totalTimeWatched": 48.12,
+    "averageTimeWatched": 18.63,
+    "reach": 151
    }
   ]
  },
@@ -572,6 +637,11 @@
    {
     "age_h": 48.0,
     "views": 68,
+    "comments": 0
+   },
+   {
+    "age_h": 96.0,
+    "views": 71,
     "comments": 0
    }
   ]
@@ -635,6 +705,18 @@
     "totalTimeWatched": 57.15,
     "averageTimeWatched": 26.18,
     "reach": 128
+   },
+   {
+    "age_h": 71.9,
+    "reactions": 9,
+    "comments": 0,
+    "engagementRate": 6.47,
+    "views": 169,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 61,
+    "averageTimeWatched": 25.24,
+    "reach": 139
    }
   ]
  },
@@ -668,6 +750,11 @@
    {
     "age_h": 24.0,
     "views": 15,
+    "comments": 0
+   },
+   {
+    "age_h": 72.0,
+    "views": 90,
     "comments": 0
    }
   ]
@@ -731,6 +818,18 @@
     "totalTimeWatched": 43.22,
     "averageTimeWatched": 20.1,
     "reach": 127
+   },
+   {
+    "age_h": 78.0,
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 4.62,
+    "views": 167,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 43.77,
+    "averageTimeWatched": 19.74,
+    "reach": 130
    }
   ]
  },
@@ -765,6 +864,82 @@
     "age_h": 30.0,
     "views": 1087,
     "comments": 0
+   },
+   {
+    "age_h": 78.0,
+    "views": 1285,
+    "comments": 0
+   }
+  ]
+ },
+ "6b331c6287798c4a5e723ddb": {
+  "date": "2026-12-30",
+  "track": "main",
+  "service": "instagram",
+  "title": "How Does a Grandfather Clock Work? Why It's So Tall",
+  "hook": "Why is a grandfather clock as tall as a person? Not just for show. It needs room for a falling weight, and for one very long second. But how",
+  "hook_type": "question",
+  "trend": "Follows our own build-it-from-nothing format: an everyday object everyone knows, invented one part at a time. No outside hit is used.",
+  "style": "One large weight-driven grandfather clock, cut open, standing on a low, sturdy wooden workbench in a calm, softly lit wo",
+  "seconds": 100.58,
+  "sent": "2026-12-30T23:05:40.655Z",
+  "snapshots": [
+   {
+    "age_h": 47.9,
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 3.97,
+    "views": 167,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 59.98,
+    "averageTimeWatched": 28.34,
+    "reach": 126
+   }
+  ]
+ },
+ "youtube-2026-12-30": {
+  "date": "2026-12-30",
+  "track": "main",
+  "service": "youtube",
+  "title": "How Does a Grandfather Clock Work? Why It's So Tall",
+  "hook": "Why is a grandfather clock as tall as a person? Not just for show. It needs room for a falling weight, and for one very long second. But how",
+  "hook_type": "question",
+  "trend": "Follows our own build-it-from-nothing format: an everyday object everyone knows, invented one part at a time. No outside hit is used.",
+  "style": "One large weight-driven grandfather clock, cut open, standing on a low, sturdy wooden workbench in a calm, softly lit wo",
+  "seconds": 100.58,
+  "sent": "2026-12-30T18:00:00-05:00",
+  "snapshots": [
+   {
+    "age_h": 48.0,
+    "views": 1749,
+    "comments": 1
+   }
+  ]
+ },
+ "6b33d358131484acae076b02": {
+  "date": "2026-12-31",
+  "track": "main",
+  "service": "instagram",
+  "title": "How Does a Submarine Dive and Surface With Open Holes?",
+  "hook": "Many submarines have open holes in the bottom. Not damage. Not even a lid. So why would anyone build one like that?",
+  "hook_type": "odd fact",
+  "trend": "Follows the hit \"How Do You Pump Water Automatically Without Electricity?\": a water-and-air puzzle solved by building the machine one part at a time",
+  "style": "One large cutaway model of a peaceful research submarine, about as long as the workbench is wide, in a big clear glass t",
+  "seconds": 100.58000000000003,
+  "sent": "2026-12-31T23:08:42.711Z",
+  "snapshots": [
+   {
+    "age_h": 23.9,
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 2.72,
+    "views": 177,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 74.74,
+    "averageTimeWatched": 30.1,
+    "reach": 147
    }
   ]
  }

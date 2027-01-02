@@ -1,19 +1,32 @@
 {
- "visits": 151,
+ "visits": 152,
  "health": {
-  "youtube": "107 videos"
+  "youtube": "148 videos"
  },
- "visited": "2027-01-01T22:30:28.763352+00:00",
- "date": "2026-12-29",
- "sample": 90,
+ "visited": "2027-01-01T23:30:28.686183+00:00",
+ "date": "2027-01-01",
+ "sample": 45,
  "groups": [
   {
-   "topic": "How bridges and domes are built",
+   "topic": "how car and motorcycle engines work",
    "fits_us": true,
-   "why": "Puzzle framing: underwater 2.8 million; unsupported dome 619,000 in two days.",
-   "videos": 3,
-   "views": 3447000,
-   "median_views": 619000,
+   "why": "Several engine titles drew big views, including 2.3M in two days.",
+   "videos": 5,
+   "views": 5485000,
+   "median_views": 1100000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How do car engines work?",
+   "url": "https://www.youtube.com/shorts/IVx4lAEA54Y"
+  },
+  {
+   "topic": "how bridges, domes and columns hold up",
+   "fits_us": true,
+   "why": "Impossible-looking structures and survival comparisons; underwater bridges reached 2.8M.",
+   "videos": 4,
+   "views": 3690000,
+   "median_views": 397500,
    "platforms": [
     "youtube"
    ],
@@ -21,150 +34,137 @@
    "url": "https://www.youtube.com/shorts/tew8CkDDPVk"
   },
   {
-   "topic": "How motorcycle engines work",
+   "topic": "how planes are built and fly",
    "fits_us": true,
-   "why": "1.1 million and 966,000 views within nine days.",
-   "videos": 2,
-   "views": 2066000,
-   "median_views": 1033000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "Inside a Bike Engine at 12,000 RPM 🏍️",
-   "url": "https://www.youtube.com/shorts/AQxn8OJSqOc"
-  },
-  {
-   "topic": "How car gears and drivetrains work",
-   "fits_us": true,
-   "why": "Four videos; the differential one reached 538,000 views in 14 days.",
-   "videos": 4,
-   "views": 1482000,
-   "median_views": 363500,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How a car with no gearbox works explained in a simple way",
-   "url": "https://www.youtube.com/shorts/BGn4QKAZBFE"
-  },
-  {
-   "topic": "Space and universe questions",
-   "fits_us": false,
-   "why": "Curiosity questions; up to 285,000 views.",
-   "videos": 4,
-   "views": 681000,
-   "median_views": 192500,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How the Solar System Really Moves 🪐",
-   "url": "https://www.youtube.com/shorts/KrTFaWdya3I"
-  },
-  {
-   "topic": "How car steering works",
-   "fits_us": true,
-   "why": "321,000 views in 14 days for a familiar car part.",
-   "videos": 1,
-   "views": 321000,
-   "median_views": 321000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
-   "url": "https://www.youtube.com/shorts/xmiF-VcoYQg"
-  },
-  {
-   "topic": "How home and office machines work",
-   "fits_us": true,
-   "why": "The 3D printer question reached 252,000 views in 14 days.",
-   "videos": 2,
-   "views": 261200,
-   "median_views": 130600,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How does a 3D printer work? 🖨️🧵 #3dprinting #reverseengineering #3dprinter #howitworks #printer",
-   "url": "https://www.youtube.com/shorts/cv_x8X3QXjE"
-  },
-  {
-   "topic": "How clocks keep time",
-   "fits_us": true,
-   "why": "Tick-tock question drew 82,000 views in two days.",
-   "videos": 2,
-   "views": 111000,
-   "median_views": 55500,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "One Falling Weight Becomes a Clock",
-   "url": "https://www.youtube.com/shorts/2gHDxf380NY"
-  },
-  {
-   "topic": "How ratchets and freewheels work",
-   "fits_us": true,
-   "why": "Everyday motion puzzles; modest views, up to 32,000.",
+   "why": "Build-from-scratch and step-by-step framings reached 370K to 1.7M in two days.",
    "videos": 3,
-   "views": 83400,
-   "median_views": 32000,
+   "views": 2820000,
+   "median_views": 750000,
    "platforms": [
     "youtube"
    ],
-   "example": "60 tiny teeth decide when your wheel is driven and when it rolls free 🚲⚙️",
-   "url": "https://www.youtube.com/shorts/tEn3if6YZuA"
+   "example": "How a Plane Works: Built Step by Step from a Plank ✈️",
+   "url": "https://www.youtube.com/shorts/INETFrpNzOI"
   },
   {
-   "topic": "How lifts work",
+   "topic": "how car drivetrains, differentials and gears work",
    "fits_us": true,
-   "why": "Plain title, 30,000 views in one day.",
-   "videos": 1,
-   "views": 30000,
-   "median_views": 30000,
+   "why": "Question and what-if titles reached 217K to 755K views.",
+   "videos": 5,
+   "views": 2325000,
+   "median_views": 538000,
    "platforms": [
     "youtube"
    ],
-   "example": "How elevators work",
-   "url": "https://www.youtube.com/shorts/IW7GOotltnk"
+   "example": "How Does a 4WD Drivetrain Work ? Complete Power Transmission Explained",
+   "url": "https://www.youtube.com/shorts/exvgywWttrg"
   },
   {
-   "topic": "How planes fly",
-   "fits_us": true,
-   "why": "Step-by-step framing; 4,500 views on its first day.",
-   "videos": 1,
-   "views": 4500,
-   "median_views": 4500,
+   "topic": "satisfying endless mechanical loops",
+   "fits_us": false,
+   "why": "Never-ending loop promise; one reached 1.4M in two days.",
+   "videos": 2,
+   "views": 1442000,
+   "median_views": 721000,
    "platforms": [
     "youtube"
    ],
-   "example": "How A Plane Actually Flies: Step By Step",
-   "url": "https://www.youtube.com/shorts/88UglWWCdi0"
+   "example": "This Brick Loop NEVER Ends 🤯🧱 #3danimation #satisfying #blender #loop #oddlysatisfying #blender3d",
+   "url": "https://www.youtube.com/shorts/1nXeLGb12vA"
+  },
+  {
+   "topic": "how everyday products are made",
+   "fits_us": true,
+   "why": "Familiar items with a making puzzle; cheese reached 1.2M.",
+   "videos": 3,
+   "views": 1432000,
+   "median_views": 189000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "How Every Pringle Gets the EXACT Same Shape",
+   "url": "https://www.youtube.com/shorts/QoW2YLnIVwU"
+  },
+  {
+   "topic": "how pendulum clocks work",
+   "fits_us": true,
+   "why": "Plain mechanism title reached 805K in two days.",
+   "videos": 1,
+   "views": 805000,
+   "median_views": 805000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Pendulum Clock - Working Mechanism #3d #engineering",
+   "url": "https://www.youtube.com/shorts/WXNG2edAA74"
+  },
+  {
+   "topic": "unusual engine designs",
+   "fits_us": true,
+   "why": "Curiosity about odd or impossible engines drew 100K to 244K.",
+   "videos": 2,
+   "views": 344000,
+   "median_views": 172000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Why this engine design is impossible to build #mechanic #technology #shorts",
+   "url": "https://www.youtube.com/shorts/Gd3SfR2AjTM"
+  },
+  {
+   "topic": "gears, cranks, couplings and wrenches",
+   "fits_us": true,
+   "why": "Short mechanism demonstrations drew modest views, 10K to 75K.",
+   "videos": 4,
+   "views": 202000,
+   "median_views": 58500,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Wrench Working Concept #Design #3danimation #mechanical",
+   "url": "https://www.youtube.com/shorts/QDKWdtUOLdI"
+  },
+  {
+   "topic": "how toilets and lifts work",
+   "fits_us": true,
+   "why": "Familiar objects, but small views so far: under 25K.",
+   "videos": 2,
+   "views": 39000,
+   "median_views": 19500,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "The Evolution of the Elevator 🛗",
+   "url": "https://www.youtube.com/shorts/xaP0ebry2ic"
   }
  ],
  "ideas": [
-  "Why does a bicycle stay upright while rolling but topple when it stops?",
-  "Why does a toilet tank stop filling by itself? Build the float valve from nothing.",
-  "Why can a small key turn a lock, but the wrong one can't? Build a pin lock part by part.",
-  "Why is the back of a fridge warm when the inside is cold?",
-  "Why does a retractable pen click out, then click back? Build its tiny turning cam.",
-  "Why can one person lift a whole car with a jack? Build one on the workbench."
+  "Why does a toilet tank stop filling by itself? Build the float valve from a cup and a lever.",
+  "Why does a pendulum clock tick instead of letting its weight crash down? Invent the escapement part by part.",
+  "Why can a bicycle coast while the pedals stay still? Build the freewheel's tiny clicking catches on a workbench.",
+  "Why are airplane windows rounded? Build a cabin and watch how corners and curves share the push.",
+  "Why does a car engine need a radiator? Invent the cooling loop, from water jacket to fan.",
+  "Why do pencils have six sides? Make one from a stick of core and two slats of wood."
  ],
  "usage": {
   "models": {
    "claude-sonnet-5-6": {
     "inputTokens": 2,
-    "outputTokens": 1352,
+    "outputTokens": 1056,
     "cacheReadInputTokens": 0,
-    "cacheCreationInputTokens": 5658,
+    "cacheCreationInputTokens": 3421,
     "webSearchRequests": 0,
-    "costUSD": 0.036156,
+    "costUSD": 0.024248,
     "contextWindow": 1000000,
     "maxOutputTokens": 128000,
-    "thinkingTokens": 411,
+    "thinkingTokens": 0,
     "cacheCreationEphemeral5mInputTokens": 0,
-    "cacheCreationEphemeral1hInputTokens": 5658,
+    "cacheCreationEphemeral1hInputTokens": 3421,
     "canonicalModel": "claude-sonnet-5-6",
     "provider": "firstParty",
     "costBasis": "list"
    }
   },
-  "api_price_usd": 0.036156
+  "api_price_usd": 0.024248
  }
 }

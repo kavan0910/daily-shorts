@@ -1,94 +1,98 @@
 {
- "summary": "It's too early to say what works: the lock is the only video so far in the 3D invent-it-on-a-workbench format, and its numbers are only 15 hours old. On Reels, the lock has an encouraging 7 shares, but it held about 23% average watch time so far and ran 84 seconds, over our 65 to 80 second limit. Next, keep testing a short single-question opening (none of the 5 test videos is done yet) and compare results at 48 hours.",
+ "summary": "The sample is small: fewer than 10 videos on either platform, several in the old format, and no YouTube retention data, so nothing here is solid yet. The clearest early signs are the grandfather clock on YouTube (1,749 views at 48 hours, against 68 for the lock) and the lighthouse's much longer hold on Reels. The last experiment has had no clean test, because the three main videos since 29 December ran 100 to 103 seconds instead of 65 to 80 and none opened with just one short question. I found no date in the next two weeks worth building a topic around, so the topics rest on the scout and on other channels' hits.",
  "findings": [
   {
-   "finding": "The lock may be more shareable on Reels than the earlier videos.",
-   "evidence": "7 shares from 142 reach at 15h. Lighthouse: 0 from 143 at 39h. Stop sign: 0 from 127 at 63h. Ball drop: 5 from 149 at 57h. Ages differ and this is one video.",
+   "finding": "The lighthouse held Reels viewers best by a wide margin. It opened with a goal and a threat already under way. The part to reuse is that predicament, not the building, which the format now excludes.",
+   "evidence": "Average watch time ÷ length on Reels: lighthouse 44% (63h), zip 31% (78h, noon slot), submarine 30% (only 24h old), clock 28% (48h), toilet 25% (72h), lock 22% (48h). The ages differ, and this is one video.",
+   "confidence": "early sign"
+  },
+  {
+   "finding": "At the same 48-hour age, the clock beat the lock on YouTube views and on Reels hold. The lock was shared more on Reels, so no single video won on everything.",
+   "evidence": "YouTube: 1,749 vs 68 views. Reels: 28% vs 22% watched; shares 0 vs 7; views 167 vs 180.",
+   "confidence": "early sign"
+  },
+  {
+   "finding": "YouTube views swing widely and we cannot yet say why. The submarine has no YouTube row, so its result there is unknown, not zero.",
+   "evidence": "Clock 1,749 (48h), zip 1,285 (78h, noon slot), lighthouse 300 (63h), toilet 90 (72h), lock 68 (48h). No retention or 'Stayed to watch' figures for any of them.",
    "confidence": "guess"
   },
   {
-   "finding": "Reels watch time can't be ranked fairly yet, apart from two old flat 2D videos that tie.",
-   "evidence": "Average watch ÷ length: lock about 23% (15h), lighthouse 45% (39h), stop sign 28% (63h), ball drop 28% (57h). Recheck the lock and lighthouse at matching ages.",
-   "confidence": "guess"
+   "finding": "Reels reach is flat across very different subjects, and comments and saves are zero, so views there do not yet separate winners from losers.",
+   "evidence": "Every Reel listed reached 126 to 153 accounts. All show 0 comments and 0 saves. Shares appear only on the lock (7 to 8) and the old-format ball drop (5).",
+   "confidence": "early sign"
   },
   {
-   "finding": "YouTube results vary widely, but they don't yet tell us anything about the new format.",
-   "evidence": "Old 2D videos: stop sign 1,221 views at 61h, ball drop 15 at 57h (posted near midnight ET, so timing may be a factor). Lighthouse 297 at 39h; lock 44 at 15h.",
-   "confidence": "guess"
+   "finding": "Recent main videos are well over the playbook length. That breaks the controlled test. It does not show that shorter would do better.",
+   "evidence": "Toilet 103s, clock 101s and submarine 101s against a target of 65 to 80s. The scout found length does not decide hits on other channels.",
+   "confidence": "early sign"
   },
   {
-   "finding": "The short-question opening test has not started.",
-   "evidence": "The lock's first question is short, but 'No battery. No memory. Just metal.' adds the fragments the test excludes. Count: 0 of 5.",
+   "finding": "Outside our channel, familiar machines with a puzzle in the title are the strongest lead. Car gears is the best-supported topic that suits the format.",
+   "evidence": "Scout: car gears and drivetrains, median 363,500 views over 4 videos. Motorcycle engines, median 1,033,000, but only 2 videos.",
    "confidence": "early sign"
   }
  ],
  "playbook": [
-  "Open with one spoken question of 12 words or fewer naming the object and its puzzle, with nothing tacked on. Show that object large and already moving in frame one, with no title card or greeting.",
-  "Within about 10 seconds, put the simplest version on the workbench and make it visibly fail: it slips, grinds, stalls or leaks. No people or hands.",
-  "Run one chain: flaw, one new part, next flaw. Keep the same model and a steady viewpoint so each part visibly lands, and cut it open only when the reason is hidden. Where it helps, show old and new side by side.",
-  "Build around one checked fact a viewer would want to tell someone, give it the clearest shot and use it as the payoff. Say plainly when sources disagree.",
-  "Keep it to 65 to 80 seconds (the lock ran 84; trim parts that don't fix a flaw). End on the finished object doing its job, with no outro.",
-  "Burn in captions inside the safe area and use plain search words in the title and post caption. Use our own visuals and wording with no watermarks, and switch on the AI label if any footage is AI-generated and looks realistic."
+  "Open with one spoken question of 12 words or fewer naming the object and its puzzle, then go straight to the build with no extra sentences. Frame one shows the object large, moving and visibly in trouble, readable with the sound off. No title card or greeting.",
+  "Hold every script to 65 to 80 seconds, checked before animating. The last three main videos ran over 100. Cut any part that doesn't fix a flaw.",
+  "Within about 10 seconds, put the simplest version on the workbench and make it visibly fail: it stalls, slips, sinks or grinds. No people or hands. Name the goal and the next threat, as the lighthouse did.",
+  "Run one chain: flaw, one new part, next flaw. Keep the same model and a steady viewpoint so each part visibly lands. Cut it open only when the reason is hidden, and show old beside new where it helps.",
+  "Title it with an impossible-sounding condition or something about to go wrong, in plain search words, never just a mechanism name. The video must honour it. Build to one checked fact a viewer would want to retell, and end on the finished object working, with no outro.",
+  "Burn in captions inside the safe area. Use our own visuals and wording with no watermarks, and switch on the AI label if any footage is AI-generated and looks realistic."
  ],
- "experiment": "Unchanged, opening line only, for 5 videos (count: 0 of 5). Open with one spoken question of 12 words or fewer naming the object and its puzzle, such as 'How does a gear stick actually change gear?', with no extra fragments before the build starts. Keep length (65 to 80 seconds), style and the 6 pm ET posting time the same. At 48 hours, compare average watch time ÷ length on Reels, and record 'Stayed to watch' and engaged views on YouTube.",
+ "experiment": "Unchanged, opening line only, for 5 videos (clean tests so far: 0 of 5). Open with one spoken question of 12 words or fewer naming the object and its puzzle, such as 'How does a car crawl when its engine can't?', then start the build with no extra sentences. Keep length (65 to 80 seconds), style and the 6 pm ET posting time the same. A video that misses the length or adds fragments doesn't count. At 48 hours, compare average watch time ÷ length on Reels, and record 'Stayed to watch' and engaged views on YouTube.",
  "topics": [
   {
-   "idea": "How does a clock know how long a second is? Start with a falling weight that races away, add a catch that lets it drop one tooth at a time, then a pendulum to keep the beat even. Payoff: the tick is the catch stopping the wheel.",
-   "why_now": "New Year's Eve, when everyone is watching a clock. Scout topic 'How clocks keep time': median 55,500 views, only 2 videos, so the date is the main reason.",
-   "best_date": "2026-12-31"
-  },
-  {
-   "idea": "What does a gear stick really move inside your car? Build a gearbox where the gear pairs stay meshed and the stick only locks one to its shaft, then fix the crunch with a clutch and matching rings.",
-   "why_now": "Scout 'How car gears and drivetrains work': median 363,500 across 4 videos, our strongest well-sampled fit. Other channels also had a 1,000,000-view manual transmission hit.",
-   "best_date": "2026-12-30"
-  },
-  {
-   "idea": "How can one engine turn two wheels at different speeds? Build a solid axle that drags a tyre on corners, then split it and add the small gears of a differential. Show both side by side on the same bend.",
-   "why_now": "Same scout topic, median 363,500; its differential video reached 538,000 in 14 days. Side-by-side comparisons are a repeat winner on other channels.",
-   "best_date": "2027-01-03"
-  },
-  {
-   "idea": "How does a motorcycle turn tiny explosions into a spinning wheel? Build one cylinder: piston, crank, valves, then a flywheel to carry it through the strokes that make no power. Keep it clean and calm, shown as a simple push of hot gas.",
-   "why_now": "Scout 'How motorcycle engines work': median 1,033,000 views, but only 2 videos, so evidence is thin.",
+   "idea": "Your Engine Stalls If It Goes Slowly. So How Does Your Car Crawl? One direct shaft stalls; add a clutch, then gear pairs, then sliding collars that stop the grinding.",
+   "why_now": "Scout 'How car gears and drivetrains work': median 363,500 views over 4 videos, the best-supported topic that suits us. Gearbox explainers also repeat as hits on other channels (1M and 766K).",
    "best_date": "2027-01-02"
   },
   {
-   "idea": "How does a stapler know which way to bend the legs? Build it from a hammer and a strip of wire: add a channel, pusher spring and shaped plate. Ending: turn the plate and the legs bend outward.",
-   "why_now": "Channel lesson on familiar-object mechanisms: one stapler video reached 2,000,000 views (100x). One hit, so treat as an early lead.",
-   "best_date": "2027-01-01"
+   "idea": "The Lift's Rope Snaps. Why Doesn't It Fall? Start with an empty car on one rope; end on several ropes and a safety brake that the car's own overspeed switches on. Keep it calm and reassuring.",
+   "why_now": "CHANNELS LIKE OURS: a lift predicament reached 15M, though the same shape also flops. Our scout's lift sample is thin (30,000 views, 1 video).",
+   "best_date": "2027-01-03"
   },
   {
-   "idea": "How does turning a small wheel steer a whole heavy car? Build a pivoting axle, then separate wheel pivots, a rack and pinion, angled arms so the inner wheel turns more, and power assist.",
-   "why_now": "Scout 'How car steering works': 321,000 views in 14 days, from a single video.",
+   "idea": "Why Does a Steel Ship Float When a Steel Nail Sinks? A sinking block becomes a hull, then fixes leaks with bulkheads and tipping with low ballast.",
+   "why_now": "Other channels' ship hit: Warship, 18M. Big, admired subject with the trouble visible at once. No direct scout topic.",
+   "best_date": "2027-01-04"
+  },
+  {
+   "idea": "This Engine Bangs Once, Then Stops. How Does It Keep Going? One piston; add a crank, valves timed by a camshaft, a flywheel, then more cylinders.",
+   "why_now": "Scout 'How motorcycle engines work': median 1,033,000 views, but only 2 videos. Car engine explainers also hit 2.4M elsewhere.",
    "best_date": "2027-01-05"
+  },
+  {
+   "idea": "How Does Something So Heavy Stay Up on Thin Air? A flat board stalls and tips; add a curved, angled wing, then a tail, then flaps, each fixing one flaw.",
+   "why_now": "Other channels' Passenger Plane hit: 8.6M. Our scout's plane sample is weak (4,500 views, 1 video).",
+   "best_date": "2027-01-06"
+  },
+  {
+   "idea": "One Wheel Must Turn Faster, or the Tyre Drags. How? A solid axle scrubs on every corner; split it, then add the gears that share the drive.",
+   "why_now": "Scout car gears and drivetrains: median 363,500 over 4 videos, with the differential video at 538,000 in 14 days. Spaced four days after the gearbox.",
+   "best_date": "2027-01-07"
   }
  ],
  "trends": [
   {
-   "platform": "YouTube Shorts",
-   "trend": "YouTube reports 'stayed to watch', the share of times viewers continued past the first few seconds of a Short.",
-   "use_for_us": "Use it to judge the one-question opening, alongside engaged views.",
-   "url": "https://support.google.com/youtube/answer/12220281?hl=en"
-  },
-  {
-   "platform": "YouTube Shorts",
-   "trend": "A plain view counts when a Short starts playing; engaged views require a tap or watching past the opening seconds.",
-   "use_for_us": "Don't read raw views as interest. Record engaged views too.",
-   "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/"
-  },
-  {
    "platform": "Instagram Reels",
-   "trend": "Secondary guides report that watch time, likes per reach and sends per reach are the signals Instagram's head has named.",
-   "use_for_us": "Make the payoff a fact worth sending to someone, without asking for sends.",
+   "trend": "Mosseri named watch time, likes per reach and sends per reach as key ranking signals (January 2025 statement, as reported by third parties). No confirmed new Reels ranking change was reported as of 19 December 2026.",
+   "use_for_us": "Judge Reels by watch time ÷ length and sends per reach, not raw views. Give each video one fact worth sending to someone, without asking for sends.",
    "url": "https://keywordseverywhere.com/news/instagram-algorithm-updates/"
   },
   {
-   "platform": "Instagram Reels",
-   "trend": "Reported December 2026 rule: unlabeled realistic AI content can lose recommendation eligibility, and clearly stylised work is reportedly treated differently. I found press coverage, not Meta's own post.",
-   "use_for_us": "Check how our renders are made. If they are AI-generated and could look real, label them.",
-   "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+   "platform": "YouTube Shorts",
+   "trend": "YouTube is reported to be giving original content more priority in recommendations. Third-party accounts disagree on the timing.",
+   "use_for_us": "Keep our own models, wording and turns when building on another channel's question, and never reuse footage.",
+   "url": "https://www.markstudios.com/blog/youtube-shorts-original-content-update-2026"
+  },
+  {
+   "platform": "YouTube Shorts",
+   "trend": "The share of people who choose to watch rather than swipe away is the clearest early test of an opening, though YouTube has not confirmed it as the ranking signal.",
+   "use_for_us": "Record it for every video at 48 hours, and make frame one show the trouble.",
+   "url": "https://metricool.com/youtube-shorts-algorithm"
   }
  ],
- "date": "2026-12-29",
- "checked": "2026-12-29"
+ "date": "2027-01-01",
+ "checked": "2027-01-01"
 }

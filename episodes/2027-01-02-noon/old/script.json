@@ -1,0 +1,103 @@
+{
+ "title": "How Does a Bicycle Freewheel Work? Why It Clicks",
+ "topic": "Bicycle freewheel: how a sprung catch and sloped notches inside the back hub let the wheel coast, and why that makes a click",
+ "trend": "Follows our grandfather clock and stop sign videos: an everyday object with one odd detail nobody explains, and the search \"how does a bicycle freewheel work\"",
+ "hook_text": "WHAT'S STILL CLICKING?",
+ "hook_type": "odd fact",
+ "shape": "build",
+ "visual_style": "One large model of the back half of a bicycle, held in a steel stand on a wooden workbench in a calm, softly lit workshop. Dark grey frame stub, black tyre, thin silver spokes. An oversized hub, about a quarter of the wheel's width, with a round cutaway window on the side facing us. Cog, chain and pedals in warm brass. Notched ring inside the hub in deep blue. Hinged catch in bright orange. Spring in white. The same colours, proportions and camera side in every scene, with the wheel always rolling clockwise, and the machine only grows. No people, hands, text or brand marks.",
+ "accent": "#FFFFFF",
+ "scenes": [
+  {
+   "narration": "Most bicycles click when you stop pedalling. Not the chain. That's standing still. Something inside the back wheel is still busy. Doing what?",
+   "visual": "First frame: the finished back half of the bicycle fills the picture. The wheel spins fast while the brass pedals, chain and cog are frozen still. The closed silver hub gives off a small white pulse ring with every click. The camera pushes past the motionless chain to the pulsing hub. On the question, the wheel slows to a stop, the hub's side cover glides off and the parts inside lift away, leaving a visibly bare, empty hub."
+  },
+  {
+   "narration": "Build one: bolt a cog to the wheel, and pedal. It goes. Now stop. The wheel won't, and the pedals throw your feet off.",
+   "visual": "A brass cog slides onto the bare hub and four bolts turn themselves tight, making cog and wheel one piece. The chain loops from the cog to the pedals. The pedals turn by themselves, the chain runs and the wheel speeds up on its stand. The pedals hesitate for an instant, then the rolling wheel drags cog and chain on, and the empty pedals jerk forward and are whipped round in a blur, shaking the stand."
+  },
+  {
+   "narration": "So let the cog spin loose. Your feet can rest. But push, and the wheel sits there. Locked, it throws your feet. Loose, it goes nowhere. How can one cog be both?",
+   "visual": "The four bolts back out and glide away. The cog now sits on a smooth bearing in the centre of the hub, with an empty ring-shaped gap between the cog's round body and the hub wall. The wheel rolls while the pedals hang still, then it stops. The pedals turn, the chain runs and the cog spins freely, but the wheel does not move. On the question, everything stops and the camera closes in on the bare gap between cog body and hub."
+  },
+  {
+   "narration": "Give the cog a springy catch, and the hub square notches. Push, and it bites. Solved? Stop. The catch is trapped, and round go the pedals again.",
+   "visual": "Close on the cutaway. One orange catch hinges onto the cog's body near the top, with a tiny white spring beneath it pushing its blunt tip outward. A blue ring slides in and locks to the inside of the hub, with square notches facing inward, each with two straight walls. The tip pops up into a notch and fits snugly. The pedals turn, the tip pushes on the notch's front wall, and cog, ring and wheel turn together. The pedals pause. At once the notch's straight back wall slams into the catch, which cannot fold down, and the rolling wheel drags cog, chain and empty pedals round in a blur, just as before."
+  },
+  {
+   "narration": "So slope one side of every notch. Push, and the steep side grips. Stop, and the slope presses the catch down, till the spring snaps it up. Click. Click. Click.",
+   "visual": "The wheel is at rest. The back wall of every blue notch tilts into a long gentle slope, while the front wall stays steep. The pedals turn: the orange tip presses on a steep wall and the wheel speeds up. The pedals stop with the catch near the top, and cog, chain and pedals stand perfectly still. The blue ring keeps sweeping past with the wheel. In slow motion a slope presses the catch down towards the axle, squeezing the white spring. The slope passes, and the spring snaps the tip up and out into the next notch with a white pulse. This happens three times, once per click."
+  },
+  {
+   "narration": "Annoying? Take out the spring. Silence. Now push. The pedal drops, and the wheel stays put. The catch lies flat.",
+   "visual": "The white spring glides out of the cutaway. The orange catch, near the top of the cog's body, falls flat against it. The wheel rolls smoothly with no pulses, the blue notches sweeping past without touching the catch, and for a moment it looks better than before. The wheel stops. One pedal, level at the front, suddenly drops a short way. The chain jerks and the cog makes less than a quarter turn, the flat catch passing under the notches without touching them. The wheel stays perfectly still. The camera pushes in on the flat catch and the empty space under the nearest notch."
+  },
+  {
+   "narration": "Spring in, it grips. You just built a freewheel. Every click is that catch, getting ready for your next push. Listen when a bike rolls past and nobody's pedalling.",
+   "visual": "The white spring glides back under the catch and the tip pops up into a notch. The pedals turn, the chain pulls, the catch grips the steep wall and the wheel speeds up at once. The pedals and chain freeze while the wheel rolls on, and in close-up the catch is pressed down and snaps back up, notch after notch, each with a white pulse. The pedals give one more short push, the catch grabs, then they stop again. The hub cover glides back on and the camera eases back to the exact opening picture: wheel spinning, pedals and chain frozen, closed hub pulsing."
+  }
+ ],
+ "claims": [
+  "Most bicycles use a ratchet and pawl freewheel or freehub in the back wheel, which makes a clicking sound while coasting.",
+  "While a bicycle with a freewheel coasts with the pedals still, the chain stands still and the back wheel keeps turning.",
+  "If the cog is fixed solidly to the wheel, as on a fixed-gear bike, the rolling wheel keeps turning the pedals, which can throw a rider's feet off, and the rider cannot coast.",
+  "A cog that spins freely on the hub in both directions cannot drive the wheel.",
+  "A blunt catch held snugly between two straight notch walls locks in both directions, so the rolling wheel would drive the cog, chain and pedals. This is a demonstration step, not a real hub design.",
+  "In the layout shown, a common freehub layout, the hinged catches (pawls) sit on the cog side and the toothed ratchet ring is inside the hub.",
+  "In the driving direction the catch presses against the steep face of a notch, so cog and wheel turn together.",
+  "While coasting, the sloped side of each notch presses the catch inward, towards the axle, and the spring snaps it back outward into the next notch, which makes the click. With the catch near the top, inward is down and outward is up.",
+  "Without its spring, a catch is not reliably pushed back into the notches, so the drive can slip. The model shows this with one catch near the top, where it falls flat under its own weight.",
+  "Because the spring keeps returning the catch to the notches, the drive can engage again when pedalling resumes, after a small movement to the next notch.",
+  "Simplification: the model has one catch, while real hubs usually have two or more.",
+  "Exceptions: fixed-gear bikes cannot coast, and some hubs are nearly silent, for example those using roller clutches. That is why the script says most bicycles."
+ ],
+ "description": "The pedals have stopped and the chain is still, so what is clicking in the back wheel? How does a bicycle freewheel work, and could you simply get rid of the noise? We build a bicycle rear hub one part at a time, then take out one tiny spring to find out. This is the common ratchet type found on most bikes. 3D animation.",
+ "hashtags": [
+  "bicycle",
+  "howitworks",
+  "engineering",
+  "freewheel",
+  "3danimation"
+ ],
+ "format": "bench",
+ "sources": [
+  {
+   "claim": "A freewheel uses spring-loaded pawls that engage a ratchet to drive the wheel. While coasting they ride over the sloped teeth and spring back, making the click.",
+   "url": "https://www.sheldonbrown.com/freewheels.html"
+  },
+  {
+   "claim": "A freewheel is a ratchet-and-pawl mechanism that lets the wheel keep turning while the pedals are still.",
+   "url": "https://en.wikipedia.org/wiki/Freewheel"
+  },
+  {
+   "claim": "In common pawl freehubs, sprung pawls are usually on the freehub body and mesh with a toothed ring inside the hub shell. Other layouts exist.",
+   "url": "https://www.bikeradar.com/advice/buyers-guides/freehubs"
+  },
+  {
+   "claim": "Freehubs are the modern standard rear-hub design on most bicycles.",
+   "url": "https://en.wikipedia.org/wiki/Freehub"
+  },
+  {
+   "claim": "On a fixed-gear bike the pedals turn whenever the rear wheel turns, so the rider cannot coast.",
+   "url": "https://www.sheldonbrown.com/fixed.html"
+  },
+  {
+   "claim": "Riders who try to coast on a fixed gear can be bucked or lose their footing on the pedals (anecdotal rider accounts).",
+   "url": "https://www.bikeforums.net/singlespeed-fixed-gear/1060789-still-trying-coast-printthread.html?pp=30"
+  },
+  {
+   "claim": "A broken pawl spring can stop the pawls engaging, so the drive fails (forum repair reports).",
+   "url": "https://www.bikeforums.net/bicycle-mechanics/612244-campy-freehub-pawl-spring-failure.html?styleid=6"
+  },
+  {
+   "claim": "Some hubs coast silently, for example roller-clutch designs, so not every bicycle clicks.",
+   "url": "https://www.bikeradar.com/features/opinion/loud-freehubs-are-a-crime-against-good-manners"
+  }
+ ],
+ "script_score": 7,
+ "platform": "youtube",
+ "plan": {
+  "mode": "follow",
+  "follows": "2026-12-30"
+ }
+}

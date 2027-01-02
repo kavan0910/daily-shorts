@@ -1,0 +1,78 @@
+{
+ "ok": false,
+ "score": 7.2,
+ "improvements": [
+  {
+   "shots": "Scene 1: first frame and half-second frame; also the start of scene 9",
+   "lost": "The video opens on a medium-wide view of the whole rig, so the U with the smell held behind it is only about a third of the width and competes with the bowl, channel, tall pipe and a cut-off roof.",
+   "change": "At 0.0 s use K.fit on the U plus the level arm only, so they fill about 75% of the frame width, with just the bottom edge of the bowl above. Make the green dots 1.8x bigger in this shot and have them bump the water surface every 0.6 s. Drop the gold ring through on 'rings' at this distance. Pull back to the wide only at the end of the first sentence, with the roof either fully in frame or fully out.",
+   "points": 0.8
+  },
+  {
+   "shots": "Scene 2 at 12%, scene 4 at 90%, scene 6 at 90%, scene 8 at 50%, scene 9 at 12%",
+   "lost": "In these wide shots the machine is small, with a large blank wall above and worktop or cupboards below; in the roof shot the bowl and pipes are tiny.",
+   "change": "K.fit each wide to the machine's own bounds (stand, bowl and tank) so it fills at least 85% of the width and cupboards are out of frame. In scene 8 do not hold one wide: start close on the pipe top at the bowl, then track upward with the growing pipe to a close view of the roof tiles with dots leaving, then move back down. Keep the pipe at least 12% of the frame width throughout.",
+   "points": 0.6
+  },
+  {
+   "shots": "Scene 5, all three sampled frames",
+   "lost": "The overflow shots stay tight on the bowl wall, so a viewer sees a hole and a level line but not where the water goes, or that the channel skips the puddle.",
+   "change": "When the water reaches the hole, move to a three-quarter rear view fitting the hole, the whole channel, the U and the level arm. Fill the channel with the same saturated blue as the U, with white flow dots running down it, and give the channel walls a brighter rim so they read against the wall. As the dots climb on the smell line, keep this view and show them passing beside the full U into the hole. Keep the chain and plug out of the line of sight to the hole.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 4 at 12% and 90%, scene 9 at 50%",
+   "lost": "The water looks like a rigid bent blue rod from the tap and a thin blue wire off the side of the bowl, and it ends as a blunt blob at the upright pipe.",
+   "change": "Make the tap stream a straight vertical fall that tapers, with a splash ring where it lands. Replace the side wire with a sheet at least 40% of the bowl width that bulges over the front rim and pours onto the bench into a spreading puddle, seen from a camera about twice as close as now. In scene 9, continue the water column down the upright pipe into the tank, followed by large white air dots that are clearly different from the green ones.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 10 at 50% and 90%",
+   "lost": "The drying puddle has a lumpy, tilted surface with no visible passage of time, and the video ends on a medium view of the rig instead of the large bare bend.",
+   "change": "Keep the puddle surface flat as it drops. Over those 2 s, sweep the key light from warm to dark blue and back twice and move the wall shadows with it. On the final words K.fit the U alone to 80% of the width, centred above the captions, and swirl the blue water in from above so the green dots are visibly pushed to the far side, matching the new tight opening.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 1 third frame; OLD LEVEL in scenes 7 and 10",
+   "lost": "The SMELL leader ends on the pipe and water edge below the green cluster, and the OLD LEVEL tag sits across the inside of the U on its own dashed line.",
+   "change": "Anchor the SMELL dot to the centre of the green cluster and place the tag above and left of it. Move OLD LEVEL outside the left leg, with a short leader to the end of the dashed line, and make the dashes twice as thick in yellow.",
+   "points": 0.1
+  },
+  {
+   "shots": "Scenes 6, 7 and 8, the junction above the level arm",
+   "lost": "Loose brass rings, a separate cap and the stubs of the channel crowd the new vent opening, so it is hard to tell which round thing is the opening the smell uses or what holds each one.",
+   "change": "Show one vent only: a single brass collar seated flush on top of the upright pipe. Remove the spare disc cap and side ring, or mount them flush on their pipe ends. When the collar appears, pulse its rim bright yellow for 0.5 s and frame it at 50% of the width.",
+   "points": 0.1
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "Open tight on the U with large green dots so the surprising thing fills the frame from 0.0 s; the current first frame is a medium-wide view with a cropped roof at the top right."
+  },
+  {
+   "scene": 1,
+   "fix": "Move the SMELL leader's dot onto the green cluster; it now ends at the water and pipe edge."
+  },
+  {
+   "scene": 4,
+   "fix": "Replace the thin blue wire hanging off the left of the bowl with a broad sheet spilling over the front rim onto the bench, and make the tap stream fall straight instead of as a kinked rod."
+  },
+  {
+   "scene": 5,
+   "fix": "Add a view that shows the hole, the water-filled channel and the U together, so the bypass is understood with the sound off."
+  },
+  {
+   "scene": 7,
+   "fix": "Remove or seat the extra brass cap and rings around the new opening so only one vent reads, and move OLD LEVEL outside the U."
+  },
+  {
+   "scene": 8,
+   "fix": "Track the growing vent pipe closely instead of holding a distant wide where the bowl and pipes are tiny under a large blank wall."
+  },
+  {
+   "scene": 10,
+   "fix": "End on the U filling 80% of the width, and keep the shrinking puddle's surface flat with a visible daylight change."
+  }
+ ]
+}

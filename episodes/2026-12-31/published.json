@@ -5,11 +5,14 @@
   "post": "6b33d358131484acae076b02",
   "at": "2026-12-31T23:08:42.711+00:00",
   "link": "https://www.instagram.com/reel/DhoXjcLR9yd/",
-  "error": null
+  "error": null,
+  "numbers": {
+   "views": 177
+  }
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
-  "status": "scheduled",
+  "status": "sent",
   "via": "browser",
   "at": "2026-12-31T18:00:00-05:00",
   "link": "https://youtube.com/shorts/vyxp6cd6EeM",

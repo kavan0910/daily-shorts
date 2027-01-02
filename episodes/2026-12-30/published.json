@@ -5,7 +5,10 @@
   "post": "6b331c6287798c4a5e723ddb",
   "at": "2026-12-30T23:05:40.655+00:00",
   "link": "https://www.instagram.com/reel/Dhlyj3zh0sV/",
-  "error": null
+  "error": null,
+  "numbers": {
+   "views": 167
+  }
  },
  "6b2f457001be4a856c012f30": {
   "service": "youtube",
@@ -14,8 +17,8 @@
   "at": "2026-12-30T18:00:00-05:00",
   "link": "https://youtube.com/shorts/Uzh9hoRpT9o",
   "numbers": {
-   "views": 0,
-   "comments": 0
+   "views": 1749,
+   "comments": 1
   }
  }
 }

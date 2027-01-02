@@ -1,0 +1,56 @@
+SCENE 1
+"Most": chain side, wide; bicycle's back half, axle on two stand arms, fills 80% width. Wheel spins clockwise; pedals, chain, cog frozen; hub pulses white.
+"Not": low three-quarter; still chain fills 60%, spokes racing behind. Label CHAIN: top run.
+"Something": camera rounds to open side; pulsing hub fills 60%.
+"Doing": straight-on, hub 75%. Wheel stops, pulses end; near arm dips, cover, insides, cog, chain and frame exit sideways, arm returns below axle.
+Start: finished bicycle, wheel spinning. End: bare hub, wheel still on stand, pedals on own post.
+
+SCENE 2
+"Build": chain-side three-quarter, hub fills 65%. Near arm dips, brass cog slides on, arm returns; four bolts tighten, uncovered. Label COG: teeth.
+"pedal": straight chain side, wide, 80% width. Chain loops on, pedals turn, wheel speeds up clockwise.
+"Now": low front angle, pedals fill 65%. They hesitate within the chain's slack, then jerk forward.
+"pedals": rear three-quarter, wide, 80%. Wheel drags cog; lower chain run taut, empty pedals blur, stand shakes, then everything stops.
+Start: bare hub, still. End: cog bolted, chain on, all still.
+
+SCENE 3
+"So": chain-side three-quarter, cog fills 65%. Bolts back out and leave; cog shifts slightly outward on its axle bearing.
+"Your": straight chain side, wide, 80%. Wheel rolls, pedals hang still; wheel stops.
+"But": low front close, cog and hub 65%. Chain and cog turn; white mark on hub stays put.
+"Locked": rear three-quarter, wide, 80%. Pedals turn, wheel motionless.
+"How": open side, straight-on, hub 75%. All stops; push into gap, stand arm below. Label GAP: space between cog body and hub wall.
+Start: bolted, still. End: loose, still.
+
+SCENE 4
+"Give": open side, straight-on, cog body 70%. Orange catch hinges on near top, tip left, spring beneath. Label CATCH: orange arm.
+"hub": three-quarter, hub 75%. Arm dips, blue ring locks in, arm returns; tip pops into notch. Label NOTCH: its hollow.
+"Push": tight straight-on, 65%. Tip drives left wall; everything turns anticlockwise, camera following catch.
+"Solved": chain side, wide, 80%. Pedals pause.
+"The catch": tight, low open side. Right wall pulls tip straight away from hinge; cannot fold.
+"round": rear wide, 80%. Pedals blur, then stop.
+Start: loose, still. End: square-notched, still.
+
+SCENE 5
+"So": open side, straight-on, ring 75%. Right walls tilt into long slopes; old square outlines stay dashed alongside. Labels STEEP, SLOPE: one notch's two walls.
+"Push": chain side, wide, 80%. Pedals drive wheel clockwise.
+"steep": open three-quarter, tip 60%, pressing steep wall.
+"Stop": chain side, wide. Pedals freeze, front one level.
+"slope": open side, tight, catch 65%. Ring slides left; slope squeezes catch and spring; tip snaps out.
+"Click": lower, closer. Three equal snaps, three white pulses.
+Start: all still. End: wheel rolling, cog still, catch just right of top.
+
+SCENE 6
+"Annoying": open three-quarter, catch 60%. Spring glides out sideways; catch falls flat. Label SPRING: coil.
+"Silence": straight-on, hub 80%. Notches sweep left, clear of catch, no pulses; wheel stops.
+"Now": chain side, low close, front pedal 55%. It drops 20 degrees; chain jerks, cog turns 40.
+"wheel": straight chain side, wide, 80%. Wheel motionless, pedal lowered.
+"The catch": open side, tight, 65%. Push into space between flat catch and notch. Label FLAT: catch.
+Start: wheel rolling, pedals still. End: all still, spring out, catch just left of top.
+
+SCENE 7
+"Spring": open three-quarter, catch 65%. Spring returns; tip pops up, grips steep wall.
+"You": chain side, wide, 80%. Pedals drive wheel, then freeze. Label FREEWHEEL: hub.
+"Every": open side, tight straight-on, 70%, unlabelled. Slopes press catch; each snap pulses.
+"next": low front, pedals 60%. Short push, wheel surges, pedals stop at opening angle.
+"Listen": open three-quarter, hub 65%. Arm dips, cover lands spinning with hub, arm returns, frame refits.
+"rolls": straight chain side, opening picture, 80%.
+Start: all still, spring out. End: finished bicycle, wheel spinning, pedals frozen, hub pulsing.
