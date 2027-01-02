@@ -76,6 +76,16 @@ class Tally(unittest.TestCase):
             self.assertEqual([(v["title"], v["stats"]["youtube"]["views"]) for v in tally.outside(h, "main")], [("Coaster", 1405)])
             self.assertEqual(tally.outside(h, "katha"), [])
 
+    def test_newest_first_by_the_real_time(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp) / "episodes"), mock.patch.object(shorts, "STATE", Path(tmp) / "state"), mock.patch.object(tally, "FILE", Path(tmp) / "state/history.json"):
+            for name, at in (("2026-12-29", "2026-12-29T18:00:00-05:00"), ("2026-12-29-noon", "2026-12-29T12:00:00-05:00"), ("2026-12-28", "2026-12-30T15:00:32-08:00")):  # the last one was moved in Studio
+                shorts.write(Path(tmp) / "episodes" / name / "published.json", {"1": {"service": "youtube", "status": "sent", "at": at}})
+            self.assertEqual([v["id"] for v in tally.view()["videos"]], ["2026-12-28", "2026-12-29", "2026-12-29-noon"])
+            times = [(u["date"], u["at"]) for u in tally.view()["upcoming"]]
+            self.assertEqual(times, sorted(times))
+        self.assertEqual(tally.parse_went('"publishDate":"2027-01-01T15:00:32-08:00"'), "2027-01-01T15:00:32-08:00")
+        self.assertIsNone(tally.parse_went("nothing"))
+
     def test_studio_time(self):
         import webpost
         self.assertTrue(webpost.parse_due("Jan 3, 2027", "8:30\u202fAM").startswith("2027-01-03T08:30:00"))

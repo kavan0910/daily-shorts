@@ -751,7 +751,7 @@ function posterCard(v) {
 }
 function sortValue(v, key) {
   if (key === "title") return (v.title || "").toLowerCase() || null;
-  if (key === "date") return v.date || null;
+  if (key === "date") return v.posted || v.date || null;
   if (key === "total") return viewsOf(v);
   if (key === "times") return timesOf(v);
   const [p, metric] = key.split(":");
@@ -802,7 +802,7 @@ function listView(rows, cols) {
     add(el("div","mini"), ...platforms().filter(p => has(v.stats,p)).map(p => { const s = v.stats[p]; return add(el("span"), logo(p, "", true), s.status === "sent" ? put(el("span"), s.views, true) : statusOf(s)); })))))));
 }
 function latest() {
-  const list = [...(data.videos || [])].sort((a,b) => a.date < b.date ? 1 : -1).slice(0, 6);
+  const list = (data.videos || []).slice(0, 6);   // already newest first
   $("latest").replaceChildren(...(list.length ? list.map(posterCard) : [el("li","empty","No videos yet")]));
 }
 function wall(list) {

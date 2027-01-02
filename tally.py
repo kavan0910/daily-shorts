@@ -54,6 +54,20 @@ def parse_youtube(html):
     return {"views": int(v[1]) if v else None, "likes": int(l[1]) if l else None}
 
 
+def parse_went(html):
+    """When YouTube really made it public, which wins over our plan: posts get moved in Studio."""
+    m = re.search(r'"publishDate":"(\d{4}-\d\d-\d\dT[^"]+)"', html)
+    return m[1] if m else None
+
+
+def utc(at):
+    return dt.datetime.fromisoformat(at).astimezone(dt.timezone.utc).isoformat()
+
+
+def local_day(at):
+    return str(dt.datetime.fromisoformat(at).astimezone().date())
+
+
 def parse_instagram(text):
     m = re.search(r"([\d.,]+[KM]?) likes?, ([\d.,]+[KM]?) comments?", text or "")
     return {"likes": number(m[1]), "comments": number(m[2])} if m else {}
@@ -103,7 +117,12 @@ def read_youtube(h, t):
         listed = by_title.get(flat(base.read(base.EPISODES / ep / "script.json", {}).get("title")), {})
         vid = m[1] if m else listed.get("id")
         if vid:
-            got = parse_youtube(watcher.get(f"https://www.youtube.com/watch?v={vid}&hl=en&gl=US"))
+            page = watcher.get(f"https://www.youtube.com/watch?v={vid}&hl=en&gl=US")
+            got = parse_youtube(page)
+            if at := parse_went(page):
+                for account, x in base.read(base.EPISODES / ep / "published.json", {}).items():
+                    if x.get("service") == "youtube" and x.get("at") != at:
+                        base.confirm(base.EPISODES / ep, account, at=at)
             save(h, "youtube", ep, {**got, "comments": (r.get("numbers") or {}).get("comments")}, t)
             time.sleep(1)
 
@@ -136,9 +155,8 @@ def read_outside(h, t):
             if v["id"] in links:
                 continue
             page = watcher.get(f"https://www.youtube.com/watch?v={v['id']}&hl=en&gl=US")
-            at = re.search(r'"publishDate":"([^"]+)"', page)
             old = h.setdefault("outside", {}).get(v["id"], {})
-            h["outside"][v["id"]] = {"title": v["title"], "track": track, "at": at[1] if at else old.get("at") or t.isoformat()}
+            h["outside"][v["id"]] = {"title": v["title"], "track": track, "at": parse_went(page) or old.get("at") or t.isoformat()}
             save(h, platform, f"yt-{v['id']}", parse_youtube(page), t)
 
 
@@ -148,7 +166,7 @@ def outside(h, track):
     for vid, v in h.get("outside", {}).items():
         if v["track"] == track:
             x, snaps = latest(h, platform, f"yt-{vid}"), h["posts"].get(f"{platform}:yt-{vid}", {}).get("snaps", [])
-            out.append({"id": f"yt-{vid}", "date": str(dt.datetime.fromisoformat(v["at"]).astimezone().date()), "track": track, "title": v["title"], "thumb": f"/thumb/yt-{vid}.jpg",
+            out.append({"id": f"yt-{vid}", "date": local_day(v["at"]), "posted": utc(v["at"]), "track": track, "title": v["title"], "thumb": f"/thumb/yt-{vid}.jpg",
                         "stats": {"youtube": {"status": "sent", "link": f"https://youtube.com/shorts/{vid}", "at": v["at"], **{k: x.get(k) for k in ("views", "likes", "comments", "shares")}, "history": [[s[0], s[1]] for s in snaps if s[1] is not None][-200:], "times": None}}})
     return out
 
@@ -278,7 +296,7 @@ def upcoming():
             state = "ready" if st.get("finished") else "making" if busy else "failed today" if st.get("tries", 0) >= 3 and st.get("tried_on") == str(today) else "planned"
             where = [r["service"] for r in recs if r["status"] in ("scheduled", "sent")] or ["youtube", "instagram"]
             out.append({"id": name, "date": day, "track": base.track(d)[0], "title": s.get("title"), "state": state, "platforms": where, "thumb": f"/thumb/{name}.jpg" if (d / "video.mp4").exists() else None, "at": base.post_time(d)})
-    return out
+    return sorted(out, key=lambda u: (u["date"], u["at"]))
 
 
 def why(s):
@@ -319,15 +337,15 @@ def katha(h):
             continue
         sent, n = r["status"] == "sent", r.get("numbers") or {}
         at = dt.datetime.fromisoformat(r["at"]).astimezone() if r.get("at") else None
-        out.append({"id": d.name, "date": str(at.date()) if at else base.track(d)[1], "track": "katha", "title": base.read(d / "post.json", {}).get("title") or d.name, "soon": r["status"] == "scheduled", "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}" if at else base.post_time(d),
+        out.append({"id": d.name, "date": str(at.date()) if at else base.track(d)[1], "posted": utc(r["at"]) if at else base.track(d)[1], "track": "katha", "title": base.read(d / "post.json", {}).get("title") or d.name, "soon": r["status"] == "scheduled", "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}" if at else base.post_time(d),
                     "stats": {"youtube": {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), "views": n.get("views") if sent else None, "likes": n.get("likes", n.get("reactions")) if sent else None, "comments": n.get("comments") if sent else None, "shares": None, "history": [], "times": None}},
                     "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
     have = {v["title"] for v in out}
     for r in base.read(base.STATE / "katha_channel.json", []):  # scheduled from elsewhere, seen in Studio once a day
         if r["state"] == "Scheduled" and r.get("at") and r["title"] not in have and dt.datetime.fromisoformat(r["at"]) > now():
             at = dt.datetime.fromisoformat(r["at"]).astimezone()
-            out.append({"id": f"yt-{r['id']}", "date": str(at.date()), "track": "katha", "title": r["title"], "soon": True, "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}", "stats": {}, "thumb": None})
-    return sorted(out + outside(h, "katha"), key=lambda v: (v["date"], v.get("at") or ""), reverse=True)
+            out.append({"id": f"yt-{r['id']}", "date": str(at.date()), "posted": utc(r["at"]), "track": "katha", "title": r["title"], "soon": True, "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}", "stats": {}, "thumb": None})
+    return sorted(out + outside(h, "katha"), key=lambda v: v["posted"], reverse=True)
 
 
 def platform(h, key, name, handle, url, mine):
@@ -368,8 +386,9 @@ def view():
             p, sent = r["service"], r["status"] == "sent"
             x = latest(h, p, d.name) if sent else {}
             stats[p] = {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), **{k: x.get(k) for k in ("views", "likes", "comments", "shares")}, "history": [[s_[0], s_[1]] for s_ in h["posts"].get(f"{p}:{d.name}", {}).get("snaps", []) if s_[1] is not None][-200:] if sent else [], "times": hit[p].get(d.name)}
-        vids.append({"id": d.name, "date": date, "track": track, "title": s.get("title") or d.name, "shape": s.get("shape"), "trend": s.get("trend"), "why": why(s), "stats": stats, "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
-    vids = sorted(vids + outside(h, "main"), key=lambda v: v["date"], reverse=True)
+        at = next((stats[p]["at"] for p in SITES if stats.get(p, {}).get("status") == "sent" and stats[p]["at"]), None)  # YouTube first
+        vids.append({"id": d.name, "date": local_day(at) if at else date, "posted": utc(at) if at else date, "track": track, "title": s.get("title") or d.name, "shape": s.get("shape"), "trend": s.get("trend"), "why": why(s), "stats": stats, "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
+    vids = sorted(vids + outside(h, "main"), key=lambda v: v["posted"], reverse=True)
     plats = {}
     for p, (name, handle, url) in SITES.items():
         mine = [v["stats"][p] for v in vids if v["stats"].get(p, {}).get("status") == "sent"]
