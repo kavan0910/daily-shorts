@@ -53,11 +53,12 @@ class Tally(unittest.TestCase):
                 v = tally.view()
                 self.assertEqual((v["platforms"]["youtube"]["views"], v["platforms"]["instagram"]["views"], v["platforms"]["instagram"]["likes"]), (90, None, 7))
                 self.assertEqual(v["earning"][1]["have"], 90)
+                self.assertEqual((v["katha"]["videos"], v["katha"]["platforms"]["youtube"]["views"]), ([], None))  # never the first channel's numbers
                 json.dumps(v)
 
     def test_katha_has_its_own_list_and_numbers(self):
         import watcher
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(watcher, "get", return_value='"viewCount":"92" "likeCount":"8"') as get:
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(shorts, "STATE", Path(tmp) / "state"), mock.patch.object(watcher, "get", return_value='"viewCount":"92" "likeCount":"8"') as get:
             for name, at in (("2026-12-26-katha2", "2026-12-26T21:30:00-05:00"), ("2999-01-01-katha2", "2999-01-01T21:30:00-05:00"), ("2026-12-26", "2026-12-26T18:00:00-05:00")):
                 shorts.write(Path(tmp) / name / "published.json", {"1": {"service": "youtube", "status": "scheduled", "at": at, "link": "https://youtube.com/shorts/abcdefghijk"}})
             tally.read_katha(T)
@@ -70,7 +71,7 @@ class Tally(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(watcher, "get", page), \
              mock.patch.object(watcher, "parse_channel", lambda u: [{"id": "ownvideo001", "title": "Own", "views": 1}, {"id": "elsewhere01", "title": "Coaster", "views": 1}] if shorts.CFG["youtube_channel"] in u else []):
             shorts.write(Path(tmp) / "2026-12-30/published.json", {"1": {"service": "youtube", "status": "sent", "link": "https://youtube.com/shorts/ownvideo001"}})
-            h = {"posts": {}}
+            h = {"posts": {}, "followers": {}}
             tally.read_outside(h, T)
             self.assertEqual([(v["title"], v["stats"]["youtube"]["views"]) for v in tally.outside(h, "main")], [("Coaster", 1405)])
             self.assertEqual(tally.outside(h, "katha"), [])

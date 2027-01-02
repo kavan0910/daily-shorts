@@ -128,7 +128,11 @@ def read_outside(h, t):
     import watcher
     links = " ".join(r.get("link") or "" for d in base.EPISODES.glob("*/published.json") for r in base.read(d, {}).values())
     for track, platform, channel in (("main", "youtube", base.CFG["youtube_channel"]), ("katha", "katha", base.CFG["katha"]["channel"])):
-        for v in watcher.parse_channel(watcher.get(f"https://www.youtube.com/channel/{channel}/shorts?hl=en&gl=US")):
+        listed = watcher.get(f"https://www.youtube.com/channel/{channel}/shorts?hl=en&gl=US")
+        if track == "katha":
+            m = re.search(r'"([\d.,]+ ?\w* subscribers?)\b', listed)
+            followers(h, "katha", parse_followers(m[1]) if m else None, t)
+        for v in watcher.parse_channel(listed):
             if v["id"] in links:
                 continue
             page = watcher.get(f"https://www.youtube.com/watch?v={v['id']}&hl=en&gl=US")
@@ -212,8 +216,8 @@ def collect():
     except Exception as e:
         problems.append(f"Katha Unheard: {str(e)[:100]}")
     read_pages(h, t, problems)
-    for p in SITES:
-        now_ = [latest(h, p, d.name) for d, _ in posts(p)] + [v["stats"]["youtube"] for v in outside(h, "main") if p == "youtube"]
+    for p in (*SITES, "katha"):
+        now_ = [v["stats"]["youtube"] for v in katha(h) if not v.get("soon")] if p == "katha" else [latest(h, p, d.name) for d, _ in posts(p)] + [v["stats"]["youtube"] for v in outside(h, "main") if p == "youtube"]
         row, rows = [total(x.get("views") for x in now_), total(x.get("likes") for x in now_)], h["totals"].setdefault(p, [])
         if row != [None, None]:
             rows.append([t.isoformat(), *row])
@@ -326,6 +330,29 @@ def katha(h):
     return sorted(out + outside(h, "katha"), key=lambda v: (v["date"], v.get("at") or ""), reverse=True)
 
 
+def platform(h, key, name, handle, url, mine):
+    fans, sums = h["followers"].get(key, []), h["totals"].get(key, [])
+    return {"name": name, "handle": handle, "url": url, "followers": fans[-1][1] if fans else None, "followers_history": fans, "day": {"views": gained(sums, 1), "likes": gained(sums, 2), "followers": gained(fans, 1)},
+            **{k: total(x.get(k) for x in mine) for k in ("views", "likes", "comments", "shares")}, "posted": len(mine), "note": None}
+
+
+def earning(subs, vids):
+    since, late = str(dt.date.today() - dt.timedelta(days=90)), dt.date.today() >= dt.date(2027, 2, 1)
+    recent = total(v["stats"]["youtube"]["views"] for v in vids if v["stats"].get("youtube") and v["date"] >= since)
+    return [{"label": "YouTube subscribers for fan support", "have": subs, "need": 500, "note": "First step: members and tips, no ads yet"},
+            {"label": "YouTube Shorts views for fan support", "have": recent, "need": 3_000_000, "note": "In the last 90 days"},
+            {"label": "YouTube subscribers for ad money", "have": subs, "need": 1000, "note": "Needed together with the views below"},
+            {"label": "YouTube Shorts views for ad money", "have": recent, "need": 20_000_000 if late else 10_000_000, "note": "In the last 90 days" + ("" if late else ". Rises to 20 million on February 1, 2027")}]
+
+
+def katha_view(h):
+    """The second channel in the same shape as the first, so the dashboard draws it with the same code."""
+    every = katha(h)
+    vids = [v for v in every if not v.get("soon")]
+    yt = platform(h, "katha", "YouTube", "@katha.unheard", f"https://www.youtube.com/channel/{base.CFG['katha']['channel']}", [v["stats"]["youtube"] for v in vids if v["stats"]["youtube"]["status"] == "sent"])
+    return {"platforms": {"youtube": yt}, "history": {"youtube": h["totals"].get("katha", [])}, "videos": vids, "upcoming": [v for v in reversed(every) if v.get("soon")], "earning": earning(yt["followers"], vids), "growth": {}, "lessons": {}, "alerts": []}
+
+
 def view():
     h = base.read(FILE, {}) or {}
     for k in ("posts", "followers", "totals"):
@@ -346,21 +373,13 @@ def view():
     plats = {}
     for p, (name, handle, url) in SITES.items():
         mine = [v["stats"][p] for v in vids if v["stats"].get(p, {}).get("status") == "sent"]
-        fans = h["followers"].get(p, [])
-        plats[p] = {"name": name, "handle": handle, "url": url, "followers": fans[-1][1] if fans else None, "followers_history": fans, "day": {"views": gained(h["totals"].get(p, []), 1), "likes": gained(h["totals"].get(p, []), 2), "followers": gained(fans, 1)}, **{k: total(x.get(k) for x in mine) for k in ("views", "likes", "comments", "shares")},
-                    "posted": len(mine), "note": "Instagram keeps view counts private. They are read once a day while the posting browser is signed in." if p == "instagram" and total(x.get("views") for x in mine) is None else None}
-    since = str(dt.date.today() - dt.timedelta(days=90))
-    recent = total(v["stats"]["youtube"]["views"] for v in vids if v["stats"].get("youtube") and v["date"] >= since)
-    late = dt.date.today() >= dt.date(2027, 2, 1)
-    subs = plats["youtube"]["followers"]
-    earning = [{"label": "YouTube subscribers for fan support", "have": subs, "need": 500, "note": "First step: members and tips, no ads yet"},
-               {"label": "YouTube Shorts views for fan support", "have": recent, "need": 3_000_000, "note": "In the last 90 days"},
-               {"label": "YouTube subscribers for ad money", "have": subs, "need": 1000, "note": "Needed together with the views below"},
-               {"label": "YouTube Shorts views for ad money", "have": recent, "need": 20_000_000 if late else 10_000_000, "note": "In the last 90 days" + ("" if late else ". Rises to 20 million on February 1, 2027")}]
+        plats[p] = platform(h, p, name, handle, url, mine)
+        if p == "instagram" and plats[p]["views"] is None:
+            plats[p]["note"] = "Instagram keeps view counts private. They are read once a day while the posting browser is signed in."
     grow = {}
     for p in ("youtube",):
         d = growth.decide(base.STATE, p)
         grow[p] = {"mode": d["mode"], "text": f"Next: a video like \"{d['hit']['title']}\", which reached {d['hit']['views']:,} views." if d["mode"] == "follow" else "Trying different kinds of video until one clearly takes off."}
     learn = lambda f: [x["lesson"] for x in (base.read(base.STATE / f, {}) or {}).get("learned", {}).get("lessons", [])]
-    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "katha": {"url": f"https://www.youtube.com/channel/{base.CFG['katha']['channel']}", "videos": katha(h)}, "earning": earning, "growth": grow,
+    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "katha": katha_view(h), "earning": earning(plats["youtube"]["followers"], vids), "growth": grow,
             "lessons": {"youtube": learn("channels_watch.json") + [f"From strategy videos: {x['strategy']}" for x in (base.read(base.STATE / "coach.json", {}) or {}).get("strategies", [])[:6]]}, "alerts": alerts(h, vids)}
