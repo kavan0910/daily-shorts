@@ -990,7 +990,7 @@ function stamp() {
 }
 
 /* ---------- Review: nothing is posted until one version is approved here ---------- */
-const LOOKS = {old:"Old look", new:"New look (Blender)"};
+const LOOKS = {old:"This video", new:"New look (Blender)"};
 const drafts = new Map(), cardsByDay = new Map(), reopened = new Set();
 let reviewDays = null, unfinished = new Map(), reviewAsked = 0, waiting = 0, doneKey = "";
 const changeable = d => (d.posts || []).every(p => p.status === "refused");
@@ -1049,9 +1049,9 @@ function confirmApprove(card, v, source) {
     await chosen(d.day, "Approved.");
     if (box.open) { box.addEventListener("close", () => $("title").focus({preventScroll:true}), {once:true}); hideDetail(); }
   });
-  yes.textContent = "Yes, post it";
+  yes.textContent = d.test ? "Yes, make the full film" : "Yes, post it";
   show("approve", d.day, [closer(), add(el("div","confirm"), heading("Approve this one?"), el("p","muted", longDay(d.day) + ": " + LOOKS[v]),
-    el("p","",(kathaTime(d.day) ? "This will post it to the Katha Unheard YouTube channel at " + kathaTime(d.day) + " on " + longDay(d.day.slice(0,10)) : "This will post it to YouTube and Instagram at " + (/-noon$/.test(d.day) ? "noon" : "6 PM") + " on " + longDay(d.day.slice(0,10))) + ", or right away if that time has passed."), err, add(el("div","row"), yes, no))], source, true);
+    el("p","",d.test ? "This is a short test. Nothing is posted: a yes means the full film is made, and you see that one here too." : (kathaTime(d.day) ? "This will post it to the Katha Unheard YouTube channel at " + kathaTime(d.day) + " on " + longDay(d.day.slice(0,10)) : "This will post it to YouTube and Instagram at " + (/-noon$/.test(d.day) ? "noon" : "6 PM") + " on " + longDay(d.day.slice(0,10))) + ", or right away if that time has passed."), err, add(el("div","row"), yes, no))], source, true);
 }
 /* a note on one version: it is made again, and nothing is approved */
 function askChange(card, v, source) {

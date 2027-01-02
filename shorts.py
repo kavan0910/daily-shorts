@@ -695,7 +695,7 @@ def rework():
     """Make every version again that Kavan sent back with a note. The finished one takes the place of the old one, unless something was approved meanwhile."""
     for f in sorted(EPISODES.glob("????-??-??*/*/rework.json")):
         r, now_, ep, which = read(f), f.parent, f.parent.parent, f.parent.name
-        if which not in approve.LABELS or r.get("failed"):
+        if which not in approve.LABELS or r.get("failed") or approve.from_pro(ep):
             continue
         work = ep / f"rework-{which}"
         shutil.rmtree(work, ignore_errors=True)
@@ -991,6 +991,8 @@ def publish(ep, m):
     """Post once per channel of this episode's track. 'attempting' is saved first, so a crash can never cause a double post."""
     if CFG.get("approval") and not approve.approved(ep):
         log(f"{ep.name}: waiting for Kavan's yes on the dashboard")
+        return False
+    if (approve.from_pro(ep) or {}).get("test"):
         return False
     done = read(ep / "published.json", {})
     chans, key = read(STATE / "channels.json", []), buf.get_key()

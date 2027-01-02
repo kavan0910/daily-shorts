@@ -52,6 +52,19 @@ class Approval(unittest.TestCase):
         approve.choose(DAY, "new", start=False)
         with self.assertRaises(ValueError): approve.rework(DAY, "new", "x", start=False)
 
+    def test_a_test_from_the_pro_is_never_posted_or_redrawn_here(self):
+        clip = self.ep.parent / "c.mp4"; clip.write_text("clip"); day = "2030-01-05"
+        with self.assertRaises(ValueError): approve.arrive(DAY, clip, "T")
+        with mock.patch.object(approve, "mail"), mock.patch.object(approve, "spawn") as spawn:
+            approve.arrive(day, clip, "T"); approve.rework(day, "old", "closer")
+            with mock.patch.object(shorts, "EPISODES", self.ep.parent), mock.patch.object(shorts, "make_old") as made: shorts.rework()
+            approve.choose(day, "old"); ep = self.ep.parent / day
+            self.assertFalse(shorts.publish(ep, {"title": "T"}))
+            self.assertEqual((approve.days()[0]["test"], approve.approved(ep), (ep / "video.mp4").exists()), (True, True, False))
+            spawn.assert_not_called(); made.assert_not_called()
+            approve.arrive(day, clip, "T", test=False); self.assertFalse(approve.approved(ep))
+            approve.choose(day, "old"); spawn.assert_called_once_with("approved", day)
+
     def run_rework(self, make):
         (self.ep / "timeline.json").write_text('{"duration": 1}')
         with mock.patch.object(shorts, "EPISODES", self.ep.parent), mock.patch.object(shorts, "make_old", make), mock.patch.object(shorts, "log"), mock.patch.object(shorts, "notify"), mock.patch.object(approve, "mail") as mail:

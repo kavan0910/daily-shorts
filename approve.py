@@ -30,6 +30,26 @@ def approved(ep):
     return _read(ep / "approval.json", {}).get("choice") in LABELS
 
 
+def from_pro(ep):
+    """Made on the MacBook Pro: changes go back there by note. {"test": true} is a short test, and a yes to it posts nothing."""
+    return _read(ep / "pro.json")
+
+
+def arrive(day, clip, title, test=True):
+    """Put a clip from the MacBook Pro in Review and mail Kavan. A new clip for the same day replaces the last one and needs a new yes."""
+    ep, clip = EPISODES / day, Path(clip)
+    if not DAY.fullmatch(day) or not clip.is_file() or (ep.exists() and not from_pro(ep)) or _read(ep / "published.json"):
+        raise ValueError("That day is taken or the clip is missing")
+    (ep / "old").mkdir(parents=True, exist_ok=True)
+    for f in ("approval.json", "mailed.json", "old/rework.json", "video.mp4"):
+        (ep / f).unlink(missing_ok=True)
+    _write(ep / "pro.json", {"test": test})
+    _write(ep / "script.json", {"scenes": [], **_read(ep / "script.json", {}), "title": title})
+    shutil.copy2(clip, ep / "old/video.tmp.mp4")
+    (ep / "old/video.tmp.mp4").replace(ep / "old/video.mp4")
+    return mail(ep)
+
+
 def reworking(ep, which):
     """What Kavan sent back for this version, and how far the new one is. None when nothing is open."""
     r = _read(ep / which / "rework.json")
@@ -56,7 +76,7 @@ def days(limit=30):
         if not versions:
             continue
         a, s, m, sent = _read(ep / "approval.json", {}), _read(ep / "script.json", {}), _read(ep / "post.json", {}), _read(ep / "published.json", {})
-        out.append({"day": ep.name, "title": m.get("title") or s.get("title", ""), "caption": m.get("instagram_caption", ""), "script": [x["narration"] for x in s.get("scenes", [])], "versions": versions,
+        out.append({"day": ep.name, "title": m.get("title") or s.get("title", ""), "caption": m.get("instagram_caption", ""), "script": [x["narration"] for x in s.get("scenes", [])], "versions": versions, "test": bool((from_pro(ep) or {}).get("test")),
                     "choice": a.get("choice"), "note": a.get("note", ""), "chosen_at": a.get("at"), "posts": [{"service": x["service"], "status": x["status"], "link": x.get("link")} for x in sent.values()]})
     return out[:limit]
 
@@ -108,7 +128,7 @@ def rework(day, which, note, start=True):
         raise ValueError("This version is already being changed")
     _write(ep / which / "rework.json", {"note": note, "at": dt.datetime.now().astimezone().isoformat(timespec="seconds")})
     (ep / "approval.json").unlink(missing_ok=True)  # an earlier "post neither" is open again
-    if start:
+    if start and not from_pro(ep):
         spawn("rework")
     return {"day": day, "rework": which}
 
@@ -119,12 +139,13 @@ def choose(day, choice, note="", start=True):
         raise ValueError("That version does not exist")
     ep = EPISODES / day
     still_open(ep)
-    if choice != "none":  # copied before the yes is saved, so a yes always has its video
+    test = (from_pro(ep) or {}).get("test")
+    if choice != "none" and not test:  # copied before the yes is saved, so a yes always has its video
         tmp = ep / "video.tmp.mp4"
         shutil.copy2(video(day, choice), tmp)
         tmp.replace(ep / "video.mp4")
     _write(ep / "approval.json", {"choice": choice, "note": str(note)[:1000], "at": dt.datetime.now().astimezone().isoformat(timespec="seconds")})
-    if choice != "none" and start:
+    if choice != "none" and start and not test:
         spawn("approved", day)
     return {"day": day, "choice": choice}
 
