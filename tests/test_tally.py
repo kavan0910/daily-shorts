@@ -62,7 +62,22 @@ class Tally(unittest.TestCase):
                 shorts.write(Path(tmp) / name / "published.json", {"1": {"service": "youtube", "status": "scheduled", "at": at, "link": "https://youtube.com/shorts/abcdefghijk"}})
             tally.read_katha(T)
             self.assertEqual(get.call_count, 1)
-            self.assertEqual([(v["id"], v["soon"], v["stats"]["youtube"]["views"]) for v in tally.katha()], [("2999-01-01-katha2", True, None), ("2026-12-26-katha2", False, 92)])
+            self.assertEqual([(v["id"], v["soon"], v["stats"]["youtube"]["views"]) for v in tally.katha({"posts": {}})], [("2999-01-01-katha2", True, None), ("2026-12-26-katha2", False, 92)])
+
+    def test_videos_posted_from_elsewhere_are_shown_once(self):
+        import watcher
+        page = lambda u: '"viewCount":"1405" "publishDate":"2026-12-31T15:00:12-08:00"' if "watch?v=" in u else u
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)), mock.patch.object(watcher, "get", page), \
+             mock.patch.object(watcher, "parse_channel", lambda u: [{"id": "ownvideo001", "title": "Own", "views": 1}, {"id": "elsewhere01", "title": "Coaster", "views": 1}] if shorts.CFG["youtube_channel"] in u else []):
+            shorts.write(Path(tmp) / "2026-12-30/published.json", {"1": {"service": "youtube", "status": "sent", "link": "https://youtube.com/shorts/ownvideo001"}})
+            h = {"posts": {}}
+            tally.read_outside(h, T)
+            self.assertEqual([(v["title"], v["stats"]["youtube"]["views"]) for v in tally.outside(h, "main")], [("Coaster", 1405)])
+            self.assertEqual(tally.outside(h, "katha"), [])
+
+    def test_studio_time(self):
+        import webpost
+        self.assertTrue(webpost.parse_due("Jan 3, 2027", "8:30\u202fAM").startswith("2027-01-03T08:30:00"))
 
     def test_a_scheduled_post_counts_once_its_page_shows_views(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(shorts, "EPISODES", Path(tmp)):

@@ -939,13 +939,18 @@ def katha_check():
     try:
         with webpost.window() as page:
             rows = webpost._yt_list(page, CFG["katha"]["channel"])
+            for r in rows:  # Kavan also posts and moves videos from elsewhere, so YouTube's own times win
+                if r["state"] == "Scheduled":
+                    r["at"] = webpost.yt_due(page, r)
     except Exception as e:
         return log(f"Could not read Katha Unheard: {str(e)[:150]}")
+    write(STATE / "katha_channel.json", rows)
     now = dt.datetime.now().astimezone()
     for d in days:
         done, title = read(d / "published.json"), read(d / "post.json", {}).get("title")
         for rec in done.values():
             if row := next((r for r in rows if r["title"] == title and r["state"] != "Draft"), None):
+                rec["at"] = row.get("at") or rec["at"]
                 rec["status"] = "sent" if dt.datetime.fromisoformat(rec["at"]) < now and row["state"] == "Public" else "scheduled"
                 rec["numbers"] = {"views": row["views"], "comments": row["comments"]}
         write(d / "published.json", done)

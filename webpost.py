@@ -2,7 +2,7 @@
 
 Nothing is guessed: each step checks the page, and any surprise raises before the final button. The caller records
 'attempting' first, so a failure after the final button is never retried by itself."""
-import contextlib, os, re, signal, socket, subprocess, time
+import contextlib, datetime as dt, os, re, signal, socket, subprocess, time
 from pathlib import Path
 
 PROFILE = Path.home() / ".daily-shorts-chrome"
@@ -165,7 +165,7 @@ def _num(s):
 
 def _yt_rows(page):
     rows = page.evaluate("""() => [...document.querySelectorAll('ytcp-video-row')].map(r => { const t = s => (r.querySelector(s)?.innerText || '').trim();
-        return {title: t('#video-title'), state: t('.tablecell-visibility').split('\\n')[0], views: t('.tablecell-views'), comments: t('.tablecell-comments')} })""")
+        return {id: (r.querySelector('a[href*="/video/"]')?.href.match(/video\\/([\\w-]+)/) || [])[1], date: t('.tablecell-date').split('\\n')[0], title: t('#video-title'), state: t('.tablecell-visibility').split('\\n')[0], views: t('.tablecell-views'), comments: t('.tablecell-comments')} })""")
     return [{**r, "views": _num(r["views"]), "comments": _num(r["comments"])} for r in rows]
 
 
@@ -182,6 +182,20 @@ def _yt_list(page, channel):
         if not rows and page.get_by_text("No content available", exact=True).first.is_visible():  # a channel without videos says so
             return []
     raise NotPosted("YouTube Studio's list of videos did not load")
+
+
+def yt_due(page, row):
+    """When a scheduled video goes out, in this Mac's time. The list shows only the day, the video's own page the hour."""
+    page.goto(f"https://studio.youtube.com/video/{row['id']}/edit", wait_until="domcontentloaded")
+    page.locator("ytcp-video-metadata-visibility").first.click(timeout=30000)
+    box = page.locator("#time-of-day-container input").first
+    box.wait_for(timeout=10000)
+    page.wait_for_timeout(800)
+    return parse_due(row["date"], box.input_value())
+
+
+def parse_due(day, clock):
+    return dt.datetime.strptime(f"{day} {re.sub(chr(0x202f), ' ', clock).strip()}", "%b %d, %Y %I:%M %p").astimezone().isoformat()
 
 
 def parse_watch(text):

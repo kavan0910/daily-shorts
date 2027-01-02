@@ -2,7 +2,7 @@
 
 YouTube shows views and likes. Instagram shows views only when signed in, so those come once a day from shorts.browser_check.
 A number we could not read stays unknown (None). It is never written as 0."""
-import datetime as dt, fcntl, json, re, subprocess, time
+import datetime as dt, fcntl, json, re, subprocess, time, urllib.request
 
 import growth
 import shorts as base
@@ -123,6 +123,32 @@ def read_katha(t):
                 base.write(d / "published.json", done)
 
 
+def read_outside(h, t):
+    """Videos on our channels that this Mac did not post: from the phone, YouTube Studio or another Mac."""
+    import watcher
+    links = " ".join(r.get("link") or "" for d in base.EPISODES.glob("*/published.json") for r in base.read(d, {}).values())
+    for track, platform, channel in (("main", "youtube", base.CFG["youtube_channel"]), ("katha", "katha", base.CFG["katha"]["channel"])):
+        for v in watcher.parse_channel(watcher.get(f"https://www.youtube.com/channel/{channel}/shorts?hl=en&gl=US")):
+            if v["id"] in links:
+                continue
+            page = watcher.get(f"https://www.youtube.com/watch?v={v['id']}&hl=en&gl=US")
+            at = re.search(r'"publishDate":"([^"]+)"', page)
+            old = h.setdefault("outside", {}).get(v["id"], {})
+            h["outside"][v["id"]] = {"title": v["title"], "track": track, "at": at[1] if at else old.get("at") or t.isoformat()}
+            save(h, platform, f"yt-{v['id']}", parse_youtube(page), t)
+
+
+def outside(h, track):
+    """The same videos, shaped like our own for the dashboard."""
+    out, platform = [], "katha" if track == "katha" else "youtube"
+    for vid, v in h.get("outside", {}).items():
+        if v["track"] == track:
+            x, snaps = latest(h, platform, f"yt-{vid}"), h["posts"].get(f"{platform}:yt-{vid}", {}).get("snaps", [])
+            out.append({"id": f"yt-{vid}", "date": str(dt.datetime.fromisoformat(v["at"]).astimezone().date()), "track": track, "title": v["title"], "thumb": f"/thumb/yt-{vid}.jpg",
+                        "stats": {"youtube": {"status": "sent", "link": f"https://youtube.com/shorts/{vid}", "at": v["at"], **{k: x.get(k) for k in ("views", "likes", "comments", "shares")}, "history": [[s[0], s[1]] for s in snaps if s[1] is not None][-200:], "times": None}}})
+    return out
+
+
 def read_pages(h, t, problems):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -178,12 +204,16 @@ def collect():
     except Exception as e:
         problems.append(f"YouTube: {str(e)[:100]}")
     try:
+        read_outside(h, t)
+    except Exception as e:
+        problems.append(f"Other videos on YouTube: {str(e)[:100]}")
+    try:
         read_katha(t)
     except Exception as e:
         problems.append(f"Katha Unheard: {str(e)[:100]}")
     read_pages(h, t, problems)
     for p in SITES:
-        now_ = [latest(h, p, d.name) for d, _ in posts(p)]
+        now_ = [latest(h, p, d.name) for d, _ in posts(p)] + [v["stats"]["youtube"] for v in outside(h, "main") if p == "youtube"]
         row, rows = [total(x.get("views") for x in now_), total(x.get("likes") for x in now_)], h["totals"].setdefault(p, [])
         if row != [None, None]:
             rows.append([t.isoformat(), *row])
@@ -197,6 +227,17 @@ def collect():
 def thumb(ep):
     """A small picture from the finished video, made once. None until the video exists."""
     video, out = base.EPISODES / ep / "video.mp4", base.STATE / "thumbs" / f"{ep}.jpg"
+    if ep.startswith("yt-"):  # posted from elsewhere, so YouTube's own picture
+        if not out.exists():
+            import watcher
+            out.parent.mkdir(exist_ok=True)
+            for name in ("oardefault", "hqdefault"):
+                try:
+                    out.write_bytes(urllib.request.urlopen(urllib.request.Request(f"https://i.ytimg.com/vi/{ep[3:]}/{name}.jpg", headers={"User-Agent": watcher.UA}), timeout=15).read())
+                    break
+                except OSError:
+                    continue
+        return out if out.exists() else None
     if not video.exists():
         return None
     if not out.exists() or out.stat().st_mtime < video.stat().st_mtime:
@@ -265,18 +306,24 @@ def alerts(h, vids):
     return out
 
 
-def katha():
-    """Katha Unheard's videos, newest first. `soon` ones have a time but are not out yet."""
+def katha(h):
+    """Katha Unheard's videos, newest first, wherever they were posted from. `soon` ones have a time but are not out yet."""
     out = []
     for d in reversed(base.episodes(katha=True)):
         r = next((x for x in base.read(d / "published.json", {}).values() if x["service"] == "youtube"), None)
         if not r:
             continue
         sent, n = r["status"] == "sent", r.get("numbers") or {}
-        out.append({"id": d.name, "date": base.track(d)[1], "track": "katha", "title": base.read(d / "post.json", {}).get("title") or d.name, "soon": r["status"] == "scheduled", "state": "ready", "platforms": ["youtube"], "at": base.post_time(d),
+        at = dt.datetime.fromisoformat(r["at"]).astimezone() if r.get("at") else None
+        out.append({"id": d.name, "date": str(at.date()) if at else base.track(d)[1], "track": "katha", "title": base.read(d / "post.json", {}).get("title") or d.name, "soon": r["status"] == "scheduled", "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}" if at else base.post_time(d),
                     "stats": {"youtube": {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), "views": n.get("views") if sent else None, "likes": n.get("likes", n.get("reactions")) if sent else None, "comments": n.get("comments") if sent else None, "shares": None, "history": [], "times": None}},
                     "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
-    return out
+    have = {v["title"] for v in out}
+    for r in base.read(base.STATE / "katha_channel.json", []):  # scheduled from elsewhere, seen in Studio once a day
+        if r["state"] == "Scheduled" and r.get("at") and r["title"] not in have and dt.datetime.fromisoformat(r["at"]) > now():
+            at = dt.datetime.fromisoformat(r["at"]).astimezone()
+            out.append({"id": f"yt-{r['id']}", "date": str(at.date()), "track": "katha", "title": r["title"], "soon": True, "state": "ready", "platforms": ["youtube"], "at": f"{at:%H:%M}", "stats": {}, "thumb": None})
+    return sorted(out + outside(h, "katha"), key=lambda v: (v["date"], v.get("at") or ""), reverse=True)
 
 
 def view():
@@ -295,6 +342,7 @@ def view():
             x = latest(h, p, d.name) if sent else {}
             stats[p] = {"status": r["status"], "link": r.get("link") if sent else None, "at": r.get("at"), **{k: x.get(k) for k in ("views", "likes", "comments", "shares")}, "history": [[s_[0], s_[1]] for s_ in h["posts"].get(f"{p}:{d.name}", {}).get("snaps", []) if s_[1] is not None][-200:] if sent else [], "times": hit[p].get(d.name)}
         vids.append({"id": d.name, "date": date, "track": track, "title": s.get("title") or d.name, "shape": s.get("shape"), "trend": s.get("trend"), "why": why(s), "stats": stats, "thumb": f"/thumb/{d.name}.jpg" if (d / "video.mp4").exists() else None})
+    vids = sorted(vids + outside(h, "main"), key=lambda v: v["date"], reverse=True)
     plats = {}
     for p, (name, handle, url) in SITES.items():
         mine = [v["stats"][p] for v in vids if v["stats"].get(p, {}).get("status") == "sent"]
@@ -314,5 +362,5 @@ def view():
         d = growth.decide(base.STATE, p)
         grow[p] = {"mode": d["mode"], "text": f"Next: a video like \"{d['hit']['title']}\", which reached {d['hit']['views']:,} views." if d["mode"] == "follow" else "Trying different kinds of video until one clearly takes off."}
     learn = lambda f: [x["lesson"] for x in (base.read(base.STATE / f, {}) or {}).get("learned", {}).get("lessons", [])]
-    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "katha": {"url": f"https://www.youtube.com/channel/{base.CFG['katha']['channel']}", "videos": katha()}, "earning": earning, "growth": grow,
+    return {"updated": h.get("updated"), "account_age_note": None, "platforms": plats, "history": {p: h["totals"].get(p, []) for p in SITES}, "videos": vids, "upcoming": upcoming(), "katha": {"url": f"https://www.youtube.com/channel/{base.CFG['katha']['channel']}", "videos": katha(h)}, "earning": earning, "growth": grow,
             "lessons": {"youtube": learn("channels_watch.json") + [f"From strategy videos: {x['strategy']}" for x in (base.read(base.STATE / "coach.json", {}) or {}).get("strategies", [])[:6]]}, "alerts": alerts(h, vids)}
