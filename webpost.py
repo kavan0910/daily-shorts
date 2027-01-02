@@ -105,23 +105,8 @@ def yt_details(page, d, meta):
     raise NotPosted("YouTube's Visibility step did not open")
 
 
-def youtube(page, video, meta, due, channel):
-    """Upload one Short. `due` is a local datetime, or None to publish now. Returns the video's link."""
-    if any(r["title"] == meta["title"] and r["state"] != "Draft" for r in _yt_list(page, channel)):
-        raise Unclear("a video with this title is already on the channel")
-    page.goto(f"https://studio.youtube.com/channel/{channel}/videos/short?d=ud", wait_until="domcontentloaded")
-    _attach(page, "ytcp-uploads-file-picker input[type=file]", video)
-    d = page.locator("ytcp-uploads-dialog")
-    d.locator("#title-textarea #textbox").first.wait_for(timeout=60000)
-    page.wait_for_timeout(4000)  # YouTube fills in the file name after the box appears
-    yt_details(page, d, meta)
-    for _ in range(120):  # closing the window mid-upload would lose the file
-        if not re.search(r"Uploading|\d+% uploaded", d.inner_text()):
-            break
-        page.wait_for_timeout(2000)
-    else:
-        raise NotPosted("the YouTube upload did not finish")
-    link = d.locator('a[href*="/shorts/"], a[href*="youtu.be"]').first.get_attribute("href")
+def _yt_release(page, d, meta, due, channel):
+    """The Visibility step: pick the time and press the last button."""
     if due:
         d.locator("#second-container-expand-button").first.click()
         page.wait_for_timeout(1200)
@@ -145,6 +130,9 @@ def youtube(page, video, meta, due, channel):
         raise NotPosted(f"unexpected button: {button.inner_text().strip()}")
     page.pressed = True
     button.click()
+    page.wait_for_timeout(5000)
+    if button.is_visible() and button.get_attribute("aria-disabled") != "true" and button.inner_text().strip() in ("Schedule", "Publish"):  # the first click is sometimes lost; the window still open means nothing was sent
+        button.click()
     try:
         page.get_by_text(re.compile(r"^Video (published|scheduled|processing)|will be set to|will be (public|published)|Scheduled for", re.I)).first.wait_for(timeout=45000)
     except Exception:  # the message is easily missed, so the channel's own list decides
@@ -154,6 +142,42 @@ def youtube(page, video, meta, due, channel):
             there = False
         if not there:
             raise Unclear("YouTube gave no clear confirmation")
+
+
+def finish_draft(page, meta, due, channel):
+    """Schedule a video that was uploaded but stayed a draft, so it is never uploaded twice. Returns its link."""
+    _yt_list(page, channel)
+    rows = page.locator("ytcp-video-row").filter(has_text=meta["title"])
+    if rows.count() != 1:
+        raise NotPosted(f"{rows.count()} videos with this title")
+    rows.first.get_by_text("Edit draft").first.click(timeout=15000)
+    d = page.locator("ytcp-uploads-dialog")
+    d.locator("#title-textarea #textbox").first.wait_for(timeout=60000)
+    page.wait_for_timeout(4000)
+    yt_details(page, d, meta)
+    link = d.locator('a[href*="/shorts/"], a[href*="youtu.be"]').first.get_attribute("href")
+    _yt_release(page, d, meta, due, channel)
+    return link
+
+
+def youtube(page, video, meta, due, channel):
+    """Upload one Short. `due` is a local datetime, or None to publish now. Returns the video's link."""
+    if any(r["title"] == meta["title"] and r["state"] != "Draft" for r in _yt_list(page, channel)):
+        raise Unclear("a video with this title is already on the channel")
+    page.goto(f"https://studio.youtube.com/channel/{channel}/videos/short?d=ud", wait_until="domcontentloaded")
+    _attach(page, "ytcp-uploads-file-picker input[type=file]", video)
+    d = page.locator("ytcp-uploads-dialog")
+    d.locator("#title-textarea #textbox").first.wait_for(timeout=60000)
+    page.wait_for_timeout(4000)  # YouTube fills in the file name after the box appears
+    yt_details(page, d, meta)
+    for _ in range(120):  # closing the window mid-upload would lose the file
+        if not re.search(r"Uploading|\d+% uploaded", d.inner_text()):
+            break
+        page.wait_for_timeout(2000)
+    else:
+        raise NotPosted("the YouTube upload did not finish")
+    link = d.locator('a[href*="/shorts/"], a[href*="youtu.be"]').first.get_attribute("href")
+    _yt_release(page, d, meta, due, channel)
     return link
 
 
