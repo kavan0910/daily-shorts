@@ -1094,11 +1094,11 @@ def fill(post):
     days = [today + dt.timedelta(days=n) for n in range(CFG["days_ahead"] + 1)]
     eps = [EPISODES / str(d) for d in days]
     todo = [e for e in eps if not sync.covered(e)]
+    if CFG.get("pause_making"):  # Kavan, 2027-01-01: see how people react before making more
+        return log("Making new videos is paused until Kavan picks the next ideas")
     if not todo:
         log("Every day is already covered")
         return fill_extras()
-    if CFG.get("pause_making"):  # the old three.js look is retired; remove this once the Blender look is wired in
-        return log("Making new videos is paused while the new look is built")
     # one video per time slot, so a catch-up never drains the Claude plan
     with counted(todo[0].name):
         ok = make_day(todo[0], post)

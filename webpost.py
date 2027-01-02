@@ -212,6 +212,7 @@ def _yt_watch(page, channel, last=8):
         if r["state"] == "Public" and i.get("id"):
             out.append({"id": i["id"], "title": r["title"], "views": r["views"]})
     for r in out[:last]:
+        page.goto("about:blank")  # Studio keeps the last video's numbers on screen for a moment, and they were read as this one's
         page.goto(f"https://studio.youtube.com/video/{r['id']}/analytics/tab-interest_viewers/period-default", wait_until="domcontentloaded")
         for _ in range(8):
             page.wait_for_timeout(1500)
