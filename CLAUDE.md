@@ -24,8 +24,8 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - As finely made and lively as the machine videos: figures act, something big changes in every scene, a new view at least every 5 seconds.
 - Respectful and true to a named scripture. No politics, no comparing religions, no invented verses.
 - **Creators analysed on 2026-12-30:** what gets views and how music leads is under "Findings" in `KATHA_PROFILES.md`. Story ideas, with Kavan's eight reels, are in `KATHA_IDEAS.md`: Kavan picks, then check the scripture.
-- **Paused by Kavan on 2027-01-01: start nothing for Katha until told to continue.** The stories after the next one, the voice Kavan wants and what is waiting are in `KATHA_QUEUE.md`.
-- **Next Katha video (Kavan, 2026-12-29): the 12 Jyotirlingas. Script and post details are in `KATHA_NEXT.md`; carry on there from Friday 2027-01-01, 6 PM Toronto, not before.**
+- **Katha films are planned and built outside this repo (Kavan, 2027-01-01): start nothing for Katha from here.** Older story ideas and voice wishes are still in `KATHA_QUEUE.md`.
+- The 12 Jyotirlingas (`KATHA_NEXT.md`) are parked until Kavan asks for them.
 - **Before making any Katha video, read "The recipe" in `KATHA_STYLE.md` and check the finished video against all ten points.** Claude chooses the song. Then tell Kavan which points are weak.
 - First video: Ganpati ji. Hindi is welcome for dialogue, and strong Indian music (never a film song baked into the file). See "Kavan's decisions" in `KATHA_PROFILES.md`.
 - **Look approved by Kavan on 2026-12-29: painted characters that act, see `KATHA_STYLE.md` and `film.py`.** It replaces the 3D figures. The test's shots did not connect, so follow "One film, not six pictures" there. Kavan sees the Ganpati ji portrait before anything moves.
