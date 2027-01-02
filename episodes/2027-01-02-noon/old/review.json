@@ -1,0 +1,70 @@
+{
+ "ok": false,
+ "score": 7.4,
+ "improvements": [
+  {
+   "shots": "Scene 3, last shot (\"cog be both?\")",
+   "lost": "The 'GAP' reads as a solid dark grey plate rather than empty space, the front post covers the bottom of the cog body, and the thick orange hub ring steals the eye from the gap.",
+   "change": "In this shot, drop the backing disc behind the gap 40% of a hub radius deeper and make it near-black, with a 3%-of-frame-width bright cyan rim on both the cog body's edge and the hub's inner wall, pulsing twice on 'both?'. Recolour the orange hub ring silver-grey in all scenes so orange means only the catch. Orbit the camera 25 degrees to the side so the front post leaves the cog body clear, and fit the hub to 90% of frame width. Put the GAP leader dot halfway across the dark ring.",
+   "points": 0.6
+  },
+  {
+   "shots": "Scene 2, last shot (\"throw your feet off\"); scene 3, middle shot (\"sits there\")",
+   "lost": "Both failure payoffs are small wide views under a large bare wall: the whipping pedals are a faint ghost, and a viewer cannot tell that the cog turns while the wheel stays still.",
+   "change": "Bring the camera in until pedals, chain and hub span 90% of frame width, with the drivetrain centred at mid-height. In scene 2, draw the pedal blur as three solid ghost copies at 50% opacity in bright yellow, and shake the stand by 2% of frame width on 'feet off'. In scene 3, add a large white stripe on the cog face and a red one on the hub shell, so on 'sits there' the white one visibly spins while the red one holds at 12 o'clock.",
+   "points": 0.5
+  },
+  {
+   "shots": "Scene 4, middle and late shots (\"Stop.\" onwards)",
+   "lost": "The problem with square notches is shown only from two near-identical wide views close to the opening angle, so the back wall hitting the catch, which is the cause, is not seen in the sampled frames.",
+   "change": "On 'Stop.', cut to a close-up with catch and notch filling 70% of frame width, seen 20 degrees off face-on. Let the pedals hold for 0.4 s, then have the straight back wall strike the catch, with a white impact flash and a 0.15 s jolt, and the wall glowing red. Only then cut to a three-quarter view from the pedal side, with the drivetrain 90% of frame width, for the dragged-pedals result.",
+   "points": 0.5
+  },
+  {
+   "shots": "First frame, scene 1 and the closing shot of scene 7",
+   "lost": "The first frame is a modest bicycle half with no click pulse, dark frame and stands sink into the navy wall and mat, and the lower third is mostly cupboards; the spin of the wheel barely reads.",
+   "change": "Fit wheel plus chainring to 95% of frame width, raised so the mat sits just above the caption line. Start a pulse at frame 0 and make each ring solid white, three times thicker, expanding to 2 hub radii. Recolour the frame tubes and stands a bright teal or red. Add three large white reflectors on the spokes with short motion trails. Use the identical setup for the last shot of scene 7.",
+   "points": 0.4
+  },
+  {
+   "shots": "Scene 6, middle shot (\"The pedal drops\")",
+   "lost": "The pedal is an edge-on bar that merges with the crank and chainring, and the cog and motionless wheel are out of view, so 'pedal drops but the wheel stays put' is not shown together.",
+   "change": "View from 30 degrees to the side so the pedal shows as a wide block, coloured red. Frame pedal, chain, cog and the wheel's upper half across 95% of the width. Leave a white dashed outline at the pedal's old position, drop it over 0.3 s on 'drops', and show a red marker on the tyre staying against a fixed white tick.",
+   "points": 0.3
+  },
+  {
+   "shots": "Scene 5, late shot (\"Click.\")",
+   "lost": "On the payoff word there is no visible white pulse or snap, and the framing is nearly a repeat of the previous close-up.",
+   "change": "On 'Click.', have the tip snap fully into the notch within 0.08 s, with a solid white ring bursting from the tip to 30% of frame width and fading over 0.35 s. Punch the camera in 1.4 times on the tip and steep wall, face-on, so the spring's extension is visible.",
+   "points": 0.2
+  },
+  {
+   "shots": "Scene 6, late shot (\"The catch lies flat\")",
+   "lost": "The 'flat' catch still has a raised hooked end near the notches, so it is hard to see that it cannot reach them.",
+   "change": "Rotate the catch a further 15 degrees into a seat cut in the cog body until its tip is at least one notch depth inside the notch circle. Keep a white dashed outline of its sprung position, and draw a cyan dashed circle at the catch tip's reach, with a clear gap to the notches, when 'flat' is spoken.",
+   "points": 0.1
+  }
+ ],
+ "problems": [
+  {
+   "scene": 1,
+   "fix": "Frame 0 has no pulse and the later rings are thin and pale. Start a thick solid-white pulse at frame 0 and enlarge the machine to 95% of frame width."
+  },
+  {
+   "scene": 2,
+   "fix": "The whipped pedals are a barely visible ghost in a small wide shot. Move in to the drivetrain at 90% of width and draw bright yellow ghost pedals."
+  },
+  {
+   "scene": 3,
+   "fix": "The gap reads as a solid grey plate, partly behind the front post. Make it deep and near-black with cyan rims, orbit 25 degrees to clear the post, and recolour the orange ring grey."
+  },
+  {
+   "scene": 4,
+   "fix": "The back wall jamming the catch is not shown in the sampled frames. Add a close-up of the wall striking the catch on 'Stop.' with the wall glowing red."
+  },
+  {
+   "scene": 6,
+   "fix": "The dropping pedal is edge-on and the still wheel is out of view. Reframe from 30 degrees to include pedal, cog and wheel, with a dashed old-position outline."
+  }
+ ]
+}

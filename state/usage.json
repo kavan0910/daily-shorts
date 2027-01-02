@@ -62,5 +62,13 @@
   "tokens": 3212712,
   "week_before": 0,
   "week_after": 4
+ },
+ {
+  "what": "2027-01-02-noon",
+  "at": "2027-01-01T19:32",
+  "calls": 25,
+  "tokens": 3191862,
+  "week_before": 4,
+  "week_after": 7
  }
 ]
