@@ -49,6 +49,16 @@
    "result": "useful",
    "summary": "A creator tracked 464 new Shorts and found that early speed, especially views at 6 hours, largely predicted where each one ended up, and most views arrived within the first day. This is useful for reading our YouTube results sooner and putting effort into the idea and first second, though it is one creator's data and only shows correlation.",
    "changed": "Added a 6-hour early check, reworded the results-review rule because late take-offs were rare in this data, and added support to the idea, series, length, posting and opening entries."
+  },
+  "VkAlIXesjBU": {
+   "title": "Getting Only 8-10 Views? Unlock 🔓 Your Video 📈 100% Guaranteed Viral ✅ | How to increase views 2026",
+   "by": "Make & Monetise",
+   "views": 395957,
+   "at": "2027-01-02T10:32:08.422514+00:00",
+   "words": 2259,
+   "result": "useful",
+   "summary": "This video adds little: its one usable tip is to put the words people search for in the title and description. Its advice to upload many times a day and to post after the rush rests on one six-day-old channel, and the measured tests already on our list do not support expecting gains from either.",
+   "changed": "I merged the search-words tip into the hashtag item and added this video as support for the one-format, 20 to 30 video trial and originality items, leaving out its bulk-upload, post-after-the-rush and change-of-location advice."
   }
  },
  "strategies": [
@@ -56,11 +66,12 @@
    "area": "idea",
    "strategy": "Keep one format that is understood in a second, such as the hidden story behind an everyday thing, and put the effort into a strong new idea each time.",
    "how_we_use_it": "Writer: pick only everyday objects a viewer recognises at once, each with one clear surprising problem that is understood in the first second.",
-   "evidence": "Creator reports that which channel posted explained 77% of the difference in views across 3,098 shorts from 47 channels. A second test of 464 shorts found that within one channel the best was usually 10 times the worst over the same two days; crediting idea and first second is the creator's reading.",
+   "evidence": "Creator reports that which channel posted explained 77% of the difference in views across 3,098 shorts from 47 channels. A second test of 464 shorts found that within one channel the best was usually 10 times the worst over the same two days; crediting idea and first second is the creator's reading. Another creator advises staying on one topic, as opinion.",
    "proof": "measured across channels",
    "sources": [
     "mq-lTGn-ykM",
-    "KNHzlTAAAHA"
+    "KNHzlTAAAHA",
+    "VkAlIXesjBU"
    ]
   },
   {
@@ -101,12 +112,13 @@
    "area": "idea",
    "strategy": "Give an idea direction 20 to 30 videos before dropping it, and do not judge it by the first upload. If there is no real hit by then, change the idea, not the posting time.",
    "how_we_use_it": "Schedule: do not judge the direction on the first 10 videos; review it at 20 to 30 per platform.",
-   "evidence": "Among channels that passed 100,000 views, half did so within their first 7 shorts and only three needed more than 30; a channel's first 10 did a little worse than its normal. One creator's first two shorts got 262 and 1,600 views by day 7 and the third 54,000.",
+   "evidence": "Among channels that passed 100,000 views, half did so within their first 7 shorts and only three needed more than 30; a channel's first 10 did a little worse than its normal. One creator's first two shorts got 262 and 1,600 views by day 7 and the third 54,000. Another reports first-hour views rising from about 150 to over 600 in four days of daily uploads.",
    "proof": "measured across channels",
    "sources": [
     "mq-lTGn-ykM",
     "1r0eyM7suUg",
-    "seAD0XxksQQ"
+    "seAD0XxksQQ",
+    "VkAlIXesjBU"
    ]
   },
   {
@@ -160,21 +172,23 @@
    "area": "money",
    "strategy": "Keep every video original in idea, script and visuals so it does not look mass-produced from a template.",
    "how_we_use_it": "Writer and animator: give each video its own story, scene and twist, never reskin an earlier script or someone else's, and check generated visuals for errors.",
-   "evidence": "Two creators state that mass-produced or templated content is not paid by YouTube.",
+   "evidence": "Two creators state that mass-produced or templated content is not paid by YouTube. A third advises telling a common subject in your own different way, as opinion.",
    "proof": "opinion",
    "sources": [
     "mq-lTGn-ykM",
-    "seAD0XxksQQ"
+    "seAD0XxksQQ",
+    "VkAlIXesjBU"
    ]
   },
   {
    "area": "title",
-   "strategy": "Add a few relevant hashtags to titles as a small extra, not a main lever.",
-   "how_we_use_it": "Schedule: append one or two accurate topic hashtags to each YouTube title.",
-   "evidence": "Shorts with hashtags in the title did about 5% better than their channel's normal.",
-   "proof": "measured across channels",
+   "strategy": "Use the words people would search for in the title and description, with a few relevant hashtags as a small extra, not a main lever.",
+   "how_we_use_it": "Writer: name the object in plain everyday words in the title and the first line of the description, then add one or two accurate topic hashtags to each YouTube title.",
+   "evidence": "Shorts with hashtags in the title did about 5% better than their channel's normal (measured). The advice on search words is one creator's opinion, with no comparison.",
+   "proof": "opinion",
    "sources": [
-    "mq-lTGn-ykM"
+    "mq-lTGn-ykM",
+    "VkAlIXesjBU"
    ]
   },
   {
@@ -188,27 +202,27 @@
    ]
   }
  ],
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "usage": {
   "models": {
    "claude-sonnet-5-6": {
     "inputTokens": 2,
-    "outputTokens": 3045,
+    "outputTokens": 3783,
     "cacheReadInputTokens": 0,
-    "cacheCreationInputTokens": 9187,
+    "cacheCreationInputTokens": 14961,
     "webSearchRequests": 0,
-    "costUSD": 0.067202,
+    "costUSD": 0.097678,
     "contextWindow": 1000000,
     "maxOutputTokens": 128000,
-    "thinkingTokens": 0,
+    "thinkingTokens": 573,
     "cacheCreationEphemeral5mInputTokens": 0,
-    "cacheCreationEphemeral1hInputTokens": 9187,
+    "cacheCreationEphemeral1hInputTokens": 14961,
     "canonicalModel": "claude-sonnet-5-6",
     "provider": "firstParty",
     "costBasis": "list"
    }
   },
-  "api_price_usd": 0.067202
+  "api_price_usd": 0.097678
  },
- "turn": 6
+ "turn": 7
 }

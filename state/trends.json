@@ -1,18 +1,18 @@
 {
- "visits": 162,
+ "visits": 166,
  "health": {
-  "youtube": "99 videos"
+  "youtube": "89 videos"
  },
- "visited": "2027-01-02T09:31:10.208237+00:00",
- "date": "2027-01-01",
+ "visited": "2027-01-02T13:31:09.607744+00:00",
+ "date": "2027-01-02",
  "sample": 45,
  "groups": [
   {
-   "topic": "how car and motorcycle engines work",
+   "topic": "How car and motorcycle engines work",
    "fits_us": true,
-   "why": "Several engine titles drew big views, including 2.3M in two days.",
-   "videos": 5,
-   "views": 5485000,
+   "why": "Four videos, 750K+ each, including a 2.3M one two days old.",
+   "videos": 4,
+   "views": 5466000,
    "median_views": 1100000,
    "platforms": [
     "youtube"
@@ -21,12 +21,12 @@
    "url": "https://www.youtube.com/shorts/IVx4lAEA54Y"
   },
   {
-   "topic": "how bridges, domes and columns hold up",
-   "fits_us": true,
-   "why": "Impossible-looking structures and survival comparisons; underwater bridges reached 2.8M.",
-   "videos": 4,
-   "views": 3690000,
-   "median_views": 397500,
+   "topic": "How domes and bridges stay up",
+   "fits_us": false,
+   "why": "Surprising feats: 619K in two days, 2.8M in 21.",
+   "videos": 2,
+   "views": 3419000,
+   "median_views": 1709500,
    "platforms": [
     "youtube"
    ],
@@ -34,11 +34,11 @@
    "url": "https://www.youtube.com/shorts/tew8CkDDPVk"
   },
   {
-   "topic": "how planes are built and fly",
+   "topic": "How planes are built and fly",
    "fits_us": true,
-   "why": "Build-from-scratch and step-by-step framings reached 370K to 1.7M in two days.",
+   "why": "Step-by-step and from-scratch titles reach 370K to 2M in two days.",
    "videos": 3,
-   "views": 2820000,
+   "views": 3120000,
    "median_views": 750000,
    "platforms": [
     "youtube"
@@ -47,11 +47,11 @@
    "url": "https://www.youtube.com/shorts/INETFrpNzOI"
   },
   {
-   "topic": "how car drivetrains, differentials and gears work",
+   "topic": "How drivetrains, gears and differentials work",
    "fits_us": true,
-   "why": "Question and what-if titles reached 217K to 755K views.",
+   "why": "Five videos, 217K to 758K; includes a piece-by-piece \"what if\" framing.",
    "videos": 5,
-   "views": 2325000,
+   "views": 2334000,
    "median_views": 538000,
    "platforms": [
     "youtube"
@@ -60,12 +60,12 @@
    "url": "https://www.youtube.com/shorts/exvgywWttrg"
   },
   {
-   "topic": "satisfying endless mechanical loops",
+   "topic": "Endless satisfying 3D loops",
    "fits_us": false,
-   "why": "Never-ending loop promise; one reached 1.4M in two days.",
+   "why": "\"Never ends\" hook; one reached 1.4M in two days.",
    "videos": 2,
-   "views": 1442000,
-   "median_views": 721000,
+   "views": 1443000,
+   "median_views": 721500,
    "platforms": [
     "youtube"
    ],
@@ -73,25 +73,12 @@
    "url": "https://www.youtube.com/shorts/1nXeLGb12vA"
   },
   {
-   "topic": "how everyday products are made",
+   "topic": "How pendulum clocks work",
    "fits_us": true,
-   "why": "Familiar items with a making puzzle; cheese reached 1.2M.",
-   "videos": 3,
-   "views": 1432000,
-   "median_views": 189000,
-   "platforms": [
-    "youtube"
-   ],
-   "example": "How Every Pringle Gets the EXACT Same Shape",
-   "url": "https://www.youtube.com/shorts/QoW2YLnIVwU"
-  },
-  {
-   "topic": "how pendulum clocks work",
-   "fits_us": true,
-   "why": "Plain mechanism title reached 805K in two days.",
+   "why": "864K in two days for a plain mechanism title.",
    "videos": 1,
-   "views": 805000,
-   "median_views": 805000,
+   "views": 864000,
+   "median_views": 864000,
    "platforms": [
     "youtube"
    ],
@@ -99,12 +86,12 @@
    "url": "https://www.youtube.com/shorts/WXNG2edAA74"
   },
   {
-   "topic": "unusual engine designs",
+   "topic": "Unusual engine designs",
    "fits_us": true,
-   "why": "Curiosity about odd or impossible engines drew 100K to 244K.",
-   "videos": 2,
-   "views": 344000,
-   "median_views": 172000,
+   "why": "Puzzle-style titles about odd shapes; modest views, 22K to 244K.",
+   "videos": 3,
+   "views": 366000,
+   "median_views": 100000,
    "platforms": [
     "youtube"
    ],
@@ -112,25 +99,38 @@
    "url": "https://www.youtube.com/shorts/Gd3SfR2AjTM"
   },
   {
-   "topic": "gears, cranks, couplings and wrenches",
-   "fits_us": true,
-   "why": "Short mechanism demonstrations drew modest views, 10K to 75K.",
-   "videos": 4,
-   "views": 202000,
-   "median_views": 58500,
+   "topic": "Which building structure survives",
+   "fits_us": false,
+   "why": "Versus-style survival question; 95K to 176K within days.",
+   "videos": 2,
+   "views": 271000,
+   "median_views": 135500,
    "platforms": [
     "youtube"
    ],
-   "example": "Wrench Working Concept #Design #3danimation #mechanical",
-   "url": "https://www.youtube.com/shorts/QDKWdtUOLdI"
+   "example": "90 Degree Hook vs 135 Degree Hook: Which Column Survives?",
+   "url": "https://www.youtube.com/shorts/9FAPwwHVIm4"
   },
   {
-   "topic": "how toilets and lifts work",
+   "topic": "Mechanical linkages and gear mechanisms",
    "fits_us": true,
-   "why": "Familiar objects, but small views so far: under 25K.",
+   "why": "Several small videos; views range from 10K to 76K.",
+   "videos": 5,
+   "views": 235000,
+   "median_views": 40000,
+   "platforms": [
+    "youtube"
+   ],
+   "example": "Flywheel With 4 Magnet Arms 🧲 How the Star Crank Mechanism Works",
+   "url": "https://www.youtube.com/shorts/zwD_0IIBqZU"
+  },
+  {
+   "topic": "How elevators and toilets work",
+   "fits_us": true,
+   "why": "Familiar objects, but only 20K to 30K after one day.",
    "videos": 2,
-   "views": 39000,
-   "median_views": 19500,
+   "views": 50000,
+   "median_views": 25000,
    "platforms": [
     "youtube"
    ],
@@ -139,32 +139,32 @@
   }
  ],
  "ideas": [
-  "Why does a toilet tank stop filling by itself? Build the float valve from a cup and a lever.",
-  "Why does a pendulum clock tick instead of letting its weight crash down? Invent the escapement part by part.",
-  "Why can a bicycle coast while the pedals stay still? Build the freewheel's tiny clicking catches on a workbench.",
-  "Why are airplane windows rounded? Build a cabin and watch how corners and curves share the push.",
-  "Why does a car engine need a radiator? Invent the cooling loop, from water jacket to fan.",
-  "Why do pencils have six sides? Make one from a stick of core and two slats of wood."
+  "Why does a car need gears at all? Build one with a single gear and watch it struggle uphill.",
+  "Why are airplane wings curved on top? Start with a flat plank and reshape it until it lifts.",
+  "Why does a clock go tick-tock? Invent the part that stops a falling weight from racing away.",
+  "Why does a bicycle get easier in low gear? Add one sprocket at a time on the workbench.",
+  "Why does a toilet empty itself all at once? Build the hidden bend from a simple tube.",
+  "Why doesn't a lift fall like a stone? Invent the counterweight and safety catch, piece by piece."
  ],
  "usage": {
   "models": {
    "claude-sonnet-5-6": {
     "inputTokens": 2,
-    "outputTokens": 1056,
+    "outputTokens": 1038,
     "cacheReadInputTokens": 0,
-    "cacheCreationInputTokens": 3421,
+    "cacheCreationInputTokens": 3446,
     "webSearchRequests": 0,
-    "costUSD": 0.024248,
+    "costUSD": 0.024168000000000002,
     "contextWindow": 1000000,
     "maxOutputTokens": 128000,
     "thinkingTokens": 0,
     "cacheCreationEphemeral5mInputTokens": 0,
-    "cacheCreationEphemeral1hInputTokens": 3421,
+    "cacheCreationEphemeral1hInputTokens": 3446,
     "canonicalModel": "claude-sonnet-5-6",
     "provider": "firstParty",
     "costBasis": "list"
    }
   },
-  "api_price_usd": 0.024248
+  "api_price_usd": 0.024168000000000002
  }
 }
