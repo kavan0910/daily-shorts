@@ -85,6 +85,13 @@
     "comments": 0,
     "engagementRate": 10,
     "views": 30
+   },
+   {
+    "age_h": 177.2,
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 10,
+    "views": 30
    }
   ]
  },
@@ -185,6 +192,18 @@
    },
    {
     "age_h": 162.2,
+    "reactions": 6,
+    "comments": 0,
+    "engagementRate": 8.5,
+    "views": 206,
+    "shares": 5,
+    "saves": 0,
+    "totalTimeWatched": 59.31,
+    "averageTimeWatched": 22.1,
+    "reach": 153
+   },
+   {
+    "age_h": 177.2,
     "reactions": 6,
     "comments": 0,
     "engagementRate": 8.5,
@@ -303,6 +322,18 @@
     "totalTimeWatched": 48.09,
     "averageTimeWatched": 20.91,
     "reach": 132
+   },
+   {
+    "age_h": 158.9,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 7.58,
+    "views": 178,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 48.09,
+    "averageTimeWatched": 20.91,
+    "reach": 132
    }
   ]
  },
@@ -364,6 +395,11 @@
    },
    {
     "age_h": 142.0,
+    "views": 1230,
+    "comments": 0
+   },
+   {
+    "age_h": 157.0,
     "views": 1230,
     "comments": 0
    }
@@ -464,6 +500,18 @@
     "totalTimeWatched": 84.44,
     "averageTimeWatched": 34.23,
     "reach": 145
+   },
+   {
+    "age_h": 135.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 6.21,
+    "views": 211,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 84.44,
+    "averageTimeWatched": 34.23,
+    "reach": 145
    }
   ]
  },
@@ -511,6 +559,11 @@
    },
    {
     "age_h": 120.0,
+    "views": 301,
+    "comments": 0
+   },
+   {
+    "age_h": 135.0,
     "views": 301,
     "comments": 0
    }
@@ -599,6 +652,18 @@
     "totalTimeWatched": 48.12,
     "averageTimeWatched": 18.63,
     "reach": 151
+   },
+   {
+    "age_h": 111.0,
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 9.93,
+    "views": 193,
+    "shares": 8,
+    "saves": 0,
+    "totalTimeWatched": 48.12,
+    "averageTimeWatched": 18.63,
+    "reach": 151
    }
   ]
  },
@@ -641,6 +706,11 @@
    },
    {
     "age_h": 96.0,
+    "views": 71,
+    "comments": 0
+   },
+   {
+    "age_h": 111.0,
     "views": 71,
     "comments": 0
    }
@@ -717,6 +787,18 @@
     "totalTimeWatched": 61,
     "averageTimeWatched": 25.24,
     "reach": 139
+   },
+   {
+    "age_h": 86.9,
+    "reactions": 9,
+    "comments": 0,
+    "engagementRate": 6.47,
+    "views": 169,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 61,
+    "averageTimeWatched": 25.24,
+    "reach": 139
    }
   ]
  },
@@ -754,6 +836,11 @@
    },
    {
     "age_h": 72.0,
+    "views": 90,
+    "comments": 0
+   },
+   {
+    "age_h": 87.0,
     "views": 90,
     "comments": 0
    }
@@ -830,6 +917,18 @@
     "totalTimeWatched": 43.77,
     "averageTimeWatched": 19.74,
     "reach": 130
+   },
+   {
+    "age_h": 93.0,
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 4.62,
+    "views": 167,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 43.77,
+    "averageTimeWatched": 19.74,
+    "reach": 130
    }
   ]
  },
@@ -869,6 +968,11 @@
     "age_h": 78.0,
     "views": 1285,
     "comments": 0
+   },
+   {
+    "age_h": 93.0,
+    "views": 1285,
+    "comments": 0
    }
   ]
  },
@@ -886,6 +990,18 @@
   "snapshots": [
    {
     "age_h": 47.9,
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 3.97,
+    "views": 167,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 59.98,
+    "averageTimeWatched": 28.34,
+    "reach": 126
+   },
+   {
+    "age_h": 62.9,
     "reactions": 5,
     "comments": 0,
     "engagementRate": 3.97,
@@ -914,6 +1030,11 @@
     "age_h": 48.0,
     "views": 1749,
     "comments": 1
+   },
+   {
+    "age_h": 63.0,
+    "views": 1768,
+    "comments": 2
    }
   ]
  },
@@ -940,6 +1061,37 @@
     "totalTimeWatched": 74.74,
     "averageTimeWatched": 30.1,
     "reach": 147
+   },
+   {
+    "age_h": 38.9,
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 2.72,
+    "views": 177,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 74.74,
+    "averageTimeWatched": 30.1,
+    "reach": 147
+   }
+  ]
+ },
+ "youtube-2026-12-31": {
+  "date": "2026-12-31",
+  "track": "main",
+  "service": "youtube",
+  "title": "How Does a Submarine Dive and Surface With Open Holes?",
+  "hook": "Many submarines have open holes in the bottom. Not damage. Not even a lid. So why would anyone build one like that?",
+  "hook_type": "odd fact",
+  "trend": "Follows the hit \"How Do You Pump Water Automatically Without Electricity?\": a water-and-air puzzle solved by building the machine one part at a time",
+  "style": "One large cutaway model of a peaceful research submarine, about as long as the workbench is wide, in a big clear glass t",
+  "seconds": 100.58000000000003,
+  "sent": "2027-01-01T15:00:32-08:00",
+  "snapshots": [
+   {
+    "age_h": 15.0,
+    "views": 1369,
+    "comments": 0
    }
   ]
  }

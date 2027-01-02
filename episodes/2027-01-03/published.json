@@ -10,6 +10,10 @@
   "status": "scheduled",
   "via": "browser",
   "at": "2027-01-03T18:00:00-05:00",
-  "link": "https://youtube.com/shorts/0Edhp6dJWwo"
+  "link": "https://youtube.com/shorts/0Edhp6dJWwo",
+  "numbers": {
+   "views": 0,
+   "comments": 0
+  }
  }
 }

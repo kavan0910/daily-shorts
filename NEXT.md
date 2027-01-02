@@ -1,6 +1,6 @@
 # What comes next
 
-Written by the program, 2027-01-02 03:12. `./shorts make` does the next one.
+Written by the program, 2027-01-02 09:03. `./shorts make` does the next one.
 
 **Build next:** 2027-01-02, a new script
 
@@ -17,9 +17,9 @@ The grandfather clock held best: 68.4% did not swipe away and 89.9% were still t
 - When the main question is answered, show a new fault or ask a new question at once, like 'It goes twice' in the clock or 'So how did a driver tell stop from, say, curve ahead?' in the stop sign. Finish with the whole machine running, and use the last lines to explain the odd feature from the first picture.
 
 ## Ideas in line
-- Your Engine Stalls If It Goes Slowly. So How Does Your Car Crawl? One direct shaft stalls; add a clutch, then gear pairs, then sliding collars that stop the grinding.
-- The Lift's Rope Snaps. Why Doesn't It Fall? Start with an empty car on one rope; end on several ropes and a safety brake that the car's own overspeed switches on. Keep it calm and reassuring.
-- Why Does a Steel Ship Float When a Steel Nail Sinks? A sinking block becomes a hull, then fixes leaks with bulkheads and tipping with low ballast.
-- This Engine Bangs Once, Then Stops. How Does It Keep Going? One piston; add a crank, valves timed by a camshaft, a flywheel, then more cylinders.
-- How Does Something So Heavy Stay Up on Thin Air? A flat board stalls and tips; add a curved, angled wing, then a tail, then flaps, each fixing one flaw.
-- One Wheel Must Turn Faster, or the Tyre Drags. How? A solid axle scrubs on every corner; split it, then add the gears that share the drive.
+- How Can an Engine Run When It Only Pushes One Time in Four? Opening: 'Why doesn't an engine stop between its pushes?' One piston fires once and stalls. Add a crank, then valves, then a heavy flywheel to coast through. It still shakes, so add more cylinders taking turns.
+- How Can a Plane Fly Fast Yet Still Land Slowly? Opening: 'How can one wing be both fast and slow?' A slim fast wing drops out of the sky at landing speed. Slide out flaps for more lift, then add front slats to keep the air attached, then use drag and brakes to stop.
+- How Can One Engine Crawl Up a Steep Hill and Still Cruise Fast? Opening: 'How does one engine manage both hills and highways?' A single gear either stalls on the hill or screams on the flat. Add gear pairs, sliding collars, a clutch, then rings that match speeds so the teeth stop grinding.
+- What Stops a Helicopter From Spinning the Wrong Way Under Its Own Blades? Opening: 'Why doesn't a helicopter's body spin around too?' The cabin whirls opposite the rotor. Add a tail rotor, then tilting blades to steer, then hinges so forward flight doesn't roll it over.
+- How Does a Steel Ship Carry a Mountain of Boxes Without Tipping Over? Opening: 'Why doesn't a loaded cargo ship just tip over?' A steel block sinks. Hollow it so it floats, widen it so it rights itself, add low water tanks for weight, then sealed compartments to contain a leak.
+- How Does a Bicycle Stay Up With Nobody Riding It? Opening: 'How can a bicycle balance with nobody on it?' Two locked wheels topple. Free the front to turn so it steers into each fall, then shape and weight it to do that by itself. Spinning wheels and fork angle help, but neither is the whole reason.
