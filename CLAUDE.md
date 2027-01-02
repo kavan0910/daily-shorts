@@ -5,7 +5,7 @@ Read `NEXT.md` (what to build next), then `README.md` (how it works). `./shorts 
 - **New direction (Kavan, 2027-01-01): small tests, not stock.** Known object, surprising question few can answer, told through how it works. Post what is ready, watch the reaction, drop weak kinds early. Automatic making stays paused (`pause_making` in `config.json`). First test: Big Ben's pennies. Evidence and ideas: `TESTS.md`.
 - **Planned here, built on the MacBook Pro (Kavan, 2027-01-01):** new test films for this channel are planned on the main Mac with the director agent and built on the Pro. Do not build them with `./shorts make`. Posting stays on the main Mac.
 - Every video: a cutaway engineering video of a machine or object everybody on Earth knows, built up part by part. No people, in English, fine for all ages. Reference for the level of animation: "Qurious Elephant" on Instagram.
-- Old look (three.js) only. The Blender look is switched off to save tokens; do not start it again unasked.
+- Videos made on this Mac: old look (three.js) only; its Blender look stays switched off. The new test films are built in Blender on the MacBook Pro (Kavan's yes, 2027-01-01).
 - Nothing is posted without Kavan's yes in Review. Show the real score; the aim is 8 or more.
 - Never pay for anything: no paid plans, trials or credits. No movie or anime clips.
 - Hits by others may lend an idea, question, title or caption pattern. Never their words, shots or whole scripts.
